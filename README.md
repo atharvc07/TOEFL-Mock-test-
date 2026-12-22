@@ -18,6 +18,8 @@ npx prisma migrate dev
 npm run dev
 ```
 
+Next time, double-click **Start Mock Exams.cmd** in the project folder. It starts the app and opens the browser.
+
 Open http://localhost:3000. The install step creates `.env`, and the migrate step loads all 25 tests.
 
 ### Once per computer

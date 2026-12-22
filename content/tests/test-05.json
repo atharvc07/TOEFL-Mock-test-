@@ -1,0 +1,1186 @@
+{
+  "number": 5,
+  "title": "Tides, Toys and Trade",
+  "topics": ["Climate science", "Education", "Economics", "Biology", "History", "Business", "Campus life"],
+  "reading": {
+    "router": {
+      "completeWords": [
+        {
+          "title": "Rivers in the Sea",
+          "subject": "Climate science",
+          "text": "The water in the ocean is always on the move. Strong winds push the surface layer along regular paths, which are known as currents. Some carry warm water to the north, while others bring cool water back. As a result, a town beside the sea may have mild winters even though it lies far to the north. Fish also depend on currents because moving water brings food up from the deep. A small change in their direction can therefore affect people and animals along an entire coast.",
+          "d": 2
+        },
+        {
+          "title": "Serious Play",
+          "subject": "Education",
+          "text": "Young children learn a great deal through play. When they build a tower from blocks, they discover how weight and balance work. If the tower falls, they try another design and learn from the mistake. Games with other children teach different lessons, such as how to share, wait and solve arguments. For these reasons, many schools now give their youngest pupils more time for free play. Teachers still have an important role, since a good question at the right moment can turn a simple game into a lesson.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Email",
+          "title": "Registration Reminder",
+          "text": "From: Office of the Registrar\nTo: Samira Haddad\nDate: November 4\nSubject: ECON 305 – prerequisite missing\n\nDear Samira,\n\nYou are registered for ECON 305 (International Trade) next semester. Our records show that you have not completed ECON 201, which is required before taking this course.\n\nPlease do one of the following by November 18:\n• If you took a similar course at another college, upload the transcript to your student page.\n• If you believe you are ready without ECON 201, ask the instructor, Dr. Moreau, to email us her approval.\n• Otherwise, choose a different course.\n\nIf we do not hear from you, your place in ECON 305 will be given to a student on the waiting list.\n\nRegistrar's Office",
+          "questions": [
+            {
+              "q": "Why did the Registrar's Office write to Samira?",
+              "skill": "purpose",
+              "answer": "She signed up for a course without meeting a requirement.",
+              "wrong": ["She has been placed on a waiting list for a popular course.", "She forgot to register for any courses next semester.", "She sent a transcript that the office could not open."],
+              "why": "The email says she is registered for ECON 305 but has not completed the required ECON 201.",
+              "d": 2
+            },
+            {
+              "q": "What will happen if Samira does nothing before November 18?",
+              "skill": "detail",
+              "answer": "She will lose her place in ECON 305.",
+              "wrong": ["She will be moved into ECON 201.", "Dr. Moreau will contact her directly.", "She will have to pay a late fee."],
+              "why": "If the office does not hear from her, her place goes to a student on the waiting list.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "Notice",
+          "title": "Art Studio Locker Clean-Out",
+          "text": "ART BUILDING – STUDIO LOCKERS\n\nAll lockers on the ground floor will be emptied on Friday, May 22, so that they can be repainted over the summer.\n\nWhat you need to do\n• Remove your belongings and your lock by 5:00 p.m. on Thursday, May 21.\n• Take paints and solvents to the red cabinet in Room 12. Never put them in the trash or pour them down a sink.\n• Leave the locker door open to show that it is empty.\n\nAnything found inside on Friday will be kept in the studio office for two weeks. After that, usable materials will be donated to a local school.\n\nTaking a summer class? See Marisol in the studio office about a temporary shelf upstairs.",
+          "questions": [
+            {
+              "q": "Why must the lockers be emptied?",
+              "skill": "detail",
+              "answer": "They are going to be painted.",
+              "wrong": ["They will be given to a local school.", "They are being moved to another floor.", "They are needed for summer classes."],
+              "why": "The notice says the lockers will be emptied so that they can be repainted over the summer.",
+              "d": 1
+            },
+            {
+              "q": "What can be inferred about paints and solvents?",
+              "skill": "inference",
+              "answer": "They may cause harm if they are thrown away in the usual way.",
+              "wrong": ["They belong to the art building rather than to the students.", "They will be used by workers to repaint the ground floor.", "They can be left in a locker as long as its door is open."],
+              "why": "Students must use a special cabinet and never the trash or a sink, which implies these materials are hazardous.",
+              "d": 3
+            },
+            {
+              "q": "A student forgets a box of new brushes in a locker. When could the student still get it back?",
+              "skill": "inference",
+              "answer": "On May 29",
+              "wrong": ["On June 12", "At the end of the summer", "At the start of the next school year"],
+              "why": "Items found on May 22 are kept for two weeks, that is, until about June 5; May 29 falls inside that period.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "title": "Free Play and Self-Control",
+          "subject": "Education",
+          "text": "Many parents fill their children's afternoons with lessons, sports practice and other activities led by adults. Such programs can be valuable, but some psychologists worry that they leave little room for unstructured play, in which children themselves decide what to do and when to stop. Their concern is about more than fun. Free play, they argue, may be one of the ways in which children learn to manage their own behavior.\n\nThe idea is not new. In the 1930s, the Russian psychologist Lev Vygotsky pointed out that pretend games are full of rules. A child who plays a shopkeeper must act as a shopkeeper would, even if she would rather eat the pretend goods. A later study tested this kind of claim by asking young children to stand still for as long as they could. When the children were simply given the instruction, most soon began to move. When they were asked to play the part of a guard, they managed to stand still for far longer. The role gave them a reason to control themselves.\n\nMore recent research has looked at children's weekly schedules. In one study of six- and seven-year-olds, those who spent more time in less structured activities were better at setting goals and acting on them without help from an adult. The researchers were careful to add that this was a link, not proof of a cause. Perhaps free time develops independence, but it is also possible that parents give more freedom to children who are already independent. Few experts, then, would advise families to cancel every lesson. A more modest conclusion is that an empty afternoon should not automatically be regarded as a wasted one.",
+          "questions": [
+            {
+              "q": "What is the main idea of the passage?",
+              "skill": "main_idea",
+              "answer": "Free play may help children develop self-control, although this is not fully proven.",
+              "wrong": ["Activities led by adults do more harm than good to the development of children.", "Pretend games are a more effective way to teach rules than lessons at school.", "Independent children should be given more organized activities than other children."],
+              "why": "The passage presents evidence linking free play with self-control but stresses that it is \"a link, not proof of a cause.\"",
+              "d": 2
+            },
+            {
+              "q": "Why does the author describe children playing the part of a guard?",
+              "skill": "purpose",
+              "answer": "To show that a pretend role can help children control their actions",
+              "wrong": ["To suggest that children enjoy playing alone more than with adults", "To explain why children find it difficult to follow the rules of a game", "To give an example of a game that parents should teach their children"],
+              "why": "Children stood still much longer as guards because the role \"gave them a reason to control themselves.\"",
+              "d": 2
+            },
+            {
+              "q": "What did the study of six- and seven-year-olds find?",
+              "skill": "detail",
+              "answer": "Children with more unstructured time were better at working toward goals on their own.",
+              "wrong": ["Children who attended many lessons were better at following the instructions of adults.", "Children who were given more freedom became independent as a result of it.", "Children with busy schedules had more difficulty standing still for a long time."],
+              "why": "Those with more less-structured time were better at setting goals and acting on them without adult help; the study did not prove cause.",
+              "d": 3
+            },
+            {
+              "q": "The word \"modest\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "cautious",
+              "wrong": ["shy", "popular", "surprising"],
+              "why": "The author contrasts a limited, careful conclusion with the extreme advice to cancel every lesson.",
+              "d": 3
+            },
+            {
+              "q": "How is the passage organized?",
+              "skill": "organisation",
+              "answer": "It introduces a claim, presents evidence for it and then notes the limits of that evidence.",
+              "wrong": ["It describes a problem, compares several solutions to it and then recommends the cheapest one.", "It explains an old theory, shows that it was mistaken and then replaces it with a new one.", "It tells the life story of a psychologist and then lists the studies that were based on his work."],
+              "why": "The first paragraph gives the claim, the second and third give supporting research, and the last part warns about cause and effect.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Spices and the Making of Port Cities",
+          "subject": "History",
+          "text": "For most of human history, cloves and nutmeg came from only a few small islands in what is now eastern Indonesia. Pepper was grown more widely, above all in southwest India. Because these spices were light, long-lasting and wanted almost everywhere, merchants could afford to carry them over enormous distances. Few of them made the entire journey. Instead, goods passed from one trader to the next, and the places where they changed hands grew into some of the busiest cities in the world.\n\nGeography decided where many of these cities stood. [A] Sailing ships in the Indian Ocean depended on the monsoon, a wind system that blows from one direction for part of the year and from the opposite direction for another. [B] As a result, foreign merchants often had to wait for months in port before they could sail home. [C] They rented houses, built places of worship and sometimes married into local families. [D]\n\nMalacca, on the coast of the Malay Peninsula, shows how a ruler could profit from this traffic. The city produced little of value itself, but it stood beside the narrow strait that links the Indian Ocean with the seas of East Asia. In the fifteenth century its sultans kept taxes predictable and appointed four harbor masters, each responsible for merchants from a different group of regions. Traders came because they expected fair treatment. The Portuguese, who captured the city in 1511, hoped to take over its wealth, but many merchants simply moved their business to rival ports. Controlling a harbor, it turned out, was not the same as controlling the trade.",
+          "questions": [
+            {
+              "q": "According to the passage, why was it worthwhile to transport spices over long distances?",
+              "skill": "detail",
+              "answer": "They weighed little, kept well and were in demand in many places.",
+              "wrong": ["They could be grown cheaply on almost any island in the region.", "They were carried by one merchant for the whole of the journey.", "They could be exchanged for houses and land in foreign ports."],
+              "why": "The first paragraph says spices were light, long-lasting and wanted almost everywhere.",
+              "d": 2
+            },
+            {
+              "q": "Where would the following sentence best fit in the passage? \"A captain who arrived on one wind could not leave until it had turned.\"",
+              "skill": "insertion",
+              "answer": "[B]",
+              "wrong": ["[A]", "[C]", "[D]"],
+              "why": "The sentence needs the explanation of the changing monsoon before it and leads directly to \"As a result, foreign merchants often had to wait.\"",
+              "d": 3
+            },
+            {
+              "q": "Why did merchants choose to trade in Malacca in the fifteenth century?",
+              "skill": "detail",
+              "answer": "It was well located and its rulers treated traders in a reliable way.",
+              "wrong": ["It was the main place where cloves and nutmeg were grown.", "It was protected from its rivals by the Portuguese navy.", "It was the only port that was not affected by the monsoon."],
+              "why": "The city stood beside a key strait, and predictable taxes and harbor masters led traders to expect fair treatment.",
+              "d": 2
+            },
+            {
+              "q": "The word \"rival\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "competing",
+              "wrong": ["distant", "friendly", "smaller"],
+              "why": "The other ports competed with Malacca for the same merchants.",
+              "d": 2
+            },
+            {
+              "q": "What can be inferred about the Portuguese capture of Malacca?",
+              "skill": "inference",
+              "answer": "It brought them less commercial benefit than they had expected.",
+              "wrong": ["It succeeded because local merchants invited them into the city.", "It gave them full control of trade between India and East Asia.", "It led the sultans to raise the taxes that foreign traders paid."],
+              "why": "They hoped to take over the city's wealth, but many merchants moved to rival ports.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "completeWords": [
+        {
+          "title": "A Day at the Market",
+          "subject": "Economics",
+          "text": "Street markets are among the oldest kinds of business. Farmers and small traders can sell their goods there without paying for a shop. Customers often like markets because the food is fresh and the prices are low. They can also compare several stalls quickly before they decide what to buy. Near the end of the day, many sellers cut their prices, since fruit and vegetables will not stay fresh for long. In this way, a market shows clearly how supply and demand work together.",
+          "d": 1
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Email",
+          "title": "Welcome to the Team",
+          "text": "From: Piotr Zielinski, Brightwater Toys\nTo: Adaeze Nwosu\nDate: June 3\nSubject: Your first day\n\nHi Adaeze,\n\nI'm Piotr, and I'll be your host during your summer internship in our design department. We're all looking forward to meeting you on Monday, June 9.\n\nPlease come to the main entrance at 9:30, not 8:30 as it says in your contract. The whole team has a meeting early that morning. I'll meet you at the front desk and show you around.\n\nYou'll need a photo ID to collect your visitor badge. We'll give you a laptop, so you can leave yours at home. People here dress casually, but please wear closed shoes because we'll be visiting the workshop.\n\nLunch is on us that day. Is there anything you can't eat?\n\nSee you soon,\nPiotr",
+          "questions": [
+            {
+              "q": "Why should Adaeze arrive later than her contract says?",
+              "skill": "detail",
+              "answer": "The team will be busy in a meeting.",
+              "wrong": ["The front desk opens at 9:30.", "Her laptop will not be ready yet.", "The workshop is closed on Mondays."],
+              "why": "Piotr explains that the whole team has a meeting early that morning.",
+              "d": 1
+            },
+            {
+              "q": "What does Piotr ask Adaeze to tell him?",
+              "skill": "detail",
+              "answer": "Whether there are foods she has to avoid",
+              "wrong": ["What size of shoes she normally wears", "Whether she would like to use her own laptop", "Which restaurant she would like to visit"],
+              "why": "He says lunch is paid for and asks if there is anything she can't eat.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "Library announcement",
+          "title": "3D Printers Now Open for Booking",
+          "text": "NEW AT THE SCIENCE LIBRARY: 3D PRINTERS\n\nFrom October 1, students can book one of our two 3D printers.\n\nHow it works\n1. Take the 30-minute safety class (Mondays at 4:00 p.m., no sign-up needed).\n2. Reserve a time on the library website. You may book up to three hours a week.\n3. Bring your design on a memory stick.\n\nCost: 10 cents per gram of plastic. Most small objects cost less than $3.\n\nPlease stay for the first ten minutes of your print. This is when most problems happen. After that, you are free to leave and come back later.\n\nObjects not collected within seven days will be recycled.",
+          "questions": [
+            {
+              "q": "What must students do before they reserve a printer?",
+              "skill": "detail",
+              "answer": "Attend a short class",
+              "wrong": ["Pay a fee of three dollars", "Show a design to the staff", "Buy plastic from the library"],
+              "why": "The first step is a 30-minute safety class.",
+              "d": 1
+            },
+            {
+              "q": "Why are students asked to stay at the beginning of a print?",
+              "skill": "detail",
+              "answer": "Because the machine is most likely to have trouble then",
+              "wrong": ["Because the staff need to weigh the plastic first", "Because other students may want to use the printer", "Because the object must be removed after ten minutes"],
+              "why": "The announcement says the first ten minutes are when most problems happen.",
+              "d": 1
+            },
+            {
+              "q": "What will probably happen to an object left in the library for two weeks?",
+              "skill": "inference",
+              "answer": "It will no longer be there.",
+              "wrong": ["It will be mailed to the student.", "It will cost more to pick up.", "It will be sold to someone else."],
+              "why": "Objects not collected within seven days are recycled.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "completeWords": [
+        {
+          "title": "How Plants Sense Light",
+          "subject": "Biology",
+          "text": "Plants have no eyes, yet they respond to light with great precision. Special proteins in the leaf absorb particular colors and change shape when light reaches them. This change sends a chemical signal that can influence growth, flowering or the opening of leaves. A seedling growing in the shade of its neighbors, for instance, receives less red light and reacts by stretching upward. Some species can even measure the length of the night, which allows them to flower in the right season.",
+          "d": 3
+        }
+      ],
+      "academic": [
+        {
+          "title": "Living in Salt: The Mangrove's Solutions",
+          "subject": "Biology",
+          "text": "Along many tropical coasts, forests grow where trees should not be able to live at all. Twice a day the tide covers the ground with seawater, whose salt would kill most land plants by drawing water out of their tissues and disrupting the chemistry of their cells. The trees that form these forests, known collectively as mangroves, are not a single family. They belong to a number of unrelated groups that have arrived independently at similar answers to the same difficulty.\n\nThe first answer is to keep salt out. In many species the outer layers of the root act as an extremely fine filter, so that the water entering the plant contains only a small fraction of the salt in the sea around it. Some mangroves rely almost entirely on this barrier. Others allow rather more salt to enter and dispose of it afterward: glands on the leaves release a concentrated solution, which dries in the sun and leaves visible crystals behind. Neither method is free. Filtering slows the uptake of water and pumping out salt consumes energy, and this is one reason why mangroves in very salty places are often short and slow to grow.\n\nSalt is not the only obstacle. Coastal mud contains hardly any oxygen, which roots need in order to function. Certain species therefore send up rows of pencil-like roots that stand above the mud and take in air at low tide, while others are propped up on arching roots with tiny pores. Reproduction, too, has been adapted. In several mangroves the seed begins to grow while still attached to the parent, so what drops into the water is not a seed at all but a young plant, ready to take root soon after it reaches suitable ground.",
+          "questions": [
+            {
+              "q": "What does the author mean by saying that mangroves \"are not a single family\"?",
+              "skill": "inference",
+              "answer": "Their shared features evolved separately in different kinds of plants.",
+              "wrong": ["Their seeds spread so widely that related trees rarely grow together.", "Their forests contain many plants that cannot tolerate any salt.", "Their ancestors all came from the same stretch of tropical coast."],
+              "why": "The author explains that they belong to unrelated groups that \"arrived independently at similar answers.\"",
+              "d": 4
+            },
+            {
+              "q": "According to the passage, what do leaf glands do in some mangroves?",
+              "skill": "detail",
+              "answer": "They remove salt that has already entered the plant.",
+              "wrong": ["They stop salt in the sea air from reaching the leaf.", "They store salt until the leaf dies and falls off.", "They collect fresh water when the tide is low."],
+              "why": "These species allow more salt in and \"dispose of it afterward\" through glands that release a concentrated solution.",
+              "d": 3
+            },
+            {
+              "q": "Why does the author state that \"Neither method is free\"?",
+              "skill": "purpose",
+              "answer": "To introduce the idea that coping with salt limits a mangrove's growth",
+              "wrong": ["To argue that mangroves would do better if they grew farther inland", "To suggest that one of the two methods is much less common than the other", "To explain why some mangroves have lost the ability to deal with salt"],
+              "why": "The next sentence says filtering slows water uptake and pumping uses energy, which helps explain short, slow-growing trees.",
+              "d": 4
+            },
+            {
+              "q": "The word \"obstacle\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "difficulty",
+              "wrong": ["chemical", "advantage", "explanation"],
+              "why": "It introduces the lack of oxygen as another problem that mangroves must overcome.",
+              "d": 3
+            },
+            {
+              "q": "What is the relationship between the second and third paragraphs?",
+              "skill": "organisation",
+              "answer": "The second examines one challenge in detail, and the third turns to other challenges.",
+              "wrong": ["The second presents a theory, and the third describes evidence that contradicts it.", "The second describes a cause, and the third explains the effects that follow from it.", "The second discusses one type of mangrove, and the third contrasts it with another type."],
+              "why": "The second paragraph is about salt; the third begins \"Salt is not the only obstacle\" and covers oxygen and reproduction.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "listening": {
+    "router": {
+      "respond": [
+        {
+          "say": "What happened to the vending machine that used to be here?",
+          "answer": "They took it away for repairs.",
+          "wrong": ["I used to work here as well.", "It costs a dollar fifty.", "The washing machine is downstairs."],
+          "why": "It explains why the vending machine is no longer there.",
+          "d": 2
+        },
+        {
+          "say": "I've got two tickets for the puppet show on Friday, if you're interested.",
+          "answer": "Oh, that sounds like fun. What time?",
+          "wrong": ["Interest rates have gone up again.", "The tickets were checked at the door.", "He showed me how to do it."],
+          "why": "The speaker is inviting the listener, who accepts and asks for the time.",
+          "d": 2
+        },
+        {
+          "say": "Excuse me, is this where I sign up for the beach clean-up?",
+          "answer": "Yes, just add your name to this list.",
+          "wrong": ["No, the beach was very clean.", "I saw a sign near the water.", "Sure, I'll excuse you this time."],
+          "why": "It confirms the place and tells the speaker how to sign up.",
+          "d": 1
+        },
+        {
+          "say": "How come Malik isn't answering any of my messages?",
+          "answer": "His phone broke over the weekend.",
+          "wrong": ["He'll come by train, I expect.", "That's the correct answer.", "He sent you the message by mistake."],
+          "why": "\"How come\" asks for a reason, and a broken phone explains the silence.",
+          "d": 2
+        },
+        {
+          "say": "This coffee tastes a little strange, don't you think?",
+          "answer": "Maybe the milk has gone bad.",
+          "wrong": ["He's a stranger to me, too.", "I think I'll have a coffee.", "Yes, it was a waste of time."],
+          "why": "It offers a likely explanation for the strange taste.",
+          "d": 2
+        },
+        {
+          "say": "Whose turn is it to clean the kitchen?",
+          "answer": "Mine, but I'll do it after dinner.",
+          "wrong": ["Turn right at the kitchen door.", "It's cleaner than it was before.", "Chicken with rice, I believe."],
+          "why": "\"Whose turn\" asks which person is responsible, and the reply says \"mine.\"",
+          "d": 2
+        },
+        {
+          "say": "You look exhausted. Is everything okay?",
+          "answer": "I was up all night finishing a project.",
+          "wrong": ["Yes, I looked everywhere for it.", "Okay, let's meet there at six.", "It's a very tiring job for them."],
+          "why": "It explains why the person looks tired.",
+          "d": 2
+        },
+        {
+          "say": "The professor said we could work in pairs, didn't she?",
+          "answer": "Only for the first part, I think.",
+          "wrong": ["I bought two pairs last week.", "No, she works at the hospital.", "Yes, I'd love some pears."],
+          "why": "It partly confirms what the professor said and adds a limit.",
+          "d": 3
+        },
+        {
+          "say": "Can I give you a hand with those boxes?",
+          "answer": "Thanks, but they're lighter than they look.",
+          "wrong": ["My hands are cold as well.", "I gave them to you yesterday.", "There are six boxes in total."],
+          "why": "The speaker is offering help, and this reply politely declines it.",
+          "d": 3
+        },
+        {
+          "say": "I wish the campus gym stayed open later on weekends.",
+          "answer": "Have you tried the one on Mill Street?",
+          "wrong": ["Yes, later is better than never.", "The weekend went by very quickly.", "Jim is staying here until Sunday."],
+          "why": "It responds to the wish by suggesting another gym that may suit the speaker.",
+          "d": 3
+        },
+        {
+          "say": "Which of these jackets would be better for an interview?",
+          "answer": "The gray one looks more professional.",
+          "wrong": ["I got the job, thankfully.", "The interview went better today.", "It's too warm for a jacket today."],
+          "why": "The speaker asks for a choice between jackets, and this reply makes one with a reason.",
+          "d": 2
+        },
+        {
+          "say": "Did you hear that Dr. Osei is retiring this summer?",
+          "answer": "No! Who's going to teach his course?",
+          "wrong": ["Yes, I'm retiring to my room now.", "I heard it was hot last summer.", "He can't hear us from over there."],
+          "why": "It shows surprise at the news and asks a natural follow-up question.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Costumes on a Budget",
+          "setting": "Listen to a conversation between a student and a theater director.",
+          "speakers": [
+            { "name": "Priya", "role": "Student", "voice": "F" },
+            { "name": "Director", "role": "Theater director", "voice": "M" }
+          ],
+          "lines": [
+            ["Priya", "Mr. Castellano, I've added up the costumes for the spring play. We're about two hundred dollars over budget."],
+            ["Director", "Ouch. What's costing so much?"],
+            ["Priya", "Mostly the three long coats for the ship captains. Renting them for two weeks is ninety dollars each."],
+            ["Director", "Hmm. Could we use one coat and pass it around? The captains are never on stage together."],
+            ["Priya", "I thought about that, but the actors are completely different sizes. Leo's almost a foot taller than Sana."],
+            ["Director", "Fair enough. What about the City Theater? They did a play about sailors last year."],
+            ["Priya", "Do you think they'd lend us something?"],
+            ["Director", "They might. We lent them our lights in the fall, so they owe us a favor. I'll call their manager this afternoon."],
+            ["Priya", "That would be great. Should I cancel the rental order?"],
+            ["Director", "Not yet. Wait until I've heard back from them."]
+          ],
+          "questions": [
+            {
+              "q": "Why can't the actors share one coat?",
+              "skill": "detail",
+              "answer": "It would not fit all of them.",
+              "wrong": ["They appear in the same scene.", "It has to be returned quickly.", "Each captain needs a different style."],
+              "why": "The student says the actors are completely different sizes.",
+              "d": 2
+            },
+            {
+              "q": "Why does the director think the City Theater may help?",
+              "skill": "inference",
+              "answer": "The university helped that theater before.",
+              "wrong": ["The theater no longer needs its old costumes.", "The theater's manager is a former student.", "The university has paid it for a rental."],
+              "why": "He says they lent the theater their lights in the fall, \"so they owe us a favor.\"",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "The Other Side of the Debate",
+          "setting": "Listen to a conversation between two students who are preparing for a debate.",
+          "speakers": [
+            { "name": "Tariq", "role": "Student", "voice": "M" },
+            { "name": "Elena", "role": "Student", "voice": "F" }
+          ],
+          "lines": [
+            ["Tariq", "Okay, I think our arguments for free public transportation are pretty strong. Shall we practice the opening?"],
+            ["Elena", "Can we do something else first? I've been reading about what the other team will probably say."],
+            ["Tariq", "Why? We don't have to argue their side."],
+            ["Elena", "No, but we get two minutes to answer them. Last time we just repeated our own points, remember? The judges didn't like that."],
+            ["Tariq", "Right, that's true. So what'll they say?"],
+            ["Elena", "That it costs too much, mainly. And that buses would get too crowded."],
+            ["Tariq", "The cost one's hard. I don't have a good answer for that."],
+            ["Elena", "Me neither, yet. So how about this: I pretend to be the other team, and you try to answer me."],
+            ["Tariq", "Sounds painful, but okay. Let me get my notes."]
+          ],
+          "questions": [
+            {
+              "q": "What does the woman think they should work on?",
+              "skill": "main_idea",
+              "answer": "Responding to what their opponents will say",
+              "wrong": ["Making the opening of their speech shorter", "Finding more reasons to support free buses", "Learning how the judges give their scores"],
+              "why": "She has been studying the other team's likely arguments because they get two minutes to answer them.",
+              "d": 2
+            },
+            {
+              "q": "What will the students probably do next?",
+              "skill": "prediction",
+              "answer": "Practice with the woman playing the other team",
+              "wrong": ["Read an article about the cost of public transportation", "Ask the judges why they lost the last debate", "Practice the first part of the man's speech"],
+              "why": "She offers to pretend to be the other team, and he agrees and gets his notes.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "A Topic About Tides",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [
+            { "name": "Jonas", "role": "Student", "voice": "M" },
+            { "name": "Professor", "role": "Earth science professor", "voice": "F" }
+          ],
+          "lines": [
+            ["Jonas", "Professor Tanaka, I'd like to do my presentation on tides, but I'm not sure it's a good topic."],
+            ["Professor", "It's a great topic. It's just a very big one. You've only got ten minutes. What part interests you?"],
+            ["Jonas", "Well, I grew up near a harbor, and the water there rises maybe a meter. Then I read that in the Bay of Fundy, in Canada, it can rise more than fifteen. I couldn't believe it."],
+            ["Professor", "So there's your question. Same moon, same ocean. Why such a difference?"],
+            ["Jonas", "Is it the shape of the bay?"],
+            ["Professor", "That's a large part of it, yes. But don't take my word for it. Find out how it works."],
+            ["Jonas", "So I shouldn't explain what causes tides in general?"],
+            ["Professor", "One slide, maybe. The class has already had that lecture. Spend your time on what they don't know."],
+            ["Jonas", "Okay. And could I include a photo of my harbor at home?"],
+            ["Professor", "Please do. It'd make a nice comparison."]
+          ],
+          "questions": [
+            {
+              "q": "What is the professor's main advice to the student?",
+              "skill": "main_idea",
+              "answer": "To concentrate on one specific question about tides",
+              "wrong": ["To choose a topic that is less familiar to him", "To begin with a full explanation of what causes tides", "To make his presentation longer than ten minutes"],
+              "why": "She says tides are a very big topic and points him to one question: why the difference between places is so large.",
+              "d": 2
+            },
+            {
+              "q": "Why does the professor say the general explanation should be brief?",
+              "skill": "detail",
+              "answer": "The other students have already learned about it.",
+              "wrong": ["The student does not understand it well enough.", "The photographs will make it clear to everyone.", "The explanation differs from one bay to another."],
+              "why": "She points out that the class has already had that lecture.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Getting Ready for the Career Fair",
+          "setting": "Listen to an announcement from a university career advisor.",
+          "voice": "F",
+          "text": "Hi, everybody. As you probably know, the spring career fair is next Wednesday, and more than sixty employers are coming. Now, the students who get the most out of it aren't always the ones with the best grades. They're the ones who've done some homework. So this Friday at noon, we're holding a short workshop in the Career Center. You'll learn how to introduce yourself in thirty seconds, and you can have your resume checked while you're there. Bring a printed copy, please, since we won't have time to open files. And if Friday doesn't work for you, the list of employers is already on our website. Choose five and read about them before you go.",
+          "questions": [
+            {
+              "q": "What does the speaker say about successful students at the fair?",
+              "skill": "detail",
+              "answer": "They prepare before they attend.",
+              "wrong": ["They usually have the highest grades.", "They arrive before the other students.", "They speak to all sixty employers."],
+              "why": "She says they are \"the ones who've done some homework,\" meaning preparation.",
+              "d": 2
+            },
+            {
+              "q": "What does the speaker suggest for students who cannot come on Friday?",
+              "skill": "detail",
+              "answer": "Finding out about a few of the companies",
+              "wrong": ["Sending a resume to the center by email", "Watching a recording of the workshop", "Coming to the Career Center on Wednesday"],
+              "why": "They should choose five employers from the online list and read about them.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Vote for the New Menu",
+          "setting": "Listen to an announcement in a campus cafe.",
+          "voice": "M",
+          "text": "Good morning, coffee lovers. We're planning a new menu for the fall, and we'd like your help. Until Sunday, there's a short survey on our website, and it takes about two minutes. We want to know which sandwiches you'd miss and which ones you'd be happy to see disappear. We're also thinking about adding hot soup in the evenings, but only if enough people say they'd actually buy it. Everyone who finishes the survey gets a code for a free cookie. Just show it at the counter. One thing we can already tell you: prices will stay the same until at least January. So go ahead, tell us what you think.",
+          "questions": [
+            {
+              "q": "What is the main purpose of the announcement?",
+              "skill": "purpose",
+              "answer": "To ask customers for their opinions",
+              "wrong": ["To advertise a new kind of soup", "To explain a change in cafe prices", "To thank customers for their votes"],
+              "why": "The cafe is planning a new menu and asks people to complete a survey.",
+              "d": 1
+            },
+            {
+              "q": "Under what condition will the cafe start serving soup?",
+              "skill": "detail",
+              "answer": "If the survey shows enough interest in it",
+              "wrong": ["If fewer people buy sandwiches in the fall", "If the prices can be raised in January", "If the cafe is able to stay open later"],
+              "why": "Soup will be added only if enough people say they would actually buy it.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "The Ocean Conveyor Belt",
+          "subject": "Climate science",
+          "voice": "M",
+          "text": "Last time we looked at currents on the surface, the ones pushed along by wind. Today we're going deeper, literally. There's a slow circulation that connects the surface with the bottom of the sea, and scientists often compare it to a conveyor belt.\n\nHere's how it works. In the Atlantic, warm salty water flows north. As it gets close to Greenland and Iceland, it gives up heat to the cold air. Now, cold water is denser than warm water, and salty water is denser than fresh water. So this water, which is both cold and salty, sinks. It then creeps south along the deep ocean and eventually spreads into other oceans, where it slowly rises again. A full trip may take around a thousand years.\n\nWhy does this matter to us? Well, for one thing, the heat that's released in the north helps to keep parts of Europe milder than they'd otherwise be.\n\nSo what could slow it down? Think about the ingredients: cold and salt. As the climate warms, ice on Greenland melts, and that adds fresh water. It's a bit like adding water to a strong soup. The mixture gets less salty, so it's lighter, and it doesn't sink as easily. Climate models generally suggest that the circulation will weaken during this century.\n\nYou may have seen a movie where it stops and the world freezes in a few days. That makes good entertainment, but it isn't how the ocean behaves. Any real change would take place over decades or longer. That doesn't make it unimportant. It just means we have to watch carefully, because the early signs are small.",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "How a deep ocean circulation works and why it might weaken",
+              "wrong": ["How winds create the main currents on the surface of the sea", "How melting ice on Greenland raises the level of the oceans", "How movies have changed public opinion about the climate"],
+              "why": "The professor explains the sinking of cold, salty water, its importance and the effect of fresh water from melting ice.",
+              "d": 2
+            },
+            {
+              "q": "What makes the water sink in the North Atlantic?",
+              "skill": "detail",
+              "answer": "It has become cold while remaining salty.",
+              "wrong": ["It is pushed down by strong northern winds.", "It mixes with fresh water from melting ice.", "It meets warmer water coming from the south."],
+              "why": "Cold, salty water is denser, so it sinks.",
+              "d": 2
+            },
+            {
+              "q": "Why does the professor talk about adding water to soup?",
+              "skill": "function",
+              "answer": "To help students picture how melted ice makes seawater less salty",
+              "wrong": ["To explain why the deep ocean contains so much more salt than rivers", "To show that ocean water warms up slowly, like food on a stove", "To compare the different ingredients that can be found in seawater"],
+              "why": "He uses the soup to show that fresh water dilutes the salty water and makes it lighter.",
+              "d": 2
+            },
+            {
+              "q": "What is the professor's opinion of the movie he mentions?",
+              "skill": "attitude",
+              "answer": "It shows the change happening at an unrealistic speed.",
+              "wrong": ["It gives a useful picture of how the ocean behaves.", "It makes the danger seem smaller than it really is.", "It is boring because nothing in it could be true."],
+              "why": "He says freezing in a few days is not realistic, since real change would take decades or longer.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Testing Toys With Children",
+          "subject": "Business",
+          "voice": "F",
+          "text": "When a company designs a new toy, it already has engineers, artists and marketing people in the building. So why do many toy makers also invite four-year-olds in to play? That's what I'd like to talk about today.\n\nThe first reason is that adults are poor at guessing what children will do. Let's say a designer creates a toy garage with a little elevator for the cars. The adults think the elevator is the exciting part. But then a group of children comes in, and they spend twenty minutes rolling cars off the roof. That's valuable information. Maybe the roof needs a ramp.\n\nNotice that nobody asked the children any questions there. Researchers mostly watch. If you ask a young child, \"Do you like this toy?\" you'll often hear yes, simply because children want to please the adult. It's more useful to see whether they pick the toy up again when there are other toys in the room.\n\nWatching also reveals problems with strength. Children drop things, stand on them and put them in their mouths. Now, I should be clear that this is separate from official safety testing. Laws in many countries require toys to pass laboratory checks, for example, for small parts that a child could choke on. That has to be done before children are allowed near the product. A play test comes afterward, and it asks a different question. Not \"Is it safe?\" but \"Will anyone still want it next week?\"\n\nAnd there's one more person to think about: the parent, who's paying. A drum that children adore may never leave the store.",
+          "questions": [
+            {
+              "q": "What is the main topic of the talk?",
+              "skill": "main_idea",
+              "answer": "What toy companies learn by observing children at play",
+              "wrong": ["Why toy companies must follow strict safety laws", "How toy companies persuade parents to spend more", "Why young children prefer simple toys to complex ones"],
+              "why": "The professor explains why toy makers invite children in to play and what watching them reveals.",
+              "d": 2
+            },
+            {
+              "q": "Why does the professor describe the toy garage?",
+              "skill": "function",
+              "answer": "To show that children may use a toy in a way its designer did not expect",
+              "wrong": ["To give an example of a toy that broke because it was not strong enough", "To show that children are most interested in the parts of a toy that move", "To describe a toy that failed because it was too expensive for most parents"],
+              "why": "Adults expect the elevator to be exciting, but the children roll cars off the roof instead.",
+              "d": 2
+            },
+            {
+              "q": "According to the professor, why are direct questions to young children not very useful?",
+              "skill": "detail",
+              "answer": "Children tend to say what they think adults want to hear.",
+              "wrong": ["Children often forget which of the toys they have played with.", "Children cannot describe a toy until they are about four years old.", "Children usually answer no because they want a different toy."],
+              "why": "They often say yes because they want to please the adult.",
+              "d": 2
+            },
+            {
+              "q": "What does the professor imply about the drum?",
+              "skill": "inference",
+              "answer": "Parents may refuse to buy it because of the noise.",
+              "wrong": ["Children will soon lose interest in playing it.", "Stores may not sell it until it passes a safety check.", "Companies cannot make it strong enough for children."],
+              "why": "She says the parent is the one paying and that a drum children adore \"may never leave the store,\" which hints at noise.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "respond": [
+        {
+          "say": "How was your trip to the coast?",
+          "answer": "Wonderful, we even saw dolphins.",
+          "wrong": ["It costs about forty dollars.", "I'm going there next month.", "By bus, and then on foot."],
+          "why": "\"How was\" asks for an opinion of a finished trip, and this reply gives one.",
+          "d": 1
+        },
+        {
+          "say": "Do you need a bag for these?",
+          "answer": "No thanks, I brought my own.",
+          "wrong": ["These are on sale today.", "It was in my bag before.", "You need to pay over there."],
+          "why": "It declines the bag and gives a reason.",
+          "d": 1
+        },
+        {
+          "say": "Who left all these toys on the floor?",
+          "answer": "My little brother was playing here.",
+          "wrong": ["It's on the second floor.", "They left about an hour ago.", "I'll buy one for his birthday."],
+          "why": "It explains which person made the mess.",
+          "d": 1
+        },
+        {
+          "say": "Oh no, I forgot to bring my calculator.",
+          "answer": "Here, use mine.",
+          "wrong": ["I forgot your name.", "It's two hundred.", "I'll bring dessert."],
+          "why": "The speaker has a problem, and the listener solves it by lending a calculator.",
+          "d": 1
+        },
+        {
+          "say": "Is it far from here to the ferry?",
+          "answer": "About five minutes if you walk fast.",
+          "wrong": ["It leaves four times a day.", "Yes, I've been here before.", "The ferry was built in Norway."],
+          "why": "The question is about distance, which the reply gives as walking time.",
+          "d": 2
+        },
+        {
+          "say": "Would you like to try some of this cake?",
+          "answer": "Just a small piece, please.",
+          "wrong": ["I tried to call you earlier.", "Yes, I like your new shirt.", "It's in the oven right now."],
+          "why": "It accepts the offer and says how much is wanted.",
+          "d": 1
+        },
+        {
+          "say": "Why don't we ask Farid to join our team?",
+          "answer": "Good idea. He's great with numbers.",
+          "wrong": ["Because he asked us first.", "The team is wearing green.", "He joined the two pieces together."],
+          "why": "\"Why don't we\" makes a suggestion, and the reply agrees with it.",
+          "d": 2
+        },
+        {
+          "say": "I haven't seen the new schedule. Has it been posted?",
+          "answer": "Yes, it's on the board by the stairs.",
+          "wrong": ["The post office is closed today.", "I've seen that movie twice.", "No, I'm never late for class."],
+          "why": "It confirms that the schedule has been posted and says where.",
+          "d": 2
+        },
+        {
+          "say": "Your sister plays the violin beautifully.",
+          "answer": "Thank you, I'll tell her you said so.",
+          "wrong": ["She played tennis with me on Saturday.", "Yes, my sister bought it on sale.", "It's a beautiful day for a walk."],
+          "why": "The speaker gives a compliment, and the reply accepts it on the sister's behalf.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "The Missing Parcel",
+          "setting": "Listen to a conversation between a student and a clerk in the campus mail room.",
+          "speakers": [
+            { "name": "Freya", "role": "Student", "voice": "F" },
+            { "name": "Clerk", "role": "Mail room clerk", "voice": "M" }
+          ],
+          "lines": [
+            ["Freya", "Hello. I'm looking for a package. The website says it was delivered on Tuesday, but I never got a message from you."],
+            ["Clerk", "Let me check. What's the name?"],
+            ["Freya", "Freya Holm. H, O, L, M."],
+            ["Clerk", "Holm... I don't see anything. Which building do you live in?"],
+            ["Freya", "Carter House. I moved there in January. Before that I was in Dale Hall."],
+            ["Clerk", "Ah. Did you put your new address on the order?"],
+            ["Freya", "Oh, no. I think the store still has the old one. So is it in Dale Hall?"],
+            ["Clerk", "Probably. They have their own mail shelf, near the front desk. I'll call and ask them to hold it for you."],
+            ["Freya", "Thank you so much. It's a birthday present for my dad, so I was getting worried."],
+            ["Clerk", "No problem. Take your student card with you."]
+          ],
+          "questions": [
+            {
+              "q": "Why did the package go to the wrong place?",
+              "skill": "inference",
+              "answer": "The store used the student's old address.",
+              "wrong": ["The clerk wrote down the wrong name.", "The student moved after she ordered it.", "The website showed the wrong day."],
+              "why": "She moved in January, and the store still had the Dale Hall address.",
+              "d": 2
+            },
+            {
+              "q": "What will the clerk do for the student?",
+              "skill": "detail",
+              "answer": "Telephone another building",
+              "wrong": ["Order the present again", "Bring the package to her", "Change her address online"],
+              "why": "He says he will call Dale Hall and ask them to hold the package.",
+              "d": 1
+            }
+          ]
+        },
+        {
+          "title": "A Cooking Class",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [
+            { "name": "Bongani", "role": "Student", "voice": "M" },
+            { "name": "Claire", "role": "Student", "voice": "F" }
+          ],
+          "lines": [
+            ["Bongani", "Hey Claire, have you seen this? The student union has a cooking class on Tuesday nights."],
+            ["Claire", "Really? I could use that. I've eaten noodles four times this week."],
+            ["Bongani", "Same here. It's six weeks, and it's only thirty dollars, with all the food included."],
+            ["Claire", "That's cheap. What do they teach?"],
+            ["Bongani", "Simple stuff. Soups, curries, fresh bread. And you get to take home what you make."],
+            ["Claire", "I'd love to, but I have choir practice on Tuesdays until seven."],
+            ["Bongani", "The class starts at seven thirty."],
+            ["Claire", "Oh, perfect! It's right across the street from choir, too. How do we sign up?"],
+            ["Bongani", "At the front desk, but there are only twelve places. We should go now."],
+            ["Claire", "Okay, let me get my coat."]
+          ],
+          "questions": [
+            {
+              "q": "Why does the woman first think she cannot take the class?",
+              "skill": "detail",
+              "answer": "She has another activity that evening.",
+              "wrong": ["She does not have enough money for it.", "She already knows how to cook well.", "She lives too far from the student union."],
+              "why": "She has choir practice on Tuesdays until seven.",
+              "d": 1
+            },
+            {
+              "q": "Why do the students leave right away?",
+              "skill": "inference",
+              "answer": "They want to sign up before the class is full.",
+              "wrong": ["They want to buy food before the store closes.", "They are late for practice with the choir.", "They need to be home by seven thirty."],
+              "why": "The man says there are only twelve places, so they should go now.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Beach Clean-Up Trip",
+          "setting": "Listen to an announcement from a student club leader.",
+          "voice": "M",
+          "text": "Hi, everyone. This Saturday the Ocean Club is going to Sandy Point to clean up the beach, and we'd love you to come along. The bus leaves from the main gate at nine and gets back around three. It's free, and you don't have to be a member of the club. We'll give you gloves and bags. Please bring your own lunch, and wear old shoes, because the rocks are wet. Last year we collected more than two hundred pounds of trash in one morning, and most of it was plastic bottles. If you want a seat on the bus, write your name on the list outside the cafeteria by Thursday.",
+          "questions": [
+            {
+              "q": "What should students bring on the trip?",
+              "skill": "detail",
+              "answer": "Something to eat",
+              "wrong": ["A pair of gloves", "Some plastic bags", "Money for the bus"],
+              "why": "Gloves and bags are provided and the bus is free, but students must bring their own lunch.",
+              "d": 1
+            },
+            {
+              "q": "What do students need to do by Thursday?",
+              "skill": "detail",
+              "answer": "Put their name on a list",
+              "wrong": ["Become members of the club", "Collect some empty bottles", "Meet the group at the gate"],
+              "why": "To get a seat on the bus, they must write their name on the list by Thursday.",
+              "d": 1
+            }
+          ]
+        },
+        {
+          "title": "Computer Lab Update",
+          "setting": "Listen to an announcement in a computer lab.",
+          "voice": "F",
+          "text": "May I have your attention, please? The computers in this lab will be updated tonight, starting at ten o'clock. The lab will close at nine forty-five instead of midnight. Please save your work to your own online folder or to a memory stick. Don't leave anything on the desktop, because all files there will be deleted during the update. The lab will open again tomorrow at eight, and you'll find newer versions of the programs you use for math and design. If you need a computer later tonight, the lab on the third floor of the library will be open all night. Thank you.",
+          "questions": [
+            {
+              "q": "What does the speaker warn students about?",
+              "skill": "detail",
+              "answer": "Files on the desktop will be lost.",
+              "wrong": ["The library will be closed tonight.", "Some math programs will be removed.", "Memory sticks cannot be used here."],
+              "why": "She says all files on the desktop will be deleted during the update.",
+              "d": 1
+            },
+            {
+              "q": "Where can students work at eleven o'clock tonight?",
+              "skill": "detail",
+              "answer": "In the library",
+              "wrong": ["In this same lab", "In the design room", "In a math classroom"],
+              "why": "The lab on the third floor of the library stays open all night, while this lab closes at nine forty-five.",
+              "d": 1
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "respond": [
+        {
+          "say": "I don't suppose anyone's turned in a green scarf today?",
+          "answer": "Not yet, but leave me your number just in case.",
+          "wrong": ["I suppose green would suit you better than blue.", "Yes, everyone turned up on time this morning.", "Turn it in before Friday if you want full marks."],
+          "why": "The speaker is indirectly asking about a lost scarf; the reply answers and offers to help if it appears.",
+          "d": 3
+        },
+        {
+          "say": "Honestly, I expected the guest lecture to go into a lot more depth.",
+          "answer": "Well, it was meant for first-year students.",
+          "wrong": ["Yes, the pool is over three meters deep.", "I'm expecting a guest later this evening.", "It was honest of you to let the lecturer know."],
+          "why": "The speaker complains that the lecture was too basic, and the reply explains why it was at that level.",
+          "d": 4
+        },
+        {
+          "say": "Still no email from the summer program. Is that a bad sign?",
+          "answer": "They said late April, so I wouldn't worry yet.",
+          "wrong": ["I've had a bad back since the summer started.", "Yes, the sign was put up late last April.", "No, I still email my old teachers sometimes."],
+          "why": "The speaker is worried about a late decision, and the reply gives the expected date as reassurance.",
+          "d": 3
+        }
+      ],
+      "conversations": [
+        {
+          "title": "A Summer at the Marine Station",
+          "setting": "Listen to a conversation between a student and a marine biology professor.",
+          "speakers": [
+            { "name": "Noor", "role": "Student", "voice": "F" },
+            { "name": "Professor", "role": "Marine biology professor", "voice": "M" }
+          ],
+          "lines": [
+            ["Noor", "Professor Haugen, I got your note about the summer placement at the marine station. I'm thrilled, but I have to admit I'm a bit torn."],
+            ["Professor", "Oh? I thought it was at the top of your list."],
+            ["Noor", "It was. It's just that I'd be counting crabs in the mangroves for ten weeks. And I was hoping to do something with genetics, since that's what I want to apply for next year."],
+            ["Professor", "I understand. Did you notice who runs the crab project, though?"],
+            ["Noor", "Dr. Silva, I think?"],
+            ["Professor", "Right. And what do you suppose happens to the samples once you've counted the crabs?"],
+            ["Noor", "Oh. They're sequenced?"],
+            ["Professor", "In her lab, in the fall. She almost always picks her lab assistants from the field team, because they know where the samples come from."],
+            ["Noor", "The description didn't say a word about that."],
+            ["Professor", "It never does. I keep telling them to rewrite it."],
+            ["Noor", "Well, that changes things. When do they need my answer?"],
+            ["Professor", "Friday. But write to Dr. Silva first. Ask her yourself."]
+          ],
+          "questions": [
+            {
+              "q": "Why was the student uncertain about the placement?",
+              "skill": "detail",
+              "answer": "It did not appear to match her academic goals.",
+              "wrong": ["It would last longer than she had planned.", "It was not among the places she had applied to.", "It had been described to her as very competitive."],
+              "why": "She hoped to do genetics, while the placement seemed to involve only counting crabs.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor imply about the placement?",
+              "skill": "inference",
+              "answer": "It could lead to the kind of work the student is interested in.",
+              "wrong": ["It is more suitable for students who have experience in genetics.", "It requires less time in the field than the description suggests.", "It will probably be offered to another student if she hesitates."],
+              "why": "He explains that Dr. Silva sequences the samples and usually chooses lab assistants from the field team.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Room 214",
+          "setting": "Listen to a conversation between a student and a department secretary.",
+          "speakers": [
+            { "name": "Henrik", "role": "Student", "voice": "M" },
+            { "name": "Secretary", "role": "Department secretary", "voice": "F" }
+          ],
+          "lines": [
+            ["Henrik", "Hi, sorry to interrupt. I booked Room two fourteen for our reading group at three, but there's a sign on the door that says faculty meeting."],
+            ["Secretary", "Oh dear, not again. Let me look. Yes, here you are, booked two weeks ago. And the dean's office booked it this morning."],
+            ["Henrik", "So we were first."],
+            ["Secretary", "You were. The trouble is, they use a different calendar, and the two don't talk to each other."],
+            ["Henrik", "Okay. Well, there are only eight of us, so I don't mind moving. But we've got a guest joining by video, so we do need a screen."],
+            ["Secretary", "That's kind of you. The dean's meeting has twenty people, and nothing else that size is free. Let's see. One oh six has a screen, but there's a class in there until three fifteen."],
+            ["Henrik", "Hmm. I could ask our guest to call fifteen minutes later."],
+            ["Secretary", "Would you? Then it's yours until five. And I'll put a note on two fourteen so your people know where to go."],
+            ["Henrik", "Perfect. I'll message the guest right away."],
+            ["Secretary", "And I'll be having a word with the dean's office about that calendar."]
+          ],
+          "questions": [
+            {
+              "q": "What caused the problem with the room?",
+              "skill": "detail",
+              "answer": "Two booking systems do not share information.",
+              "wrong": ["The student booked the room on the wrong date.", "The dean's office ignored a note on the door.", "A class continued for longer than was planned."],
+              "why": "The secretary says the dean's office uses a different calendar and \"the two don't talk to each other.\"",
+              "d": 3
+            },
+            {
+              "q": "Why does the student agree to change rooms?",
+              "skill": "inference",
+              "answer": "His group is small enough to fit elsewhere.",
+              "wrong": ["His guest is unable to join them until five.", "His booking was made later than the dean's.", "His group would rather use a room without a screen."],
+              "why": "He says there are only eight of them, so he does not mind moving, whereas the dean's meeting needs a large room.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Thesis Binding Deadline",
+          "setting": "Listen to an announcement to graduating students.",
+          "voice": "F",
+          "text": "This is for those of you submitting a master's thesis this spring. The deadline for the electronic version hasn't moved. It's still May the second. What has changed is the bound copy. The university print shop is closing for renovation in the last week of April, so if you want them to bind yours, they have to receive the file by April the twentieth. I know that's early for some of you. The alternative is an outside company, and there are two we recommend on the graduate school website. They're a little more expensive, but they turn the work around in three days. Whatever you decide, do check your margins before you send anything. Every year, a handful of people pay for binding twice because the text disappears into the spine.",
+          "questions": [
+            {
+              "q": "Who would most likely need to use an outside company?",
+              "skill": "inference",
+              "answer": "A student who will finish writing at the end of April",
+              "wrong": ["A student who wants to spend as little as possible", "A student who only needs to submit an electronic version", "A student who sent a file to the print shop on April tenth"],
+              "why": "The print shop needs files by April twentieth, so anyone finishing after that must go elsewhere for a bound copy.",
+              "d": 4
+            },
+            {
+              "q": "Why does the speaker mention people who paid for binding twice?",
+              "skill": "function",
+              "answer": "To encourage students to check the layout of their pages",
+              "wrong": ["To warn students about companies that charge too much", "To explain why the print shop is going to be renovated", "To persuade students to submit only an electronic copy"],
+              "why": "It supports the advice to check margins, since text that runs into the spine makes a copy unusable.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "The Box That Changed Trade",
+          "subject": "History",
+          "voice": "F",
+          "text": "I'd like you to picture a port in the early nineteen fifties. A ship comes in carrying sacks of coffee, barrels of oil, crates of toys, all different shapes. Gangs of workers unload it by hand, piece by piece, and that can take a week or more. In fact, a cargo ship of that period might spend as much time sitting in port as it did at sea.\n\nNow, the idea of putting goods in a big box wasn't new. What was new was thinking of the box as part of a system. In nineteen fifty-six, an American trucking businessman, Malcom McLean, sent a ship from New Jersey to Texas with fifty-eight metal containers on board. His insight was that the box shouldn't care what it was riding on. The same container could go from truck to ship to train without anyone opening it.\n\nFor that to work, though, everybody's boxes had to be the same size, with the same fittings at the corners. During the nineteen sixties, after a good deal of argument, international standards were agreed. Not very glamorous, I know. But without them, a crane in one country couldn't have lifted a box from another.\n\nAnd the effects? Moving goods became so cheap that a factory no longer had to be close to its customers. But there were losers as well. Containers need deep water and an enormous amount of flat land, and the old city docks had neither. In London, the docks near the center closed one after another, and thousands of jobs went with them, while a small port called Felixstowe grew into the busiest container port in the country.",
+          "questions": [
+            {
+              "q": "What does the professor consider new about McLean's approach?",
+              "skill": "main_idea",
+              "answer": "He treated the container as one element of a connected transport network.",
+              "wrong": ["He was the first person to think of packing goods into large boxes.", "He designed ships that could travel faster than ordinary cargo vessels.", "He persuaded dock workers to load different kinds of goods together."],
+              "why": "She says the box itself was not new, but \"thinking of the box as part of a system\" was.",
+              "d": 4
+            },
+            {
+              "q": "Why does the professor say that a ship \"might spend as much time sitting in port as it did at sea\"?",
+              "skill": "function",
+              "answer": "To emphasize how slow the old way of handling cargo was",
+              "wrong": ["To explain why sailors in the period often lived near ports", "To suggest that sea travel had become dangerous by the 1950s", "To show that ports in the 1950s were too small for the ships"],
+              "why": "The remark follows the description of unloading by hand, piece by piece, for a week or more.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor suggest about international standards?",
+              "skill": "attitude",
+              "answer": "They were essential even though they may sound dull.",
+              "wrong": ["They were introduced too late to be of much use.", "They mainly benefited companies based in one country.", "They were accepted quickly because everyone wanted them."],
+              "why": "She calls them \"not very glamorous\" but says that cranes could not have handled foreign boxes without them.",
+              "d": 3
+            },
+            {
+              "q": "According to the professor, why did docks near the center of London close?",
+              "skill": "relationship",
+              "answer": "They lacked the space and water depth that containers required.",
+              "wrong": ["Their workers moved away to find better jobs in Felixstowe.", "They were too far from the factories that produced the goods.", "They refused to use containers of the international standard size."],
+              "why": "Containers need deep water and much flat land, and \"the old city docks had neither.\"",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Partnership on the Reef",
+          "subject": "Biology",
+          "voice": "M",
+          "text": "Here's a puzzle that bothered naturalists for a long time. Tropical seawater is beautifully clear, and it's clear because there's very little in it. Hardly any nutrients, not much plankton. And yet coral reefs, sitting in that empty water, are among the richest ecosystems on the planet. How can that be?\n\nA big part of the answer is a partnership. Coral is an animal, but inside its tissue live enormous numbers of single-celled algae. The algae use sunlight to make sugars, and they pass much of that food to the coral. In return, they get shelter and, more importantly, they get the coral's waste, which contains the nitrogen and phosphorus they need. So what one partner throws away, the other one uses. Very little is lost. That tight recycling is what allows a reef to flourish where there's so little to go around.\n\nThis kind of close relationship is called symbiosis, and in this case both sides gain. It isn't always so. Think of a tapeworm in an animal's gut: that's a close relationship too, but only one of them is happy about it.\n\nNow, the arrangement has a weak point. When the water stays just a degree or two warmer than usual for several weeks, the algae begin to produce harmful substances, and the coral expels them. Since the algae provide most of the color, the coral turns white. We call that bleaching. A bleached coral isn't dead, and students often get this wrong. If the water cools soon enough, the algae can return. But it's living on its reserves, and if the heat goes on, it starves.",
+          "questions": [
+            {
+              "q": "What puzzle does the professor set out to explain?",
+              "skill": "main_idea",
+              "answer": "How reefs can support so much life in water that is poor in nutrients",
+              "wrong": ["How algae are able to make food in water that receives little sunlight", "Why tropical seawater is so much clearer than water in colder regions", "Why corals were once thought to be plants rather than animals"],
+              "why": "He contrasts the \"empty\" tropical water with the richness of the reef and asks how that can be.",
+              "d": 3
+            },
+            {
+              "q": "What do the algae receive from the coral?",
+              "skill": "detail",
+              "answer": "A protected place to live and useful waste products",
+              "wrong": ["Sugars that the coral produces from sunlight", "Plankton that the coral has caught and stored", "Substances that keep the surrounding water cool"],
+              "why": "They get shelter and the coral's waste, which contains nitrogen and phosphorus.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor mention a tapeworm?",
+              "skill": "function",
+              "answer": "To show that not every symbiotic relationship benefits both partners",
+              "wrong": ["To give an example of an animal that damages reefs in warm water", "To suggest that algae may be harmful to healthy corals", "To correct the idea that symbiosis occurs only in the sea"],
+              "why": "It is a close relationship in which only one side gains, unlike that of coral and algae.",
+              "d": 3
+            },
+            {
+              "q": "What can be inferred about a coral that has recently turned white?",
+              "skill": "inference",
+              "answer": "It could recover, but it has lost its main source of food.",
+              "wrong": ["It has died, but its algae may move to another coral.", "It is healthy, but it will need to catch more plankton.", "It will survive, but it can never regain its color."],
+              "why": "Bleached coral is not dead and algae can return, but without them it lives on reserves and may starve.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "writing": {
+    "build": [
+      {
+        "context": "Is the mail room open on Saturdays?",
+        "chunks": ["I'm", "not sure", "if", "anyone", "works there", "on weekends"],
+        "answer": "I'm not sure if anyone works there on weekends.",
+        "alternatives": [],
+        "why": "After \"not sure if,\" the clause has normal word order and no \"does.\"",
+        "d": 2
+      },
+      {
+        "context": "Which book did you choose for your report?",
+        "chunks": ["I chose", "the one", "that", "my professor", "mentioned", "in class"],
+        "extra": "it",
+        "answer": "I chose the one that my professor mentioned in class.",
+        "alternatives": ["I chose the one in class that my professor mentioned."],
+        "why": "\"That\" is already the object of \"mentioned,\" so adding \"it\" would be incorrect.",
+        "d": 2
+      },
+      {
+        "context": "Did the committee say anything about our proposal?",
+        "chunks": ["they", "told us", "that", "it", "had been", "accepted"],
+        "answer": "They told us that it had been accepted.",
+        "alternatives": [],
+        "why": "In reported speech, the passive moves back in time: \"had been accepted.\"",
+        "d": 2
+      },
+      {
+        "context": "I'd like to visit the aquarium tomorrow.",
+        "chunks": ["do you", "know", "how much", "a student ticket", "costs"],
+        "extra": "does",
+        "answer": "Do you know how much a student ticket costs?",
+        "alternatives": [],
+        "why": "The embedded question has the order \"how much\" + subject + verb, without \"does.\"",
+        "d": 2
+      },
+      {
+        "context": "It might rain during the outdoor concert.",
+        "chunks": ["if", "it does", "the show", "will", "be moved", "into the gym"],
+        "answer": "If it does, the show will be moved into the gym.",
+        "alternatives": ["The show will be moved into the gym if it does."],
+        "why": "The if-clause uses the present tense, and the main clause uses the future passive \"will be moved.\"",
+        "d": 3
+      },
+      {
+        "context": "How was the second debate?",
+        "chunks": ["it", "was", "not as", "difficult", "as", "I had", "expected"],
+        "answer": "It was not as difficult as I had expected.",
+        "alternatives": [],
+        "why": "The comparison is formed with \"not as\" + adjective + \"as\" + clause.",
+        "d": 2
+      },
+      {
+        "context": "Why is Tomoko carrying that huge suitcase?",
+        "chunks": ["she", "didn't", "tell me", "where", "she's", "going"],
+        "answer": "She didn't tell me where she's going.",
+        "alternatives": [],
+        "why": "In the embedded question, the subject \"she\" comes before \"is.\"",
+        "d": 2
+      },
+      {
+        "context": "The old harbor looks completely different now.",
+        "chunks": ["the warehouses", "that", "stood there", "were", "turned", "into apartments"],
+        "answer": "The warehouses that stood there were turned into apartments.",
+        "alternatives": ["The warehouses that were turned into apartments stood there."],
+        "why": "The relative clause \"that stood there\" describes the warehouses, and the passive \"were turned\" is the main verb.",
+        "d": 3
+      },
+      {
+        "context": "You seem worried about your internship.",
+        "chunks": ["I", "wonder", "what", "my manager", "thinks", "of", "my work"],
+        "answer": "I wonder what my manager thinks of my work.",
+        "alternatives": [],
+        "why": "\"I wonder\" is followed by a question word, then subject and verb.",
+        "d": 2
+      },
+      {
+        "context": "Your presentation was only five minutes long!",
+        "chunks": ["I", "would have", "spoken longer", "if", "I'd", "had", "more time"],
+        "answer": "I would have spoken longer if I'd had more time.",
+        "alternatives": ["If I'd had more time, I would have spoken longer."],
+        "why": "An unreal past condition uses \"would have spoken\" and \"I'd had\" (I had had).",
+        "d": 3
+      }
+    ],
+    "email": {
+      "situation": "You have been accepted for a summer internship at a company that designs educational toys. The internship is supposed to begin on June 2. However, you have just learned that one of your final exams has been moved to June 4. You still want the position very much, and you would like to begin a week later than planned.",
+      "to": "Ms. Delgado, Internship Coordinator",
+      "requirements": [
+        "Explain why you cannot start on the original date",
+        "Ask for a new start date",
+        "Suggest a way to make up for the lost time",
+        "Show that you are still interested in the internship"
+      ],
+      "sample": "Dear Ms. Delgado,\n\nThank you again for offering me a place in your summer internship program. I am writing because a problem has come up with my start date.\n\nI was planning to begin on June 2, but my university has just moved my final exam in statistics to June 4. Unfortunately, I cannot take it on another day. Would it be possible for me to start on Monday, June 9 instead?\n\nI understand that this may be inconvenient for your team. To make up for the missed week, I would be happy to stay until the end of August. I could also complete any online training in the evenings before I arrive.\n\nI am really looking forward to working with your designers, and I hope that this change will be acceptable. Please let me know if you need a letter from my university.\n\nKind regards,\nMinh Tran"
+    },
+    "discussion": {
+      "course": "Foundations of Education",
+      "professor": {
+        "name": "Professor Abara",
+        "text": "Next week we will discuss how young children spend their time after school. In some countries, pupils as young as six bring home exercises every day, while in others primary schools give no homework at all. Teachers, parents and researchers disagree about which approach serves children best. What do you think? Should children in primary school have homework? Give reasons for your answer."
+      },
+      "students": [
+        {
+          "name": "Soo-jin",
+          "text": "I think a little homework is useful. When I was eight, I had ten minutes of reading and a few math problems every night. It taught me to sit down and finish something without being told. Children who never practice this may have a hard time when they reach secondary school."
+        },
+        {
+          "name": "Matteo",
+          "text": "I disagree. Small children have already spent six hours in a classroom, and they need to run around, play and be with their families. In my experience, homework at that age mostly leads to arguments at the kitchen table, and the parents end up doing half of it anyway."
+        }
+      ],
+      "sample": "In my opinion, primary schools should not give regular written homework, although I would make an exception for reading. Matteo has already mentioned that children need time to play, but there is another problem: homework can increase inequality. Some children have a quiet desk and parents who can explain a difficult exercise. Others share a small room with their brothers and sisters, or have parents who work in the evening. When both groups are given the same worksheet, the first group moves further ahead, and the second learns to see school as a source of stress. I understand Soo-jin's point about good habits, but these can be taught during the school day, for example, through a short period of independent work. Reading a story together at bedtime is different, because it is enjoyable, and a library book costs a family nothing."
+    }
+  },
+  "speaking": {
+    "repeat": {
+      "scenario": "You are helping with a school visit to a museum. A staff member is explaining the visit to the children. Listen to the staff member and repeat what she says.",
+      "voice": "F",
+      "sentences": [
+        "Welcome to the museum, everyone.",
+        "Please stay close to your teacher.",
+        "You can take photos, but not with a flash.",
+        "The dinosaur bones are very old, so please don't touch them.",
+        "After the first gallery, we'll stop for a snack near the fountain.",
+        "If you have a question about anything you see, just raise your hand and ask me.",
+        "At the end of the tour, you'll each choose your favorite object and draw a picture of it for your class."
+      ]
+    },
+    "interview": {
+      "topic": "Childhood hobbies and play",
+      "intro": "Hello, and thanks for taking part in our research project. Today I'd like to talk with you about hobbies and the games people play as children.",
+      "voice": "M",
+      "questions": [
+        "First, please tell me about a game or hobby that you enjoyed when you were a child.",
+        "Who did you usually play with, and what do you think you learned from it?",
+        "Many children today spend more time playing on screens than playing outdoors. In your view, is that a problem, or is it simply a different way to play?",
+        "Some cities close certain streets to cars so that children can play there safely, even though this is inconvenient for drivers. Do you think governments should do more to create places for children to play? Explain your reasons."
+      ]
+    }
+  }
+}

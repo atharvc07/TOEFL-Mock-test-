@@ -1,0 +1,1186 @@
+{
+  "number": 4,
+  "title": "Sleep, Steel and Street Trees",
+  "topics": ["Psychology", "Urban planning", "Technology and society", "History", "Public health", "Architecture", "Campus life"],
+  "reading": {
+    "router": {
+      "completeWords": [
+        {
+          "title": "Sleep and Memory",
+          "subject": "Psychology",
+          "text": "Sleep does more for the mind than simply provide rest. At night, the brain returns to recent events and sorts them. Some memories become stronger, while others slowly disappear. This process helps people to keep useful facts and forget details that do not matter. Students who stay awake all night before an important exam may therefore lose more than they gain. Although they have extra hours to study, their tired brains often fail to store the new information.",
+          "d": 2
+        },
+        {
+          "title": "Trees on the Street",
+          "subject": "Urban planning",
+          "text": "Street trees bring many benefits to a busy city. Their leaves provide shade in summer and make walking more pleasant. Their roots take in water after heavy rain, which means that less of it runs into the drains. However, trees also need care if they are going to survive. The soil beside a road is often hard and dry, and there may be very little space for roots to grow. For this reason, planners must choose each species carefully and think about its future size.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Notice",
+          "title": "Water Shut-Off in Harlan Hall",
+          "text": "HARLAN HALL RESIDENTS\nTemporary Water Shut-Off\n\nDate: Wednesday, October 14\nTime: 9:00 a.m. to 1:00 p.m.\nFloors affected: 3, 4 and 5\n\nWorkers will be replacing a worn valve in the main pipe. During this time there will be no water in the bathrooms or kitchens on the floors listed above. Floors 1 and 2 are on a separate line and will have water as usual.\n\n• Please fill a bottle for drinking before 9:00.\n• Make sure all taps are fully closed before you leave your room.\n• When the supply returns, the water may look brown. Let it run for two minutes until it is clear.\n\nQuestions? Call the Facilities Office at extension 4410.",
+          "questions": [
+            {
+              "q": "What can residents of the third floor most likely do if they need a bathroom at 11:00 a.m. on October 14?",
+              "skill": "inference",
+              "answer": "Go to one of the two lowest floors",
+              "wrong": ["Let the water run for two minutes", "Use a bathroom on the fifth floor", "Ask the workers to open the valve"],
+              "why": "Floors 1 and 2 are on a separate line and keep their water, so their bathrooms can still be used.",
+              "d": 2
+            },
+            {
+              "q": "Why are residents asked to close all taps before leaving their rooms?",
+              "skill": "inference",
+              "answer": "So that water does not flow unattended when the supply returns",
+              "wrong": ["So that the workers can find the worn valve more quickly", "So that floors 1 and 2 have enough water for the whole day", "So that brown water does not collect in the main pipe"],
+              "why": "A tap left open during the shut-off would start running, with nobody there, once the water comes back on.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "kind": "Email",
+          "title": "Change to Office Hours",
+          "text": "From: Dr. Leila Farahani\nTo: Students in Statistics 210\nDate: Monday, March 2\nSubject: Office hours this month\n\nDear all,\n\nBecause I have joined a hiring committee that meets on Tuesday afternoons, I need to move my office hours for the rest of March. Instead of Tuesdays from 2:00 to 4:00, I will be available on Thursdays from 10:00 to 12:00, in my usual room, Baker 317. In April I expect to go back to the normal schedule.\n\nI know that some of you have a lab on Thursday mornings. If so, write to me and we can arrange a short video call instead. Please suggest two times that suit you.\n\nOne more thing: the project proposal is still due on March 13. The new hours do not affect that date.\n\nBest wishes,\nLeila Farahani",
+          "questions": [
+            {
+              "q": "What is the main purpose of the email?",
+              "skill": "purpose",
+              "answer": "To announce a temporary change in when students can visit",
+              "wrong": ["To explain why the project proposal deadline has been moved", "To invite students to take part in a hiring committee", "To tell students that a Thursday lab has been canceled"],
+              "why": "Dr. Farahani is moving her office hours for the rest of March and expects to return to normal in April.",
+              "d": 2
+            },
+            {
+              "q": "What should students who have a lab on Thursday mornings do?",
+              "skill": "detail",
+              "answer": "Send Dr. Farahani two possible times for a call",
+              "wrong": ["Come to Baker 317 on Tuesday afternoon instead", "Wait until the usual schedule returns in April", "Ask the lab instructor for permission to leave early"],
+              "why": "They are told to write to her about a video call and to suggest two times that suit them.",
+              "d": 2
+            },
+            {
+              "q": "Why does Dr. Farahani mention the project proposal?",
+              "skill": "inference",
+              "answer": "To prevent students from assuming that they have extra time",
+              "wrong": ["To encourage students to discuss it with the hiring committee", "To explain why she will be busy on Thursday mornings", "To let students know that proposals will be returned in April"],
+              "why": "She says it is still due on March 13 and that the new hours do not affect that date.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "title": "Why Cities Plant Shade",
+          "subject": "Urban planning",
+          "text": "On a hot afternoon, a street lined with mature trees can feel like a different city from a bare one only a few blocks away. Asphalt and concrete absorb sunlight during the day and release the stored heat slowly, which is why built-up districts often stay warm long after sunset. Planners call this pattern the urban heat island. Planting trees is one of the oldest responses to it, and also one of the most effective.\n\nTrees cool a street in two ways. [A] The first is simple shade: leaves intercept sunlight before it reaches the pavement, so the surface never becomes so hot in the first place. [B] The second is less visible. Trees draw water from the soil and release it through their leaves as vapor, a process that uses up heat from the surrounding air. [C] In very dry soil, however, this second effect weakens, because a tree short of water closes the tiny pores in its leaves. [D]\n\nThe benefits are rarely shared equally. In many cities, wealthier neighborhoods have far more tree cover than poorer ones, partly because the latter have less open ground and less money for maintenance. Some governments therefore give priority to the hottest, least shaded streets instead of planting wherever space is easy to find. They must also be patient. A newly planted tree casts almost no shade, and many die within a few years if nobody waters them. A campaign that counts only the trees put into the ground, and not those still alive a decade later, may look successful while changing very little.",
+          "questions": [
+            {
+              "q": "What is the passage mainly about?",
+              "skill": "main_idea",
+              "answer": "How trees reduce city heat and what limits their benefits",
+              "wrong": ["Why asphalt and concrete are poor materials for city streets", "How wealthy neighborhoods came to have so many old trees", "Which species of tree survive best beside busy roads"],
+              "why": "The passage explains two cooling effects and then discusses unequal distribution and the slow, uncertain results of planting.",
+              "d": 2
+            },
+            {
+              "q": "Where would the following sentence best fit in the passage? \"It works in much the same way as sweating, which cools the human body.\"",
+              "skill": "insertion",
+              "answer": "[C]",
+              "wrong": ["[A]", "[B]", "[D]"],
+              "why": "\"It\" must refer to the release of water vapor that uses up heat, which has just been described; the next sentence then turns to a limit on this effect.",
+              "d": 3
+            },
+            {
+              "q": "According to the passage, why does the second cooling effect become weaker in dry conditions?",
+              "skill": "detail",
+              "answer": "Trees that lack water shut the openings in their leaves.",
+              "wrong": ["Dry soil absorbs more sunlight than wet pavement does.", "Trees drop most of their leaves and cast less shade.", "The surrounding air is already full of water vapor."],
+              "why": "The text says a tree short of water closes the tiny pores in its leaves, so less vapor is released.",
+              "d": 2
+            },
+            {
+              "q": "The word \"intercept\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "block",
+              "wrong": ["store", "reflect on", "spread"],
+              "why": "The leaves stop sunlight before it reaches the pavement.",
+              "d": 2
+            },
+            {
+              "q": "What does the author suggest about planting campaigns in the last paragraph?",
+              "skill": "inference",
+              "answer": "They should be judged by how many trees survive over time.",
+              "wrong": ["They should begin where empty ground is easiest to find.", "They succeed more often when many trees are planted at once.", "They should be paid for by residents of wealthier districts."],
+              "why": "The author warns that counting only trees planted, not those alive a decade later, can make a campaign look successful when little has changed.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Sleep and Problem Solving",
+          "subject": "Psychology",
+          "text": "People facing a difficult choice are often advised to \"sleep on it.\" The advice is old, but psychologists have found evidence that there is some truth in it. Sleep does not only protect what a person has already learned; under some conditions, it also seems to reorganize that knowledge in ways that make a hidden solution easier to see.\n\nIn one well-known experiment, volunteers worked on strings of numbers using two rules they had been taught. What they were not told was that a third, hidden rule allowed them to reach the answer almost at once. After a short period of training, some participants slept for eight hours, while others stayed awake for the same length of time, either at night or during the day. When everyone returned to the task, those who had slept were more than twice as likely to discover the shortcut. Including people who had stayed awake in the daytime was important, because it showed that the difference could not be explained by tiredness alone.\n\nHow might sleep produce such an effect? One widely discussed idea is that the sleeping brain replays recent experiences. As this happens, they may be linked to older knowledge, and common patterns may stand out while minor details fade. The findings have limits, however. Sleep appears to help mainly when a person has already spent time working on a problem; it cannot supply information that was never learned. Nor does every study find a benefit, and the type of problem seems to matter. A night's rest, in other words, is better seen as a partner to hard work than as a replacement for it.",
+          "questions": [
+            {
+              "q": "What did the volunteers in the experiment not know when they began?",
+              "skill": "detail",
+              "answer": "That there was a much faster way to find the answer",
+              "wrong": ["That they would have to work with strings of numbers", "That they would need to follow two different rules", "That they would be asked to do the task more than once"],
+              "why": "They were not told about the third, hidden rule that led to the answer almost at once.",
+              "d": 2
+            },
+            {
+              "q": "Why did the researchers include people who stayed awake during the day?",
+              "skill": "purpose",
+              "answer": "To check that the sleepers did not do better simply because the others were tired",
+              "wrong": ["To find out whether people solve number problems faster in the morning than at night", "To give some of the volunteers more time to practice the two rules they had been taught", "To show that short daytime naps can be as useful as eight hours of sleep at night"],
+              "why": "The passage says this group showed that the difference could not be explained by tiredness alone.",
+              "d": 3
+            },
+            {
+              "q": "The word \"fade\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "become weaker",
+              "wrong": ["change places", "grow in number", "return later"],
+              "why": "Minor details lose strength while common patterns stand out, so the two are contrasted.",
+              "d": 2
+            },
+            {
+              "q": "Which person would be most likely to benefit from sleep in the way the passage describes?",
+              "skill": "inference",
+              "answer": "A student who has struggled for hours with a math puzzle",
+              "wrong": ["A student who has not yet read the chapter for a test", "A student who wants to learn new vocabulary while asleep", "A student who has already solved every problem in a set"],
+              "why": "Sleep helps mainly when someone has already worked on a problem and has not yet seen the solution; it cannot supply unlearned information.",
+              "d": 3
+            },
+            {
+              "q": "How is the information in the third paragraph organized?",
+              "skill": "organisation",
+              "answer": "A possible explanation is offered, and then its limits are discussed.",
+              "wrong": ["Two opposing theories are compared, and then one of them is rejected.", "The steps of an experiment are listed, and then its results are given.", "A common belief is described, and then its historical origin is traced."],
+              "why": "The paragraph first presents the idea that the brain replays experiences and then says \"The findings have limits.\"",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "completeWords": [
+        {
+          "title": "Maps on the Phone",
+          "subject": "Technology and society",
+          "text": "Digital maps have changed the way people travel. A driver no longer needs to study a paper map before a long trip. Instead, a phone shows the route and warns about heavy traffic ahead. These tools save time and help visitors feel safe in places they have never seen. However, some researchers worry that people now pay less attention to the world around them. If the battery dies, a person who always follows the screen may not know how to get home.",
+          "d": 1
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Event information",
+          "title": "Fall Blood Donation Drive",
+          "text": "FALL BLOOD DONATION DRIVE\nTuesday, November 10 | 10:00 a.m. – 5:00 p.m.\nStudent Center, Room 120\n\nOne donation takes about an hour from check-in to snack table, and only ten minutes of that is the donation itself.\n\nBefore you come:\n• Eat a full meal and drink plenty of water.\n• Bring a photo ID.\n• Wear a shirt with sleeves that roll up easily.\n\nAppointments are recommended and can be made at the Health Center desk. People without appointments are welcome but may have to wait.\n\nNot able to give blood? We also need volunteers to greet donors and serve juice. Ask for Tomas at the check-in table.",
+          "questions": [
+            {
+              "q": "What are donors told to do before they arrive?",
+              "skill": "detail",
+              "answer": "Have something to eat",
+              "wrong": ["Speak to Tomas", "Roll up their sleeves", "Drink some juice"],
+              "why": "The list says to eat a full meal and drink plenty of water before coming.",
+              "d": 1
+            },
+            {
+              "q": "What is true about people who come without an appointment?",
+              "skill": "detail",
+              "answer": "They can donate but might not be seen right away.",
+              "wrong": ["They must first go to the Health Center desk.", "They can only help by greeting other donors.", "They have to come after the drive ends at 5:00."],
+              "why": "The notice says they are welcome but may have to wait.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "Campus advertisement",
+          "title": "Second Life Furniture Sale",
+          "text": "SECOND LIFE FURNITURE SALE\nMoving into an apartment? Don't pay full price!\n\nSaturday, August 22, 8:00 a.m. to 2:00 p.m.\nParking Lot C, behind the gym (in the gym lobby if it rains)\n\nDesks from $20 • Chairs from $5 • Lamps from $3 • Bookcases from $15\n\nEverything was left behind by last year's graduates and has been cleaned and checked by our student team. We can hold a large item for you until 4:00 p.m. if you pay for it in full. Sorry, we cannot deliver, but we do lend out two hand carts free of charge.\n\nCash and cards accepted. All sales are final.\nMoney raised supports the Campus Food Pantry.",
+          "questions": [
+            {
+              "q": "Where did the furniture come from?",
+              "skill": "detail",
+              "answer": "Students who finished their studies",
+              "wrong": ["A store that is closing soon", "The lobby of the campus gym", "People who use the Food Pantry"],
+              "why": "The advertisement says everything was left behind by last year's graduates.",
+              "d": 1
+            },
+            {
+              "q": "What can a buyer do after paying for a desk?",
+              "skill": "detail",
+              "answer": "Leave it at the sale and collect it by 4:00 p.m.",
+              "wrong": ["Have it delivered to an apartment that afternoon", "Return it the next day and get the money back", "Rent a hand cart from the team for a small fee"],
+              "why": "Large items that are paid for can be held until 4:00 p.m.; there is no delivery, no returns, and the carts are free.",
+              "d": 2
+            },
+            {
+              "q": "The phrase \"All sales are final\" means that",
+              "skill": "vocabulary",
+              "answer": "items cannot be returned",
+              "wrong": ["no more sales are planned", "prices will not be reduced", "the sale ends at 2:00 p.m."],
+              "why": "A final sale is one that cannot be reversed, so the buyer cannot bring the item back for a refund.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "completeWords": [
+        {
+          "title": "The Spread of Paper",
+          "subject": "History",
+          "text": "Paper was first made in China about two thousand years ago. It was lighter than wood and far cheaper than silk, so it gradually replaced both as a surface for writing. Over several centuries, knowledge of the craft moved west along trade routes, and workers in each region adapted the method to local materials. As paper became more common, governments could keep better records and scholars could copy more books. The material also prepared the way for printing, which would have been too expensive without it.",
+          "d": 3
+        }
+      ],
+      "academic": [
+        {
+          "title": "Paper and the Business of Government",
+          "subject": "History",
+          "text": "Before paper, large governments wrote on whatever their environments could supply. Officials in early China used strips of bamboo or wood tied together with cord, which were durable but so bulky that a long report could fill a cart. Silk was light, yet far too costly for daily business. Paper, already known in simple forms and improved at the Chinese court around the beginning of the second century, offered a compromise between the two. Within a few hundred years it had become the ordinary material of administration, carrying tax registers, household lists and orders to distant provinces.\n\nThe technique traveled west through Central Asia, and by the end of the eighth century paper was being made in Baghdad, the capital of a vast Islamic empire. Its officials valued it for more than price. Writing on parchment, which is prepared from animal skin, could be scraped off and replaced without leaving an obvious sign. Ink soaked into paper, so any attempt to alter a figure tended to show. For an office that handled taxes and payments, this was a considerable attraction.\n\nEurope was slower to trust the new material. In 1231 the emperor Frederick II ruled that certain public documents in his southern Italian kingdom had to be written on parchment, because paper was thought unlikely to last. Such doubts did not disappear quickly, and parchment kept its prestige for solemn charters and treaties. Yet everyday government was another matter. As Italian mills improved their product and prices fell, clerks began to keep drafts, copies and accounts that would once have been considered not worth the cost of a skin. The result was not simply cheaper records but more of them, and with them came a new expectation: that a decision, to be real, should leave a trace on file.",
+          "questions": [
+            {
+              "q": "Which statement best expresses the main idea of the passage?",
+              "skill": "main_idea",
+              "answer": "Paper changed how governments worked by making reliable, plentiful records possible.",
+              "wrong": ["Paper was accepted at once by every government that learned how to produce it.", "Paper replaced parchment in Europe because rulers wanted longer-lasting documents.", "Paper spread west mainly because scholars in Baghdad needed material for books."],
+              "why": "Each paragraph shows paper serving administration, ending with the growth of routine record keeping.",
+              "d": 3
+            },
+            {
+              "q": "Why did paper represent a \"compromise\" in early China?",
+              "skill": "inference",
+              "answer": "It was easier to carry than bamboo and more affordable than silk.",
+              "wrong": ["It lasted longer than silk but took up more space than bamboo.", "It combined bamboo fibers and silk threads in a single sheet.", "It was cheaper than wood but could not be used for long reports."],
+              "why": "Bamboo and wood were bulky, silk was light but costly, and paper avoided both problems.",
+              "d": 3
+            },
+            {
+              "q": "According to the passage, what advantage did paper have over parchment for officials in Baghdad?",
+              "skill": "detail",
+              "answer": "Changes made to a written record were easier to notice.",
+              "wrong": ["Mistakes could be scraped off and corrected more neatly.", "Its surface absorbed less ink, so writing cost less.", "It could be stored for longer without being damaged."],
+              "why": "Ink soaked into paper, so an attempt to alter a figure tended to show, unlike on parchment.",
+              "d": 3
+            },
+            {
+              "q": "Why does the author mention the ruling made by Frederick II?",
+              "skill": "purpose",
+              "answer": "To illustrate early European doubts about how durable paper was",
+              "wrong": ["To show that parchment had become too expensive for rulers to use", "To explain why Italian mills began to improve the quality of paper", "To suggest that European officials were unaware of paper before 1231"],
+              "why": "The ruling required parchment because paper was thought unlikely to last, which supports the claim that Europe was slower to trust paper.",
+              "d": 3
+            },
+            {
+              "q": "How does the final paragraph develop its point about Europe?",
+              "skill": "organisation",
+              "answer": "It contrasts paper's low status in formal documents with its growing role in routine work.",
+              "wrong": ["It describes the stages of paper production and then explains how each one was improved.", "It lists the complaints made about paper and then shows that each one was mistaken.", "It compares Italian paper with paper from Baghdad and then judges which was better."],
+              "why": "Parchment \"kept its prestige\" for charters, \"yet everyday government was another matter,\" where paper use spread.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "listening": {
+    "router": {
+      "respond": [
+        {
+          "say": "Do you know what time the pharmacy on campus closes?",
+          "answer": "Six, I think, but call to be sure.",
+          "wrong": ["It's quite close to campus.", "I already took my medicine.", "Yes, the door was closed."],
+          "why": "The speaker wants a closing time, and this reply gives one along with sensible advice.",
+          "d": 2
+        },
+        {
+          "say": "Is it all right if I let some fresh air in?",
+          "answer": "Please do, it's stuffy in here.",
+          "wrong": ["Yes, the flight was all right.", "The view is really beautiful.", "They let me in yesterday."],
+          "why": "\"Please do\" gives permission, and the reason supports it.",
+          "d": 2
+        },
+        {
+          "say": "I can't believe the bookstore is already out of the biology textbook.",
+          "answer": "You could borrow mine until they get more.",
+          "wrong": ["Biology starts at nine in the morning.", "I believe it's outside the bookstore.", "No, I haven't finished reading it yet."],
+          "why": "The speaker has a problem getting the book, and this reply offers a solution.",
+          "d": 2
+        },
+        {
+          "say": "Who's going to introduce the guest speaker tonight?",
+          "answer": "Professor Adeyemi offered to do it.",
+          "wrong": ["She's speaking about marine law.", "It's nice to meet you as well.", "In the main auditorium at seven."],
+          "why": "The question asks for a person, and only this reply names who will do it.",
+          "d": 2
+        },
+        {
+          "say": "Weren't you supposed to be at soccer practice this afternoon?",
+          "answer": "The coach called it off because of the rain.",
+          "wrong": ["I suppose soccer is quite popular here.", "Yes, I'll practice my speech this evening.", "We won the last game by two goals."],
+          "why": "It explains why the person is not at practice.",
+          "d": 3
+        },
+        {
+          "say": "How did you manage to get tickets? They sold out in an hour.",
+          "answer": "My roommate had a spare one.",
+          "wrong": ["It lasted about two hours.", "I'd sell it for less than that.", "The manager was very helpful to her."],
+          "why": "The question is how the ticket was obtained, and a roommate's spare ticket answers it.",
+          "d": 3
+        },
+        {
+          "say": "Let's grab some lunch before the seminar starts.",
+          "answer": "I'd love to, but I'm meeting my advisor.",
+          "wrong": ["The seminar was about food history.", "He started it just before noon.", "No, I didn't have any breakfast."],
+          "why": "It politely declines the invitation and gives a reason.",
+          "d": 2
+        },
+        {
+          "say": "I could really use a second opinion on this cover letter.",
+          "answer": "Sure, send it to me tonight.",
+          "wrong": ["I looked for it everywhere.", "The cover is dark blue.", "It's on the second floor."],
+          "why": "The speaker is indirectly asking the listener to read the letter, and this reply agrees to it.",
+          "d": 2
+        },
+        {
+          "say": "The printer on the second floor keeps jamming.",
+          "answer": "Try the one next to the elevators.",
+          "wrong": ["I'd prefer strawberry, please.", "Two copies should be enough.", "The third floor is much quieter."],
+          "why": "It responds to the complaint by suggesting another printer.",
+          "d": 2
+        },
+        {
+          "say": "Why did they move the exam to the gym?",
+          "answer": "Too many people signed up for the usual room.",
+          "wrong": ["I usually go to the gym after class.", "They'll be moving house next weekend.", "It covers the first six chapters."],
+          "why": "It gives the reason for the change: the normal room was too small.",
+          "d": 2
+        },
+        {
+          "say": "I'm thinking of dropping my evening Spanish class.",
+          "answer": "Really? I thought you were enjoying it.",
+          "wrong": ["Be careful, it might break.", "Good evening, nice to see you.", "She's from the north of Spain."],
+          "why": "It shows natural surprise at the speaker's plan to leave the class.",
+          "d": 3
+        },
+        {
+          "say": "Should we take the bus or walk to the museum?",
+          "answer": "It's only ten minutes on foot.",
+          "wrong": ["Yes, we should do that.", "The museum opened last spring.", "I took a lot of photographs."],
+          "why": "By saying the walk is short, the reply implies a preference for walking.",
+          "d": 3
+        }
+      ],
+      "conversations": [
+        {
+          "title": "A Missing Vaccination Record",
+          "setting": "Listen to a conversation between a student and a nurse at the campus health center.",
+          "speakers": [
+            { "name": "Ravi", "role": "Student", "voice": "M" },
+            { "name": "Nurse", "role": "Nurse", "voice": "F" }
+          ],
+          "lines": [
+            ["Ravi", "Hi. I got a message saying I can't register for spring classes because my vaccination record is incomplete."],
+            ["Nurse", "Let me look. Okay, we have your first measles shot, but there's nothing here for the second one."],
+            ["Ravi", "That's strange. I'm sure I had both. My mother took me when I was about five."],
+            ["Nurse", "You probably did. We just need proof. Does your family doctor still have your file?"],
+            ["Ravi", "He retired, and the office closed. I've got no idea where the files went."],
+            ["Nurse", "That happens a lot. In that case, there's a blood test that can show whether you're protected. If it's positive, we can clear your account."],
+            ["Ravi", "How long would that take? Registration opens on Monday."],
+            ["Nurse", "Results come back in about two working days. If we do it this morning, you'd have them by Friday."],
+            ["Ravi", "Great, let's do that. Is it expensive?"],
+            ["Nurse", "Your student insurance covers it. Just show me your card."]
+          ],
+          "questions": [
+            {
+              "q": "Why does the student visit the health center?",
+              "skill": "main_idea",
+              "answer": "To solve a problem that is stopping him from registering",
+              "wrong": ["To ask for a copy of his family doctor's old files", "To get the results of a blood test he took last week", "To find out which vaccines his insurance will pay for"],
+              "why": "He was told he cannot register for spring classes because his vaccination record is incomplete.",
+              "d": 2
+            },
+            {
+              "q": "Why does the nurse suggest a blood test?",
+              "skill": "inference",
+              "answer": "It can replace a document that is hard to find.",
+              "wrong": ["It must be done before a second measles shot.", "It is cheaper than asking for the old records.", "It is required of all students every spring."],
+              "why": "The doctor's office has closed, so the test can show protection when the written proof is missing.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "The Borrowed Camera",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [
+            { "name": "Mei", "role": "Student", "voice": "F" },
+            { "name": "Oscar", "role": "Student", "voice": "M" }
+          ],
+          "lines": [
+            ["Mei", "Oscar, do you still have my camera? I need it for the photography club trip on Saturday."],
+            ["Oscar", "Yeah, about that. I was going to call you. It works fine, but I lost the lens cap."],
+            ["Mei", "Oh, is that all? You looked so worried, I thought you'd dropped it in the lake."],
+            ["Oscar", "No, no. I only took it out twice. But I feel bad, so I've ordered a new cap. It should get here on Thursday."],
+            ["Mei", "You didn't have to do that. They're only a few dollars."],
+            ["Oscar", "Well, you saved me. My film project would've been a disaster without it."],
+            ["Mei", "How did that turn out, by the way?"],
+            ["Oscar", "Pretty well. The professor wants to show it at the department festival."],
+            ["Mei", "That's fantastic! Okay, so could you bring the camera over Thursday evening, once the cap's arrived?"],
+            ["Oscar", "Sure. And I'll charge the battery so it's ready for your trip."]
+          ],
+          "questions": [
+            {
+              "q": "How does the woman react to the man's news about the camera?",
+              "skill": "attitude",
+              "answer": "She is relieved that the problem is minor.",
+              "wrong": ["She is annoyed that he waited to call her.", "She is worried that the camera will not work.", "She is surprised that he used it so often."],
+              "why": "She asks \"is that all?\" and says she had imagined something much worse.",
+              "d": 2
+            },
+            {
+              "q": "What will the man probably do on Thursday evening?",
+              "skill": "prediction",
+              "answer": "Return the camera with a new lens cap",
+              "wrong": ["Order a lens cap for the woman's camera", "Show his film at the department festival", "Go on a trip with the photography club"],
+              "why": "The woman asks him to bring the camera on Thursday evening when the cap has arrived, and he agrees.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "More Time for a Lab Report",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [
+            { "name": "Ingrid", "role": "Student", "voice": "F" },
+            { "name": "Professor", "role": "Chemistry professor", "voice": "M" }
+          ],
+          "lines": [
+            ["Ingrid", "Professor Okafor? Sorry to bother you. It's about the lab report that's due tomorrow."],
+            ["Professor", "Come in. Is something wrong?"],
+            ["Ingrid", "Well, my lab partner's been sick since Monday, and he has half of our measurements in his notebook. I can't finish the graphs without them."],
+            ["Professor", "I see. Have you written the parts that don't depend on his numbers?"],
+            ["Ingrid", "Yes, the introduction and the method are done. I brought them with me, actually."],
+            ["Professor", "Good, that helps. Look, I don't normally give extensions the day before. But this isn't something you could've planned for."],
+            ["Ingrid", "So would Monday be possible?"],
+            ["Professor", "Monday's fine. But next time, take a photo of each other's notes before you leave the lab. Then neither of you gets stuck."],
+            ["Ingrid", "That's a good idea. We'll do that from now on."],
+            ["Professor", "And tell your partner to rest. He can email me when he's better."]
+          ],
+          "questions": [
+            {
+              "q": "What prevents the student from finishing her report?",
+              "skill": "detail",
+              "answer": "She does not have some of the data.",
+              "wrong": ["She has been sick for several days.", "She has not started the introduction.", "She lost the notebook with her graphs."],
+              "why": "Half of the measurements are in the notebook of her partner, who is sick.",
+              "d": 2
+            },
+            {
+              "q": "Why does the professor suggest taking photos?",
+              "skill": "function",
+              "answer": "To help the students avoid the same difficulty in the future",
+              "wrong": ["To give the students a way to add pictures to their report", "To let him check that both of the students attended the lab", "To allow the student to send her finished work by Monday"],
+              "why": "He says that if they photograph each other's notes, neither of them will get stuck next time.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Blood Drive Reminder",
+          "setting": "Listen to an announcement at the start of a class.",
+          "voice": "F",
+          "text": "Before we begin, a quick reminder from the student health committee. The blood drive is tomorrow in the Student Center, and they've asked me to pass on one change. Because so many people have signed up for the afternoon, the team is opening two hours earlier, at eight in the morning. If you booked a slot after two o'clock and you're free earlier, please consider switching. You can do that on the sign-up page tonight. And if you've had a cold this week, don't come tomorrow. There'll be another drive in the spring, and they'd much rather see you then, when you're healthy.",
+          "questions": [
+            {
+              "q": "Why is the blood drive opening earlier than planned?",
+              "skill": "detail",
+              "answer": "To reduce crowding later in the day",
+              "wrong": ["To let the team leave before two o'clock", "To avoid a clash with morning classes", "To replace a drive planned for the spring"],
+              "why": "Many people signed up for the afternoon, so the earlier hours are meant to spread them out.",
+              "d": 2
+            },
+            {
+              "q": "What are students who have recently had a cold advised to do?",
+              "skill": "detail",
+              "answer": "Wait and give blood at a later event",
+              "wrong": ["Come early, before the room is busy", "Change their slot on the sign-up page", "Speak to a member of the committee"],
+              "why": "They are told not to come tomorrow and that there will be another drive in the spring.",
+              "d": 1
+            }
+          ]
+        },
+        {
+          "title": "Parking Permits Go Online",
+          "setting": "Listen to an announcement on the campus radio station.",
+          "voice": "M",
+          "text": "Attention, drivers. Starting this semester, the Transportation Office is no longer handing out paper parking permits. Instead, you'll register your license plate on the university website, and officers will simply scan your plate. There's nothing to print and nothing to stick on your windshield. Now, if you sometimes drive a second car, say, a parent's or a roommate's, you can add it to the same account at no cost, but only one of the two can be on campus at any time. Old paper permits will still be accepted until September thirtieth. After that, a car that isn't in the system will get a ticket, even if it has a paper permit on display.",
+          "questions": [
+            {
+              "q": "What is the announcement mainly about?",
+              "skill": "main_idea",
+              "answer": "A new way of registering cars that park on campus",
+              "wrong": ["A rise in the price of permits for a second car", "A new campus parking area opening in September", "A plan to stop students from driving to campus"],
+              "why": "Paper permits are being replaced by online registration of license plates.",
+              "d": 2
+            },
+            {
+              "q": "What does the speaker say about a second car?",
+              "skill": "detail",
+              "answer": "It may not be parked on campus together with the first one.",
+              "wrong": ["It has to belong to a member of the student's own family.", "It must display a paper permit after September thirtieth.", "It can be added to an account if the student pays a small fee."],
+              "why": "Only one of the two registered cars can be on campus at any time, and adding the second is free.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "John Snow and the Cholera Map",
+          "subject": "Public health",
+          "voice": "F",
+          "text": "Today I want to tell you about a map that helped change public health. In 1854, cholera broke out in the Soho district of London, and hundreds of people died within about ten days. At the time, most doctors blamed bad air, the smell of rotting waste. A physician named John Snow disagreed. He suspected that the disease was carried in water.\n\nSo what did he do? He went from house to house, asking where the dead had lived and where they got their water. Later he marked the deaths on a street map. They clustered around one public pump, on Broad Street.\n\nBut here's what I find most impressive. Snow didn't stop at the cluster. He looked for cases that didn't seem to fit. For example, there was a brewery near the pump where nobody had died of cholera. If bad air were the cause, those workers should have been sick too, right? It turned out that they were given free beer and hardly touched the pump water. So the exception actually supported his idea.\n\nSnow persuaded local officials to remove the handle of the pump. Now, people often tell this as if it ended the outbreak overnight. In fact, cases were already falling, partly because so many residents had left the area. And many experts still weren't convinced for years afterward. The real value of Snow's work was the method: collect the data, map it, and then test your explanation against the strange cases.",
+          "questions": [
+            {
+              "q": "What is the main point of the talk?",
+              "skill": "main_idea",
+              "answer": "Snow's careful method matters more than the immediate effect of his action.",
+              "wrong": ["Snow's map convinced doctors at once that they had been wrong about bad air.", "Snow's discovery came from studying the health of workers in a brewery.", "Snow's greatest success was ending an outbreak by closing a public pump."],
+              "why": "The professor says the outbreak was already declining and that \"the real value of Snow's work was the method.\"",
+              "d": 3
+            },
+            {
+              "q": "Why had the brewery workers stayed healthy?",
+              "skill": "detail",
+              "answer": "They rarely drank water from the pump.",
+              "wrong": ["They worked in a building with clean air.", "They lived outside the Soho district.", "They had left before the outbreak began."],
+              "why": "They were given free beer and hardly touched the pump water.",
+              "d": 2
+            },
+            {
+              "q": "Why does the professor discuss the brewery?",
+              "skill": "function",
+              "answer": "To show how an unusual case strengthened Snow's explanation",
+              "wrong": ["To give an example of a place where the bad air theory seemed right", "To point out a mistake that Snow made when he drew his map", "To explain how the water at the Broad Street pump became unsafe"],
+              "why": "She says \"the exception actually supported his idea,\" since the workers breathed the same air but did not drink the water.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor imply about the usual story of the pump handle?",
+              "skill": "inference",
+              "answer": "It exaggerates how much removing the handle achieved.",
+              "wrong": ["It gives too much credit to the local officials.", "It was invented by doctors who opposed Snow.", "It leaves out the fact that the handle was put back."],
+              "why": "People tell it as if it ended the outbreak overnight, but cases were already falling.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "What Made Skyscrapers Possible",
+          "subject": "Architecture",
+          "voice": "M",
+          "text": "Okay, let's think about a simple question. Why didn't cities have skyscrapers before the late nineteenth century? Land in city centers was already expensive, so there was certainly a reason to build up. The trouble was the walls.\n\nIn a traditional brick building, the outer walls carry the weight of everything above them. So the taller you go, the thicker the walls have to be at the bottom. There's a famous example in Chicago, the Monadnock Building. Its older half is sixteen stories of solid brick, and at street level the walls are about six feet thick. Imagine renting a shop there. You'd lose valuable floor space, and you'd have small, deep windows with not much light.\n\nThe answer was a metal skeleton. When a frame of iron and later steel carries the load, the outer wall doesn't hold up the building anymore. It just hangs on the frame, a bit like a curtain. That means it can be thin, and it can have large windows.\n\nBut a frame alone wasn't enough. Think about who wants to climb ten flights of stairs every morning. Before elevators, the upper floors were usually the cheapest ones to rent. In the 1850s, Elisha Otis demonstrated a safety brake that stopped an elevator from falling if its rope broke. Once people trusted elevators, the top floors, with their light and quiet, became the most desirable in the building. So you see, it took two inventions together. The frame made height possible. The elevator made it profitable.",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "Two developments that allowed tall buildings to succeed",
+              "wrong": ["Reasons why land in city centers became so expensive", "Problems that engineers had when they first used steel", "Differences between old and new buildings in Chicago"],
+              "why": "The professor explains that both the metal frame and the elevator were needed.",
+              "d": 2
+            },
+            {
+              "q": "Why does the professor mention the Monadnock Building?",
+              "skill": "function",
+              "answer": "To show the disadvantages of tall buildings held up by brick walls",
+              "wrong": ["To give an example of a building whose walls hang like a curtain", "To prove that brick buildings are stronger than steel ones", "To describe the first building that had a safe elevator"],
+              "why": "Its six-foot-thick walls reduce floor space and light, which illustrates the problem with load-bearing brick.",
+              "d": 2
+            },
+            {
+              "q": "How did elevators affect the upper floors of buildings?",
+              "skill": "relationship",
+              "answer": "They turned the least popular floors into the most attractive ones.",
+              "wrong": ["They made the upper floors cheaper to rent than the lower ones.", "They reduced the amount of light that reached the upper floors.", "They forced owners to build the upper floors with thicker walls."],
+              "why": "Upper floors had usually been the cheapest, but once elevators were trusted they became the most desirable.",
+              "d": 3
+            },
+            {
+              "q": "According to the professor, what did Otis demonstrate?",
+              "skill": "detail",
+              "answer": "A device that kept an elevator from falling",
+              "wrong": ["A rope that was strong enough never to break", "A steel frame that could carry an elevator", "A faster way for workers to reach top floors"],
+              "why": "He demonstrated a safety brake that stopped the elevator if its rope broke.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "respond": [
+        {
+          "say": "Is there somewhere I can put this dripping umbrella?",
+          "answer": "There's a stand by the door.",
+          "wrong": ["It should stop raining soon.", "I left early this morning.", "Yes, that one is mine."],
+          "why": "The speaker wants a place for the umbrella, and this reply gives one.",
+          "d": 1
+        },
+        {
+          "say": "So, is your history essay finished?",
+          "answer": "Almost, I'm just checking my sources.",
+          "wrong": ["History was my best subject at school.", "The race finished an hour ago.", "It's on the second shelf, I think."],
+          "why": "It answers the yes/no question and explains what remains to be done.",
+          "d": 1
+        },
+        {
+          "say": "Could you save me a seat? I'm running a few minutes late.",
+          "answer": "No problem, I'll put my bag on it.",
+          "wrong": ["I go running every morning.", "The seats are quite comfortable.", "You can save it on your laptop."],
+          "why": "It agrees to the request and says how the seat will be kept.",
+          "d": 2
+        },
+        {
+          "say": "So, how's the food in the new cafeteria?",
+          "answer": "Nice, but the lines are too long.",
+          "wrong": ["I think it's on the first floor.", "I'll have the soup, please.", "They're opening it next month."],
+          "why": "The question asks for an opinion of the food, and this reply gives one along with a small complaint.",
+          "d": 2
+        },
+        {
+          "say": "How often does the shuttle go to the train station?",
+          "answer": "Every twenty minutes until midnight.",
+          "wrong": ["It takes about a quarter of an hour.", "I went there twice last week.", "From the stop outside the library."],
+          "why": "\"How often\" asks about frequency, which only this reply gives.",
+          "d": 2
+        },
+        {
+          "say": "I think I left my glasses in your car.",
+          "answer": "I'll go and check right now.",
+          "wrong": ["Turn left at the next corner.", "I'd like a glass of water.", "My car is almost ten years old."],
+          "why": "The speaker is hinting that the listener should look for the glasses, and the reply offers to do so.",
+          "d": 2
+        },
+        {
+          "say": "Do you want to join our study group on Sundays?",
+          "answer": "That depends. What time do you meet?",
+          "wrong": ["Sunday was very relaxing for me.", "Yes, I studied there for a year.", "The group has five members in total."],
+          "why": "The person needs more information before accepting the invitation.",
+          "d": 2
+        },
+        {
+          "say": "It's freezing in this classroom today.",
+          "answer": "I know, I should have worn a sweater.",
+          "wrong": ["No, the class isn't until tomorrow.", "Just put it in the freezer.", "Today is the nineteenth, I believe."],
+          "why": "It agrees with the complaint about the cold.",
+          "d": 1
+        },
+        {
+          "say": "When will our quizzes be graded?",
+          "answer": "She said by the end of the week.",
+          "wrong": ["I got a good grade on mine.", "It had about twenty questions.", "In the third grade, I think."],
+          "why": "The question asks when, and this reply gives the expected time.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Locked Out",
+          "setting": "Listen to a conversation between a student and a worker at the IT help desk.",
+          "speakers": [
+            { "name": "Amara", "role": "Student", "voice": "F" },
+            { "name": "Ben", "role": "Help desk worker", "voice": "M" }
+          ],
+          "lines": [
+            ["Amara", "Hi, I can't get into my university account. It says it's been locked."],
+            ["Ben", "Okay. Did you type the wrong password a few times?"],
+            ["Amara", "No, I haven't even used it today. But I did change my password last night."],
+            ["Ben", "Ah, that explains it. Do you get your email on your phone?"],
+            ["Amara", "Yes, all the time."],
+            ["Ben", "So your phone's still using the old password. It keeps trying, and after ten tries the system locks you out."],
+            ["Amara", "Oh! I never thought of that."],
+            ["Ben", "It happens every day. I can unlock the account now, but first update the password on your phone. Otherwise you'll be back here in an hour."],
+            ["Amara", "Okay, give me a second. There. Done."],
+            ["Ben", "Great. I just need to see your student card, and then I'll unlock it."]
+          ],
+          "questions": [
+            {
+              "q": "What caused the student's problem?",
+              "skill": "detail",
+              "answer": "Her phone kept using an old password.",
+              "wrong": ["She typed her password incorrectly.", "She forgot to change her password.", "Her phone was stolen the night before."],
+              "why": "The worker explains that the phone still had the old password and tried it too many times.",
+              "d": 2
+            },
+            {
+              "q": "What will the student probably do next?",
+              "skill": "prediction",
+              "answer": "Show her student card",
+              "wrong": ["Choose a new password", "Return in about an hour", "Buy a different phone"],
+              "why": "The worker says he needs to see the card before he unlocks the account.",
+              "d": 1
+            }
+          ]
+        },
+        {
+          "title": "Which Trail?",
+          "setting": "Listen to a conversation between two students who are planning a hike.",
+          "speakers": [
+            { "name": "Daniel", "role": "Student", "voice": "M" },
+            { "name": "Yuki", "role": "Student", "voice": "F" }
+          ],
+          "lines": [
+            ["Daniel", "So, for Sunday, I was thinking we could do the Eagle Rock trail. The view from the top is amazing."],
+            ["Yuki", "Isn't that the really steep one? My cousin did it and couldn't walk for two days."],
+            ["Daniel", "It's a bit steep, yeah. What about the lake trail, then?"],
+            ["Yuki", "That sounds better. How long is it?"],
+            ["Daniel", "About six miles, but it's almost flat. We could stop for lunch by the water."],
+            ["Yuki", "Perfect. And the bus goes there, right? I don't want to ask Peter for his car again."],
+            ["Daniel", "It does, but on Sundays there's only one in the morning, at eight fifteen."],
+            ["Yuki", "Ugh, that's early. But okay. I'll make the sandwiches the night before."],
+            ["Daniel", "Great. I'll bring water and some fruit."]
+          ],
+          "questions": [
+            {
+              "q": "Why do the students decide against the Eagle Rock trail?",
+              "skill": "detail",
+              "answer": "It would be too hard to climb.",
+              "wrong": ["It has no bus on Sundays.", "It does not have a good view.", "It is longer than the lake trail."],
+              "why": "The woman objects that it is really steep and left her cousin unable to walk for two days.",
+              "d": 2
+            },
+            {
+              "q": "What does the woman say she will do?",
+              "skill": "detail",
+              "answer": "Prepare food on Saturday",
+              "wrong": ["Ask Peter to drive them", "Bring some water and fruit", "Check the bus times again"],
+              "why": "The hike is on Sunday, and she will make sandwiches the night before.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Concert Moved Indoors",
+          "setting": "Listen to an announcement in a student dining hall.",
+          "voice": "F",
+          "text": "Good evening, everyone. I have some news about tonight's orchestra concert. The forecast shows thunderstorms after eight, so we're moving the concert from the garden to Weston Hall. It'll still start at seven thirty, and it's still free. The hall is smaller than the garden, though, and it only has four hundred seats. So if you want to be sure of a place, come early. Doors open at seven. You won't need to bring a blanket or a chair this time. But please leave food and drinks outside, because they're not allowed in the hall. We hope to see you there!",
+          "questions": [
+            {
+              "q": "Why should people come early?",
+              "skill": "detail",
+              "answer": "There may not be enough seats.",
+              "wrong": ["The concert will start at seven.", "Storms may block the roads.", "Chairs must be set up first."],
+              "why": "The hall is smaller and has only four hundred seats, so early arrival helps secure a place.",
+              "d": 1
+            },
+            {
+              "q": "What has changed about the concert?",
+              "skill": "detail",
+              "answer": "The place where it will be held",
+              "wrong": ["The time when it will begin", "The price of the tickets", "The music that will be played"],
+              "why": "It moves from the garden to Weston Hall; the start time and free entry stay the same.",
+              "d": 1
+            }
+          ]
+        },
+        {
+          "title": "Writing Center Walk-In Hours",
+          "setting": "Listen to an announcement in the library.",
+          "voice": "M",
+          "text": "Hello, everyone. The Writing Center on the second floor would like to remind you about its new walk-in hours. From Monday to Thursday, between four and six in the afternoon, you can come in and talk to a tutor without an appointment. Walk-in visits are fifteen minutes long, so they're best for quick questions, for example, how to write a thesis statement or how to list a source. If you'd like someone to read a whole paper with you, please book a full hour online instead. And whichever you choose, bring a printed copy of your work and the instructions for the assignment. Thank you.",
+          "questions": [
+            {
+              "q": "What are walk-in visits intended for?",
+              "skill": "detail",
+              "answer": "Getting help with a small question",
+              "wrong": ["Going through a complete paper", "Printing out a finished assignment", "Booking a longer session with a tutor"],
+              "why": "They last fifteen minutes and are \"best for quick questions.\"",
+              "d": 1
+            },
+            {
+              "q": "What should every visitor bring?",
+              "skill": "detail",
+              "answer": "The instructions for the assignment",
+              "wrong": ["A list of sources for the paper", "A copy of the online booking", "A laptop with the paper on it"],
+              "why": "Visitors with either kind of appointment should bring a printed copy of their work and the assignment instructions.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "respond": [
+        {
+          "say": "You wouldn't happen to be heading downtown after class, would you?",
+          "answer": "I am, actually. Do you need a ride?",
+          "wrong": ["It happened just after class, I heard.", "No, the class is held downtown now.", "My head's been hurting since lunch."],
+          "why": "The speaker is indirectly asking for a ride, and the reply recognizes this.",
+          "d": 3
+        },
+        {
+          "say": "I was hoping the committee would have made up its mind by now.",
+          "answer": "These things always take longer than they say.",
+          "wrong": ["I don't mind joining the committee at all.", "Yes, they made it up to amuse the children.", "I hope you'll have a wonderful time there."],
+          "why": "The speaker is disappointed by a delayed decision, and the reply sympathizes by saying delays are normal.",
+          "d": 4
+        },
+        {
+          "say": "If I'd known the talk was being recorded, I wouldn't have rushed over here.",
+          "answer": "Well, at least you can ask questions in person.",
+          "wrong": ["Then you'd better hurry, or you'll miss the start.", "I've never recorded a talk in this room before.", "You should have told them you were going to speak."],
+          "why": "The speaker regrets coming unnecessarily, and the reply points out an advantage of being there.",
+          "d": 4
+        }
+      ],
+      "conversations": [
+        {
+          "title": "The Wrong Scale",
+          "setting": "Listen to a conversation between a student and an architecture professor.",
+          "speakers": [
+            { "name": "Lucia", "role": "Student", "voice": "F" },
+            { "name": "Professor", "role": "Architecture professor", "voice": "M" }
+          ],
+          "lines": [
+            ["Lucia", "Professor Lindqvist, do you have a minute? I think I've made a mess of my library model."],
+            ["Professor", "Let's see. Hmm. The building itself looks convincing. What's bothering you?"],
+            ["Lucia", "I built it at one to one hundred, but the site plan I was given is at one to two hundred. So the library's twice as wide as its own street corner."],
+            ["Professor", "Ah. Well, better today than at the review. Would you have to rebuild the library?"],
+            ["Lucia", "That was my first thought, but it took me two weeks, and the review's on Friday."],
+            ["Professor", "Then turn it around. Which of the two is quicker to make again?"],
+            ["Lucia", "The site, I suppose. It's mostly flat card. But at one to one hundred, the whole neighborhood won't fit on the table."],
+            ["Professor", "Does it need to? What does your design actually respond to?"],
+            ["Lucia", "Mainly the square in front and the two buildings next door."],
+            ["Professor", "So show those, and put the wider neighborhood in a drawing on the wall."],
+            ["Lucia", "That's so much less work. I'll print the plan at the new size tonight."]
+          ],
+          "questions": [
+            {
+              "q": "What does the professor advise the student to do?",
+              "skill": "main_idea",
+              "answer": "Make a new, smaller section of the site at the same scale as the building",
+              "wrong": ["Rebuild the library so that it matches the scale of the original site plan", "Replace the whole model with a set of drawings that can be put on a wall", "Ask for a later review so that both parts of the model can be made again"],
+              "why": "He suggests remaking the site, showing only the square and neighboring buildings, with the rest in a drawing.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor ask, \"What does your design actually respond to?\"",
+              "skill": "function",
+              "answer": "To help the student decide which surroundings are worth including",
+              "wrong": ["To express doubt that the student has studied the location closely", "To test whether the student is prepared for questions on Friday", "To suggest that the design should be changed to suit the street"],
+              "why": "Her answer, the square and two buildings, becomes the part of the site she will model.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Two Rules That Don't Agree",
+          "setting": "Listen to a conversation between a student and a scholarship officer.",
+          "speakers": [
+            { "name": "Kwame", "role": "Student", "voice": "M" },
+            { "name": "Officer", "role": "Scholarship officer", "voice": "F" }
+          ],
+          "lines": [
+            ["Kwame", "Hi, I have two scholarships, and I've just realized I may not be able to keep both."],
+            ["Officer", "Why's that? It's allowed to hold two."],
+            ["Kwame", "It's the conditions. The Merit Award says I have to be enrolled full-time, so at least twelve credits. But the Teaching Fellowship says I can't take more than nine during my classroom placement."],
+            ["Officer", "And the placement's this spring. I see. Did anyone mention that the placement itself counts for credit?"],
+            ["Kwame", "No. Does it?"],
+            ["Officer", "Three credits, yes. The fellowship limit only covers coursework. So nine credits of courses, plus three for the placement."],
+            ["Kwame", "That's exactly twelve! So I'm fine?"],
+            ["Officer", "In principle. The catch is that placement credits aren't entered until the end of the term, so in January the system will show you as part-time."],
+            ["Kwame", "And the Merit Award would be stopped automatically?"],
+            ["Officer", "It could be. Ask the education department for a letter confirming the placement, and send it to me before the term begins. I'll put a note on your file."],
+            ["Kwame", "I'll go over there now."]
+          ],
+          "questions": [
+            {
+              "q": "What does the student learn from the officer?",
+              "skill": "main_idea",
+              "answer": "The two sets of conditions can both be met.",
+              "wrong": ["He is not allowed to hold two scholarships.", "He must take three more courses in the spring.", "The rules of the fellowship have been changed."],
+              "why": "The placement carries three credits, so nine credits of courses plus the placement make twelve.",
+              "d": 3
+            },
+            {
+              "q": "Why does the student need a letter?",
+              "skill": "inference",
+              "answer": "To prevent a payment from being stopped because of incomplete records",
+              "wrong": ["To gain permission to take more than nine credits of regular courses", "To prove that he completed his classroom placement successfully", "To delay the start of his placement until the end of the term"],
+              "why": "Until placement credits are entered, the system will show him as part-time, which could stop the Merit Award.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Volunteers for a Sleep Study",
+          "setting": "Listen to an announcement at the end of a psychology lecture.",
+          "voice": "F",
+          "text": "One last thing before you pack up. Our sleep laboratory is looking for about forty volunteers for a study on napping and memory. You'd come in on two afternoons, a week apart. On one of them you'd take a ninety-minute nap, and on the other you'd watch a quiet film, and both times you'd do some memory tasks afterward. You'll receive thirty dollars, but only once both visits are complete, so please don't sign up if you're unsure about the second date. We can't accept anyone who works night shifts. Oh, and if you're in my section of this course, I'm afraid you'll have to sit this one out, since I'll be the person scoring the results.",
+          "questions": [
+            {
+              "q": "Why are the speaker's own students unable to take part?",
+              "skill": "inference",
+              "answer": "Her knowing them could affect the fairness of the results.",
+              "wrong": ["They have already learned the answers to the memory tasks.", "They have classes during the hours when the lab is open.", "They will be needed to help score the volunteers' tests."],
+              "why": "She gives as the reason that she will be scoring the results, which implies a concern about bias.",
+              "d": 4
+            },
+            {
+              "q": "What does the speaker say about the payment?",
+              "skill": "detail",
+              "answer": "It is given only to those who attend both sessions.",
+              "wrong": ["It is higher for volunteers who usually work at night.", "It is thirty dollars for each afternoon a person attends.", "It depends on how well a person does on the memory tasks."],
+              "why": "Volunteers receive thirty dollars only once both visits are complete.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "The Body Clock and Jet Lag",
+          "subject": "Psychology",
+          "voice": "M",
+          "text": "If you've ever flown across several time zones, you know the feeling: wide awake at three in the morning, half asleep at lunch. We call it jet lag, and it's a nice window onto something called the circadian rhythm.\n\nDeep in the brain there's a tiny group of cells that acts as a master clock. It influences when you feel sleepy, when your body temperature falls, even when you get hungry. Now, here's the interesting part. This clock doesn't run at exactly twenty-four hours. In most people, it runs slightly longer. So every day it has to be reset, and the main thing that resets it is light, especially daylight reaching the eyes.\n\nWhen you fly from, say, London to Tokyo, the local day suddenly changes, but the clock in your head can only shift by an hour or so a day. Until it catches up, you're living in one city and sleeping in another.\n\nTravelers often say that flying east is worse than flying west. Is that just imagination? Probably not. Going west, your day becomes longer, and you have to stay up later. For a clock that naturally runs a little long, that's fairly easy. Going east, you have to fall asleep earlier than your body wants to, and that means pushing the clock against its natural tendency.\n\nAnd light can help or hurt. Bright light in the evening delays the clock, while light in the early morning moves it forward. So a walk outside is excellent advice, but only if you take it at the right time. At the wrong hour, it could actually slow your recovery.",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "How the body's internal clock explains the experience of jet lag",
+              "wrong": ["How travelers can train themselves to need less sleep on long trips", "How the brain controls body temperature and hunger during flights", "How scientists discovered that daylight affects the human brain"],
+              "why": "The professor uses the circadian clock, its reset by light and its natural length to explain jet lag.",
+              "d": 3
+            },
+            {
+              "q": "According to the professor, why is flying west usually easier?",
+              "skill": "relationship",
+              "answer": "The body adapts more readily to a longer day than to a shorter one.",
+              "wrong": ["Travelers going west cross fewer time zones than those going east.", "Flights to the west usually arrive in the morning, when light is bright.", "The clock stops shifting when a person travels in the same direction as the sun."],
+              "why": "The clock naturally runs slightly longer than twenty-four hours, so staying up later suits it.",
+              "d": 4
+            },
+            {
+              "q": "What does the professor mean when he says, \"you're living in one city and sleeping in another\"?",
+              "skill": "function",
+              "answer": "The body still follows the time of the place the traveler left.",
+              "wrong": ["Travelers often have to change hotels during the first few nights.", "People tend to dream about home when they first arrive abroad.", "Sleeping during a flight makes it harder to adjust to a new place."],
+              "why": "The local day has changed, but the internal clock has not yet caught up.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor suggest about going for a walk outside?",
+              "skill": "inference",
+              "answer": "Its effect depends on the hour at which a person does it.",
+              "wrong": ["Its effect comes mostly from exercise rather than from light.", "It is helpful only for people who have flown to the west.", "It works better in the evening than in the early morning."],
+              "why": "Evening light delays the clock and morning light advances it, so a badly timed walk could slow recovery.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Induced Demand",
+          "subject": "Urban planning",
+          "voice": "F",
+          "text": "Suppose a highway into your city is jammed every morning. The obvious cure is to add a lane, right? More space, fewer jams. Yet planners have noticed for decades that widened roads tend to fill up again, sometimes within a few years. The name for this is induced demand.\n\nTo understand it, think of driving as something with a price. I don't mean money so much as time. When a road is crowded, a trip costs you, let's say, an hour, and at that price some people don't buy. They take the train, or travel at ten o'clock, or don't go at all. Now widen the road. For a while the trip takes only thirty minutes. The price has dropped, and so people who were staying away come back. Over the longer term, some families even move farther out, because the commute looks reasonable. And with each new driver, the time creeps up again.\n\nIt can work in the other direction too. In Seoul, the city took down a busy elevated highway in the early two thousands and uncovered the stream beneath it. Many people predicted chaos. It didn't happen. Some drivers changed their routes, some took public transit, and some trips simply weren't made.\n\nNow, let me be careful here. This doesn't mean a wider road is worthless. More people are traveling, and those trips have value to them. And in a town with little growth, a new lane may stay fairly clear. The point is narrower than that: if your only goal is to end congestion in a busy city, adding lanes on its own is unlikely to get you there.",
+          "questions": [
+            {
+              "q": "How does the professor explain the concept of induced demand?",
+              "skill": "organisation",
+              "answer": "By comparing travel time to the price of a product",
+              "wrong": ["By listing the costs of building a new highway lane", "By describing the history of one city's road system", "By contrasting the opinions of planners and drivers"],
+              "why": "She asks listeners to think of driving as something with a price, paid in time, that some people will not \"buy\" when it is high.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor mention Seoul?",
+              "skill": "function",
+              "answer": "To show that traffic can shrink when road space is taken away",
+              "wrong": ["To give an example of a widened road that soon filled up again", "To argue that every city should replace its highways with streams", "To show that public transit was too weak to replace a highway"],
+              "why": "It illustrates the effect \"in the other direction\": a highway was removed and the predicted chaos did not happen.",
+              "d": 3
+            },
+            {
+              "q": "According to the professor, what is one long-term effect of widening a road?",
+              "skill": "detail",
+              "answer": "Some households choose to live farther from the city.",
+              "wrong": ["Train companies reduce the price of their tickets.", "Most drivers begin to travel later in the morning.", "Town centers lose businesses to the new suburbs."],
+              "why": "She says some families move farther out because the commute looks reasonable.",
+              "d": 3
+            },
+            {
+              "q": "Which statement would the professor most likely agree with?",
+              "skill": "attitude",
+              "answer": "Wider roads can bring benefits even when they do not cure congestion.",
+              "wrong": ["Wider roads are a waste of money wherever they are built.", "Congestion disappears in time if a city keeps adding enough new lanes.", "Trips that people make only because a road is wider have no real value."],
+              "why": "She says a wider road is not worthless because the extra trips have value, but adding lanes alone is unlikely to end congestion.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "writing": {
+    "build": [
+      {
+        "context": "The lecture hall is empty. Did something change?",
+        "chunks": ["I", "have no idea", "where", "they", "moved", "the class"],
+        "answer": "I have no idea where they moved the class.",
+        "alternatives": [],
+        "why": "In an embedded question the subject comes before the verb: \"where they moved,\" not \"where did they move.\"",
+        "d": 2
+      },
+      {
+        "context": "Have you picked up your new student card?",
+        "chunks": ["the woman", "who", "prints them", "is", "on vacation", "this week"],
+        "answer": "The woman who prints them is on vacation this week.",
+        "alternatives": ["This week, the woman who prints them is on vacation."],
+        "why": "The relative clause \"who prints them\" follows the noun it describes, and the main verb \"is\" comes after it.",
+        "d": 2
+      },
+      {
+        "context": "Why is the front door of the gym locked?",
+        "chunks": ["the floor", "is", "being", "repaired", "after", "the flood"],
+        "extra": "been",
+        "answer": "The floor is being repaired after the flood.",
+        "alternatives": ["After the flood, the floor is being repaired."],
+        "why": "The present continuous passive is \"is being\" plus the past participle; \"been\" would need \"has.\"",
+        "d": 3
+      },
+      {
+        "context": "What did the advisor want to know?",
+        "chunks": ["she", "asked me", "whether", "I", "had chosen", "a major"],
+        "answer": "She asked me whether I had chosen a major.",
+        "alternatives": [],
+        "why": "A reported yes/no question uses \"whether\" and normal subject-verb order.",
+        "d": 2
+      },
+      {
+        "context": "I missed the first ten minutes of the film again.",
+        "chunks": ["you", "would have", "seen", "the beginning", "if you", "had taken", "a taxi"],
+        "answer": "You would have seen the beginning if you had taken a taxi.",
+        "alternatives": ["If you had taken a taxi, you would have seen the beginning."],
+        "why": "An unreal past condition uses \"would have\" plus participle in the main clause and \"had\" plus participle in the if-clause.",
+        "d": 3
+      },
+      {
+        "context": "Is the new dormitory better than the old one?",
+        "chunks": ["the rooms", "are", "much", "brighter than", "the ones", "I had", "last year"],
+        "extra": "more",
+        "answer": "The rooms are much brighter than the ones I had last year.",
+        "alternatives": [],
+        "why": "\"Much\" strengthens the comparative \"brighter\"; \"more\" cannot be added to an -er form.",
+        "d": 3
+      },
+      {
+        "context": "Our bus should have been here by now.",
+        "chunks": ["could you", "check", "how long", "we", "will have", "to wait"],
+        "answer": "Could you check how long we will have to wait?",
+        "alternatives": [],
+        "why": "After \"check,\" the embedded question keeps statement order: \"how long we will have to wait.\"",
+        "d": 2
+      },
+      {
+        "context": "Do you like the photos on the wall?",
+        "chunks": ["they", "were taken", "by", "a student", "whose", "work", "I admire"],
+        "extra": "who",
+        "answer": "They were taken by a student whose work I admire.",
+        "alternatives": [],
+        "why": "\"Whose\" shows that the work belongs to the student; \"who\" cannot come directly before the noun \"work.\"",
+        "d": 3
+      },
+      {
+        "context": "Professor Lund looked upset after the meeting.",
+        "chunks": ["do you", "remember", "what", "the director", "said", "to her"],
+        "answer": "Do you remember what the director said to her?",
+        "alternatives": [],
+        "why": "The question word is followed by subject and verb, \"what the director said,\" without \"did.\"",
+        "d": 2
+      },
+      {
+        "context": "Are you coming to the picnic tomorrow?",
+        "chunks": ["I'll", "join you", "unless", "my manager", "asks me", "to work"],
+        "answer": "I'll join you unless my manager asks me to work.",
+        "alternatives": ["Unless my manager asks me to work, I'll join you."],
+        "why": "\"Unless\" means \"if not\" and takes the present tense for a future condition.",
+        "d": 2
+      }
+    ],
+    "email": {
+      "situation": "You returned a library book called Cities of the Future on time by putting it in the outdoor return box. This morning you received a message saying that the book is still missing and that you have been charged a fine of 35 dollars. You cannot borrow any more books until the matter is settled, and you need several for a paper.",
+      "to": "Library Services",
+      "requirements": [
+        "Explain when and how you returned the book",
+        "Say why the fine is causing you difficulty",
+        "Ask the library to take specific steps to solve the problem"
+      ],
+      "sample": "Dear Library Services,\n\nI am writing about a fine of 35 dollars that was added to my account this morning for the book Cities of the Future. According to your message, the book is still missing, but I returned it last Tuesday, two days before it was due. I put it in the outdoor return box beside the main entrance at about 8 p.m., after the library had closed.\n\nThe charge is a problem for me because my account is now blocked. I have a history paper due next week, and I need to borrow at least three books in order to finish it.\n\nCould you please check the shelves and the return box in case the book was not scanned? In the meantime, I would be grateful if you could unblock my account and put the fine on hold.\n\nThank you for your help.\n\nSincerely,\nNadia Rahman"
+    },
+    "discussion": {
+      "course": "Introduction to Public Health",
+      "professor": {
+        "name": "Professor Whitcombe",
+        "text": "This week we have been looking at how tiredness affects safety and concentration. Some companies now provide quiet rooms where employees may sleep for fifteen or twenty minutes during the working day. Supporters believe this improves health and performance, while critics see it as impractical or unfair. In your opinion, should workplaces allow their employees to take short naps? Why or why not?"
+      },
+      "students": [
+        {
+          "name": "Gustavo",
+          "text": "I'm in favor of it. Most people lose energy after lunch, and they just stare at their screens for half an hour anyway. A short nap would let them work properly for the rest of the afternoon, so the company would actually gain time instead of losing it."
+        },
+        {
+          "name": "Hanna",
+          "text": "I don't think it's a good idea. In many jobs, such as nursing or sales, somebody has to be available all the time. If a few people are sleeping, their colleagues have to cover for them. That could easily create bad feeling within a team."
+        }
+      ],
+      "sample": "I believe workplaces should allow short naps, but as part of a normal break rather than as an extra privilege. Gustavo is right that tired employees often achieve very little in the early afternoon. However, for me the strongest argument is safety rather than productivity. A tired office worker may only write a poor email, but a tired driver or machine operator can injure someone. For such workers, twenty minutes of sleep could prevent a serious accident. Hanna makes a fair point about colleagues who have to cover for others, yet teams already manage this problem at lunchtime by taking turns. The same system could work for naps. If everyone has the same right to use the quiet room and signs up for a time, I see little reason for people to feel that they are being treated unfairly."
+    }
+  },
+  "speaking": {
+    "repeat": {
+      "scenario": "You are taking a beginners' fitness class. The coach is explaining what to do. Listen to the coach and repeat what he says.",
+      "voice": "M",
+      "sentences": [
+        "Please find some space.",
+        "Keep your back straight and relax.",
+        "Lift both arms slowly above your head.",
+        "Take a deep breath in, and hold it for three seconds.",
+        "If the exercise feels too difficult, bend your knees a little more.",
+        "Remember to drink some water between exercises, even if you don't feel thirsty yet.",
+        "Before you leave today, spend five minutes stretching your legs so that they won't be sore tomorrow."
+      ]
+    },
+    "interview": {
+      "topic": "Daily routines, sleep and health",
+      "intro": "Thank you for joining our study of student health. I'd like to ask you some questions about your daily routine and your sleep.",
+      "voice": "F",
+      "questions": [
+        "To start, could you describe what you usually do in the last hour before you go to bed?",
+        "Think of a time when you didn't get enough sleep. How did it affect your day?",
+        "Some people say that a fixed daily routine is healthy, while others find it boring and limiting. Which view is closer to your own, and why?",
+        "Some experts argue that high schools and universities should start classes later in the morning so that young people can sleep longer. Do you think this would be good for society as a whole? Why or why not?"
+      ]
+    }
+  }
+}

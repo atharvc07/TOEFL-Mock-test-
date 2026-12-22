@@ -1,0 +1,1190 @@
+{
+  "number": 6,
+  "title": "Glass Houses and Green Roofs",
+  "topics": ["Architecture", "Sociology", "Computer science", "Climate science", "Biology", "Urban planning", "Campus life"],
+  "reading": {
+    "router": {
+      "completeWords": [
+        {
+          "title": "Gardens in the Sky",
+          "subject": "Architecture",
+          "text": "A green roof is a layer of living plants on top of a building. The soil and roots hold rain that would otherwise rush into the drains during a storm. In summer, the plants shade the roof, so the rooms below remain cooler and need less energy. Birds and insects may also find food there, even in the middle of a crowded city. Yet such a roof is heavy, and an old building may not be strong enough to carry it. Engineers must therefore examine the structure before any planting begins.",
+          "d": 2
+        },
+        {
+          "title": "How Neighbors Learn to Trust",
+          "subject": "Sociology",
+          "text": "Trust between neighbors rarely appears overnight. It usually grows from small actions, such as holding a door or watering a plant while someone is away. Each favor gives people a reason to believe that help will be returned later. Over time, these brief contacts create a sense of safety, and residents become more willing to solve problems together. When people move in and out too often, however, this process is broken again and again. Streets with benches, shops and shared gardens make such meetings more likely.",
+          "d": 3
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Email",
+          "title": "Third-Floor Kitchen",
+          "text": "From: Imani Brooks, Resident Assistant\nTo: Third-floor residents\nDate: Sunday, February 8\nSubject: Our kitchen\n\nHi all,\n\nThe cleaning staff told me on Friday that they could not clean our kitchen because the counters were covered with dirty dishes. If it happens again, the building manager will lock the room for a week. I'd hate to see that.\n\nSo, starting tomorrow:\n• Wash your dishes right after you eat. Anything left in the sink overnight goes into a box under the counter.\n• Put your name and the date on food in the refrigerator. I'll throw out unlabeled items every Sunday evening.\n• Please don't cook after 11 p.m. The smoke alarm is sensitive, and it wakes everybody up.\n\nThank you to those of you who already do all this. You know who you are!\n\nImani",
+          "questions": [
+            {
+              "q": "What problem led Imani to write this email?",
+              "skill": "detail",
+              "answer": "The kitchen was too messy for the cleaners to do their work.",
+              "wrong": ["The smoke alarm woke the residents several times last week.", "The building manager locked the kitchen without any warning.", "The cleaning staff threw away food that belonged to residents."],
+              "why": "The cleaning staff said they could not clean because dirty dishes covered the counters.",
+              "d": 2
+            },
+            {
+              "q": "What will happen to a carton of milk that has no name on it?",
+              "skill": "detail",
+              "answer": "It will be thrown away at the end of the week.",
+              "wrong": ["It will be put in a box under the counter.", "It will be handed to the cleaning staff.", "It will be moved to another refrigerator."],
+              "why": "Imani will throw out unlabeled items from the refrigerator every Sunday evening.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "Notice",
+          "title": "Elevator Replacement in Marlow Library",
+          "text": "MARLOW LIBRARY\nEast Elevator Replacement: June 15 to August 7\n\nThe east elevator, in service since 1974, is being replaced. While work is under way:\n\n• Use the west elevator, near the map room. It is small, so please leave it free for people who cannot use the stairs whenever possible.\n• Book carts will not be available above the second floor. If you need several heavy volumes, ask at the main desk and staff will bring them down for you, usually within an hour.\n• Expect noise on weekday mornings. The quietest study areas will be on the fifth floor, on the west side.\n\nThe library's opening hours will not change. If the work is finished early, we will announce it on our home page.",
+          "questions": [
+            {
+              "q": "What are visitors who are able to climb stairs asked to do?",
+              "skill": "inference",
+              "answer": "Avoid using the west elevator when they can",
+              "wrong": ["Carry heavy books down for other visitors", "Study on the fifth floor in the mornings", "Leave the library before the work begins"],
+              "why": "The west elevator should be left free for people who cannot use the stairs, so others should walk when possible.",
+              "d": 2
+            },
+            {
+              "q": "What should someone do to get a number of large books from the fourth floor?",
+              "skill": "detail",
+              "answer": "Request them from staff at the main desk",
+              "wrong": ["Collect a book cart from the map room", "Reserve them on the library's home page", "Return after the end of the building work"],
+              "why": "Carts are unavailable above the second floor, so staff at the main desk will bring heavy volumes down.",
+              "d": 2
+            },
+            {
+              "q": "The phrase \"in service\" in the notice is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "operating",
+              "wrong": ["being repaired", "costing money", "standing empty"],
+              "why": "The elevator has been working, or in use, since 1974 and is now being replaced.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "title": "Keeping Cool Without Machines",
+          "subject": "Architecture",
+          "text": "Long before electricity, builders in hot climates knew how to make interiors comfortable. They had no machines to rely on, so the building itself had to do the work. Architects today call this passive cooling, and many are studying older houses for lessons that could reduce the energy now spent on air conditioning.\n\nThe right method depended on the kind of heat. In dry regions, such as central Iran, houses were often built with thick walls of mud brick. [A] Such walls warm up so slowly that the day's heat reaches the rooms only after sunset, when the air outside is already cool. [B] Many houses also had a wind tower, a tall shaft with openings at the top that caught the breeze and sent it down into the living space. [C] In some of them, the moving air passed over a pool or an underground water channel, where evaporation lowered its temperature further. [D]\n\nIn humid tropical regions, the same design would have failed. Nights there bring little relief, and heavy walls would simply stay warm. Evaporation is also weak when the air is already full of moisture. Traditional houses in much of Southeast Asia therefore took the opposite approach: light wooden walls, wide roof edges that kept off sun and rain, and floors raised on posts so that air could flow beneath and through the building.\n\nThe comparison carries a warning. Copying the appearance of a traditional building is not enough, because a wind tower placed on a sealed glass office in a damp city would be little more than decoration. What deserves to be copied is the thinking behind it: study the local climate first, and let the form of the building follow.",
+          "questions": [
+            {
+              "q": "What is the main point of the passage?",
+              "skill": "main_idea",
+              "answer": "Traditional cooling methods worked because they were matched to local conditions.",
+              "wrong": ["Traditional houses were more comfortable than modern buildings with air conditioning.", "Wind towers are the most effective way to cool buildings in every hot region.", "Modern architects have failed to learn anything useful from traditional houses."],
+              "why": "The passage contrasts solutions for dry and humid regions and concludes that climate should be studied first.",
+              "d": 3
+            },
+            {
+              "q": "Where would the following sentence best fit in the passage? \"By morning, they have released this heat and are ready to absorb more.\"",
+              "skill": "insertion",
+              "answer": "[B]",
+              "wrong": ["[A]", "[C]", "[D]"],
+              "why": "\"They\" refers to the walls and \"this heat\" to the day's heat that reaches the rooms after sunset, both mentioned in the sentence just before.",
+              "d": 3
+            },
+            {
+              "q": "According to the passage, why would thick walls be unsuitable in humid tropical regions?",
+              "skill": "relationship",
+              "answer": "The nights are not cool enough for the walls to lose their heat.",
+              "wrong": ["The moisture in the air would cause mud brick to fall apart.", "The walls would block the sunlight that is needed to dry the rooms.", "The materials needed to build them are not found in those regions."],
+              "why": "The text says nights bring little relief there, so heavy walls would simply stay warm.",
+              "d": 3
+            },
+            {
+              "q": "Why does the author mention \"a sealed glass office in a damp city\"?",
+              "skill": "purpose",
+              "answer": "To give an example of a traditional feature being used without understanding",
+              "wrong": ["To show how modern materials have improved the design of wind towers", "To describe a building that successfully combines old and new methods", "To argue that glass should no longer be used in buildings in hot climates"],
+              "why": "A wind tower there would be \"little more than decoration,\" which illustrates copying appearance rather than thinking.",
+              "d": 3
+            },
+            {
+              "q": "The word \"relief\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "comfort after something unpleasant",
+              "wrong": ["protection from heavy rain", "change in the direction of the wind", "light from a natural source"],
+              "why": "The nights do not provide an escape from the unpleasant heat of the day.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "The Third Place",
+          "subject": "Sociology",
+          "text": "Most adults divide their time between two settings, home and work. In the late 1980s, the American sociologist Ray Oldenburg drew attention to a third kind of setting: the cafes, barbershops, bookstores and small bars where people go simply to be among others. He called these \"third places\" and argued that a healthy community depends on them.\n\nWhat distinguishes a third place is not what it sells but how it works. Nobody has to be invited, and nobody has to stay. Differences in income or job title count for little, since the main activity is conversation and anyone may join in. There are regular customers, who give the place its character and make newcomers feel that they could become regulars too. A fashionable restaurant where guests sit at separate tables and leave when they have paid may be pleasant, but it does not fit the description.\n\nThe effects go beyond pleasure. In a barbershop, a customer may hear about a job, a flat for rent or a neighbor who needs help. Health workers in several American cities have even offered blood pressure checks in barbershops, because customers who seldom visit a clinic trust their barber. News and support travel through such places without anyone planning it.\n\nOldenburg feared that third places were disappearing, especially in suburbs where every trip required a car. Some people now ask whether online communities can take over their role. In certain respects they can: they are open, cheap and full of talk. Yet they tend to gather people who already share an interest, whereas a corner cafe brings together those who share nothing but a street. That accidental mixture may be the hardest quality to replace.",
+          "questions": [
+            {
+              "q": "Which of the following best fits the passage's description of a third place?",
+              "skill": "inference",
+              "answer": "A tea house where local people of all kinds drop in to chat",
+              "wrong": ["A private club whose members are chosen for their professions", "An office lounge where coworkers eat lunch on working days", "An expensive restaurant where couples celebrate special events"],
+              "why": "Third places are open without invitation, ignore status, are separate from work and center on conversation.",
+              "d": 2
+            },
+            {
+              "q": "Why did health workers offer blood pressure checks in barbershops?",
+              "skill": "detail",
+              "answer": "They could reach people there who did not often go to a clinic.",
+              "wrong": ["They had found that barbers suffered from high blood pressure.", "They wanted customers to have something to do while they waited.", "They had been asked by clinics to find a cheaper place to work."],
+              "why": "The passage says customers who seldom visit a clinic trust their barber.",
+              "d": 2
+            },
+            {
+              "q": "The word \"seldom\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "rarely",
+              "wrong": ["gladly", "never", "regularly"],
+              "why": "These customers do not visit clinics often, which is why the barbershop is a useful place to reach them.",
+              "d": 2
+            },
+            {
+              "q": "According to the author, what is a weakness of online communities compared with third places?",
+              "skill": "detail",
+              "answer": "They mostly connect people who are already similar in some way.",
+              "wrong": ["They are more expensive to join than most local cafes.", "They do not allow newcomers to take part in discussions.", "They leave their members with less time for conversation."],
+              "why": "They tend to gather people who share an interest, while a cafe mixes people who share only a street.",
+              "d": 3
+            },
+            {
+              "q": "How does the author develop the discussion of third places?",
+              "skill": "organisation",
+              "answer": "By defining the idea, showing its benefits and then considering its future",
+              "wrong": ["By presenting two opposing theories and then showing that both are mistaken", "By tracing the history of cafes and then comparing them in several countries", "By describing a social problem and then listing the steps needed to solve it"],
+              "why": "The passage explains what third places are, turns to their effects, and ends with their disappearance and possible online replacements.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "completeWords": [
+        {
+          "title": "Better Passwords",
+          "subject": "Computer science",
+          "text": "A good password is long and hard to guess. Many people choose a short word because it is easy to remember. Others use the same password for every account, which is even more dangerous. If thieves steal it from one website, they can quickly open all the rest. Experts now advise people to join several ordinary words together, since a longer password takes far more time to break. A special program can also store passwords safely, so users need to learn only one.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Event information",
+          "title": "Architecture School Open House",
+          "text": "SCHOOL OF ARCHITECTURE OPEN HOUSE\nSaturday, April 18 | 11:00 a.m. – 4:00 p.m. | Free\n\nCurious about how buildings are designed? Come and see!\n\n11:00 Welcome talk by the dean, Room 101\n12:00 Tour of the model workshop (repeated at 2:00)\n1:00 Student exhibition: \"Tiny Homes,\" main hall\n3:00 Build a bridge from paper! Prizes for the strongest. All ages welcome.\n\nTours are limited to 15 people. Pick up a ticket at the welcome desk when you arrive.\n\nThinking of applying? Current students will be in the cafe all day to answer your questions. Please do not bring application forms, as staff cannot accept them at this event.",
+          "questions": [
+            {
+              "q": "What do visitors need in order to join a tour?",
+              "skill": "detail",
+              "answer": "A ticket from the welcome desk",
+              "wrong": ["An application form for the school", "A model that they have made", "An email from a current student"],
+              "why": "Tours are limited to 15 people, and a ticket must be picked up on arrival.",
+              "d": 1
+            },
+            {
+              "q": "Which event would a family with young children probably enjoy most?",
+              "skill": "inference",
+              "answer": "The activity at 3:00",
+              "wrong": ["The talk at 11:00", "The tour at 12:00", "The exhibition at 1:00"],
+              "why": "The bridge-building contest is hands-on, has prizes and is the one marked \"All ages welcome.\"",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "Workplace message",
+          "title": "New Remote Work Schedule",
+          "text": "From: Gabriela Fontes\nTo: Customer Support Team\nDate: Thursday, September 3\nSubject: Working from home\n\nHello team,\n\nThanks for answering the survey. Starting September 14, everyone may work from home two days a week.\n\n• Tuesday is our office day. Please come in, since that is when we train and hold team meetings.\n• Choose your two days and add them to the shared calendar by next Wednesday.\n• At least three people must be in the office every day. If too many choose the same day, I'll ask someone to switch.\n\nThe phones will work through your laptop, so you won't need your own phone. If your internet at home is slow, tell me. The company can help pay for a better connection.\n\nWe'll try this for three months and then decide whether to continue.\n\nGabriela",
+          "questions": [
+            {
+              "q": "What is the purpose of the message?",
+              "skill": "purpose",
+              "answer": "To explain how a new arrangement will work",
+              "wrong": ["To ask employees to complete a survey", "To announce the results of a training day", "To invite staff to a meeting on Wednesday"],
+              "why": "Gabriela describes the rules for working from home, starting September 14.",
+              "d": 1
+            },
+            {
+              "q": "Which day can employees NOT choose to work from home?",
+              "skill": "detail",
+              "answer": "Tuesday",
+              "wrong": ["Monday", "Wednesday", "Friday"],
+              "why": "Tuesday is the office day, when the team trains and holds meetings.",
+              "d": 1
+            },
+            {
+              "q": "What can be inferred about the new schedule?",
+              "skill": "inference",
+              "answer": "It may not be permanent.",
+              "wrong": ["It is unpopular with the team.", "It will cost employees money.", "It applies only to new staff."],
+              "why": "They will try it for three months and then decide whether to continue.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "completeWords": [
+        {
+          "title": "Records in the Rings",
+          "subject": "Climate science",
+          "text": "A tree keeps a record of every year it has lived. In a season with enough rain and warmth, it adds a wide ring of new wood beneath the bark. A year of drought leaves a much narrower one. By comparing samples from many trees, scientists can reconstruct the climate of a region long before instruments existed. The method has limits, however, because growth may also be reduced by insects, disease or competition from other trees. Researchers therefore avoid drawing conclusions from a single trunk.",
+          "d": 3
+        }
+      ],
+      "academic": [
+        {
+          "title": "Climate Archives in Ice",
+          "subject": "Climate science",
+          "text": "In the coldest parts of Greenland and Antarctica, the snow that falls each year does not melt. It is buried by later snowfalls and gradually pressed into ice, layer upon layer, until the oldest material lies kilometers below the surface. By drilling out long cylinders known as cores, scientists have obtained a continuous record that reaches back about 800,000 years in Antarctica. Few other archives cover so long a period.\n\nThe ice contains several kinds of evidence. The water itself is one of them. Oxygen occurs in a lighter and a heavier form, and the proportion of the heavier form in polar snow falls as the climate becomes colder, so its variation along a core works as a kind of thermometer. Dust and ash help too: a sharp rise in sulfur often marks a major volcanic eruption, and a layer that can be matched with a known eruption helps to fix the date of the ice around it.\n\nMost valuable of all, perhaps, are the bubbles. As snow is compressed, it traps small samples of the atmosphere, and these can be measured in a laboratory. They show that carbon dioxide and temperature have risen and fallen together through successive ice ages, and that the present concentration of carbon dioxide is far higher than at any other time in the record.\n\nThe bubbles must be interpreted with care, however. Air continues to circulate through the upper layers of old snow until the spaces between the grains finally close, often tens of meters down. The trapped air is therefore younger than the ice that encloses it, sometimes by a few thousand years at sites where little snow falls. Anyone who wishes to know whether a change in temperature came before or after a change in the atmosphere has to correct for this gap.",
+          "questions": [
+            {
+              "q": "According to the passage, what does a low proportion of heavy oxygen in a layer of ice indicate?",
+              "skill": "detail",
+              "answer": "The climate was relatively cold when the snow fell.",
+              "wrong": ["The layer was formed soon after a volcanic eruption.", "The air contained a large amount of carbon dioxide.", "The ice had partly melted before it was buried."],
+              "why": "The proportion of the heavier form falls as the climate becomes colder.",
+              "d": 3
+            },
+            {
+              "q": "Why are layers of volcanic material useful to scientists?",
+              "skill": "purpose",
+              "answer": "They can help establish how old a section of a core is.",
+              "wrong": ["They show how far dust can travel through the atmosphere.", "They prevent air from escaping from the ice beneath them.", "They reveal how much heat was released by an eruption."],
+              "why": "A layer matched with a known eruption \"helps to fix the date of the ice around it.\"",
+              "d": 3
+            },
+            {
+              "q": "The word \"successive\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "following one after another",
+              "wrong": ["reaching a desired result", "becoming steadily more severe", "lasting for a very long time"],
+              "why": "The ice ages occurred in sequence, and the same pattern was repeated through each of them.",
+              "d": 4
+            },
+            {
+              "q": "Why is the trapped air younger than the surrounding ice?",
+              "skill": "relationship",
+              "answer": "Air can still move through the snow long after the snow has fallen.",
+              "wrong": ["Newer snow melts and carries fresh air down into the older layers.", "Air escapes from the bubbles and is replaced when a core is drilled.", "Older bubbles are destroyed by the pressure of the ice above them."],
+              "why": "Air circulates through old snow until the spaces between the grains close, which happens well below the surface.",
+              "d": 4
+            },
+            {
+              "q": "What is the function of the last paragraph?",
+              "skill": "organisation",
+              "answer": "To point out a complication in using a source of evidence described earlier",
+              "wrong": ["To present a new kind of evidence that is more reliable than the bubbles", "To reject the claim that ice cores contain samples of the ancient atmosphere", "To summarize the evidence that has been described in the previous paragraphs"],
+              "why": "After praising the bubbles, the author explains that a gap in age has to be corrected for.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "listening": {
+    "router": {
+      "respond": [
+        {
+          "say": "Did the landlord ever fix your heating?",
+          "answer": "Finally, yes. It took him two weeks.",
+          "wrong": ["No, I've never met your landlord.", "I'll heat up some soup for us.", "The land is quite expensive there."],
+          "why": "It answers the question about the repair and comments on how long it took.",
+          "d": 2
+        },
+        {
+          "say": "Could I get past you for a second?",
+          "answer": "Oh, sorry, I'll move my bag.",
+          "wrong": ["It's half past two already.", "I came second in the race.", "Yes, I passed it last year."],
+          "why": "The speaker needs space to walk by, and the listener apologizes and makes room.",
+          "d": 2
+        },
+        {
+          "say": "I'm not sure this map is up to date.",
+          "answer": "You're right, it doesn't show the new bridge.",
+          "wrong": ["Today's date is the fourteenth of April.", "She's not sure whether to date him.", "Yes, it's up on the third floor."],
+          "why": "It agrees that the map is old and gives evidence.",
+          "d": 3
+        },
+        {
+          "say": "When's the best time to catch Professor Ibarra?",
+          "answer": "Right after his morning lecture.",
+          "wrong": ["He caught a cold last weekend.", "In his office on the fifth floor.", "It was the best time of my life."],
+          "why": "The question asks when the professor is easiest to find, and only this reply gives a time.",
+          "d": 2
+        },
+        {
+          "say": "We've run out of printer paper again.",
+          "answer": "There's another box in the supply closet.",
+          "wrong": ["I ran three miles before breakfast.", "The paper is due on Thursday.", "He ran out of the room very fast."],
+          "why": "It tells the speaker where to find more paper.",
+          "d": 2
+        },
+        {
+          "say": "Should our group go first, or wait until the end?",
+          "answer": "Let's get it over with early.",
+          "wrong": ["Yes, the whole group enjoyed it.", "I waited outside for an hour.", "The first one is on the left."],
+          "why": "Wanting to finish early means the person prefers to go first.",
+          "d": 3
+        },
+        {
+          "say": "Why is there a line outside the registrar's office?",
+          "answer": "Today's the last day to change classes.",
+          "wrong": ["You should sign on the bottom line.", "It opens at eight thirty every day.", "It's on the outside of the envelope."],
+          "why": "The deadline explains why so many people are waiting.",
+          "d": 2
+        },
+        {
+          "say": "You speak Portuguese, don't you, Ines?",
+          "answer": "A little. Do you need something translated?",
+          "wrong": ["No, I didn't speak to her about it.", "Portugal is lovely in the spring.", "Yes, please speak more slowly."],
+          "why": "It answers the question and guesses why it was asked.",
+          "d": 3
+        },
+        {
+          "say": "The lights in my room keep flickering.",
+          "answer": "You should report that to maintenance.",
+          "wrong": ["My suitcase is much lighter than that.", "There isn't enough room for all of us.", "Keep it as long as you need."],
+          "why": "It suggests the sensible action for an electrical problem.",
+          "d": 2
+        },
+        {
+          "say": "How about going over our notes together tonight?",
+          "answer": "I can't tonight, but tomorrow's free.",
+          "wrong": ["They were about ancient Rome.", "Yes, the movie's over now.", "I noted the number on my hand."],
+          "why": "It turns down the suggested time and offers another.",
+          "d": 2
+        },
+        {
+          "say": "I thought this lecture was supposed to be in the main hall.",
+          "answer": "It was, until the projector broke.",
+          "wrong": ["I suppose it was rather boring.", "The hall was painted last summer.", "Yes, I think about it quite often."],
+          "why": "It confirms the original plan and explains the change of place.",
+          "d": 3
+        },
+        {
+          "say": "How much longer will the exhibition be on?",
+          "answer": "Until the end of the month, I believe.",
+          "wrong": ["It's about two meters longer.", "Twelve dollars for students.", "Turn it on with the red switch."],
+          "why": "The question asks how long the exhibition will continue, and the reply gives its end.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Notes From the Site Visit",
+          "setting": "Listen to a conversation between a student and an architecture tutor.",
+          "speakers": [
+            { "name": "Femi", "role": "Student", "voice": "M" },
+            { "name": "Tutor", "role": "Architecture tutor", "voice": "F" }
+          ],
+          "lines": [
+            ["Tutor", "Come in, Femi. So, I've read your notes from the visit to the old train station."],
+            ["Femi", "Were they all right? I tried to write down everything the guide told us."],
+            ["Tutor", "Yes, and that's sort of the issue. There are four pages of dates and names here. What I don't see is you."],
+            ["Femi", "Me? I'm not sure I follow."],
+            ["Tutor", "Well, how did it feel to walk in from the street? Where did people slow down? Was it noisy?"],
+            ["Femi", "Oh, it was really noisy by the main doors. But there was this one corner, near the ticket windows, where everybody seemed to wait."],
+            ["Tutor", "Why there, do you think?"],
+            ["Femi", "Maybe because of the light? There's a big round window right above it."],
+            ["Tutor", "Now that's worth writing down! And a quick sketch would say even more."],
+            ["Femi", "I could go back tomorrow and draw it. It's only two stops away."],
+            ["Tutor", "Good. Go at a busy time, and leave the guidebook at home."]
+          ],
+          "questions": [
+            {
+              "q": "What does the tutor think is missing from the student's notes?",
+              "skill": "main_idea",
+              "answer": "His own observations of the building",
+              "wrong": ["Accurate dates for the station's history", "The information that the guide provided", "Photographs of the main entrance doors"],
+              "why": "She says \"What I don't see is you\" and asks how the place felt and how people behaved.",
+              "d": 3
+            },
+            {
+              "q": "What will the student probably do tomorrow?",
+              "skill": "prediction",
+              "answer": "Make a drawing at the station",
+              "wrong": ["Rewrite his four pages of notes", "Ask the guide some more questions", "Look for a guidebook about stations"],
+              "why": "He says he could go back tomorrow and draw the corner, and the tutor approves.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "A Neighborhood Survey",
+          "setting": "Listen to a conversation between two students working on a project.",
+          "speakers": [
+            { "name": "Hye-jin", "role": "Student", "voice": "F" },
+            { "name": "Marco", "role": "Student", "voice": "M" }
+          ],
+          "lines": [
+            ["Hye-jin", "So we've got twenty questions for the neighborhood survey. Is that too many?"],
+            ["Marco", "Probably. I timed myself, and it took me nine minutes. Would you stand at your door for nine minutes?"],
+            ["Hye-jin", "No way. Okay, let's cut it to ten. What else? When should we go?"],
+            ["Marco", "I was thinking Tuesday morning, since neither of us has class."],
+            ["Hye-jin", "But who's home on a Tuesday morning? We'd mostly get retired people."],
+            ["Marco", "Hmm, good point. That would give us a pretty strange picture of the neighborhood."],
+            ["Hye-jin", "What if we do part of it on Tuesday and the rest on Saturday afternoon?"],
+            ["Marco", "I work on Saturdays until two, but after that I'm all yours."],
+            ["Hye-jin", "Great. Then I'll shorten the questions tonight, and you can print them."],
+            ["Marco", "Sure. Let's make fifty copies to start with."]
+          ],
+          "questions": [
+            {
+              "q": "Why does the woman object to the man's first suggestion about when to go?",
+              "skill": "inference",
+              "answer": "The people they reach would not represent the whole area.",
+              "wrong": ["She has a class on Tuesday mornings that she cannot miss.", "Older residents would need more time to answer the questions.", "She wants to finish the entire survey over the weekend."],
+              "why": "On a Tuesday morning they would mostly find retired people, giving a distorted picture.",
+              "d": 3
+            },
+            {
+              "q": "What does the woman offer to do?",
+              "skill": "detail",
+              "answer": "Reduce the number of questions",
+              "wrong": ["Print fifty copies of the survey", "Test how long the survey takes", "Visit some homes by herself"],
+              "why": "She says she will shorten the questions tonight while he does the printing.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "The Late Aid Form",
+          "setting": "Listen to a conversation between a student and a financial aid officer.",
+          "speakers": [
+            { "name": "Zara", "role": "Student", "voice": "F" },
+            { "name": "Officer", "role": "Financial aid officer", "voice": "M" }
+          ],
+          "lines": [
+            ["Zara", "Hi, my name's Zara Malik. I got an email saying my financial aid form is late, but I sent it on the first."],
+            ["Officer", "Let me pull that up. Okay, we did receive it on the first. But page three is missing."],
+            ["Zara", "Page three? What's on page three?"],
+            ["Officer", "It's the one your parents sign. Without it, the system treats the whole form as not received."],
+            ["Zara", "Oh no. My parents live overseas. If I mail it to them, it'll take weeks."],
+            ["Officer", "It doesn't have to be the original. They can sign a copy, scan it and email it to you."],
+            ["Zara", "Really? They could do that tonight. But will I lose my grant because it's late?"],
+            ["Officer", "Not if we have it by Friday. After that, the money goes back into the general fund, and I couldn't promise anything."],
+            ["Zara", "Okay. I'll call them as soon as they wake up."],
+            ["Officer", "Good. And send it straight to me, not to the general address. Here's my card."]
+          ],
+          "questions": [
+            {
+              "q": "What is wrong with the student's form?",
+              "skill": "detail",
+              "answer": "One of its pages was not included.",
+              "wrong": ["It arrived after the first of the month.", "Her parents signed it in the wrong place.", "It was sent to the general email address."],
+              "why": "The officer says page three, which her parents sign, is missing.",
+              "d": 2
+            },
+            {
+              "q": "What does the officer suggest about the student's grant?",
+              "skill": "inference",
+              "answer": "She will keep it if she acts before the weekend.",
+              "wrong": ["It has already been given to a different student.", "She will receive it only when she has paid a fee.", "It will be smaller because her form was incomplete."],
+              "why": "He says she will not lose it if the page arrives by Friday.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Green Roof Tours",
+          "setting": "Listen to an announcement on a campus radio program.",
+          "voice": "F",
+          "text": "Have you ever wondered what's growing on top of the Engineering Building? This month you can find out. Every Thursday at five, the campus garden team will lead a free tour of the new green roof. You'll see more than thirty kinds of plants, and you'll learn how the roof cuts the building's cooling bill. Groups are kept to ten, because the path up there is narrow, so do reserve a place on the garden team's website. One warning: the last part of the climb is a steep metal staircase, and there's no elevator to the top. If stairs are difficult for you, a video tour is available in the lobby. In case of high winds, tours are moved to the following day.",
+          "questions": [
+            {
+              "q": "Why is the size of each group limited?",
+              "skill": "detail",
+              "answer": "There is not much space to walk on the roof.",
+              "wrong": ["The elevator can carry only ten people.", "The team has only one guide on Thursdays.", "The roof cannot support a great deal of weight."],
+              "why": "Groups are kept to ten because the path on the roof is narrow.",
+              "d": 2
+            },
+            {
+              "q": "What will happen if it is very windy on a Thursday?",
+              "skill": "inference",
+              "answer": "The tour will take place on Friday.",
+              "wrong": ["Visitors will watch a video instead.", "The tour will begin in the lobby.", "Visitors will have to reserve again."],
+              "why": "In high winds, tours move to the following day, which is Friday.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Course Evaluation Week",
+          "setting": "Listen to an announcement at the end of a class.",
+          "voice": "M",
+          "text": "Before you go, let me say something about course evaluations. They open tonight and close next Sunday. I know you get a lot of these, and you may think nobody reads them. Well, I do. Last year several people wrote that the weekly quizzes came too soon after the lectures, and that's why yours are on Mondays now, not Thursdays. So please be specific. \"Great course\" is nice to hear, but it doesn't tell me what to keep. Your answers are anonymous, and I won't see any of them until after your grades have been submitted. I'll leave the last ten minutes of Wednesday's class free, so bring a phone or a laptop and you can do it then.",
+          "questions": [
+            {
+              "q": "Why does the professor mention the weekly quizzes?",
+              "skill": "function",
+              "answer": "To show that students' comments have led to changes",
+              "wrong": ["To remind students that a quiz will be held on Monday", "To explain why there is less time in Wednesday's class", "To ask students to say whether the quizzes are too hard"],
+              "why": "The quizzes were moved because of last year's evaluations, which proves that he reads them.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor ask students to do in their evaluations?",
+              "skill": "detail",
+              "answer": "Give detailed comments about the course",
+              "wrong": ["Write only about things they enjoyed", "Include their names and their grades", "Finish them before the end of Wednesday"],
+              "why": "He asks them to be specific, since general praise does not tell him what to keep.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "The Strength of Weak Ties",
+          "subject": "Sociology",
+          "voice": "M",
+          "text": "Let me start with a question. If you were looking for a job, who would you ask first? Most people say their close friends or family, and that makes sense, because those are the people who care about you most. But are they the most useful? Around nineteen seventy, a sociologist named Mark Granovetter published research based on interviews with people who'd recently changed jobs. Many of them had heard about the new job from someone they knew. But that person was often not a close friend at all. It was a former colleague, or an old classmate they rarely saw.\n\nHe called this the strength of weak ties. Why would weak ties be strong? Think about your three best friends. Chances are, they know each other. They go to the same places, and they hear the same news. So when they tell you about a job, you've probably heard about it already. An acquaintance, on the other hand, moves in a different circle. He or she is like a bridge to a group of people you'd never meet otherwise. New information comes across that bridge.\n\nNow, does that mean close friends don't matter? Of course not. If you need someone to lend you money or drive you to the hospital, you won't call a person you met once at a conference. Strong ties give support, and weak ties give information.\n\nLater research, including a very large study of an online professional network, has refined the picture a little. It seems the most helpful contacts are not the very weakest ones, but those somewhere in the middle: people you know slightly, not total strangers.",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "Why people we know only slightly can be valuable sources of information",
+              "wrong": ["Why close friends are often unwilling to help each other find work", "How online networks have replaced personal contacts in the search for work", "How people can turn casual contacts at work into lasting friendships"],
+              "why": "The professor explains Granovetter's finding that acquaintances often pass on news of jobs.",
+              "d": 2
+            },
+            {
+              "q": "According to the professor, why is news from close friends often less useful?",
+              "skill": "relationship",
+              "answer": "It tends to be information that a person already has.",
+              "wrong": ["It is usually about jobs that the friends want themselves.", "It is given without much thought about its accuracy.", "It comes from people who rarely change their own jobs."],
+              "why": "Close friends go to the same places and hear the same news.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor mention a drive to the hospital?",
+              "skill": "function",
+              "answer": "To give an example of a situation in which strong ties are needed",
+              "wrong": ["To show how weak ties can become stronger in an emergency", "To suggest that people should not depend on their close friends", "To describe how one of the people in the interviews found a job"],
+              "why": "It illustrates the point that strong ties give support while weak ties give information.",
+              "d": 2
+            },
+            {
+              "q": "How did later research change the original idea?",
+              "skill": "detail",
+              "answer": "It suggested that moderately weak ties are the most useful.",
+              "wrong": ["It showed that strong ties help more than weak ones.", "It found that the idea does not apply to online contacts.", "It proved that total strangers can be the best contacts."],
+              "why": "The most helpful contacts were \"somewhere in the middle,\" people known slightly.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Lichens: Life on Bare Rock",
+          "subject": "Biology",
+          "voice": "F",
+          "text": "On your way in this morning, you probably walked past some gray or orange patches on the old stone wall. They look like dried paint, don't they? Those are lichens, and they can live in places where almost nothing else can.\n\nThe first thing to understand is that a lichen isn't a single organism. It's a partnership. Most of the body is a fungus, and living among its threads are algae, or sometimes bacteria that can use sunlight. The fungus provides shelter and holds water. The algae make food. Neither could survive on a bare rock alone, but together they manage.\n\nHow do they attach themselves? The fungus grows tiny threads into cracks in the surface. When the lichen gets wet, it swells, and when it dries, it shrinks, and that movement slowly loosens small grains of rock. Lichens also release weak acids that dissolve some of the minerals. So over a very long time, the rock begins to crumble. Dust and dead lichen collect in the cracks, and you get the first thin soil. Then mosses can move in, and later small plants.\n\nWhen I say slowly, I mean it. Many lichens on rock grow less than a millimeter a year. That sounds like a disadvantage, but researchers have found a use for it. Suppose a glacier melts back and leaves fresh rock behind. If you know how fast a certain lichen grows, you can measure the largest patch and estimate how long that rock has been free of ice.\n\nOne caution, though. Tough as they are, many lichens are very sensitive to dirty air. So a wall without any may be telling you something.",
+          "questions": [
+            {
+              "q": "What does the professor emphasize about the structure of a lichen?",
+              "skill": "main_idea",
+              "answer": "It is made up of different organisms that help each other.",
+              "wrong": ["It is a simple plant that has lost the ability to grow roots.", "It is a kind of fungus that takes its food from the rock.", "It is a type of moss that can live without any water."],
+              "why": "She says a lichen \"isn't a single organism\" but a partnership between a fungus and algae or bacteria.",
+              "d": 2
+            },
+            {
+              "q": "How do lichens help other plants to grow later?",
+              "skill": "relationship",
+              "answer": "They help break down rock, which leads to a thin layer of soil.",
+              "wrong": ["They give off acids that mosses and small plants use as food.", "They hold the rock together so that seeds are not washed away.", "They cover the surface and keep the rock warm during the winter."],
+              "why": "Swelling, shrinking and acids make the rock crumble; dust and dead lichen then form the first soil.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor talk about a glacier?",
+              "skill": "function",
+              "answer": "To show how slow growth can be used to estimate dates",
+              "wrong": ["To explain why lichens grow faster in cold places", "To give an example of ice destroying lichens on rock", "To describe where the first lichens probably appeared"],
+              "why": "The size of the largest patch shows how long the rock has been free of ice.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor imply about a stone wall with no lichens on it?",
+              "skill": "inference",
+              "answer": "The air around it may be polluted.",
+              "wrong": ["It may be made of very old stone.", "It may be covered by ice in winter.", "It may have too little sunlight."],
+              "why": "Many lichens are sensitive to dirty air, so their absence \"may be telling you something.\"",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "respond": [
+        {
+          "say": "Where did you buy that desk lamp?",
+          "answer": "At the market near the station.",
+          "wrong": ["It's for reading at night.", "About twelve dollars, I think.", "Yes, I bought it last week."],
+          "why": "The question asks for a place, and only this reply gives one.",
+          "d": 1
+        },
+        {
+          "say": "Can you turn the music down, please?",
+          "answer": "Sorry, I didn't know you were studying.",
+          "wrong": ["Turn left after the music store.", "I play the piano and the guitar.", "It's your turn to choose a song."],
+          "why": "It apologizes, which accepts the request for less noise.",
+          "d": 2
+        },
+        {
+          "say": "What are you doing after the exam?",
+          "answer": "Sleeping, probably. I'm so tired.",
+          "wrong": ["It was easier than I expected.", "I'm an engineering student.", "The exam starts at ten thirty."],
+          "why": "It tells the speaker the person's plan for after the exam.",
+          "d": 1
+        },
+        {
+          "say": "Is anybody sitting here?",
+          "answer": "No, go ahead.",
+          "wrong": ["I sat there yesterday.", "Yes, I can hear you.", "Nobody called today."],
+          "why": "The speaker wants to know if the seat is free, and the reply invites them to take it.",
+          "d": 1
+        },
+        {
+          "say": "I'd like to return this sweater. It's too small.",
+          "answer": "Of course. Do you have the receipt?",
+          "wrong": ["I'll be returning home on Sunday.", "Yes, it's a very small town.", "It's sweeter than I expected."],
+          "why": "A store clerk would agree and ask for the receipt.",
+          "d": 2
+        },
+        {
+          "say": "Who's picking up the pizza tonight?",
+          "answer": "Ivan said he'd do it.",
+          "wrong": ["With extra cheese, please.", "Around seven o'clock.", "I picked the blue one."],
+          "why": "The question asks for a person, and this reply names one.",
+          "d": 1
+        },
+        {
+          "say": "The bus is twenty minutes late already.",
+          "answer": "Maybe we should share a taxi.",
+          "wrong": ["I'm sorry I was late yesterday.", "The bus holds fifty people.", "It takes twenty minutes to cook."],
+          "why": "It responds to the delay by suggesting another way to travel.",
+          "d": 2
+        },
+        {
+          "say": "Have you ever been to the city museum?",
+          "answer": "Once, on a school trip.",
+          "wrong": ["It's closed on Mondays.", "Yes, I live in the city.", "I've been waiting an hour."],
+          "why": "\"Have you ever\" asks about experience, and the reply describes one visit.",
+          "d": 2
+        },
+        {
+          "say": "My laptop won't turn on.",
+          "answer": "Did you check the battery?",
+          "wrong": ["Turn right at the lights.", "I won a laptop last year.", "Put it on top of the shelf."],
+          "why": "It suggests a possible cause of the problem.",
+          "d": 1
+        }
+      ],
+      "conversations": [
+        {
+          "title": "A Canceled Membership",
+          "setting": "Listen to a conversation between a student and a worker at the campus gym.",
+          "speakers": [
+            { "name": "Rosa", "role": "Student", "voice": "F" },
+            { "name": "Worker", "role": "Gym worker", "voice": "M" }
+          ],
+          "lines": [
+            ["Rosa", "Hi. My card didn't open the door just now. It worked fine on Friday."],
+            ["Worker", "Can I see it? Thanks. Hmm, it says your membership was canceled yesterday."],
+            ["Rosa", "Canceled? I didn't cancel anything!"],
+            ["Worker", "Did you pay with a bank card? Sometimes the payment doesn't go through."],
+            ["Rosa", "Oh, wait. My bank sent me a new card last month. The old one ran out."],
+            ["Worker", "That'll be it. The system tried the old card and then closed your membership."],
+            ["Rosa", "Do I have to pay the joining fee again?"],
+            ["Worker", "No, not if you give us the new card within seven days. You can do it here, on this screen."],
+            ["Rosa", "Great. And can I still make the yoga class at six?"],
+            ["Worker", "Sure. This only takes a minute."]
+          ],
+          "questions": [
+            {
+              "q": "Why was the student's membership canceled?",
+              "skill": "detail",
+              "answer": "The gym could not take her payment.",
+              "wrong": ["She had asked the gym to cancel it.", "She lost her card at the gym on Friday.", "She had not been to the gym for a month."],
+              "why": "The system tried to charge her old bank card, which was no longer valid.",
+              "d": 2
+            },
+            {
+              "q": "What will the student probably do next?",
+              "skill": "prediction",
+              "answer": "Enter her new card details",
+              "wrong": ["Pay another joining fee", "Telephone her bank", "Go straight to yoga class"],
+              "why": "The worker says she can give the new card on the screen, which takes only a minute.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Sharing a Phone Plan",
+          "setting": "Listen to a conversation between two students who live together.",
+          "speakers": [
+            { "name": "Viktor", "role": "Student", "voice": "M" },
+            { "name": "Leilani", "role": "Student", "voice": "F" }
+          ],
+          "lines": [
+            ["Viktor", "Leilani, how much do you pay for your phone every month?"],
+            ["Leilani", "Forty dollars. Why?"],
+            ["Viktor", "Me too. But look at this. If two people share a plan, it's fifty-six for both. That's twenty-eight each."],
+            ["Leilani", "That's a big difference. Is there a catch?"],
+            ["Viktor", "We'd have to stay with them for a year, and there's only one bill."],
+            ["Leilani", "A year's okay. But who pays the bill?"],
+            ["Viktor", "I can. You just send me your half on the first of the month."],
+            ["Leilani", "And if one of us uses too much data?"],
+            ["Viktor", "It's unlimited, so that won't be a problem."],
+            ["Leilani", "Nice. Can I keep my number, though? Everyone at work has it."],
+            ["Viktor", "I think so, but let's ask at the store. It's open until eight."]
+          ],
+          "questions": [
+            {
+              "q": "What is the advantage of the plan the man describes?",
+              "skill": "detail",
+              "answer": "Each of them would pay less.",
+              "wrong": ["They could leave it at any time.", "They would get two separate bills.", "Each of them would get a new phone."],
+              "why": "Each would pay twenty-eight dollars instead of forty.",
+              "d": 1
+            },
+            {
+              "q": "What does the woman still want to find out?",
+              "skill": "detail",
+              "answer": "Whether she can keep her phone number",
+              "wrong": ["When the first payment has to be made", "How much data they can use every month", "Which of them will pay the monthly bill"],
+              "why": "She asks about keeping her number, and the man suggests checking at the store.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "New Library Cards",
+          "setting": "Listen to an announcement in a university library.",
+          "voice": "F",
+          "text": "Good afternoon. The library is changing its cards. From the first of November, the old yellow cards won't open the front gate, so everyone needs a new blue one. Getting it is easy. Come to the front desk with your yellow card, and we'll give you a new one in about two minutes. It's free until the end of October. After that, a new card costs five dollars. The lines are longest at lunchtime, so try to come in the morning if you can. Any books you've already borrowed will move to your new card automatically. You don't need to return them early. Thank you.",
+          "questions": [
+            {
+              "q": "Why should students get a new card before November?",
+              "skill": "detail",
+              "answer": "They will not have to pay for it.",
+              "wrong": ["They will be able to borrow more books.", "They can keep their yellow cards as well.", "They will not need to visit the front desk."],
+              "why": "The card is free until the end of October and costs five dollars after that.",
+              "d": 1
+            },
+            {
+              "q": "What does the speaker say about books that students have now?",
+              "skill": "detail",
+              "answer": "Students can keep them as planned.",
+              "wrong": ["Students must return them this week.", "Students should show them at the gate.", "Students have to borrow them again."],
+              "why": "The books move to the new card automatically and need not be returned early.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Museum Discount",
+          "setting": "Listen to an announcement from a student services officer.",
+          "voice": "M",
+          "text": "Hello, everyone. Here's some good news if you like art and don't like spending money. Starting this weekend, students at our university can visit the City Museum for half price. That's six dollars, not twelve. All you have to do is show your student card at the ticket desk. It doesn't work for tickets bought online, so please remember that. On the first Sunday of every month, the museum is free for everybody, but it gets very crowded. If you'd like a quiet visit, go on a Wednesday evening, when it stays open until nine. The number twelve bus stops right outside. Enjoy!",
+          "questions": [
+            {
+              "q": "How can students get the lower price?",
+              "skill": "detail",
+              "answer": "By buying a ticket at the museum",
+              "wrong": ["By ordering a ticket on the internet", "By going on the first Sunday of the month", "By joining a group from the university"],
+              "why": "They must show a student card at the ticket desk; the discount does not work online.",
+              "d": 1
+            },
+            {
+              "q": "What does the speaker say about Wednesday evenings?",
+              "skill": "detail",
+              "answer": "There are fewer visitors then.",
+              "wrong": ["Everyone can enter for free then.", "The museum closes early then.", "The bus does not run then."],
+              "why": "He recommends Wednesday evening for a quiet visit.",
+              "d": 1
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "respond": [
+        {
+          "say": "I could've sworn I put my name down for the workshop.",
+          "answer": "Let me check whether there's still a space.",
+          "wrong": ["You shouldn't swear in front of the children.", "Put it down on the table by the window.", "I've already forgotten the name of the shop."],
+          "why": "The speaker believes a sign-up has been lost, and the reply offers to see if a place is available.",
+          "d": 4
+        },
+        {
+          "say": "Is it just me, or was that quiz nothing like the practice version?",
+          "answer": "I was completely lost by the second question.",
+          "wrong": ["No, you were the only one who was invited.", "I practice for an hour every night after work.", "It's a new version of a rather old song."],
+          "why": "The speaker is looking for agreement that the quiz was unexpectedly hard, and the reply shares that experience.",
+          "d": 4
+        },
+        {
+          "say": "You're welcome to borrow my notes, for what they're worth.",
+          "answer": "Anything would help. I missed the whole lecture.",
+          "wrong": ["They're worth about twenty dollars each, I'd say.", "Thank you, I've always felt very welcome here.", "I'll need them back before the end of the week."],
+          "why": "The speaker makes a modest offer, and the reply accepts it gratefully.",
+          "d": 3
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Weak Sources",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [
+            { "name": "Andile", "role": "Student", "voice": "M" },
+            { "name": "Professor", "role": "Sociology professor", "voice": "F" }
+          ],
+          "lines": [
+            ["Professor", "Thanks for coming by, Andile. I've read the draft of your literature review. It's beautifully written, which almost hid the problem from me."],
+            ["Andile", "Uh-oh. What's the problem?"],
+            ["Professor", "Have a look at your claim that tall apartment blocks make people lonely. You cite five sources."],
+            ["Andile", "Right. I thought five would be plenty."],
+            ["Professor", "It would be, if they were five. I followed them up. Three are news articles, and all three are reporting on the same study."],
+            ["Andile", "Oh. So really it's one study, repeated."],
+            ["Professor", "And did you read that one?"],
+            ["Andile", "Only the summary, to be honest. It was behind a paywall."],
+            ["Professor", "The library can get it for you in a day or two. Because, as it turns out, it looked at a single building, in the first year after people moved in."],
+            ["Andile", "Then I can't really say that tall buildings make people lonely in general."],
+            ["Professor", "You can say one study suggests it, under those conditions. That's not a weaker review, by the way. It's a more honest one."],
+            ["Andile", "I'd better check my other claims, too."]
+          ],
+          "questions": [
+            {
+              "q": "What is the main weakness of the student's draft?",
+              "skill": "main_idea",
+              "answer": "A general claim rests on much less evidence than it seems to.",
+              "wrong": ["A number of important studies on the topic have been left out.", "The writing style makes the main argument difficult to follow.", "Several passages were copied from news articles without credit."],
+              "why": "Several of the five sources report a single study, which examined only one building in its first year.",
+              "d": 4
+            },
+            {
+              "q": "What does the professor mean when she says, \"It would be, if they were five\"?",
+              "skill": "function",
+              "answer": "Some of the sources should not be counted separately.",
+              "wrong": ["The student has made a mistake in numbering his sources.", "The review needs more than five sources to be accepted.", "Some of the sources are no longer available to readers."],
+              "why": "Three of the five are news articles about the same study, so they do not provide independent support.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Freezer Space",
+          "setting": "Listen to a conversation between a graduate student and a lab manager.",
+          "speakers": [
+            { "name": "Sunniva", "role": "Graduate student", "voice": "F" },
+            { "name": "Manager", "role": "Lab manager", "voice": "M" }
+          ],
+          "lines": [
+            ["Sunniva", "Hi, Rashid. I've got two hundred soil samples arriving on Thursday, and there isn't an inch of space in the big freezer."],
+            ["Manager", "Yeah, I know. Half of what's in there belongs to people who graduated years ago."],
+            ["Sunniva", "So couldn't we just throw it out?"],
+            ["Manager", "I wish. Some of it's the only evidence behind published papers. We have to ask the professors first, and that takes a while."],
+            ["Sunniva", "I don't have a while. If these thaw, that's a whole summer of fieldwork gone."],
+            ["Manager", "Do they have to be at minus eighty? The small freezer downstairs has room, but it only goes down to minus twenty."],
+            ["Sunniva", "For the chemistry, minus twenty's fine. For the DNA work, no. But that's only about forty of them."],
+            ["Manager", "Well, forty I can manage. I'll clear a shelf of my own stuff, and the rest go downstairs."],
+            ["Sunniva", "You're a lifesaver. Should I label them in any special way?"],
+            ["Manager", "Name, date, and a date when I can throw them away. Then nobody has this conversation about you in ten years."]
+          ],
+          "questions": [
+            {
+              "q": "How do the speakers solve the problem?",
+              "skill": "main_idea",
+              "answer": "They divide the samples according to how cold each group must be kept.",
+              "wrong": ["They remove material that was left behind by former graduate students.", "They arrange for the samples to be delivered later than was planned.", "They choose the samples that matter most and get rid of the others."],
+              "why": "About forty samples for DNA work go in the colder freezer, and the rest go to the one at minus twenty.",
+              "d": 3
+            },
+            {
+              "q": "Why does the manager want a date for throwing the samples away?",
+              "skill": "inference",
+              "answer": "To avoid uncertainty about old material in the future",
+              "wrong": ["To make room for his own samples later in the summer", "To remind the student to publish her results quickly", "To follow a rule that was made by the professors"],
+              "why": "He jokes that then nobody will have \"this conversation\" about her samples in ten years, referring to the abandoned ones.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Conference Travel Grants",
+          "setting": "Listen to an announcement to graduate students.",
+          "voice": "M",
+          "text": "A quick word about conference travel grants, because the rules are changing in January. Up to now, you've paid for your trip, kept your receipts, and waited for us to pay you back, sometimes for months. We realize that's been hard on people without savings. Under the new system, you'll get seventy percent of the grant before you travel and the remainder once you've handed in a one-page report. The maximum amount isn't going up, I'm sorry to say. And there's a new condition: you have to be presenting something, whether that's a talk or a poster. Simply attending will no longer qualify. If your conference is in December, the old rules still apply, so hang on to those receipts.",
+          "questions": [
+            {
+              "q": "What problem is the change intended to solve?",
+              "skill": "inference",
+              "answer": "Some students could not easily cover the costs of a trip in advance.",
+              "wrong": ["The grants were too small to pay for travel to distant conferences.", "Too many students were losing the receipts that they had to hand in.", "Few students were interested in giving talks at conferences."],
+              "why": "Paying first and waiting for repayment was \"hard on people without savings,\" so most of the money now comes before the trip.",
+              "d": 3
+            },
+            {
+              "q": "Who would be unable to receive a grant for a conference in February?",
+              "skill": "inference",
+              "answer": "A student who is going only to listen to the talks",
+              "wrong": ["A student who will show a poster but not give a talk", "A student who has not kept receipts from earlier trips", "A student who has enough savings to pay for the trip"],
+              "why": "Under the rules from January, simply attending no longer qualifies; the student must present a talk or poster.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "The Flying Buttress",
+          "subject": "Architecture",
+          "voice": "F",
+          "text": "When you walk into a great Gothic cathedral, two things strike you: the height, and the light. Walls seem to be made of colored glass. So here's the engineering question. How do you replace a stone wall with glass and not have the roof fall on your head?\n\nThe difficulty isn't only weight. These churches have stone vaults, curved ceilings, and a curved ceiling pushes outward as well as down. Try leaning two playing cards against each other. The bottoms slide apart, don't they? A vault does the same thing to the tops of the walls. Earlier builders dealt with this by making the walls massive, with small windows. It worked, but it was dark.\n\nIn the twelfth century, builders in northern France found another way. They let the outward push leave the wall altogether. A half arch, standing free in the air, carries it across to a heavy stone pier outside the building. That's the flying buttress. The wall between the supports now has very little to do, and you can open it up and fill it with glass.\n\nThere's a detail I'm fond of. On top of those outer piers you'll often see little stone towers, called pinnacles. Visitors assume they're just ornament. But the extra weight pressing down helps to steer the sideways force safely into the ground. So they're doing a job as well as looking pretty.\n\nDon't imagine that builders had it all worked out on paper. They didn't have the mathematics. They learned from experience, and sometimes from disaster. At Beauvais, the tallest choir of them all, part of the vault came down in twelve eighty-four, only about twelve years after it was finished.",
+          "questions": [
+            {
+              "q": "What problem did the flying buttress solve?",
+              "skill": "main_idea",
+              "answer": "It handled the outward force of the ceiling without the need for massive walls.",
+              "wrong": ["It reduced the total weight of the stone that was needed for the ceiling.", "It protected large areas of colored glass from the effects of strong wind.", "It allowed builders to repair a damaged vault without closing the church."],
+              "why": "It carries the push of the vault across to an outer pier, so the wall can be opened up for glass.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor mention playing cards?",
+              "skill": "function",
+              "answer": "To illustrate how a curved ceiling pushes the walls apart",
+              "wrong": ["To suggest that early cathedrals were built without a plan", "To show how thin the walls of Gothic cathedrals could be", "To explain how builders tested their ideas on small models"],
+              "why": "The cards slide apart at the bottom, just as a vault pushes the tops of the walls outward.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor say about pinnacles?",
+              "skill": "detail",
+              "answer": "They serve a structural purpose that many visitors overlook.",
+              "wrong": ["They were added centuries later to make the piers look better.", "They make the outer piers lighter and therefore more stable.", "They let extra light into the upper part of the building."],
+              "why": "Visitors think they are ornament, but their weight helps direct the sideways force into the ground.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor bring up the cathedral at Beauvais?",
+              "skill": "purpose",
+              "answer": "To show that builders sometimes discovered limits through failure",
+              "wrong": ["To identify the first church in which flying buttresses were used", "To argue that Gothic builders had an advanced knowledge of mathematics", "To compare building methods in France with those of other countries"],
+              "why": "The collapse is an example of learning \"from experience, and sometimes from disaster.\"",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Albedo Feedback",
+          "subject": "Climate science",
+          "voice": "M",
+          "text": "Anyone who's worn a black T-shirt on a sunny day already knows today's key idea. Dark surfaces absorb sunlight, and pale ones send it back. In climate science we give that a name, albedo, which is just the share of incoming sunlight that a surface reflects. Fresh snow reflects something like eighty or ninety percent. The open ocean, less than ten.\n\nNow put those two side by side, and you've got the Arctic. Imagine a warm summer that melts a bit more sea ice than usual. Where there was a white surface, there's now dark water. The water absorbs more sunlight, it warms up, and so it melts more ice around the edges. Which exposes more water. You see where this is going. The result feeds the cause. That's what we mean by a positive feedback, and please note that \"positive\" here doesn't mean good. It only means that the process strengthens itself.\n\nThis is one reason, though not the only one, why the Arctic is warming considerably faster than the planet as a whole.\n\nSomething that students tend to miss is that the loop runs both ways. If the climate cools a little, ice spreads, more sunlight is reflected, and it cools further. That's thought to have helped the great ice sheets to grow during the ice ages.\n\nSo why doesn't the planet just run away in one direction or the other? Because other processes push back. Most importantly, a warmer surface gives off more energy to space, and that acts as a brake. Feedbacks like albedo don't usually decide whether a change begins. They decide how big it gets.",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "How changes in reflecting surfaces can make climate changes larger",
+              "wrong": ["How scientists measure the amount of sunlight that reaches the Arctic", "Why the ice sheets of the past disappeared when the climate warmed", "How warm ocean currents cause sea ice to melt from underneath"],
+              "why": "The professor explains albedo and the feedback in which ice loss or growth strengthens warming or cooling.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor comment on the word \"positive\"?",
+              "skill": "function",
+              "answer": "To prevent students from misunderstanding a technical term",
+              "wrong": ["To point out a benefit of having less ice in the Arctic", "To admit that scientists disagree about what the term means", "To contrast his own hopeful view with that of other experts"],
+              "why": "He warns that in this context it does not mean good, only that the process strengthens itself.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor say about the ice ages?",
+              "skill": "detail",
+              "answer": "The same process probably helped the ice to expand.",
+              "wrong": ["Dark ocean water kept the ice from spreading further.", "The Arctic cooled more slowly than the rest of the planet.", "Sunlight was weaker because snow filled the atmosphere."],
+              "why": "He says the loop runs both ways: more ice reflects more sunlight, which leads to further cooling.",
+              "d": 4
+            },
+            {
+              "q": "According to the professor, what keeps the warming loop from continuing without limit?",
+              "skill": "relationship",
+              "answer": "Warmer surfaces lose more energy to space.",
+              "wrong": ["Melting ice cools the water around it.", "Dark water slowly becomes paler as it warms.", "Snow falls more heavily when the air is warm."],
+              "why": "The greater energy given off by a warmer surface \"acts as a brake.\"",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "writing": {
+    "build": [
+      {
+        "context": "The site visit starts at nine, doesn't it?",
+        "chunks": ["yes but", "nobody", "has told me", "where", "we should", "meet"],
+        "answer": "Yes, but nobody has told me where we should meet.",
+        "alternatives": [],
+        "why": "The embedded question keeps the order subject + verb: \"where we should meet,\" not \"where should we meet.\"",
+        "d": 2
+      },
+      {
+        "context": "What's that noise coming from the hallway?",
+        "chunks": ["the elevator", "that", "broke down", "yesterday", "is", "being", "replaced"],
+        "answer": "The elevator that broke down yesterday is being replaced.",
+        "alternatives": ["The elevator that is being replaced broke down yesterday."],
+        "why": "The relative clause \"that broke down yesterday\" describes the elevator, and \"is being replaced\" is a continuous passive.",
+        "d": 3
+      },
+      {
+        "context": "Did your professor like the second draft?",
+        "chunks": ["she", "said", "it", "was", "far better", "than", "the first one"],
+        "extra": "more",
+        "answer": "She said it was far better than the first one.",
+        "alternatives": ["It was far better than the first one, she said."],
+        "why": "\"Better\" is already comparative, so \"more\" is not needed; \"far\" makes the comparison stronger.",
+        "d": 2
+      },
+      {
+        "context": "The rent here is quite high.",
+        "chunks": ["can you", "tell me", "what", "is", "included", "in the price"],
+        "extra": "it",
+        "answer": "Can you tell me what is included in the price?",
+        "alternatives": [],
+        "why": "\"What\" is itself the subject of \"is included,\" so no extra \"it\" is possible.",
+        "d": 3
+      },
+      {
+        "context": "Should I bring my own towel to the gym?",
+        "chunks": ["if", "you", "forget it", "you can", "rent one", "at the desk"],
+        "answer": "If you forget it, you can rent one at the desk.",
+        "alternatives": ["You can rent one at the desk if you forget it.", "At the desk, you can rent one if you forget it."],
+        "why": "The present tense follows \"if,\" and the main clause uses \"can\" plus the base verb.",
+        "d": 2
+      },
+      {
+        "context": "Were you able to see the dean this morning?",
+        "chunks": ["his assistant", "wanted", "to know", "why", "I", "hadn't", "called first"],
+        "answer": "His assistant wanted to know why I hadn't called first.",
+        "alternatives": [],
+        "why": "In reported questions, \"why\" is followed by the subject and then the verb, which moves back to the past perfect.",
+        "d": 3
+      },
+      {
+        "context": "Your new apartment has so much light!",
+        "chunks": ["it was", "designed", "by", "an architect", "who", "loves", "tall windows"],
+        "extra": "which",
+        "answer": "It was designed by an architect who loves tall windows.",
+        "alternatives": [],
+        "why": "\"Who\" is used for a person; \"which\" is used for things.",
+        "d": 2
+      },
+      {
+        "context": "Is Kenji joining us for the museum trip?",
+        "chunks": ["I", "doubt", "he", "remembers", "what time", "we're", "leaving"],
+        "answer": "I doubt he remembers what time we're leaving.",
+        "alternatives": [],
+        "why": "After \"what time,\" the subject \"we\" comes before the verb \"are.\"",
+        "d": 3
+      },
+      {
+        "context": "I heard you had to wait an hour for a table.",
+        "chunks": ["we", "wouldn't have", "gone there", "if", "we'd", "known", "about the line"],
+        "answer": "We wouldn't have gone there if we'd known about the line.",
+        "alternatives": ["If we'd known about the line, we wouldn't have gone there."],
+        "why": "This unreal past condition uses \"wouldn't have gone\" with \"we'd known\" (we had known).",
+        "d": 3
+      },
+      {
+        "context": "Has the survey been sent out yet?",
+        "chunks": ["I'll", "find out", "whether", "the questions", "have been", "approved"],
+        "answer": "I'll find out whether the questions have been approved.",
+        "alternatives": [],
+        "why": "\"Whether\" introduces an embedded yes/no question in statement order, here with a present perfect passive.",
+        "d": 2
+      }
+    ],
+    "email": {
+      "situation": "You are planning your courses for next semester. You need both Research Methods and Environmental Policy in order to graduate next summer. However, the new timetable shows that the two courses are taught at exactly the same time, on Mondays and Wednesdays at 10 a.m. Neither course will be offered again before you are supposed to graduate.",
+      "to": "Dr. Kowalczyk, Academic Advisor",
+      "requirements": [
+        "Describe the conflict in your schedule",
+        "Explain why you cannot wait to take one of the courses",
+        "Suggest at least one possible solution",
+        "Ask for a meeting"
+      ],
+      "sample": "Dear Dr. Kowalczyk,\n\nI am writing to ask for your advice about a conflict in my schedule for next semester.\n\nI need to take both Research Methods and Environmental Policy to complete my degree. According to the new timetable, they are both taught on Mondays and Wednesdays at 10 a.m. Unfortunately, I cannot postpone either of them, because neither will be offered again before I graduate next summer.\n\nI have thought of two possible solutions. The Sociology Department also teaches a research methods course, on Thursday afternoons, and perhaps it could count toward my degree. If that is not allowed, could I take Environmental Policy as an independent study with the same reading list?\n\nWould you have time to meet me this week? I am free on Tuesday after 2 p.m. and all day on Friday. Registration closes next Monday, so I would like to settle this soon.\n\nThank you for your help.\n\nBest regards,\nOlena Marchenko"
+    },
+    "discussion": {
+      "course": "Urban Planning and Society",
+      "professor": {
+        "name": "Professor Vasquez",
+        "text": "Several cities have closed parts of their centers to private cars, leaving the streets to pedestrians, cyclists, buses and delivery vehicles. Residents often enjoy the cleaner air, but some shop owners and commuters object strongly. Before our next class, I would like to hear your views. Do you think city centers should ban private cars? Explain your position and support it with reasons or examples."
+      },
+      "students": [
+        {
+          "name": "Thandiwe",
+          "text": "I support a ban. The center of my hometown used to be full of traffic, and nobody wanted to sit outside. Since the main street was closed to cars, cafes have put out tables, and families walk there in the evening. Streets should be places to spend time, not just roads to drive along."
+        },
+        {
+          "name": "Callum",
+          "text": "I'm not convinced. Not everyone lives near a bus stop, and older people or parents with small children can't always walk long distances. If driving into the center becomes impossible, those people will simply go to a shopping mall outside the city, and small downtown stores will lose business."
+        }
+      ],
+      "sample": "I am in favor of banning private cars from city centers, provided that the change is made step by step. Thandiwe describes how pleasant a street can become, but I would add that a ban also makes public transportation work better. When buses are not stuck behind hundreds of cars, they arrive on time, and more people are willing to use them. Callum is right to worry about people who cannot walk far. However, a sensible law can include exceptions, for example, for drivers with disabilities, and cities can provide parking areas at the edge of the center with small electric buses. I would begin by closing a few streets on weekends. This would allow shop owners to see how their sales are affected, and the city could correct its mistakes before making the ban permanent."
+    }
+  },
+  "speaking": {
+    "repeat": {
+      "scenario": "You are looking for a place to live. A real estate agent is showing you an apartment. Listen to the agent and repeat what he says.",
+      "voice": "M",
+      "sentences": [
+        "Come in and look around.",
+        "The kitchen was painted last month.",
+        "This window faces the park across the street.",
+        "Both bedrooms are the same size and have large closets.",
+        "The rent includes water and heating, but you pay for electricity.",
+        "You'll find the washing machines in the basement, right next to the bicycle room.",
+        "If you'd like to apply for the apartment, please send me your documents before the end of the week."
+      ]
+    },
+    "interview": {
+      "topic": "Homes, buildings and living spaces",
+      "intro": "Thank you for agreeing to speak with me. I'm collecting opinions about homes and the places where people live.",
+      "voice": "F",
+      "questions": [
+        "Let's begin with your own home. What does it look like, and which part of it do you like best?",
+        "Tell me about something you would change in the place where you live now, and explain why.",
+        "Some people prefer a small apartment in the center of a city, and others want a larger home far from it. Which would you choose, and what are your reasons?",
+        "In many cities, young people can no longer afford a home. Who should be mainly responsible for solving this problem: governments, private companies or individuals? Why do you think so?"
+      ]
+    }
+  }
+}

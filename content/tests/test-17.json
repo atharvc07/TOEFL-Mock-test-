@@ -1,0 +1,1183 @@
+{
+  "number": 17,
+  "title": "Inheritance, Institutions and Ice",
+  "topics": ["Biology of inheritance", "Economics", "Glacial geography", "Sociology", "Archives and family history"],
+  "reading": {
+    "router": {
+      "completeWords": [
+        {
+          "title": "One Code, Many Cells",
+          "subject": "Biology",
+          "text": "Nearly every cell in the body carries the same genes. Nerve cells and skin cells nevertheless look and behave very differently, because each type uses only part of the information that it contains. Small chemical tags attached to the genetic material help to control which genes are active. These tags do not alter the underlying code, but they can be copied when a cell divides, so liver cells continue to produce more liver cells. Diet, stress and pollution may change some of the tags during a lifetime.",
+          "d": 3
+        },
+        {
+          "title": "Secure Land",
+          "subject": "Economics",
+          "text": "Secure ownership can change the way people treat land. Farmers who fear that their fields may be taken away have little reason to plant trees or improve the soil, since others might enjoy the benefits. When legal rights are clear, the same families often invest more and plan further ahead. Ownership documents can also help them to borrow money from a bank. Formal titles are not always effective, however, particularly in places where local customs already protect farmers or where courts are weak.",
+          "d": 3
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Notice",
+          "title": "Reading-room regulations",
+          "text": "REGIONAL ARCHIVE: READING-ROOM REGULATIONS\n\n- Coats, bags and drinks must be left in the lockers (free; a coin is needed and is returned).\n- Only pencils may be used for notes. Laptops are welcome with the sound off.\n- Order documents at the desk. Orders placed before 11:00 a.m. are ready the same afternoon; later orders are ready the next working day.\n- You may have one box on your table at a time. Keep papers in the order in which you find them, even if that order seems wrong, and tell a member of staff.\n- Photographs without flash are permitted for private study. If you intend to publish an image, apply for a license first.\n\nBound newspapers are too fragile to be handled. Please consult them on the screens in Room 3.",
+          "questions": [
+            {
+              "q": "What should a visitor do if the papers in a box appear to be out of sequence?",
+              "skill": "detail",
+              "answer": "Leave them as they are and inform the staff",
+              "wrong": ["Rearrange them carefully and then return the box", "Photograph them in order to prove what was wrong", "Close the box and request a different one instead"],
+              "why": "Papers must be kept in the order found, even if it seems wrong, and a member of staff should be told.",
+              "d": 2
+            },
+            {
+              "q": "Which of the following would require a visitor to obtain special permission?",
+              "skill": "inference",
+              "answer": "Using a photograph of a letter in a book",
+              "wrong": ["Bringing a laptop to the reading-room table", "Photographing a map for a personal project", "Reading an old newspaper on a screen"],
+              "why": "Photographs for private study are allowed, but publishing an image requires a license.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "kind": "Administrative email",
+          "title": "Change of thesis examiner",
+          "text": "From: Graduate Studies Office\nTo: Mei-Ling Tran\nCc: Professor R. Halvorsen\nSubject: Change to your examination panel\nDate: 6 May\n\nDear Ms. Tran,\n\nI am writing to let you know that Dr. Paulo Mendes is no longer able to serve as your external examiner, as he has taken up a post in the same department as your supervisor. University rules require external examiners to be independent.\n\nProfessor Halvorsen has nominated Dr. Anneke Visser in his place, and she has accepted. Your examination will still take place on 2 June at 10:00 a.m.; however, Dr. Visser will take part by video link, so the location has changed to Room 118, which has the necessary equipment.\n\nYou have the right to object to the nomination. If you wish to do so, please write to me with your reasons by 13 May. Otherwise no reply is needed, and I will send Dr. Visser your thesis on 14 May.\n\nKind regards,\nOluwaseun Bello\nExaminations Coordinator",
+          "questions": [
+            {
+              "q": "Why can Dr. Mendes no longer examine the thesis?",
+              "skill": "detail",
+              "answer": "He now works too closely with the student's supervisor.",
+              "wrong": ["He is unable to travel to the university on 2 June.", "The student has raised an objection to his nomination.", "His new position leaves him without enough free time."],
+              "why": "He has joined the supervisor's department, and external examiners must be independent.",
+              "d": 3
+            },
+            {
+              "q": "What has changed about the examination itself?",
+              "skill": "detail",
+              "answer": "The room in which it will be held",
+              "wrong": ["The date on which it will be held", "The hour at which it will start", "The person who supervised the thesis"],
+              "why": "The date and time remain the same, but the location is now Room 118.",
+              "d": 2
+            },
+            {
+              "q": "What will happen if Ms. Tran does not answer the email?",
+              "skill": "inference",
+              "answer": "Dr. Visser will be treated as acceptable to her.",
+              "wrong": ["Her examination will be put off to a later date.", "Professor Halvorsen will nominate someone else.", "Her thesis will not be sent to anyone on 14 May."],
+              "why": "A reply is needed only for an objection; otherwise the thesis goes to Dr. Visser on 14 May.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "title": "Sharing Without Ruin",
+          "subject": "Economics",
+          "text": "In 1968 the ecologist Garrett Hardin described a pasture open to all. Each herder gains the full value of every additional animal but bears only a fraction of the damage caused by overgrazing, so each keeps adding animals until the pasture is destroyed. Hardin's \"tragedy of the commons\" was widely taken to mean that shared resources can survive only if they are divided among private owners or controlled by the state.\n\nThe political scientist Elinor Ostrom doubted that these were the only choices. [A] Drawing on case studies of forests, fisheries and irrigation systems around the world, she showed that many communities had managed common resources successfully, some of them for centuries. [B] In the Swiss village of Törbel, for example, no family was allowed to send more cows to the summer pasture than it could feed during the winter. [C] Because everyone could see how much hay a neighbor had stored, cheating was difficult to hide. [D]\n\nOstrom did not claim that cooperation always succeeds. Her aim was to identify the conditions under which it tends to last. Lasting arrangements usually had clear limits on who could use the resource, rules suited to local conditions, and some means for users to take part in changing those rules. Monitoring was carried out by the users themselves or by people answerable to them, and penalties began lightly, growing heavier only for repeated offenses.\n\nHer work, for which she shared the Nobel Prize in economics in 2009, exposed a gap in Hardin's story. His herders never speak to one another. Real people who depend on the same pasture usually do, and what looks like an absence of ownership may in fact be a complex set of rules that outsiders have failed to notice.",
+          "questions": [
+            {
+              "q": "What is the main idea of the passage?",
+              "skill": "main_idea",
+              "answer": "Communities can sometimes govern shared resources well through their own rules.",
+              "wrong": ["Shared resources are safest when the state decides who is permitted to use them.", "Traditional farming villages did less damage to pastures than modern farms do.", "Private ownership developed because communities were unable to cooperate."],
+              "why": "The passage sets Ostrom's evidence of successful community management against Hardin's pessimistic conclusion.",
+              "d": 3
+            },
+            {
+              "q": "Where would the following sentence best fit in the passage? \"This simple limit tied the size of each herd to something that the whole village was able to check.\"",
+              "skill": "insertion",
+              "answer": "[C]",
+              "wrong": ["[A]", "[B]", "[D]"],
+              "why": "\"This simple limit\" refers to the rule about cows just described, and the next sentence explains how the village could check the hay.",
+              "d": 4
+            },
+            {
+              "q": "According to the passage, what was typical of penalties in long-lasting arrangements?",
+              "skill": "detail",
+              "answer": "They became more severe if a person kept breaking the rules.",
+              "wrong": ["They were decided by officials from outside the community.", "They were severe from the start in order to prevent cheating.", "They were replaced by monitoring once users trusted each other."],
+              "why": "Penalties \"began lightly, growing heavier only for repeated offenses.\"",
+              "d": 3
+            },
+            {
+              "q": "The word \"answerable\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "accountable",
+              "wrong": ["similar", "familiar", "generous"],
+              "why": "People answerable to the users are responsible to them and must justify what they do.",
+              "d": 4
+            },
+            {
+              "q": "Why does the author point out that Hardin's herders \"never speak to one another\"?",
+              "skill": "purpose",
+              "answer": "To suggest that his account ignores people's ability to make agreements",
+              "wrong": ["To explain why the pasture in his account belonged to private owners", "To show that he had based his account on one unusually silent community", "To argue that herders are less cooperative than farmers or fishers"],
+              "why": "The author calls this a gap in the story, since real users normally communicate and develop rules.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Can Hardship Be Inherited?",
+          "subject": "Biology",
+          "text": "During the winter of 1944-45, a blockade left much of the western Netherlands without adequate food. Decades later, researchers examined adults whose mothers had been pregnant at the time. On average, those exposed to famine early in the womb had higher rates of certain health problems, and some of the chemical tags that regulate their genes differed from those of brothers and sisters born before or after the famine. Reports of this kind have encouraged a dramatic claim: that the suffering of one generation is written into the biology of the next.\n\nThe claim deserves caution. A child in the womb during a famine has not inherited the effects of hunger; it has experienced hunger directly. If the child is a girl, the cells that will one day become her own eggs are already forming, so they too have been exposed. Strictly speaking, therefore, inheritance through the mother's line can be demonstrated only if an effect reaches the great-grandchildren of the woman who was starved. In humans, evidence of this quality hardly exists.\n\nThere is also a biological obstacle. In mammals, most chemical tags are erased and rewritten shortly after fertilization and again when egg and sperm cells develop. A few seem to escape, and in plants and tiny roundworms acquired changes can sometimes persist for several generations. Whether the same happens in people to any important degree remains uncertain.\n\nMeanwhile, simpler explanations must be excluded. Families pass on far more than molecules: income, diet, habits and stories also travel from parents to children. A grandchild's anxiety may reflect a grandmother's trauma without any chemical message having passed between them.",
+          "questions": [
+            {
+              "q": "What is the author's main purpose in the passage?",
+              "skill": "purpose",
+              "answer": "To explain why a popular claim about inherited hardship is not yet well supported",
+              "wrong": ["To describe the medical treatment of people who had survived a wartime famine", "To prove that chemical tags have no influence on the health of human beings", "To persuade readers that hunger harms children less than researchers believed"],
+              "why": "After presenting the claim, the author says it \"deserves caution\" and gives three kinds of reasons.",
+              "d": 3
+            },
+            {
+              "q": "Why does the author mention the cells that will become a girl's eggs?",
+              "skill": "relationship",
+              "answer": "To show that even a grandchild of the starved woman may have been directly exposed",
+              "wrong": ["To show that girls are more seriously affected by famine than boys of the same age", "To explain how chemical tags are removed while the egg and sperm cells develop", "To indicate that famine reduces the number of children that women later have"],
+              "why": "Those cells are already forming in the womb during the famine, so the next generation is exposed as well, not only an heir.",
+              "d": 5
+            },
+            {
+              "q": "The word \"persist\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "continue",
+              "wrong": ["multiply", "improve", "compete"],
+              "why": "The changes last for several generations, so persist means go on existing.",
+              "d": 3
+            },
+            {
+              "q": "According to the passage, what usually happens to chemical tags in mammals?",
+              "skill": "detail",
+              "answer": "Most are removed between one generation and the next.",
+              "wrong": ["Most are copied unchanged from parents to children.", "Most are formed only when food becomes scarce.", "Most disappear once an individual becomes an adult."],
+              "why": "Most tags are erased and rewritten after fertilization and again when egg and sperm cells develop.",
+              "d": 3
+            },
+            {
+              "q": "What does the last paragraph imply about studies of families?",
+              "skill": "inference",
+              "answer": "A pattern repeated across generations does not by itself show biological inheritance.",
+              "wrong": ["Family stories about the past are usually too unreliable to be useful in research.", "Anxiety in grandchildren is more often caused by income than by family habits.", "Researchers should study families whose members have had no contact with trauma."],
+              "why": "Income, habits and stories are also passed on, so a repeated pattern may have nonbiological causes.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "completeWords": [
+        {
+          "title": "Ice at Work",
+          "subject": "Geography",
+          "text": "Moving ice is a powerful sculptor of the land. As a glacier slides down a valley, it picks up rocks and drags them along the ground. The rocks scrape the surface like rough sandpaper and slowly make the valley deeper and wider. When the climate becomes warmer and the ice melts, it leaves behind a broad valley with steep sides. Piles of stones and earth mark the places where the glacier once ended. Many mountain lakes also fill hollows that were carved in this way.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Workplace message",
+          "title": "Conflict-of-interest forms",
+          "text": "From: Farida Karimi, Purchasing\nTo: All staff who approve orders\nSent: Tuesday, 3 September\n\nHello everyone,\n\nIt's time for the yearly conflict-of-interest form. Please complete it by Friday, 20 September, even if you have nothing to report.\n\nWhat should you report?\n- a job or shares in a company that sells to us\n- a close family member who works for such a company\n- gifts worth more than $50\n\nReporting something doesn't mean you've done anything wrong. Usually it just means that a colleague will approve those particular orders for you.\n\nThe form is on the staff site under \"My Records.\" It takes five minutes. Last year's answers are already filled in, so check them carefully before you press Submit.\n\nThanks,\nFarida",
+          "questions": [
+            {
+              "q": "Who has to complete the form?",
+              "skill": "detail",
+              "answer": "Everyone who has the power to approve orders",
+              "wrong": ["Only staff who have received expensive gifts", "Only staff who did not complete it last year", "Everyone who works for a company that sells goods"],
+              "why": "The message goes to all staff who approve orders and says to complete the form even with nothing to report.",
+              "d": 2
+            },
+            {
+              "q": "What will probably happen if an employee's sister works for a supplier?",
+              "skill": "inference",
+              "answer": "Someone else will approve orders from that supplier.",
+              "wrong": ["The company will stop buying from that supplier.", "The employee will be moved to another department.", "The sister will be asked to complete a form as well."],
+              "why": "Reporting a close family member usually means that a colleague approves those particular orders.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "kind": "Event information",
+          "title": "Family history workshop",
+          "text": "WHO WERE THEY? A BEGINNERS' GENEALOGY WORKSHOP\nEastfield Library, Local History Room\nSunday, 13 October, 1:00-4:00 p.m.\n\nStart your family tree with help from two experienced researchers.\n\nYou will learn how to:\n- talk to older relatives and record what they say\n- find birth, marriage and census records\n- avoid common mistakes, such as following the wrong person with the same name\n\nPlease bring the full names and birthplaces of at least two grandparents, if you know them. Old photographs are welcome, but bring copies and leave the originals at home.\n\nCost: $8 (library members $5). Computers are provided.\nThe room holds 16 people. Book at the front desk or call 555-0148.\n\nCan't come? The same workshop will be held again on 10 November.",
+          "questions": [
+            {
+              "q": "Who is the workshop intended for?",
+              "skill": "purpose",
+              "answer": "People who have not researched their families before",
+              "wrong": ["Experienced researchers who want to teach other people", "Librarians who look after collections of old records", "Older people who want to have their stories recorded"],
+              "why": "It is described as a beginners' workshop that helps people start a family tree.",
+              "d": 1
+            },
+            {
+              "q": "What are visitors asked to do with old photographs?",
+              "skill": "detail",
+              "answer": "Bring copies of them",
+              "wrong": ["Give them to the library", "Write names on the back", "Send them in advance"],
+              "why": "The notice asks people to bring copies and leave the originals at home.",
+              "d": 2
+            },
+            {
+              "q": "What is mentioned as a common mistake?",
+              "skill": "detail",
+              "answer": "Confusing two people who share a name",
+              "wrong": ["Trusting the stories told by relatives", "Spelling the name of a birthplace wrongly", "Beginning with too many grandparents"],
+              "why": "The example of a common mistake is following the wrong person with the same name.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "completeWords": [
+        {
+          "title": "Moving Up, Moving Down",
+          "subject": "Sociology",
+          "text": "Social mobility describes how far people move from the position of their parents. A society may appear highly mobile simply because its economy is changing, as when farm work disappears and children are pushed into office jobs. Sociologists therefore distinguish this general movement from the relative chances of people born into different classes. The second measure is often more revealing, since average living standards can rise for decades while the advantages of wealthy families remain almost untouched. Education may weaken the link, although privileged parents usually find new ways to protect their children.",
+          "d": 4
+        }
+      ],
+      "academic": [
+        {
+          "title": "Glaciers in Disguise",
+          "subject": "Geography",
+          "text": "Seen from a distance, a rock glacier looks like nothing more than an untidy slope of broken stone. Its shape gives it away. Curved ridges run across its surface, and its front is steep, as though a thick liquid had poured downhill and stiffened. Beneath a layer of rubble, ice fills the spaces between the rocks or forms a solid core, and the whole mass creeps forward, typically at a rate of between a few centimeters and a few meters a year.\n\nThe rubble matters as much as the ice. Because air trapped among the stones conducts heat poorly, the covering insulates what lies beneath, much as a layer of sawdust once preserved blocks of ice through the summer. Rock glaciers consequently respond to warming more slowly than ordinary glaciers, whose bare surfaces are exposed to the sun and air. As the latter shrink, hydrologists have become interested in the former, especially in arid ranges such as parts of the Andes, where mountain ice feeds rivers in the dry season.\n\nTwo questions are easily confused here. The first is how much water rock glaciers contain. Since drilling is expensive, estimates depend on radar, electrical measurements and assumptions about thickness, and they remain rough; even so, the total in some dry regions appears to be considerable. The second is how much water they supply each year. An intact rock glacier releases little, precisely because it is well protected. A large reserve is not the same as a generous flow.\n\nThe distinction has practical consequences. Mining roads and drainage works can disturb rubble that has shielded ice for thousands of years, yet rock glaciers were long missing from official inventories, partly because no one had recognized them as ice at all.",
+          "questions": [
+            {
+              "q": "Which of the following best describes the organization of the passage?",
+              "skill": "organisation",
+              "answer": "A landform is described, its behavior is explained, and its value as a water source is examined.",
+              "wrong": ["A theory about water is proposed, tested in several regions, and finally shown to be mistaken.", "Two kinds of glacier are compared feature by feature, and one is judged to be more useful.", "A threat to mountains is identified, its causes are listed, and several solutions are evaluated."],
+              "why": "The passage moves from appearance to insulation and slow response and then to the questions of stored and supplied water.",
+              "d": 4
+            },
+            {
+              "q": "Why does the author mention sawdust?",
+              "skill": "purpose",
+              "answer": "To help readers understand how rubble slows melting",
+              "wrong": ["To show how rock glaciers were studied in the past", "To indicate what the rubble looks like from far away", "To suggest a way of protecting ordinary glaciers"],
+              "why": "Sawdust once preserved ice in summer in the same way that the stony covering insulates the ice beneath it.",
+              "d": 3
+            },
+            {
+              "q": "What does the phrase \"the former\" in the passage refer to?",
+              "skill": "context",
+              "answer": "rock glaciers",
+              "wrong": ["ordinary glaciers", "bare surfaces", "hydrologists"],
+              "why": "The previous sentence names rock glaciers first and ordinary glaciers second; the latter are shrinking, so interest has turned to the former.",
+              "d": 4
+            },
+            {
+              "q": "According to the passage, why does an undisturbed rock glacier provide little water each year?",
+              "skill": "relationship",
+              "answer": "Its covering prevents much of the ice from melting.",
+              "wrong": ["Its ice makes up only a tiny part of the whole mass.", "Its water is absorbed by the stones before it can escape.", "Its movement is too slow to carry ice into the rivers."],
+              "why": "The author says it releases little \"precisely because it is well protected.\"",
+              "d": 4
+            },
+            {
+              "q": "What can be inferred about estimates of the water held in rock glaciers?",
+              "skill": "inference",
+              "answer": "They could change substantially if more direct measurements were made.",
+              "wrong": ["They have been exaggerated in order to prevent mining in dry regions.", "They are more dependable than estimates of the yearly flow of water.", "They are based mainly on what drilling in the Andes has revealed."],
+              "why": "Drilling is costly, so the figures rest on indirect methods and assumptions and \"remain rough.\"",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "listening": {
+    "router": {
+      "respond": [
+        {
+          "say": "Which of these files belong to the nineteenth-century collection?",
+          "answer": "Anything with a green label.",
+          "wrong": ["About a hundred years ago, I think.", "They belong in the reading room, so please be quiet.", "Yes, she collects them as a hobby."],
+          "why": "\"Which\" asks the listener to identify files, and the label color does so.",
+          "d": 3
+        },
+        {
+          "say": "I still haven't heard back from the ethics committee.",
+          "answer": "Neither have I, and I applied before you did.",
+          "wrong": ["You should speak louder at the back, then.", "Yes, I heard it on the radio last night.", "There are seven members, including the chair."],
+          "why": "The reply shares the experience of waiting for the committee's answer.",
+          "d": 3
+        },
+        {
+          "say": "Shall we split the cost of the field guide?",
+          "answer": "Actually, the library has two copies.",
+          "wrong": ["Our guide was very well informed.", "I split my jacket on the fence.", "It cost us nearly an hour, too."],
+          "why": "The suggestion to share the price is met with the implied point that buying the book is unnecessary.",
+          "d": 4
+        },
+        {
+          "say": "How did your grandmother feel about you studying abroad?",
+          "answer": "Proud, though she'd never admit she was worried.",
+          "wrong": ["She felt the coat was too heavy for summer.", "I studied there for two semesters in total.", "By train at first, and then on the night ferry."],
+          "why": "The question asks about feelings, and the reply describes them.",
+          "d": 3
+        },
+        {
+          "say": "Is there any chance you could swap lab slots with me next week?",
+          "answer": "That depends. Which day is yours?",
+          "wrong": ["Yes, I took a chance and it worked.", "The lab was much colder last week.", "No, there's only one slot for coins."],
+          "why": "The reply neither accepts nor refuses but asks for the information needed to decide.",
+          "d": 3
+        },
+        {
+          "say": "The economics lecture was packed today.",
+          "answer": "It always is before an exam.",
+          "wrong": ["I packed mine last night.", "He left it in the lecture hall.", "It's cheaper to buy a larger pack."],
+          "why": "The comment on the crowd is matched by an explanation of when crowds occur.",
+          "d": 3
+        },
+        {
+          "say": "Do I need an appointment to have this document witnessed?",
+          "answer": "No, just come by with some identification.",
+          "wrong": ["Yes, I saw the whole thing happen.", "She was appointed only last month.", "The document is about twelve pages long."],
+          "why": "The yes/no question about an appointment is answered along with what to bring.",
+          "d": 2
+        },
+        {
+          "say": "Why don't you ask Hyun-woo to be second author?",
+          "answer": "I already have, but he says he didn't do enough.",
+          "wrong": ["Because the second chapter is the longest one.", "He wrote to me from Seoul only a second ago.", "I don't know who the author of that novel is."],
+          "why": "The suggestion has already been followed, and the reply reports the result.",
+          "d": 4
+        },
+        {
+          "say": "These boots are supposed to be waterproof.",
+          "answer": "I'd take them back to the store.",
+          "wrong": ["I suppose we could walk there.", "Yes, the water here is safe to drink.", "There's no proof that he did it."],
+          "why": "The speaker implies that the boots leak, and the reply advises returning them.",
+          "d": 4
+        },
+        {
+          "say": "When will the interlibrary loan get here?",
+          "answer": "It could be Thursday, if we're lucky.",
+          "wrong": ["At the desk beside the main stairs.", "You can borrow up to six at a time.", "From a college on the west coast."],
+          "why": "\"When\" asks for a time, and the reply gives a likely day.",
+          "d": 2
+        },
+        {
+          "say": "You're not going to the glacier hike in those sneakers, are you?",
+          "answer": "Why, are they that bad?",
+          "wrong": ["No, I went there last year.", "Yes, it's a very old glacier.", "They were half price, too."],
+          "why": "The remark is a warning about unsuitable shoes, and the reply asks about the seriousness of the problem.",
+          "d": 4
+        },
+        {
+          "say": "Would you mind if I recorded our interview for my family history project?",
+          "answer": "Go ahead, but let me close the window first.",
+          "wrong": ["I don't remember much about history at school.", "The record was broken again only last summer.", "Yes, the interview went better than I expected."],
+          "why": "The reply gives permission and removes a source of noise.",
+          "d": 3
+        }
+      ],
+      "conversations": [
+        {
+          "title": "An ambiguous gel",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [
+            { "name": "Tamsin", "role": "student", "voice": "F" },
+            { "name": "Professor Iyer", "role": "genetics professor", "voice": "M" }
+          ],
+          "lines": [
+            ["Tamsin", "Professor Iyer, could you look at this? I was testing whether the plants carry the resistance gene. There's a band in the right place, but it's really faint."],
+            ["Professor Iyer", "Hmm. Very faint. What did the control do, the sample with no plant material in it?"],
+            ["Tamsin", "That's what's bothering me. I think there's a shadow there too. But it might be my eyes."],
+            ["Professor Iyer", "I see it as well. So what does that tell you?"],
+            ["Tamsin", "That something got into my chemicals, maybe? In which case the plant result could be, well, nothing."],
+            ["Professor Iyer", "Could be nothing, could be real. This picture can't decide it."],
+            ["Tamsin", "I was hoping to put it in Friday's presentation as a weak positive."],
+            ["Professor Iyer", "I'd call it unclear, because that's what it is. Now, open fresh chemicals, use the filtered tips, and run everything again, control included."],
+            ["Tamsin", "That won't be done by Friday."],
+            ["Professor Iyer", "Then on Friday you tell us what you're repeating, and why. People learn more from that than from a weak positive."]
+          ],
+          "questions": [
+            {
+              "q": "Why is the result difficult to interpret?",
+              "skill": "relationship",
+              "answer": "The control also seems to show a band.",
+              "wrong": ["The band has appeared in the wrong place.", "The student forgot to include a control.", "The photograph of the result is damaged."],
+              "why": "A sample with no plant material should show nothing, but both speakers see a faint shadow in it.",
+              "d": 4
+            },
+            {
+              "q": "What does the professor want the student to do on Friday?",
+              "skill": "detail",
+              "answer": "Explain why the test has to be done again",
+              "wrong": ["Present the finding as a weak positive result", "Postpone her talk until the new test is ready", "Show the class how to filter the chemicals"],
+              "why": "He says that on Friday she should tell the group what she is repeating and why.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Whose name comes first?",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [
+            { "name": "Nadia", "role": "student", "voice": "F" },
+            { "name": "Oscar", "role": "student", "voice": "M" }
+          ],
+          "lines": [
+            ["Oscar", "So before we send this article off, we should probably talk about, um, whose name goes first."],
+            ["Nadia", "I assumed we'd just go alphabetically. That's how they do it in economics, mostly."],
+            ["Oscar", "Right, but we're submitting to a sociology journal. There, people read the first name as the one who did most of the work."],
+            ["Nadia", "Oh. Well, you ran all the interviews. But I did the analysis and wrote, what, two thirds of the text?"],
+            ["Oscar", "I know. I'm not saying it should be me. I'm saying the alphabet would put me first, and that'd be misleading."],
+            ["Nadia", "Wait, you're arguing against yourself?"],
+            ["Oscar", "I suppose I am. You could go first, and we add a line at the end about who did what."],
+            ["Nadia", "The journal has a section for that, actually. I like it. And if the second article comes out of your interviews, you lead on that one."],
+            ["Oscar", "Let's put that in an email, so nobody has to remember it."]
+          ],
+          "questions": [
+            {
+              "q": "Why does the man object to alphabetical order?",
+              "skill": "relationship",
+              "answer": "Readers would think that he had contributed more than he did.",
+              "wrong": ["His name would come last although he ran the interviews.", "Economics journals no longer list their authors in that way.", "The journal has asked them to choose a different order."],
+              "why": "The alphabet would put him first, and in sociology that suggests he did most of the work.",
+              "d": 4
+            },
+            {
+              "q": "What will the speakers probably do next?",
+              "skill": "prediction",
+              "answer": "Write down what they have agreed",
+              "wrong": ["Begin a new series of interviews", "Ask the journal's editor for advice", "Rewrite the analysis together"],
+              "why": "The man suggests recording the arrangement in an email so nobody has to remember it.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Signing too early",
+          "setting": "Listen to a conversation at a university legal clinic.",
+          "speakers": [
+            { "name": "Notary", "role": "notary", "voice": "F" },
+            { "name": "Andrei", "role": "student", "voice": "M" }
+          ],
+          "lines": [
+            ["Notary", "Good morning. What can I do for you?"],
+            ["Andrei", "I need this form notarized. My aunt's selling an apartment that we own together, and I can't travel, so she's going to sign for me."],
+            ["Notary", "A power of attorney, then. May I see it? Oh, you've already signed it."],
+            ["Andrei", "Yes, last night. I wanted to save time."],
+            ["Notary", "That's the one thing I can't accept, I'm afraid. I have to watch you sign. That's really all a notary certifies, that it was you and you did it willingly."],
+            ["Andrei", "So I need a new copy. Is there a printer here?"],
+            ["Notary", "There's one in the hall. And while you're at it, look at paragraph four. It gives your aunt power over all your property, not just the apartment."],
+            ["Andrei", "Seriously? I got it from a website."],
+            ["Notary", "I can't give you legal advice myself, but one of the student advisers next door can help you narrow it."],
+            ["Andrei", "Okay. I'll talk to them first, and then I'll print it."],
+            ["Notary", "Good idea. I'm here until one."]
+          ],
+          "questions": [
+            {
+              "q": "Why can't the notary accept the form as it is?",
+              "skill": "detail",
+              "answer": "It was signed when she was not present.",
+              "wrong": ["It was downloaded from an unofficial website.", "It does not include his aunt's signature.", "It was written for a different kind of property."],
+              "why": "She must watch him sign, but he had already signed the form the night before.",
+              "d": 3
+            },
+            {
+              "q": "What problem does the notary point out in paragraph four?",
+              "skill": "detail",
+              "answer": "It would give the student's aunt too much authority.",
+              "wrong": ["It would make the student pay part of his aunt's taxes.", "It would prevent the apartment from being sold.", "It would require the student to travel in person."],
+              "why": "The paragraph covers all his property, not only the apartment.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Legal clinic hours",
+          "setting": "Listen to an announcement at a student center.",
+          "voice": "M",
+          "text": "Attention, please. The student legal clinic has new opening hours starting this Monday. Because so many of you have classes in the daytime, we're closing on Wednesday mornings and opening on Tuesday and Thursday evenings instead, from five until eight. Evening visits are for short questions only, things like rental contracts, parking fines and lost deposits. If your problem is more complicated, an immigration matter, for example, please book a daytime appointment, since our specialist lawyer only works until four. The service is still free, and whatever you tell us stays private, even from the university. One more tip. Bring every document you have, including the ones you think don't matter. You'd be surprised how often those turn out to be the important ones.",
+          "questions": [
+            {
+              "q": "Why should students with immigration problems come during the day?",
+              "skill": "relationship",
+              "answer": "The expert they need is not there in the evening.",
+              "wrong": ["Their documents can only be copied before four.", "The evening service is not kept private.", "They have to pay more for an evening visit."],
+              "why": "Complicated matters need the specialist lawyer, who works only until four.",
+              "d": 3
+            },
+            {
+              "q": "What advice does the speaker give about documents?",
+              "skill": "detail",
+              "answer": "Bring even those that seem unimportant.",
+              "wrong": ["Send them to the clinic before the visit.", "Show them to the university office first.", "Keep the originals in a safe place at home."],
+              "why": "He says to bring every document, including the ones that seem not to matter.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Glacier photography lecture",
+          "setting": "Listen to an announcement at a university.",
+          "voice": "F",
+          "text": "Before you go, here's something for your calendars. Next Wednesday at six, the photographer Solveig Dahl will be here to talk about her work on glaciers in Norway and Iceland. Now, you may be expecting an hour of beautiful pictures, and you'll get some. But what makes her project special is patience. She has gone back to the same spots, on the same date, every year for fifteen years, so you can watch the ice pull back from one image to the next. Our own researchers have used her photographs to check measurements taken by satellite. The talk is in the Arts Theater and not in our building, and it's likely to fill up, so reserve a seat online. Geography students can get in fifteen minutes early.",
+          "questions": [
+            {
+              "q": "According to the speaker, what makes the photographer's work special?",
+              "skill": "detail",
+              "answer": "She has recorded the same places over many years.",
+              "wrong": ["She has visited more glaciers than anyone else has.", "She takes her pictures with the help of satellites.", "She photographs places that researchers cannot reach."],
+              "why": "She returned to the same spots on the same date every year for fifteen years.",
+              "d": 3
+            },
+            {
+              "q": "Why does the speaker mention researchers at the university?",
+              "skill": "function",
+              "answer": "To show that the photographs have scientific value",
+              "wrong": ["To explain who invited the photographer to speak", "To announce that they will also give a short talk", "To encourage students to join a research trip"],
+              "why": "The researchers have used the photographs to check satellite measurements, so they are more than attractive images.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "Moral hazard",
+          "subject": "Economics",
+          "voice": "F",
+          "text": "Be honest. Have you ever driven a rental car a little less gently than your own? If so, you've met today's concept, which economists call moral hazard. The name sounds like an accusation, but it isn't really about bad character. It means that when somebody else bears the cost of a risk, people tend to take less care, or use more of whatever's being paid for.\n\nThe classic setting is insurance. In a large American experiment that began in the nineteen seventies, families were given different health plans. Those whose care was completely free visited doctors noticeably more often than those who paid a share themselves. And for the average person, the extra visits made little difference to health, although some of the poorest and sickest people did benefit from free care. So the lesson isn't simply, make everyone pay.\n\nNow, please don't confuse this with adverse selection. That's a problem that exists before the contract is signed: people who already know they're likely to need insurance are the keenest to buy it. Moral hazard comes afterward. The contract itself changes what people do.\n\nHow do insurers respond? They leave you with part of the risk. That's why your phone policy probably makes you pay the first fifty dollars of any repair. The aim isn't to punish you. It's to keep you holding the phone carefully. The same reasoning applies to banks, by the way. If a bank expects to be rescued whenever its loans go wrong, why would it lend cautiously? We'll look at that case on Thursday.",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "How protection from a cost can change people's behavior",
+              "wrong": ["Why insurance companies should be more strictly controlled", "How people decide which insurance contract to buy", "Why free health care leads to better health for everyone"],
+              "why": "The speaker defines moral hazard as taking less care or using more when someone else pays, and gives examples.",
+              "d": 3
+            },
+            {
+              "q": "What did the American experiment show about free health care?",
+              "skill": "detail",
+              "answer": "It increased doctor visits but had little effect on most people's health.",
+              "wrong": ["It reduced doctor visits because people became healthier over time.", "It harmed the poorest families because doctors had less time for them.", "It cost less than plans in which families paid a share of the price."],
+              "why": "Families with free care visited doctors more, yet the extra visits made little difference for the average person.",
+              "d": 3
+            },
+            {
+              "q": "How does adverse selection differ from moral hazard, according to the speaker?",
+              "skill": "relationship",
+              "answer": "It takes place before an agreement is made.",
+              "wrong": ["It affects banks and not insurance companies.", "It is caused by people's lack of information.", "It can be solved by making customers pay a share."],
+              "why": "She says adverse selection exists before the contract is signed, whereas moral hazard comes afterward.",
+              "d": 4
+            },
+            {
+              "q": "Why does the speaker mention a phone policy?",
+              "skill": "function",
+              "answer": "To illustrate how sharing a cost encourages care",
+              "wrong": ["To complain that repairs have become too expensive", "To show that small items are not worth insuring", "To prove that customers are often treated unfairly"],
+              "why": "Paying the first fifty dollars leaves the owner with part of the risk and keeps them careful.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Horizontal gene transfer",
+          "subject": "Biology",
+          "voice": "M",
+          "text": "You got your genes from your parents, and they got theirs from your grandparents. We call that vertical inheritance, down the family tree. Bacteria do this too when they divide. But they have a second method that would seem very strange at a family dinner. They can pick up genes from a neighbor, sometimes a neighbor of an entirely different species. That's horizontal gene transfer.\n\nIt happens in three main ways. A bacterium can absorb loose DNA left behind by dead cells. A virus can carry a piece of DNA from one cell to another by accident. Or two bacteria can make direct contact, and one passes a copy of a small ring of DNA to the other. That last route is particularly worrying in hospitals, because those rings often carry genes for resisting antibiotics.\n\nThink about what that means. If resistance could spread only vertically, one lucky bacterium would have to outgrow all the rest. With horizontal transfer, a harmless species living quietly in your gut can hand its resistance to a dangerous one that's just passing through. That's why doctors worry about antibiotic use in general, not only its effect on the germ they're trying to kill.\n\nIn animals this kind of transfer is much rarer, but it isn't unknown. Certain aphids, tiny insects that feed on plants, are red because of color genes that their ancestors acquired from a fungus.\n\nAll of this makes trouble for one of biology's favorite pictures. For bacteria, the tree of life, with its neatly separating branches, looks in places more like a net.",
+          "questions": [
+            {
+              "q": "What does the speaker mainly discuss?",
+              "skill": "main_idea",
+              "answer": "The movement of genes between organisms that are not parent and offspring",
+              "wrong": ["The reasons that some species of bacteria are harmless to human beings", "The development of new antibiotics for use against hospital infections", "The ways in which viruses cause disease in both bacteria and insects"],
+              "why": "He defines horizontal gene transfer, explains its routes and describes its consequences.",
+              "d": 3
+            },
+            {
+              "q": "Why is direct contact between bacteria a special concern in hospitals?",
+              "skill": "relationship",
+              "answer": "It can pass on the ability to survive antibiotics.",
+              "wrong": ["It allows viruses to enter the bacteria more easily.", "It makes harmless bacteria divide at a faster rate.", "It leaves loose DNA on instruments and surfaces."],
+              "why": "The small rings of DNA exchanged by contact often carry genes for antibiotic resistance.",
+              "d": 3
+            },
+            {
+              "q": "What does the speaker imply about antibiotics?",
+              "skill": "inference",
+              "answer": "Their effect on harmless bacteria can eventually matter for disease.",
+              "wrong": ["They should be given only when a virus is known to be present.", "They are the original source of most resistance genes.", "They work less well on bacteria that live in the gut."],
+              "why": "Harmless gut species can become resistant and pass resistance to a dangerous one, so all antibiotic use matters.",
+              "d": 5
+            },
+            {
+              "q": "Why does the speaker compare the tree of life to a net?",
+              "skill": "function",
+              "answer": "To suggest that genes can link branches that had separated",
+              "wrong": ["To suggest that most bacteria are now closely connected to insects", "To show that biologists have identified all of the branches", "To explain how bacteria trap DNA left by dead cells"],
+              "why": "Exchange between different species creates cross connections, so the branches do not simply separate.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "respond": [
+        {
+          "say": "Can you tell me where the archive is?",
+          "answer": "In the basement, next to the map room.",
+          "wrong": ["It's open every day except Monday.", "Yes, I told him about it yesterday.", "They're mostly letters and diaries."],
+          "why": "The speaker wants to know a location, and the reply gives it.",
+          "d": 1
+        },
+        {
+          "say": "Did you bring the sleeping bags?",
+          "answer": "They're already in the van.",
+          "wrong": ["I slept for nine hours.", "It's a big blue bag.", "Yes, I'm really tired."],
+          "why": "The reply implies yes by saying where the bags are.",
+          "d": 2
+        },
+        {
+          "say": "I'm sorry I missed your sister's wedding.",
+          "answer": "Don't worry, I'll show you the photos.",
+          "wrong": ["No, she doesn't have a sister.", "Yes, the bus was missed again.", "It's on the third of next month."],
+          "why": "The apology is accepted, and the speaker offers to share the photographs.",
+          "d": 2
+        },
+        {
+          "say": "How many people can stay at the field station?",
+          "answer": "Twelve, if two of them sleep on the sofa.",
+          "wrong": ["For three nights, starting on Friday.", "You can get there on the number six bus.", "The people there are very friendly."],
+          "why": "\"How many\" asks for a number of people.",
+          "d": 2
+        },
+        {
+          "say": "Let's have lunch by the lake today.",
+          "answer": "Isn't it a bit windy for that?",
+          "wrong": ["I had lunch there yesterday.", "The lake is thirty meters deep.", "Yes, it was really delicious."],
+          "why": "The reply reacts to the suggestion by raising a doubt about the weather.",
+          "d": 3
+        },
+        {
+          "say": "Whose notebook is this on the windowsill?",
+          "answer": "It might be Leo's. He was sitting there.",
+          "wrong": ["I bought it at the campus store for two dollars.", "You can open the window if you like.", "I'll make a note of it right away."],
+          "why": "\"Whose\" asks about the owner, and the reply suggests one.",
+          "d": 2
+        },
+        {
+          "say": "My professor wants me to repeat the whole experiment.",
+          "answer": "That's annoying. How long will it take?",
+          "wrong": ["Could you repeat the question, please?", "He's a professor of modern history.", "Yes, the experience was very useful."],
+          "why": "The reply shows sympathy and asks about the extra work.",
+          "d": 2
+        },
+        {
+          "say": "Should I print the form or fill it in online?",
+          "answer": "Online is faster.",
+          "wrong": ["Yes, you should.", "The form is blue.", "I filled the tank."],
+          "why": "The question offers two methods, and the reply recommends one.",
+          "d": 1
+        },
+        {
+          "say": "Isn't the museum free on Sundays?",
+          "answer": "Only for students, I'm afraid.",
+          "wrong": ["I'm free on Sunday afternoon.", "Sunday was a lovely day.", "It's a museum of science."],
+          "why": "The reply corrects the idea by limiting free entry to students.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Supplies for the station",
+          "setting": "Listen to a telephone conversation between a student and a field station manager.",
+          "speakers": [
+            { "name": "Manager", "role": "field station manager", "voice": "M" },
+            { "name": "Chiara", "role": "student", "voice": "F" }
+          ],
+          "lines": [
+            ["Manager", "Ridge Field Station, Graham speaking."],
+            ["Chiara", "Hi, this is Chiara Moretti. Our geography group arrives on Monday, and I'm checking what we should bring."],
+            ["Manager", "Great. We have beds, blankets and a full kitchen. You need to bring your own food, though."],
+            ["Chiara", "All of it? Is there a store nearby?"],
+            ["Manager", "The nearest one is forty minutes away, and the road can close if it snows. I'd bring enough for two extra days."],
+            ["Chiara", "Good to know. What about ropes and helmets for the glacier?"],
+            ["Manager", "We've got helmets for everyone, but some of our ropes are old, and I'm waiting for new ones. Can you borrow a few from your department?"],
+            ["Chiara", "I think so. I'll ask this afternoon."],
+            ["Manager", "Perfect. And tell everyone there's no phone signal here. We have a radio for emergencies."],
+            ["Chiara", "They won't like that, but I'll tell them. Thanks, Graham!"]
+          ],
+          "questions": [
+            {
+              "q": "Why does the manager suggest bringing extra food?",
+              "skill": "relationship",
+              "answer": "Snow could stop the group from reaching a store.",
+              "wrong": ["The station's kitchen will be closed on Monday.", "The store near the station is very expensive.", "More students may join the group later on."],
+              "why": "He says the store is forty minutes away and the road can close if it snows.",
+              "d": 2
+            },
+            {
+              "q": "What will the student try to borrow?",
+              "skill": "detail",
+              "answer": "Ropes",
+              "wrong": ["Helmets", "Blankets", "A radio"],
+              "why": "Some of the station's ropes are old, so she will ask her department for a few.",
+              "d": 1
+            }
+          ]
+        },
+        {
+          "title": "Grandfather's piano",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [
+            { "name": "Ruth", "role": "student", "voice": "F" },
+            { "name": "Dmitri", "role": "student", "voice": "M" }
+          ],
+          "lines": [
+            ["Ruth", "You look worried, Dmitri. What's up?"],
+            ["Dmitri", "My grandfather left me his piano. It's arriving next week, and I live on the fourth floor."],
+            ["Ruth", "Wow. Do you even play?"],
+            ["Dmitri", "A little. He taught me when I was small. That's why I can't just sell it."],
+            ["Ruth", "I understand. But will it fit up the stairs?"],
+            ["Dmitri", "I measured them last night. No chance. And my landlord says no music after eight."],
+            ["Ruth", "Hmm. You know the music building has practice rooms, right? One of them has been empty since they threw out the old piano."],
+            ["Dmitri", "You think they'd take mine?"],
+            ["Ruth", "They might keep it there while you're a student. You'd still own it, and other people could play it."],
+            ["Dmitri", "He would've loved that, actually. Who do I talk to?"],
+            ["Ruth", "The office on the ground floor. I'm going that way now, so come with me."]
+          ],
+          "questions": [
+            {
+              "q": "Why doesn't the man want to sell the piano?",
+              "skill": "inference",
+              "answer": "It reminds him of learning from his grandfather.",
+              "wrong": ["It is too old to be worth very much money.", "He needs it to practice for his music degree.", "His landlord has offered to look after it."],
+              "why": "He says his grandfather taught him on it when he was small and that is why he can't sell it.",
+              "d": 2
+            },
+            {
+              "q": "What does the woman suggest?",
+              "skill": "detail",
+              "answer": "Lending the piano to the music building",
+              "wrong": ["Moving to an apartment on a lower floor", "Asking the landlord to change the rules", "Buying a smaller piano for the apartment"],
+              "why": "She says the building might keep it in an empty practice room while he remains the owner.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Library recall policy",
+          "setting": "Listen to an announcement at a university library.",
+          "voice": "F",
+          "text": "Good evening, library users. Please listen to an important change about borrowed books. Until now, you could keep a book for the full four weeks, even if someone else wanted it. From the first of March, that's different. If another reader asks for your book, we'll send you an email, and you'll have seven days to bring it back. If you don't, you'll pay a fine of one dollar a day. If nobody asks for the book, nothing changes, and you can still renew it online. So please check your university email often, even during the break. If you're away and can't return a book, tell us before the seven days are over, and we'll try to help.",
+          "questions": [
+            {
+              "q": "What is the announcement mainly about?",
+              "skill": "main_idea",
+              "answer": "A new rule for books that other people need",
+              "wrong": ["A new way to renew books on the internet", "A shorter loan period for all library books", "A change in opening hours during the break"],
+              "why": "It explains that a book requested by another reader must now be returned within seven days.",
+              "d": 2
+            },
+            {
+              "q": "What should students do if they are away when a book is requested?",
+              "skill": "detail",
+              "answer": "Contact the library within a week",
+              "wrong": ["Renew the book on the website", "Pay the fine before they leave", "Ask the other reader to wait"],
+              "why": "They should tell the library before the seven days are over.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Gifts to the archive",
+          "setting": "Listen to an announcement at a meeting of former students.",
+          "voice": "M",
+          "text": "Welcome back to the university, everyone! It's lovely to see so many former students here. I work in the university archive, and I have a small request. Next year the university will be one hundred years old, and we're preparing an exhibition about student life. We have plenty of official photographs, but very few things from students themselves. So if you have old letters, posters, concert tickets or even a student diary, we'd love to see them. You can give them to us, or we can make a digital copy and return the original to you. Please don't clean or repair anything first, because that can cause damage. Come and find me at the table near the coffee, and I'll give you a form.",
+          "questions": [
+            {
+              "q": "What does the speaker want people to give or lend?",
+              "skill": "detail",
+              "answer": "Personal items from their student days",
+              "wrong": ["Money for a new exhibition building", "Official photographs of the university", "Ideas for a hundredth birthday party"],
+              "why": "He asks for things from students themselves, such as letters, posters and diaries.",
+              "d": 2
+            },
+            {
+              "q": "What should people avoid doing?",
+              "skill": "detail",
+              "answer": "Trying to repair old objects",
+              "wrong": ["Making digital copies at home", "Asking for their things back", "Taking a form from the table"],
+              "why": "He says not to clean or repair anything because that can cause damage.",
+              "d": 1
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "respond": [
+        {
+          "say": "I'm starting to think we were a bit hasty in signing that agreement.",
+          "answer": "There's a two-week period for changing our minds, you know.",
+          "wrong": ["I agree, the sign should be a little higher up.", "It starts at nine, so there's no need to hurry.", "She signed her name at the bottom of each page."],
+          "why": "The speaker regrets signing, and the reply points out that the decision can still be reversed.",
+          "d": 4
+        },
+        {
+          "say": "Were you aware that the department stopped funding conference travel?",
+          "answer": "So that's why my request went unanswered.",
+          "wrong": ["Yes, I'll wear something a bit more formal.", "The train stopped twice along the way.", "It was founded about sixty years ago."],
+          "why": "The reply shows that the news is new and explains something puzzling to the speaker.",
+          "d": 4
+        },
+        {
+          "say": "If it were up to me, everyone on the team would get equal credit.",
+          "answer": "Even the ones who never showed up?",
+          "wrong": ["No, it's up on the second floor.", "I'd prefer to pay for it in cash.", "The two teams are equally strong."],
+          "why": "The reply challenges the idea of equal credit by pointing to people who did not take part.",
+          "d": 5
+        }
+      ],
+      "conversations": [
+        {
+          "title": "The river between two districts",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [
+            { "name": "Joaquin", "role": "student", "voice": "M" },
+            { "name": "Professor Sundaram", "role": "economics professor", "voice": "F" }
+          ],
+          "lines": [
+            ["Joaquin", "Professor Sundaram, I want to find out whether land titles make farmers invest more. But obviously I can't hand out titles at random."],
+            ["Professor Sundaram", "No, that'd be an expensive term paper. So you need someone to have done it for you, more or less by accident."],
+            ["Joaquin", "I think I've found that. In the nineties a government program gave out titles in one district, then ran out of money before it reached the district across the river."],
+            ["Professor Sundaram", "Now that's promising. Why did they begin on that side?"],
+            ["Joaquin", "Does that matter? They had to begin somewhere."],
+            ["Professor Sundaram", "It matters more than anything else you've told me. Suppose they chose it because the farms there were already doing better."],
+            ["Joaquin", "Then I'd be measuring the old difference and calling it the effect of titles."],
+            ["Professor Sundaram", "Right. If they flipped a coin, wonderful. If the minister's cousin lived there, less wonderful."],
+            ["Joaquin", "There are farm surveys from before the program. I could check whether the two sides looked alike."],
+            ["Professor Sundaram", "Do that first, before you calculate anything else. If they did, you may have a very nice paper."]
+          ],
+          "questions": [
+            {
+              "q": "Why is the student interested in the two districts?",
+              "skill": "relationship",
+              "answer": "Chance events may have created a useful comparison.",
+              "wrong": ["Farmers there were paid to take part in an experiment.", "They have received more government money than others.", "The river between them affects the quality of the soil."],
+              "why": "Only one district received titles because the money ran out, which resembles an experiment that happened by accident.",
+              "d": 4
+            },
+            {
+              "q": "Why does the professor mention the minister's cousin?",
+              "skill": "function",
+              "answer": "To give an example of a choice that was not random",
+              "wrong": ["To suggest a person whom the student could interview", "To criticize the government for wasting public money", "To explain why the program ended earlier than planned"],
+              "why": "A district picked for personal reasons might differ from the other from the start, unlike one chosen by flipping a coin.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "When an adviser moves",
+          "setting": "Listen to a conversation between a student and a university ombudsperson.",
+          "speakers": [
+            { "name": "Ombudsperson", "role": "university ombudsperson", "voice": "M" },
+            { "name": "Zeynep", "role": "doctoral student", "voice": "F" }
+          ],
+          "lines": [
+            ["Ombudsperson", "Come in, have a seat. Whatever you say here stays here, unless you ask me to act on it."],
+            ["Zeynep", "Thank you. It's my adviser. She's moving to a university in Canada in January, and she's, well, assuming I'll go with her."],
+            ["Ombudsperson", "And you'd prefer not to?"],
+            ["Zeynep", "My husband works here. And I've only got a year left. But all my samples are in her lab, and I'm afraid that if I say no, she'll lose interest in me."],
+            ["Ombudsperson", "Has she said anything like that?"],
+            ["Zeynep", "No, no. She's always been fair. I just haven't told her."],
+            ["Ombudsperson", "Okay. Then let me tell you what the rules give you. The university admitted you, not she, so the department must find you a supervisor here. She can also stay on as a second one from a distance."],
+            ["Zeynep", "And the samples?"],
+            ["Ombudsperson", "That's usually settled in a written agreement before anyone packs a box. I can sit in on that meeting if you'd like."],
+            ["Zeynep", "Maybe later. I think I should talk to her on my own first."],
+            ["Ombudsperson", "I was hoping you'd say that."]
+          ],
+          "questions": [
+            {
+              "q": "What is the student mainly worried about?",
+              "skill": "main_idea",
+              "answer": "Losing her adviser's support if she decides to stay",
+              "wrong": ["Finding work for her husband in another country", "Being made to repeat a year at a new university", "Having been treated unfairly by her adviser in the past"],
+              "why": "She fears that if she says no to moving, her adviser will lose interest in her.",
+              "d": 3
+            },
+            {
+              "q": "What does the ombudsperson imply at the end of the conversation?",
+              "skill": "attitude",
+              "answer": "A direct talk with the adviser is the best first step.",
+              "wrong": ["The student ought to have come to his office earlier.", "A formal meeting would probably fail without him.", "The student should wait until the samples are packed."],
+              "why": "He is pleased when she decides to speak to the adviser on her own before involving him.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "External examiner timetable",
+          "setting": "Listen to an announcement to final-year students.",
+          "voice": "M",
+          "text": "Could I have your attention for a moment? This concerns the oral examinations in June. As you know, our external examiner, Professor Castellanos, was going to be with us for the whole of the second week. She now has to be back in Madrid by Wednesday night, so everything planned for Thursday and Friday moves forward to the Monday or Tuesday. If your exam was already on one of the first three days, your time stands. The rest of you will get a new slot by email tonight. Now, I realize this costs some of you three days of preparation. If that puts you in real difficulty, because of another exam, say, reply by noon tomorrow and we'll arrange a video session with her the following week. Wanting more time to revise won't be enough, I'm afraid.",
+          "questions": [
+            {
+              "q": "Whose exam times will change?",
+              "skill": "detail",
+              "answer": "Students who were scheduled for the end of the week",
+              "wrong": ["Students who were scheduled for the Monday or Tuesday", "Students who had asked for a session by video", "Students who have another exam in the same week"],
+              "why": "Only the Thursday and Friday exams move; those on the first three days keep their times.",
+              "d": 3
+            },
+            {
+              "q": "Which student would most likely be offered a video session?",
+              "skill": "inference",
+              "answer": "One whose new slot clashes with a different exam",
+              "wrong": ["One who would like three more days to prepare", "One who feels nervous about meeting the examiner", "One who replies to the email on the day of the exam"],
+              "why": "Another exam counts as real difficulty, whereas wanting more revision time does not.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "How fjords form",
+          "subject": "Geography",
+          "voice": "F",
+          "text": "On a map, a fjord looks like a crack in the coast, as if the land had simply split. It hadn't. A fjord is a valley that ice dug and the sea later moved into.\n\nIt often begins with an ordinary river valley. During an ice age, a glacier fills it, and because that ice may be a kilometer or more thick, it presses down on its bed with enormous force. And here's the crucial difference between ice and a river. A river can't cut much below sea level, because once it reaches the sea it has nowhere further to fall. A thick glacier can keep grinding its bed far below the level of the sea. Parts of the Sognefjord in Norway are about thirteen hundred meters deep. No river did that.\n\nNow, you'd expect the deepest point to be at the mouth, wouldn't you? It's usually the opposite. Near the coast the glacier could spread out, and it began to float, so it lost its grip on the rock. The result is a shallow threshold at the entrance, called a sill, sometimes with rubble dropped on top of it. Then the ice melted, and the ocean came in over the sill.\n\nThat threshold still matters today. It limits how easily deep water inside the fjord is exchanged with the open sea, so in some fjords the bottom water stays there for years and runs short of oxygen. Very little lives in it. But for geologists that's a gift, because mud settles there undisturbed, layer upon layer, and preserves a record of the past.",
+          "questions": [
+            {
+              "q": "What does the speaker emphasize about the difference between rivers and glaciers?",
+              "skill": "relationship",
+              "answer": "Only glaciers can cut deeply below the level of the sea.",
+              "wrong": ["Only rivers can create the first shape of a coastal valley.", "Glaciers move faster than rivers when they approach the coast.", "Rivers carry away rock that glaciers have already loosened."],
+              "why": "A river cannot cut much below sea level, but a thick glacier can keep grinding far below it.",
+              "d": 3
+            },
+            {
+              "q": "Why does the speaker mention the Sognefjord?",
+              "skill": "function",
+              "answer": "To provide evidence that ice carved the valley",
+              "wrong": ["To identify a fjord that has an unusual sill", "To explain where the word \"fjord\" comes from", "To show that some fjords have no sea water"],
+              "why": "Its depth of about thirteen hundred meters could not have been produced by a river.",
+              "d": 3
+            },
+            {
+              "q": "According to the speaker, why is a fjord often shallow at its entrance?",
+              "skill": "detail",
+              "answer": "The glacier wore away less rock there because it spread and floated.",
+              "wrong": ["The sea has filled the entrance with sand since the ice melted.", "The rock near the coast was harder than the rock farther inland.", "The land at the entrance rose after the weight of the ice was gone."],
+              "why": "Near the coast the ice could spread out and began to float, so it lost its grip on the rock.",
+              "d": 4
+            },
+            {
+              "q": "What does the speaker imply about the mud at the bottom of some fjords?",
+              "skill": "inference",
+              "answer": "It is undisturbed partly because few creatures live there.",
+              "wrong": ["It contains more living things than the water above it.", "It gradually blocks the exchange of water with the sea.", "It is older than the glacier that shaped the valley."],
+              "why": "She links the lack of oxygen, and so of life, with mud that settles undisturbed in layers.",
+              "d": 5
+            }
+          ]
+        },
+        {
+          "title": "Cultural capital",
+          "subject": "Sociology",
+          "voice": "M",
+          "text": "Imagine two students arriving at the same university with the same grades. One grew up in a house full of books, where people argued about politics at dinner. She calls a professor by name, asks for an extension, and gets it. The other didn't know you could ask. Neither has more money in this story, and yet one of them clearly has more of something.\n\nThe French sociologist Pierre Bourdieu called that something cultural capital. He chose the word capital deliberately. Like money, it can be built up over time, passed on to children and exchanged for advantages. Bourdieu described three forms of it. There are objects, such as books and paintings. There are official qualifications. And, most important for us, there are habits that live inside a person: how you speak, what you find interesting, how comfortable you feel in a museum.\n\nNow, what makes that last form so powerful is that it doesn't look like an inheritance. If my uncle leaves me a house, everybody sees where it came from. If my parents spend eighteen years teaching me how to talk to people in authority, a teacher may simply conclude that I'm bright. Schools, Bourdieu argued, reward what they haven't taught, and then call the result talent.\n\nThe idea has its critics. Some say it treats working-class homes as if they were empty, when in fact they teach skills of their own, which schools fail to notice. I think that's a fair point, but notice that it doesn't sink the theory. It shifts the question, from what some children lack to what schools choose to value.",
+          "questions": [
+            {
+              "q": "Why does the speaker begin with a story about two students?",
+              "skill": "function",
+              "answer": "To show an advantage that grades and money do not explain",
+              "wrong": ["To show that professors prefer students who know a lot about politics", "To show that students from rich families obtain better grades", "To show that universities have unclear rules about extensions"],
+              "why": "The students have the same grades and neither has more money, yet one benefits from knowing how to ask.",
+              "d": 3
+            },
+            {
+              "q": "According to the speaker, why did Bourdieu use the word \"capital\"?",
+              "skill": "detail",
+              "answer": "It can be accumulated, handed down and turned into benefits.",
+              "wrong": ["It can be measured exactly and compared between families.", "It is owned mainly by people who live in large cities.", "It is lost quickly unless it is used in business."],
+              "why": "He says that, like money, it can be built up, passed on to children and exchanged for advantages.",
+              "d": 3
+            },
+            {
+              "q": "What makes personal habits an especially powerful form of cultural capital?",
+              "skill": "relationship",
+              "answer": "They are easily mistaken for natural ability.",
+              "wrong": ["They cost parents more than an education does.", "They can be learned by any student within a short time.", "They are officially recognized by qualifications."],
+              "why": "A teacher may simply conclude that the child is bright, because the habits do not look like an inheritance.",
+              "d": 4
+            },
+            {
+              "q": "What is the speaker's opinion of the criticism he describes?",
+              "skill": "attitude",
+              "answer": "It is reasonable, and it refines the theory without destroying it.",
+              "wrong": ["It is unfair, because it misunderstands what Bourdieu had written.", "It is convincing enough for the theory to be given up altogether.", "It is popular, but there is not enough evidence to discuss it."],
+              "why": "He calls it a fair point that \"doesn't sink the theory\" but shifts the question to what schools value.",
+              "d": 5
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "writing": {
+    "build": [
+      {
+        "context": "How is your family tree coming along?",
+        "chunks": ["I still", "don't know", "where", "my grandmother", "was born"],
+        "answer": "I still don't know where my grandmother was born.",
+        "alternatives": [],
+        "why": "In the embedded question the subject \"my grandmother\" comes before \"was born\".",
+        "d": 3
+      },
+      {
+        "context": "Were the rules for the reading room clear?",
+        "chunks": ["the archivist", "explained", "which documents", "could be", "photographed", "without permission"],
+        "answer": "The archivist explained which documents could be photographed without permission.",
+        "alternatives": [],
+        "why": "\"Which documents\" is the subject of the embedded clause and is followed by the passive \"could be photographed\".",
+        "d": 4
+      },
+      {
+        "context": "That landscape looks amazing in your pictures.",
+        "chunks": ["the valley", "we hiked", "through", "was carved", "by", "a glacier"],
+        "extra": "it",
+        "answer": "The valley we hiked through was carved by a glacier.",
+        "alternatives": [],
+        "why": "\"We hiked through\" is a relative clause without a pronoun, so no extra \"it\" is needed before the passive verb.",
+        "d": 4
+      },
+      {
+        "context": "Why did your group come home two days early?",
+        "chunks": ["if", "the manager", "had ordered", "more fuel", "we could", "have stayed"],
+        "answer": "If the manager had ordered more fuel, we could have stayed.",
+        "alternatives": ["We could have stayed if the manager had ordered more fuel."],
+        "why": "An unreal past condition takes \"had ordered\" in the if-clause and \"could have stayed\" in the result clause.",
+        "d": 4
+      },
+      {
+        "context": "The legal clinic says one signature is still missing.",
+        "chunks": ["do you", "remember", "who agreed", "to sign", "the form", "as a witness"],
+        "extra": "did",
+        "answer": "Do you remember who agreed to sign the form as a witness?",
+        "alternatives": [],
+        "why": "\"Who\" is the subject of the embedded question, so the verb follows it directly without \"did\".",
+        "d": 4
+      },
+      {
+        "context": "Aren't you supposed to be at the ethics hearing?",
+        "chunks": ["my adviser", "told me", "that", "the hearing", "had been", "rescheduled"],
+        "answer": "My adviser told me that the hearing had been rescheduled.",
+        "alternatives": [],
+        "why": "Reported speech after \"told me\" uses the past perfect passive \"had been rescheduled\".",
+        "d": 3
+      },
+      {
+        "context": "Did the second experiment settle the question?",
+        "chunks": ["the results", "were", "less clear", "than", "we had", "hoped"],
+        "answer": "The results were less clear than we had hoped.",
+        "alternatives": [],
+        "why": "\"Less clear than\" makes a comparison and is completed by a clause with its own subject and verb.",
+        "d": 3
+      },
+      {
+        "context": "Where did Dana get such a beautiful instrument?",
+        "chunks": ["the piano", "was given", "to her", "by", "an elderly aunt"],
+        "answer": "The piano was given to her by an elderly aunt.",
+        "alternatives": ["The piano was given by an elderly aunt to her."],
+        "why": "In the passive, the receiver follows \"to\" and the giver follows \"by\".",
+        "d": 3
+      },
+      {
+        "context": "Will the book from the other library be here soon?",
+        "chunks": ["I'm not", "sure", "how long", "the loan", "will take", "to arrive"],
+        "extra": "does",
+        "answer": "I'm not sure how long the loan will take to arrive.",
+        "alternatives": [],
+        "why": "After \"how long\" the embedded question uses statement order: \"the loan will take\".",
+        "d": 3
+      },
+      {
+        "context": "Hello, Graduate Studies Office. How can I help?",
+        "chunks": ["could you", "find out", "whether", "the examiner", "has received", "my thesis"],
+        "answer": "Could you find out whether the examiner has received my thesis?",
+        "alternatives": [],
+        "why": "\"Whether\" introduces an embedded yes/no question in normal subject-verb order.",
+        "d": 3
+      }
+    ],
+    "email": {
+      "situation": "You are a graduate student in the biology department. Your research group and another group share one laboratory with a single high-powered microscope. For the past month, the other group has used the room during hours that were reserved for you, and polite conversations have not solved the problem. As a result, you have had to repeat an experiment. You decide to write to the head of the department, Professor Miriam Goldstein, about the conflict.",
+      "to": "Professor Miriam Goldstein, head of the biology department",
+      "requirements": ["Describe the scheduling problem", "Explain how it has affected your work", "Mention what you have already tried", "Suggest a fair solution"],
+      "sample": "Dear Professor Goldstein,\n\nI am writing to ask for your help with a scheduling conflict in Laboratory 3, which our group shares with Dr. Reyes's team.\n\nOver the past month, the room has been occupied on five occasions during hours reserved for us. Last Tuesday this meant that I could not examine my cell samples in time, and I had to repeat an experiment that had taken eight days to prepare.\n\nI have spoken with two members of the other group. They were friendly and explained that their own deadline is approaching, but the situation has not changed.\n\nI wonder whether an online booking calendar could be introduced, with each group guaranteed certain mornings and the remaining hours open to everyone. This would protect urgent work on both sides, and I would be glad to set it up myself.\n\nThank you for considering this. I am available to meet at any time that suits you.\n\nSincerely,\nElif Aydin"
+    },
+    "discussion": {
+      "course": "Sociology of Inequality",
+      "professor": {
+        "name": "Professor Achebe",
+        "text": "Parents pass many things to their children, and one of the most visible is wealth. Some people argue that large inheritances give a few individuals an unearned advantage and that the state should tax them heavily to fund opportunities for everyone. Others reply that families have a right to provide for their children. In your opinion, should inheritance be heavily taxed in order to promote equal opportunity? Explain your reasoning."
+      },
+      "students": [
+        {
+          "name": "Henrik",
+          "text": "I support a heavy tax. Nobody chooses their parents, so it seems unfair that one person starts adult life owning three houses while another starts with debts. If the money paid for good schools and university places, talented people from poor families would finally have a realistic chance to compete."
+        },
+        {
+          "name": "Soo-jin",
+          "text": "I disagree. My parents worked long hours for decades so that my brother and I would be secure, and they already paid tax on what they earned. Taking a large part of it again when they die would punish them for saving. People might simply spend everything instead."
+        }
+      ],
+      "sample": "I believe that large inheritances should be taxed, but the design of the tax matters more than its severity. Soo-jin's family, with savings from ordinary work, is not the real source of unequal opportunity, so I would allow each child to receive a generous amount tax-free and apply high rates only above that level. What neither Henrik nor Soo-jin mentions is that the richest families often avoid such taxes altogether by moving money abroad or into special funds. A heavy tax full of loopholes would then fall mainly on the middle class, which would increase resentment and not equality. For this reason, I would close those loopholes before raising any rates. A moderate tax that everyone actually pays would do more for poor children than a severe one that exists only on paper."
+    }
+  },
+  "speaking": {
+    "repeat": {
+      "scenario": "You are visiting an archive for the first time. Listen to the archivist explaining the rules and repeat what the archivist says.",
+      "voice": "F",
+      "sentences": [
+        "Please wash your hands first.",
+        "Pens are not allowed in here.",
+        "Turn each page slowly from the corner.",
+        "Large maps should always stay flat on the table.",
+        "Ask me for gloves if you want to handle old photographs.",
+        "Every folder has a number that you need to write on your request slip.",
+        "If you find a page that is torn, leave it where it is and let me know immediately."
+      ]
+    },
+    "interview": {
+      "topic": "Family, generations and society",
+      "intro": "Hello, and thanks for agreeing to talk with me. I'm interested in how different generations live together and learn from one another.",
+      "voice": "M",
+      "questions": [
+        "First, could you describe an older person in your family or community who has been important to you?",
+        "What is something that people of your generation do very differently from your grandparents' generation? How do you feel about that change?",
+        "In some places, adult children live with their parents for many years, while in others they leave home early. Which do you think is better for young people, and why?",
+        "In many countries the population is getting older. Who should be mainly responsible for the care of elderly people, their families or the government? Please explain your view."
+      ]
+    }
+  }
+}

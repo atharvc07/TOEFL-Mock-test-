@@ -1,0 +1,1158 @@
+{
+  "number": 9,
+  "title": "Deserts, Data and Democracy",
+  "topics": ["Environmental science", "History", "Astronomy", "Technology and society"],
+  "reading": {
+    "router": {
+      "completeWords": [
+        {
+          "title": "Life Without Rain",
+          "subject": "Environmental science",
+          "text": "Plants that live in deserts must survive long periods without rain. Some store water in thick stems that swell after a storm and shrink slowly as the supply is used. Others have roots that spread widely near the surface, so they can collect moisture before it disappears. Small leaves also reduce the amount of water lost to the hot air. Certain species avoid the dry season completely. Their seeds rest in the soil, sometimes for years, and grow only when enough rain has fallen.",
+          "d": 2
+        },
+        {
+          "title": "Books for Everyone",
+          "subject": "History",
+          "text": "For most of history, books were too expensive for ordinary people to own. Early libraries usually belonged to universities, religious groups, or wealthy families, and visitors needed permission to enter. In some towns, readers formed clubs and shared the cost of buying new titles. Only members who paid a fee could borrow them. During the nineteenth century, several governments allowed towns to use local taxes for libraries that were open to all. Reading then became possible for workers who had little money but a strong wish to learn.",
+          "d": 3
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Notice",
+          "title": "Student Council Election",
+          "text": "STUDENT COUNCIL ELECTION\n\nVoting opens Tuesday, April 14, at 8:00 a.m. and closes Thursday, April 16, at 6:00 p.m.\n\nHow to vote:\n- Online, through your student account, or\n- In person at the Union Building (Wednesday only)\n\nEvery student may vote for one president and up to three council members. Once a vote has been sent, it cannot be changed.\n\nMeet the candidates: Monday, April 13, 5:00 p.m., Main Hall. Questions may be sent in advance to elections@campus.example.\n\nCampaign posters must be taken down before voting begins.",
+          "questions": [
+            {
+              "q": "By when must candidates remove their posters?",
+              "skill": "inference",
+              "answer": "Tuesday morning",
+              "wrong": ["Monday at noon", "Wednesday evening", "Thursday at 6:00 p.m."],
+              "why": "Posters must come down before voting begins, and voting opens on Tuesday at 8:00 a.m.",
+              "d": 2
+            },
+            {
+              "q": "What is stated about voting?",
+              "skill": "detail",
+              "answer": "Votes can be cast in person on only one of the days.",
+              "wrong": ["Votes can be changed online until the election closes.", "Voters must choose three people to join the council.", "Voters have to attend the meeting with the candidates."],
+              "why": "In-person voting at the Union Building is available on Wednesday only.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "kind": "Email",
+          "title": "Your place is confirmed",
+          "text": "From: Data Skills Center\nTo: Emeka Obi\nSubject: Your place is confirmed: Making Sense of Data\nDate: February 2\n\nDear Emeka,\n\nWe are pleased to confirm your place in our one-day workshop.\n\nDate: Saturday, February 14\nTime: 9:30 a.m.–4:00 p.m.\nPlace: Room 3, Hopper Building (please note that this is not the room shown on the poster)\n\nYou will need your own laptop. Before the day, kindly install the free software using the link below. This takes about half an hour, and we will not have time to help with it in class.\n\nNo programming experience is assumed, but you should feel comfortable with ordinary spreadsheets.\n\nThere is a waiting list, so if you cannot attend, let us know by February 10 and we will offer your seat to someone else.\n\nBest wishes,\nGrace Lim",
+          "questions": [
+            {
+              "q": "What should Emeka do before February 14?",
+              "skill": "detail",
+              "answer": "Set up a program on his computer",
+              "wrong": ["Learn the basics of programming", "Collect a laptop from the center", "Pay for his place in the workshop"],
+              "why": "Participants are asked to install the free software before the day of the workshop.",
+              "d": 2
+            },
+            {
+              "q": "What can be inferred about the poster for the workshop?",
+              "skill": "inference",
+              "answer": "It gives a location that is no longer correct.",
+              "wrong": ["It was put up after all the places were taken.", "It does not mention the cost of the software.", "It lists a different date from the one in the email."],
+              "why": "Grace points out that Room 3 is not the room shown on the poster.",
+              "d": 2
+            },
+            {
+              "q": "Why does Grace mention a waiting list?",
+              "skill": "purpose",
+              "answer": "To explain why cancellations should be made in good time",
+              "wrong": ["To apologize because Emeka does not yet have a place", "To encourage Emeka to invite friends to the workshop", "To announce that the workshop will be offered again"],
+              "why": "If Emeka cannot come, early notice lets the center give the seat to someone on the list.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "title": "The Great Green Wall",
+          "subject": "Environmental science",
+          "text": "South of the Sahara lies the Sahel, a dry belt of grassland and farms that stretches across Africa. Droughts, overgrazing, and the clearing of trees have damaged much of its soil. In 2007 the African Union launched an ambitious response: a band of trees some 8,000 kilometers long, running from Senegal in the west to Djibouti in the east. It was called the Great Green Wall.\n\nThe image was powerful, but the early results were often disappointing. In some places, seedlings were planted where few people lived to water or protect them, and many died within a couple of seasons. Critics added that the plan rested on a misunderstanding. The desert does not simply advance like an army that can be stopped by a barrier; land loses its fertility in scattered patches, frequently because of how it is used.\n\nMeanwhile, farmers in parts of Niger were having success with a humbler technique. Beneath fields that looked bare, the roots of felled trees were still alive. Instead of clearing the new shoots each year, farmers selected some, pruned them, and allowed them to grow among the crops. The trees sheltered the soil from wind, supplied firewood and animal feed, and cost almost nothing. In neighboring Burkina Faso, others restored hard ground by digging small pits that collected rainwater and manure.\n\nSuch experiences helped to change the project itself. The name has survived, but the goal is now less a wall than a mosaic of restored farms, pastures, and woodland. Progress remains uneven, and funding and security are constant concerns. Still, the shift illustrates a broader lesson: restoration tends to last when the people who live on the land have a reason to look after it.",
+          "questions": [
+            {
+              "q": "What is the main idea of the passage?",
+              "skill": "main_idea",
+              "answer": "A large environmental project was reshaped by lessons from local practice.",
+              "wrong": ["A line of trees has prevented the Sahara from spreading toward the south.", "A plan to restore land in Africa was abandoned because of a lack of money.", "A traditional method of farming has caused serious damage to dry regions."],
+              "why": "The passage shows how early failures and the success of farmers' methods changed the goal of the Great Green Wall.",
+              "d": 3
+            },
+            {
+              "q": "According to the passage, why did many of the first seedlings die?",
+              "skill": "detail",
+              "answer": "There were not enough people nearby to care for them.",
+              "wrong": ["They were eaten by animals that belonged to farmers.", "They belonged to species that came from wetter areas.", "They were planted too close to one another in rows."],
+              "why": "Seedlings were planted where few people lived to water or protect them.",
+              "d": 2
+            },
+            {
+              "q": "Why does the author compare the desert to an army?",
+              "skill": "purpose",
+              "answer": "To describe a mistaken view of how land is lost",
+              "wrong": ["To emphasize how rapidly the Sahara is growing", "To suggest that conflict has damaged the region", "To praise the determination of the first planners"],
+              "why": "The author says the desert does not simply advance like an army; damage appears in scattered patches.",
+              "d": 3
+            },
+            {
+              "q": "What is the function of the third paragraph?",
+              "skill": "organisation",
+              "answer": "It presents alternatives that worked better than the original approach.",
+              "wrong": ["It provides evidence that supports the critics of modern farming methods.", "It explains the scientific reasons why the earliest trees did not survive.", "It lists the countries that have refused to take part in the project."],
+              "why": "It describes low-cost methods in Niger and Burkina Faso that succeeded, in contrast to the failures just discussed.",
+              "d": 3
+            },
+            {
+              "q": "The word \"uneven\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "varying from place to place",
+              "wrong": ["impossible to measure", "faster than expected", "limited to flat ground"],
+              "why": "Progress that is uneven is good in some places and poor in others.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "News, Coffee, and Argument",
+          "subject": "History",
+          "text": "In the 1650s a new kind of business appeared in Oxford and London. For a penny, a customer could enter a room, sit at a long shared table, drink a cup of hot, bitter coffee, and stay as long as he liked. Within a few decades, the capital had hundreds of such places.\n\nThe coffee mattered less than the company. Unlike the tavern, the coffee house sold a drink that sharpened the mind instead of clouding it. Newspapers and pamphlets were left on the tables, and since not everyone could read well or afford to buy them, items were often read aloud and then disputed. Strangers of different ranks were expected to sit wherever there was space. Contemporary writers joked that for a penny one could gain the education of a university.\n\nParticular houses attracted particular crowds. Merchants and ship owners gathered at Edward Lloyd's to exchange news of voyages, and the insurance market that bears his name grew out of those meetings. Scientists, poets, and politicians had their own favorites.\n\nThe authorities were uneasy. In 1675 King Charles II ordered the coffee houses to close, complaining that false reports were being spread in them. The protest was so strong that the order was withdrawn within days.\n\nIt would be a mistake, however, to imagine perfect equality. Women might own or work in a coffee house, but they were rarely welcome in its debates, and the very poor had neither the penny nor the time. Even so, the habit of discussing public affairs outside the court and the church had taken root, and it proved difficult to remove.",
+          "questions": [
+            {
+              "q": "What does the passage say about newspapers in coffee houses?",
+              "skill": "detail",
+              "answer": "They were shared by being read out to others.",
+              "wrong": ["They were sold at the door for one penny.", "They were written by customers at the tables.", "They were checked by officials before use."],
+              "why": "Because some people could not read well or buy papers, items were often read aloud.",
+              "d": 2
+            },
+            {
+              "q": "Why does the author mention Edward Lloyd's coffee house?",
+              "skill": "purpose",
+              "answer": "To give an example of a lasting institution that began in one",
+              "wrong": ["To show that merchants were wealthier than other customers", "To explain how coffee was first brought to England by ship", "To describe a coffee house that the king attempted to protect"],
+              "why": "The author notes that the insurance market bearing his name grew out of meetings held there.",
+              "d": 3
+            },
+            {
+              "q": "What can be inferred about the king's order of 1675?",
+              "skill": "inference",
+              "answer": "It shows that the coffee houses had considerable public support.",
+              "wrong": ["It reduced the number of coffee houses in London for many years.", "It was a response to complaints made by the owners of taverns.", "It was meant to improve the accuracy of printed newspapers."],
+              "why": "Protest was so strong that the order was withdrawn within days, which indicates broad support.",
+              "d": 3
+            },
+            {
+              "q": "How does the last paragraph qualify the description given earlier?",
+              "skill": "relationship",
+              "answer": "It points out that some groups were largely left out.",
+              "wrong": ["It claims that the debates had little lasting effect.", "It argues that the coffee was too costly for merchants.", "It suggests that contemporary writers disliked the places."],
+              "why": "After describing mixed company, the author notes that women and the very poor rarely took part.",
+              "d": 3
+            },
+            {
+              "q": "The word \"uneasy\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "worried",
+              "wrong": ["divided", "curious", "ashamed"],
+              "why": "The king's attempt to close the houses shows that the authorities were concerned about them.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "completeWords": [
+        {
+          "title": "Can You Trust the Stars?",
+          "subject": "Technology and society",
+          "text": "Before buying something online, many people read what other customers have written. A good review can help a small shop find new buyers, while a bad one may drive them away. However, not every review is honest. Some companies pay people to praise their products, and others post unfair comments about a rival. Websites try to remove false reviews, but the work is difficult. Careful shoppers read several opinions and look for details that only a real user would know.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Event information",
+          "title": "Alive in the Desert",
+          "text": "ALIVE IN THE DESERT\nA new exhibition at the University Museum\nMarch 2 – May 31\n\nHow do frogs sleep underground for months? Why do some beetles stand on their heads? Come and find out!\n\n- See more than 40 living plants and animals\n- Touch real snake skin\n- Try our heat room and feel a desert afternoon\n\nOpen Tuesday to Sunday, 10 a.m. to 5 p.m.\nTickets: $6 / free for students of this university\n\nGuided tours every Saturday at 11 a.m. No booking needed.",
+          "questions": [
+            {
+              "q": "What can visitors do at the exhibition?",
+              "skill": "detail",
+              "answer": "Experience how hot a desert can be",
+              "wrong": ["Watch a film about desert animals", "Touch a number of living snakes", "Buy plants that come from deserts"],
+              "why": "The heat room lets visitors feel a desert afternoon.",
+              "d": 2
+            },
+            {
+              "q": "When could someone join a guided tour?",
+              "skill": "detail",
+              "answer": "On Saturday, March 14, at 11 a.m.",
+              "wrong": ["On Sunday, March 15, at 11 a.m.", "On Saturday, June 6, at 11 a.m.", "On Saturday, April 4, at 3 p.m."],
+              "why": "Tours take place on Saturdays at 11 a.m., and the exhibition ends on May 31.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "Advertisement",
+          "title": "Room to rent for the summer",
+          "text": "ROOM TO RENT FOR THE SUMMER\nJune 1 – August 25\n\nI'm going home for the summer and looking for someone to take my room in a quiet three-bedroom apartment on Birch Street, ten minutes from campus by bike.\n\n- $420 a month, water and Internet included (electricity is extra, usually about $25)\n- Bed, desk, and closet stay in the room\n- Shared kitchen and bathroom\n- You would live with two friendly graduate students and one very lazy cat\n\nSorry, no smokers, and no more pets, please! The cat doesn't like company.\n\nYou can see the room any evening after six. Text Lucia at 555-0178.",
+          "questions": [
+            {
+              "q": "Why is the room available?",
+              "skill": "detail",
+              "answer": "Lucia will be away for the summer.",
+              "wrong": ["Lucia has bought her own apartment.", "Lucia is about to finish her degree.", "Lucia does not like living with a cat."],
+              "why": "She writes that she is going home for the summer and needs someone to take her room.",
+              "d": 1
+            },
+            {
+              "q": "What will the person who takes the room have to pay for separately?",
+              "skill": "detail",
+              "answer": "Electricity",
+              "wrong": ["Water", "Internet", "Furniture"],
+              "why": "Water and Internet are included and the furniture stays, but electricity is extra.",
+              "d": 1
+            },
+            {
+              "q": "Who would be the most suitable person for the room?",
+              "skill": "inference",
+              "answer": "A cyclist who does not smoke or own animals",
+              "wrong": ["A student who needs a place from May to July", "A dog owner who enjoys cooking with other people", "A person who would like to live completely alone"],
+              "why": "Smokers and additional pets are not accepted, and the campus is an easy bike ride away.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "completeWords": [
+        {
+          "title": "How Far Is That Star?",
+          "subject": "Astronomy",
+          "text": "Astronomers cannot travel to the stars, yet they can measure how far away many of them are. One method relies on the movement of the Earth around the Sun. When a nearby star is observed twice, six months apart, it appears to shift slightly against the more distant background. The size of this shift reveals the distance through simple geometry. The farther the star, the smaller the shift, so the method fails for very remote objects. For these, astronomers compare how bright a star seems with how bright it really is.",
+          "d": 4
+        }
+      ],
+      "academic": [
+        {
+          "title": "Finding Worlds We Cannot See",
+          "subject": "Astronomy",
+          "text": "A planet orbiting a distant star is extraordinarily hard to photograph. It gives off almost no visible light of its own, and it sits beside an object that may be billions of times brighter. [A] Most of the thousands of planets known beyond our solar system have therefore been detected indirectly, through their effects on the stars they accompany.\n\nOne technique searches for a wobble. A star and its planet both revolve around their common center of mass, so the star is pulled slightly back and forth. As it approaches us, its light shifts toward the blue end of the spectrum; as it retreats, the light shifts toward the red. [B] The first planet found around a Sun-like star was announced in 1995 on the basis of this evidence. Because heavy planets in tight orbits produce the strongest wobble, the method initially turned up many giants circling very close to their stars.\n\nA second technique waits for a planet to pass directly between its star and the observer. [C] For a few hours, the star dims by a tiny fraction, and if the dimming recurs at regular intervals, a planet is the likely cause. The obvious limitation is geometry: most orbits are tilted in such a way that no crossing is ever visible from Earth. Astronomers compensate by monitoring vast numbers of stars at once.\n\nThe two methods are most revealing in combination. The amount of dimming indicates a planet's size, while the wobble provides an estimate of its mass. [D] From these, its density can be calculated, which helps to distinguish a rocky world from a ball of gas. A photograph, if we had one, might tell us less.",
+          "questions": [
+            {
+              "q": "Why were many of the first planets detected by the wobble method large and close to their stars?",
+              "skill": "relationship",
+              "answer": "Such planets have the most noticeable effect on a star's motion.",
+              "wrong": ["Such planets are far more common in the galaxy than smaller ones.", "Such planets reflect enough light to be seen beside a bright star.", "Such planets pass in front of their stars more often than others do."],
+              "why": "The passage says heavy planets in tight orbits produce the strongest wobble.",
+              "d": 3
+            },
+            {
+              "q": "Where would the following sentence best fit in the passage? \"By measuring these alternating changes in color, astronomers can infer that something unseen is tugging on the star.\"",
+              "skill": "insertion",
+              "answer": "[B]",
+              "wrong": ["[A]", "[C]", "[D]"],
+              "why": "\"These alternating changes in color\" refers to the shifts toward blue and red described immediately before.",
+              "d": 4
+            },
+            {
+              "q": "Why do astronomers using the second technique observe very large numbers of stars?",
+              "skill": "detail",
+              "answer": "Only a small share of planets will cross their stars as seen from Earth.",
+              "wrong": ["Only the brightest stars are likely to have any planets in orbit.", "The dimming of a single star is too slight for instruments to record.", "The stars must be compared with one another to work out their mass."],
+              "why": "Most orbits are tilted so that no crossing is visible, and watching many stars makes up for this.",
+              "d": 4
+            },
+            {
+              "q": "The word \"recurs\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "happens again",
+              "wrong": ["grows stronger", "ends suddenly", "stays constant"],
+              "why": "Dimming that recurs at regular intervals takes place repeatedly.",
+              "d": 3
+            },
+            {
+              "q": "What does the author imply in the final sentence of the passage?",
+              "skill": "inference",
+              "answer": "Indirect evidence can be more informative than an image.",
+              "wrong": ["Photographs of distant planets will soon be possible.", "Pictures of planets are often altered before publication.", "Astronomers have little interest in improving telescopes."],
+              "why": "Size, mass, and density come from indirect methods, and the author says a photograph might tell us less.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "listening": {
+    "router": {
+      "respond": [
+        {
+          "say": "Are you voting in the student council election?",
+          "answer": "I haven't decided who to support yet.",
+          "wrong": ["The council offices are upstairs.", "She was elected by forty votes.", "We elected to go there by train."],
+          "why": "The reply addresses the question by saying a choice of candidate has not been made.",
+          "d": 2
+        },
+        {
+          "say": "How long does it take to charge one of these tablets?",
+          "answer": "I usually leave mine overnight.",
+          "wrong": ["They charged me sixty dollars.", "It's about as long as my hand.", "I'd take the stairs if I were you."],
+          "why": "Leaving it overnight indicates roughly how long charging takes.",
+          "d": 3
+        },
+        {
+          "say": "The spreadsheet's telling me my password is wrong.",
+          "answer": "Did you type it in capital letters?",
+          "wrong": ["I spread it with a wooden knife.", "You're right, it's the wrong house.", "He told me the same story yesterday."],
+          "why": "The reply suggests a possible cause of the password problem.",
+          "d": 2
+        },
+        {
+          "say": "What made you choose astronomy?",
+          "answer": "My grandfather had a small telescope.",
+          "wrong": ["I made it out of cardboard and tape.", "It's on the fourth floor, near the roof.", "You can choose any two of the three."],
+          "why": "The question asks for a reason, and the reply mentions an early influence.",
+          "d": 3
+        },
+        {
+          "say": "Would it be all right if I turned in my essay a day late?",
+          "answer": "Just this once, I suppose.",
+          "wrong": ["No, turn right at the corner.", "It was a very late dinner.", "I've got an essay to write, too."],
+          "why": "The reply gives reluctant permission for the late essay.",
+          "d": 2
+        },
+        {
+          "say": "You've been to the desert park before, haven't you?",
+          "answer": "Years ago, when I was a child.",
+          "wrong": ["I parked behind the museum.", "I've never been fond of dessert.", "It'll take us at least four hours."],
+          "why": "The reply confirms a previous visit and says when it took place.",
+          "d": 2
+        },
+        {
+          "say": "Somebody's taken my umbrella from the stand.",
+          "answer": "Was it the black one? I moved it to the hall.",
+          "wrong": ["No, I can't stand this kind of weather, either.", "It took me a whole week to finish reading it.", "Yes, it looks like it's going to rain all day."],
+          "why": "The reply explains where the missing umbrella may be.",
+          "d": 2
+        },
+        {
+          "say": "Do you have any idea why the lecture was called off?",
+          "answer": "Nobody's told us anything.",
+          "wrong": ["I'll call you after the lecture.", "Yes, it's an excellent idea.", "You can take off your jacket."],
+          "why": "The reply means that the person does not know the reason.",
+          "d": 2
+        },
+        {
+          "say": "Let me pay you back for the bus tickets.",
+          "answer": "Don't worry, you got lunch last time.",
+          "wrong": ["The bus always stops at the back gate.", "Yes, I'll be back on the early bus.", "I paid close attention to the driver."],
+          "why": "The reply declines the money because the other person paid for lunch before.",
+          "d": 3
+        },
+        {
+          "say": "Which edition of the textbook does the professor want?",
+          "answer": "As far as I know, any of them will do.",
+          "wrong": ["The professor used to work as an editor.", "I want to buy it before the class starts.", "It has more than four hundred pages."],
+          "why": "The reply says that the edition does not matter.",
+          "d": 3
+        },
+        {
+          "say": "It might be quicker to analyze the data by hand.",
+          "answer": "With three thousand entries? I doubt it.",
+          "wrong": ["Sure, let me give you a hand with that bag.", "They arrived much quicker than we expected.", "The date is written on the front page."],
+          "why": "The reply rejects the suggestion because there is too much data.",
+          "d": 3
+        },
+        {
+          "say": "Why isn't there any hot water in the kitchen?",
+          "answer": "They're fixing the pipes until noon.",
+          "wrong": ["Because I don't like spicy food.", "No, I'd prefer a cold drink, thanks.", "The kitchen's at the end of the hall."],
+          "why": "Work on the pipes explains why there is no hot water.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Registering to vote",
+          "setting": "Listen to a conversation between a student and an election volunteer.",
+          "speakers": [{ "name": "Viktor", "role": "student", "voice": "M" }, { "name": "Volunteer", "role": "election volunteer", "voice": "F" }],
+          "lines": [
+            ["Viktor", "Hi. I tried to vote online this morning, but it says I'm not on the list."],
+            ["Volunteer", "Sorry about that. Are you new this semester?"],
+            ["Viktor", "Sort of. I'm here on exchange until June, from Prague."],
+            ["Volunteer", "Ah, that'll be why. Exchange students can vote, but they aren't added automatically. You need to register by hand."],
+            ["Viktor", "Okay. Is it complicated?"],
+            ["Volunteer", "Not at all. I just need your student number and something with your campus address on it."],
+            ["Viktor", "Hmm, I've got my number, but the address... would my housing contract be all right?"],
+            ["Volunteer", "Perfect. A photo of it on your phone is fine."],
+            ["Viktor", "Great, I think I've got it in my email. And then can I vote right away?"],
+            ["Volunteer", "It takes about an hour to go through. Have some lunch and try again this afternoon."]
+          ],
+          "questions": [
+            {
+              "q": "Why was Viktor unable to vote?",
+              "skill": "relationship",
+              "answer": "Exchange students must be registered separately.",
+              "wrong": ["Exchange students are not permitted to vote.", "He typed his student number incorrectly.", "He moved to another address during the term."],
+              "why": "The volunteer explains that exchange students can vote but are not added to the list automatically.",
+              "d": 2
+            },
+            {
+              "q": "What will Viktor probably do next?",
+              "skill": "prediction",
+              "answer": "Look for a document on his phone",
+              "wrong": ["Go to the housing office for a contract", "Try to vote online a second time", "Return to his room to get his card"],
+              "why": "He needs proof of address and thinks he has the housing contract in his email; a phone photo is accepted.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "The shared spreadsheet",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [{ "name": "Nora", "role": "student", "voice": "F" }, { "name": "Ibrahim", "role": "student", "voice": "M" }],
+          "lines": [
+            ["Nora", "Ibrahim, have you opened our survey spreadsheet today? Half of the answers have disappeared."],
+            ["Ibrahim", "What? They were all there last night. I sorted them by age and went to bed."],
+            ["Nora", "Did you sort the whole sheet, or did you use a filter?"],
+            ["Ibrahim", "Um, a filter, maybe? I only wanted to see people under twenty-five."],
+            ["Nora", "Oh, thank goodness. Then nothing's been lost. The other rows are just hidden, for everyone."],
+            ["Ibrahim", "Sorry! I had no idea it would change what you see as well."],
+            ["Nora", "It's okay. I nearly had a heart attack, though. I was about to type them all in again."],
+            ["Ibrahim", "I'll take the filter off now. From now on, should I make my own copy to play around with?"],
+            ["Nora", "Good plan. And let's save a backup every Friday, just in case."]
+          ],
+          "questions": [
+            {
+              "q": "What caused the problem with the spreadsheet?",
+              "skill": "detail",
+              "answer": "Ibrahim had hidden some of the rows.",
+              "wrong": ["Ibrahim had erased the older answers.", "Nora had opened an out-of-date copy.", "Nora had entered the answers twice."],
+              "why": "The filter Ibrahim used to see people under twenty-five hid the other rows for everyone.",
+              "d": 2
+            },
+            {
+              "q": "What does Ibrahim offer to do in the future?",
+              "skill": "detail",
+              "answer": "Work in a separate version of the file",
+              "wrong": ["Ask Nora before he opens the file", "Type in all the new survey answers", "Send Nora a message every Friday"],
+              "why": "He suggests making his own copy to play around with, and Nora agrees.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Auditing a class",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [{ "name": "Camila", "role": "student", "voice": "F" }, { "name": "Professor Stein", "role": "professor", "voice": "M" }],
+          "lines": [
+            ["Camila", "Professor Stein, I'm a nursing student, but I'd love to sit in on your political history class. Just to listen, not for credit."],
+            ["Professor Stein", "I'm flattered. May I ask why this one?"],
+            ["Camila", "My roommate's in it, and we end up arguing about the readings every night."],
+            ["Professor Stein", "Ha, that's the best reason I've heard all year. Well, I've no objection to people auditing the lectures. There are plenty of seats."],
+            ["Camila", "Wonderful. And the Friday discussion groups?"],
+            ["Professor Stein", "Those I have to keep for registered students. They're capped at fifteen, and part of the grade depends on them."],
+            ["Camila", "I understand. Do I need to sign anything?"],
+            ["Professor Stein", "There's an audit form from the registrar. I'll sign it, but they stop accepting them at the end of this week."],
+            ["Camila", "Then I'll go over there right now and bring it back to you."],
+            ["Professor Stein", "I'm here until four. And do the readings, won't you? Your roommate will be better prepared otherwise."]
+          ],
+          "questions": [
+            {
+              "q": "What does the professor say about the discussion groups?",
+              "skill": "detail",
+              "answer": "They are only open to students taking the class for credit.",
+              "wrong": ["They have been moved from Friday to another day of the week.", "They are optional for students who come to all the lectures.", "They will be led by students who have done all the readings."],
+              "why": "He says he has to keep the groups for registered students because places and grades are involved.",
+              "d": 2
+            },
+            {
+              "q": "Why does Camila have to act quickly?",
+              "skill": "relationship",
+              "answer": "The form will not be accepted after this week.",
+              "wrong": ["The lecture hall has only a few free seats left.", "The other students have finished the readings.", "The class is going to begin at the end of the week."],
+              "why": "The professor warns that the registrar stops accepting audit forms at the end of the week.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Election Results Event",
+          "setting": "Listen to an announcement on a campus radio station.",
+          "voice": "F",
+          "text": "It's almost over, folks! After three days of voting, the results of the student council election will be announced this evening at seven in the Union Building. All five candidates for president will be there, and the winner will give a short speech and then take questions. You can also follow the event live here on campus radio. One change, though: we'd planned a party on the terrace afterwards, but with this wind we've decided to hold it in the ground-floor café instead. There'll be free pizza while it lasts. And if you still haven't voted, you've got until four o'clock, so stop listening to me and go do it!",
+          "questions": [
+            {
+              "q": "What has been changed because of the weather?",
+              "skill": "detail",
+              "answer": "The place where the party will be held",
+              "wrong": ["The time when the results will be read", "The way in which students can vote", "The length of the winner's speech"],
+              "why": "Because of the wind, the party has moved from the terrace to the café.",
+              "d": 2
+            },
+            {
+              "q": "What can be inferred about the election?",
+              "skill": "inference",
+              "answer": "Voting has not finished yet.",
+              "wrong": ["The winner is already known.", "Few students have taken part.", "It is held every semester."],
+              "why": "The speaker tells anyone who has not voted that there is time until four o'clock.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Observatory Open Night",
+          "setting": "Listen to an announcement in an astronomy class.",
+          "voice": "M",
+          "text": "Before we begin, a word about the observatory. This Friday is our open night, and Saturn is going to be beautifully placed. You'll be able to see the rings with your own eyes, not on a screen. The dome opens at nine, and groups of ten will go up every fifteen minutes. Do dress warmly. The dome isn't heated, because warm air would blur the image, and people are always surprised by how cold they get standing still. If it's cloudy, we won't cancel; we'll have talks in the lecture room downstairs, and your ticket will be good for next Friday as well. Tickets are free, but you'll need to reserve one online.",
+          "questions": [
+            {
+              "q": "Why is the dome kept cold?",
+              "skill": "relationship",
+              "answer": "Heat would make the view less clear.",
+              "wrong": ["Heating the building is too expensive.", "The equipment is damaged by warm air.", "Visitors stay for only a short time."],
+              "why": "The professor says the dome isn't heated because warm air would blur the image.",
+              "d": 2
+            },
+            {
+              "q": "What will happen if the sky is cloudy on Friday?",
+              "skill": "detail",
+              "answer": "Visitors will be able to return a week later.",
+              "wrong": ["Visitors will be shown pictures in the dome.", "The event will be canceled at short notice.", "The groups will go up later in the evening."],
+              "why": "There will be talks instead, and the tickets will also be good for the following Friday.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "Fog Harvesting",
+          "subject": "Environmental science",
+          "voice": "F",
+          "text": "There are villages on the dry coast of Peru and northern Chile where it almost never rains, and yet people wake up most mornings in thick, wet fog. The water's right there, drifting past the front door. The question is how to catch it.\n\nThe answer is surprisingly low-tech. You stretch a sheet of plastic mesh between two poles, a bit like a volleyball net, and place it across the wind. As the fog blows through, tiny droplets hit the threads and stick. More droplets join them, and when the drops get heavy enough, they run down into a gutter and then into a tank. No pump, no electricity.\n\nWhy a net, though, and not a solid sheet? Because air has to go somewhere. In front of a solid wall, the wind would swing around the edges and carry the droplets with it. If the holes are too large, on the other hand, most of the fog simply slips through. So designers look for a balance, and they also test coatings that let the drops slide off faster.\n\nNature got there first, of course. In the Namib Desert there's a beetle that climbs a dune on foggy mornings, lowers its head, and lets water collect on its back and roll down to its mouth.\n\nNow, let's be realistic. Fog harvesting won't supply a big city. It works only where fog is frequent and there's a steady wind, usually on hillsides. And nets tear, so somebody has to maintain them. Quite a few projects have failed for exactly that reason, not because the fog stopped coming.",
+          "questions": [
+            {
+              "q": "What is the purpose of the talk?",
+              "skill": "main_idea",
+              "answer": "To explain how a simple method of collecting water works",
+              "wrong": ["To compare the climates of several dry coastal regions", "To describe how desert animals survive without any rain", "To argue that villages should be moved to wetter places"],
+              "why": "The professor describes how nets catch fog, how they are designed, and where they are useful.",
+              "d": 2
+            },
+            {
+              "q": "Why would a solid sheet collect less water than a net?",
+              "skill": "relationship",
+              "answer": "The wind would carry the fog around it.",
+              "wrong": ["The drops would dry before they ran down.", "The sheet would become too heavy to stand.", "The material would soak up the moisture."],
+              "why": "In front of a solid wall, the wind swings around the edges and takes the droplets with it.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor mention a beetle?",
+              "skill": "function",
+              "answer": "To give an example of an animal that uses a similar method",
+              "wrong": ["To identify an insect that causes serious damage to the nets", "To show that fog is even more common in Africa than in Peru", "To explain where the inventors of the net found their material"],
+              "why": "She says nature got there first and describes how the beetle gathers fog water on its back.",
+              "d": 2
+            },
+            {
+              "q": "According to the professor, why have a number of projects failed?",
+              "skill": "detail",
+              "answer": "The nets were not kept in good condition.",
+              "wrong": ["The fog became less frequent over the years.", "The villages could not afford the electricity.", "The water was not clean enough for drinking."],
+              "why": "Nets tear and need maintenance, and she says projects failed for exactly that reason.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Why Pluto Was Reclassified",
+          "subject": "Astronomy",
+          "voice": "M",
+          "text": "If you went to school before two thousand and six, you learned that there were nine planets. Today, there are eight. Pluto hasn't exploded or wandered off. So what changed? Well, what changed was the word \"planet.\"\n\nPluto was always the odd one out: smaller than our Moon, with a tilted, stretched-out orbit. For decades that didn't matter much. Then, from the nineteen nineties on, astronomers began finding more and more icy objects in the same distant region. In two thousand and five came one called Eris, which turned out to be roughly Pluto's size. So there was a choice. Either Eris was a planet too, and perhaps dozens of others would follow, or Pluto wasn't one.\n\nThe following year, the International Astronomical Union voted on a definition with three parts. A planet has to orbit the Sun. It has to be massive enough for gravity to pull it into a nearly round shape. And it must have cleared the neighborhood around its orbit, meaning that nothing of similar size shares its path. Pluto passes the first two tests but fails the third, so it's now called a dwarf planet.\n\nThis had happened before, by the way. When Ceres was discovered in eighteen oh one, it was soon accepted as a planet. Then more and more bodies turned up nearby, and in time they were all given a new name: asteroids. Nobody sheds a tear for Ceres today.\n\nSome astronomers still dislike the definition, and I think they have a point about how vague \"cleared\" is. But the lesson isn't that scientists got Pluto wrong. It's that our categories have to change when we find out how much is out there.",
+          "questions": [
+            {
+              "q": "What led astronomers to reconsider the status of Pluto?",
+              "skill": "relationship",
+              "answer": "The discovery of similar objects in the same region",
+              "wrong": ["The realization that Pluto's orbit was changing", "New evidence that Pluto was not actually round", "A mistake in early measurements of its distance"],
+              "why": "Finding many icy objects, including Eris, forced a choice about what should count as a planet.",
+              "d": 2
+            },
+            {
+              "q": "Which requirement does Pluto fail to meet?",
+              "skill": "detail",
+              "answer": "It has not cleared its orbital neighborhood.",
+              "wrong": ["It does not travel in an orbit around the Sun.", "It is not massive enough to have a round shape.", "It is not larger than the Moon of our planet."],
+              "why": "The professor says Pluto passes the first two tests but fails the third, clearing its neighborhood.",
+              "d": 2
+            },
+            {
+              "q": "Why does the professor talk about Ceres?",
+              "skill": "function",
+              "answer": "To show that Pluto's case is not without precedent",
+              "wrong": ["To show that some dwarf planets are close to the Sun", "To show that asteroids were discovered before planets", "To show that the public was upset by an earlier change"],
+              "why": "Ceres was also accepted as a planet and later renamed when many similar bodies were found.",
+              "d": 3
+            },
+            {
+              "q": "What is the professor's opinion of the current definition?",
+              "skill": "attitude",
+              "answer": "Part of it is not precise enough.",
+              "wrong": ["It should be replaced by the old one.", "It has been accepted by all scientists.", "It gives too much importance to size."],
+              "why": "He says critics have a point about how vague the word \"cleared\" is.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "respond": [
+        {
+          "say": "Where are we meeting for the desert trip?",
+          "answer": "In front of the main gate.",
+          "wrong": ["At half past six on Friday.", "With my friend and her brother.", "It's nice to meet you, too."],
+          "why": "The question asks where, and the reply gives a place.",
+          "d": 1
+        },
+        {
+          "say": "Have you got a tent I could borrow this weekend?",
+          "answer": "Yes, but it only sleeps two.",
+          "wrong": ["No, I slept very well, thanks.", "Hundreds of people attended.", "The weekend was far too short."],
+          "why": "The reply offers the tent and mentions its size.",
+          "d": 2
+        },
+        {
+          "say": "What's the new bus card like?",
+          "answer": "It's much faster than paying cash.",
+          "wrong": ["I'd like two of those, please.", "It's the number twelve bus.", "I sent her a card last week."],
+          "why": "The question asks for a description or opinion, and the reply gives one.",
+          "d": 2
+        },
+        {
+          "say": "Can you see the stars from your room?",
+          "answer": "No, there are too many lights nearby.",
+          "wrong": ["Yes, it starts at a quarter to nine.", "I saw a famous actor in the hotel.", "My room is slightly bigger than yours."],
+          "why": "City lights are given as the reason the stars can't be seen.",
+          "d": 1
+        },
+        {
+          "say": "When will they announce the election results?",
+          "answer": "Later this evening, I believe.",
+          "wrong": ["In the hall on the first floor.", "Because everyone has voted.", "She made a long announcement."],
+          "why": "The question asks when, and the reply gives a time.",
+          "d": 1
+        },
+        {
+          "say": "I'm so thirsty after that walk.",
+          "answer": "Here, have some of my water.",
+          "wrong": ["I walk to work on Thursdays.", "It was my first time, as well.", "No, I'm not hungry, thank you."],
+          "why": "The reply responds helpfully by offering water.",
+          "d": 1
+        },
+        {
+          "say": "Shall I print the form for you?",
+          "answer": "That's kind, but I've done it already.",
+          "wrong": ["Yes, it forms when the water is cold.", "No, the printer is on your left side.", "They informed me by email this morning."],
+          "why": "The reply politely refuses the offer because the form has been printed.",
+          "d": 2
+        },
+        {
+          "say": "Which office deals with student visas?",
+          "answer": "The one across from the bank.",
+          "wrong": ["I speak French and a little Thai.", "It costs around ninety dollars.", "My trip is in the middle of May."],
+          "why": "The question asks which office, and the reply identifies it by its position.",
+          "d": 1
+        },
+        {
+          "say": "I don't understand this chart at all.",
+          "answer": "Which part is confusing you?",
+          "wrong": ["I put it on the wall above my desk.", "No, I didn't take it with me.", "They stood under a big tree."],
+          "why": "The speaker needs help, and the reply asks what exactly is unclear.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "A visa for the field trip",
+          "setting": "Listen to a conversation between a student and an employee in a travel office.",
+          "speakers": [{ "name": "Thanh", "role": "student", "voice": "F" }, { "name": "Mr. Kaplan", "role": "travel office employee", "voice": "M" }],
+          "lines": [
+            ["Thanh", "Good morning. I'm going on the geology field trip to Morocco in April, and I'm not sure if I need a visa."],
+            ["Mr. Kaplan", "That depends on your passport. Which country is it from?"],
+            ["Thanh", "Vietnam."],
+            ["Mr. Kaplan", "Let me check. Yes, you'll need one. You can apply online, but give yourself at least three weeks."],
+            ["Thanh", "Okay. What do I have to send?"],
+            ["Mr. Kaplan", "A copy of your passport, a photo, and a letter from the university about the trip."],
+            ["Thanh", "Who writes the letter? My professor?"],
+            ["Mr. Kaplan", "No, we do. I can have it ready tomorrow afternoon."],
+            ["Thanh", "Oh, great. And when does my passport have to be valid until?"],
+            ["Mr. Kaplan", "Six months after the trip is safest. Is yours all right?"],
+            ["Thanh", "Uh-oh. I think it runs out in June. I'd better call my embassy today."]
+          ],
+          "questions": [
+            {
+              "q": "Who will write the letter that Thanh needs?",
+              "skill": "detail",
+              "answer": "The travel office",
+              "wrong": ["Her professor", "The embassy", "Her parents"],
+              "why": "When she asks whether her professor writes it, Mr. Kaplan says that his office does.",
+              "d": 1
+            },
+            {
+              "q": "Why does Thanh decide to call her embassy?",
+              "skill": "inference",
+              "answer": "She needs to renew her passport.",
+              "wrong": ["She wants to pay for her visa.", "She has lost her travel papers.", "She has to change her travel dates."],
+              "why": "Her passport runs out in June, but it should be valid for six months after the trip in April.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Borrowing camping gear",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [{ "name": "Jonah", "role": "student", "voice": "M" }, { "name": "Sofia", "role": "student", "voice": "F" }],
+          "lines": [
+            ["Jonah", "Sofia, you go camping a lot, right? Could I borrow some things for next weekend?"],
+            ["Sofia", "Probably. What do you need?"],
+            ["Jonah", "A sleeping bag and a stove. My cousin's bringing the tent."],
+            ["Sofia", "The stove's no problem. But my sleeping bag is only for summer. Where are you going?"],
+            ["Jonah", "The desert park. It'll be hot, won't it?"],
+            ["Sofia", "In the daytime, yes. At night it can get close to freezing at this time of year."],
+            ["Jonah", "Seriously? I was going to take shorts and T-shirts."],
+            ["Sofia", "Take a warm jacket, too. You know, the sports center rents winter sleeping bags for five dollars a night."],
+            ["Jonah", "That's cheap. I'll go there after class. When can I pick up the stove?"],
+            ["Sofia", "Come by tonight, and I'll show you how to light it. It's a bit tricky."]
+          ],
+          "questions": [
+            {
+              "q": "What did Jonah not know about the desert park?",
+              "skill": "detail",
+              "answer": "It is very cold at night.",
+              "wrong": ["It has no place to camp.", "It is closed in winter.", "It rents out equipment."],
+              "why": "He expected it to be hot and is surprised to hear that nights can be close to freezing.",
+              "d": 1
+            },
+            {
+              "q": "What will Jonah get from the sports center?",
+              "skill": "detail",
+              "answer": "A sleeping bag",
+              "wrong": ["A small stove", "A light tent", "A warm jacket"],
+              "why": "Sofia tells him the center rents winter sleeping bags, and he says he will go there after class.",
+              "d": 1
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Water-Saving Week",
+          "setting": "Listen to an announcement in a student dormitory.",
+          "voice": "F",
+          "text": "Hello, everyone. As you know, it hasn't rained here since early summer, and the city has asked us all to use less water. So next week is Water-Saving Week. There's a small screen by the elevator on every floor. It shows how much water your floor has used each day. The floor that saves the most, compared with this week, will win a free dinner. The easiest thing you can do is take shorter showers, and we'll be giving out little timers to help. Please also tell us about any dripping taps. Just write the room number on the list at the front desk, and we'll repair them within a day.",
+          "questions": [
+            {
+              "q": "How can students win a free dinner?",
+              "skill": "detail",
+              "answer": "By reducing the water used on their floor",
+              "wrong": ["By repairing a dripping tap in their room", "By guessing how much water has been used", "By collecting the most timers in the building"],
+              "why": "The floor that saves the most water compared with this week wins the dinner.",
+              "d": 2
+            },
+            {
+              "q": "What should students do about a dripping tap?",
+              "skill": "detail",
+              "answer": "Write down the room number",
+              "wrong": ["Call the city water office", "Tell a student on their floor", "Turn off the water supply"],
+              "why": "They are asked to write the room number on the list at the front desk.",
+              "d": 1
+            }
+          ]
+        },
+        {
+          "title": "The New Bus Card",
+          "setting": "Listen to an announcement at a university.",
+          "voice": "M",
+          "text": "Here's some news for everyone who takes the bus. From the first of October, drivers will no longer accept cash. You'll need the new blue bus card instead. The card is free for students until the end of September. After that, it'll cost five dollars, so it's a good idea to get yours now. Bring your student card to the transport desk in the Union Building, and it'll take about two minutes. You can put money on the card there or on your phone. If you have one of the old paper passes, don't throw it away. Bring it with you, and we'll move any trips you have left to your new card.",
+          "questions": [
+            {
+              "q": "Why should students get the card before October?",
+              "skill": "relationship",
+              "answer": "They will not have to pay for it.",
+              "wrong": ["They will receive some free trips.", "They will avoid a two-week wait.", "They will be able to choose a color."],
+              "why": "The card is free for students until the end of September and costs five dollars afterwards.",
+              "d": 1
+            },
+            {
+              "q": "What should people with old paper passes do?",
+              "skill": "detail",
+              "answer": "Take them to the transport desk",
+              "wrong": ["Give them back to a bus driver", "Use them until the end of the year", "Sell them to other students"],
+              "why": "He asks people to bring old passes along so that remaining trips can be moved to the new card.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "respond": [
+        {
+          "say": "So much for the clear skies they promised us tonight.",
+          "answer": "Maybe it'll blow over in an hour or so.",
+          "wrong": ["Yes, he explained it all very clearly.", "It wasn't very much, just ten dollars.", "I promised to call her before midnight."],
+          "why": "The speaker is complaining, with irony, about clouds, and the reply hopes that they will pass.",
+          "d": 4
+        },
+        {
+          "say": "Wouldn't it make sense to ask the archive before we plan the whole chapter around those letters?",
+          "answer": "I emailed them this morning, as it happens.",
+          "wrong": ["It happened long before the war was over.", "The letters on the sign are hard to read.", "I sensed that something was wrong, too."],
+          "why": "The reply shows that the sensible step suggested has already been taken.",
+          "d": 4
+        },
+        {
+          "say": "Our candidate didn't exactly win over the audience last night, did she?",
+          "answer": "No, she seemed to be reading from a script.",
+          "wrong": ["Yes, the prize was exactly what she wanted.", "She won it twice when she was at school.", "The audience will be seated from eight."],
+          "why": "The speaker suggests the candidate performed badly, and the reply agrees and gives a reason.",
+          "d": 4
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Asking for telescope time",
+          "setting": "Listen to a conversation between a student and an astronomy professor.",
+          "speakers": [{ "name": "Ewa", "role": "student", "voice": "F" }, { "name": "Professor Mbeki", "role": "astronomy professor", "voice": "M" }],
+          "lines": [
+            ["Ewa", "Professor Mbeki, I was hoping you'd sign my request for telescope time. I've asked for four full nights in November."],
+            ["Professor Mbeki", "Four! The doctoral students will be jealous. What are you observing?"],
+            ["Ewa", "A star that changes in brightness. The period's about nine hours, so I want to catch the whole cycle."],
+            ["Professor Mbeki", "I see. And how long is a single measurement?"],
+            ["Ewa", "Oh, five minutes or so."],
+            ["Professor Mbeki", "And what's the telescope doing for the rest of the night?"],
+            ["Ewa", "Well, waiting for the next one, I suppose. When you put it like that, it does sound a bit greedy."],
+            ["Professor Mbeki", "The committee will put it exactly like that. Think about it, though. Does the cycle have to come from one night?"],
+            ["Ewa", "No. It repeats. I could take a few points a night over several weeks and put them together."],
+            ["Professor Mbeki", "Fit them in between other people's targets, and nobody has a reason to say no."],
+            ["Ewa", "I'll rewrite it. Could I still send it to you by Friday?"],
+            ["Professor Mbeki", "Thursday would be kinder. I've got six of these to read."]
+          ],
+          "questions": [
+            {
+              "q": "What is the professor's main objection to Ewa's request?",
+              "skill": "inference",
+              "answer": "The telescope would stand idle for most of the time.",
+              "wrong": ["The star is too faint to be measured by this telescope.", "The project is better suited to a doctoral student.", "The month she has chosen has unreliable weather."],
+              "why": "He asks what the telescope would be doing for the rest of the night between five-minute measurements.",
+              "d": 4
+            },
+            {
+              "q": "How will Ewa probably change her plan?",
+              "skill": "prediction",
+              "answer": "She will spread short observations over many nights.",
+              "wrong": ["She will ask for fewer nights but use them completely.", "She will choose a star that has a much shorter cycle.", "She will share the four nights with other students."],
+              "why": "She realizes she can take a few points a night over several weeks and combine them.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "A biased diary",
+          "setting": "Listen to a conversation between a student and a history professor.",
+          "speakers": [{ "name": "Leon", "role": "student", "voice": "M" }, { "name": "Professor Achterberg", "role": "history professor", "voice": "F" }],
+          "lines": [
+            ["Leon", "Professor Achterberg, I think I have to drop my main source. You know the factory owner's diary, from the eighteen forties?"],
+            ["Professor Achterberg", "I do. What's wrong with it?"],
+            ["Leon", "He's completely unfair. He calls the workers lazy on every other page, and he hardly mentions the accidents. I can't trust a word of it."],
+            ["Professor Achterberg", "About what? The workers, or himself?"],
+            ["Leon", "Um, the workers. Well, I guess it does tell you what he thought of them."],
+            ["Professor Achterberg", "And he was writing for nobody but himself, so he had little reason to hide it."],
+            ["Leon", "So the bias is sort of the evidence."],
+            ["Professor Achterberg", "For one kind of question, yes. Your title at the moment is \"Working Conditions in the Mills.\" The diary won't carry that on its own."],
+            ["Leon", "But if I asked how owners justified those conditions..."],
+            ["Professor Achterberg", "Then you'd have a wonderful source, and I'd want to see it set beside the inspectors' reports."],
+            ["Leon", "To show what he leaves out."],
+            ["Professor Achterberg", "There you are. I don't think you've got a source problem at all."]
+          ],
+          "questions": [
+            {
+              "q": "What does the professor help Leon to understand?",
+              "skill": "main_idea",
+              "answer": "A one-sided source can be useful for the right question.",
+              "wrong": ["A private diary is usually more accurate than a report.", "A historian should avoid sources that express opinions.", "A single source is enough if it is studied with care."],
+              "why": "The diary is weak evidence about working conditions but strong evidence about how owners thought.",
+              "d": 4
+            },
+            {
+              "q": "What does the professor imply when she says, \"I don't think you've got a source problem at all\"?",
+              "skill": "function",
+              "answer": "He should revise the focus of his paper instead.",
+              "wrong": ["He has already collected more material than he needs.", "He has misread what the factory owner wrote.", "He should stop worrying and keep his present title."],
+              "why": "His title does not suit the diary, but a question about how owners justified conditions would.",
+              "d": 5
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Thesis Word Limit",
+          "setting": "Listen to an announcement at a meeting for final-year students.",
+          "voice": "M",
+          "text": "Just one item before you go. The faculty has changed the word limit for honors theses from fifteen thousand to twelve thousand. I can see a few smiles, and a few horrified faces from people who've already written fourteen. Let me reassure you. The new limit applies to anyone who registered their topic after the first of September. If you registered before that, you may choose either limit, but you must tell the office which one by the end of this month. If we don't hear from you, we'll assume the new one. And a warning: notes at the foot of the page now count toward the total, whichever limit you're under, so please don't try to hide your best arguments down there.",
+          "questions": [
+            {
+              "q": "What should a student who registered in August and wants to write fifteen thousand words do?",
+              "skill": "inference",
+              "answer": "Inform the office before the month ends",
+              "wrong": ["Register the topic for a second time", "Move part of the text into the notes", "Do nothing, as the old limit will apply"],
+              "why": "Those who registered earlier may choose, but the office assumes the new limit unless it is told otherwise.",
+              "d": 4
+            },
+            {
+              "q": "What does the speaker say about notes at the foot of the page?",
+              "skill": "detail",
+              "answer": "They are included in the word count for everyone.",
+              "wrong": ["They are counted only under the new, lower limit.", "They should contain the student's best arguments.", "They will no longer be allowed in honors theses."],
+              "why": "He says they now count toward the total, whichever limit a student is under.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "The Secret Ballot",
+          "subject": "History",
+          "voice": "F",
+          "text": "Imagine walking into a polling place, giving your name, and then announcing your vote out loud, while your landlord stands there writing it down. In much of Britain in the early nineteenth century, that was a perfectly normal election.\n\nNow, defenders of open voting weren't all villains. They argued that a vote was a public duty, carried out partly on behalf of people who didn't have one, so the public had a right to see how it was used. Even the philosopher John Stuart Mill came round to that view. But in practice, openness meant pressure. Tenants could lose their farms, workers could lose their jobs, and anyone who'd bought a vote could check that he'd got what he paid for.\n\nThe idea of voting in secret was ancient; the Romans had done it. What was new was a practical system. In eighteen fifty-six, two Australian colonies, Victoria and South Australia, brought it in. The government, rather than the parties, would print a single paper listing all the candidates, and the voter would mark it alone, in a private compartment. Britain adopted secret voting in eighteen seventy-two, and most American states followed toward the end of the century. For years, Americans simply called it the Australian ballot.\n\nNotice what the reform actually did to bribery. It didn't make buying votes illegal. In many places it already was. It made it a bad investment, because you could no longer tell whether the voter had kept his side of the bargain.\n\nBut there's a darker side. A printed paper has to be read. In parts of the United States, that quietly shut out voters who couldn't read, and some politicians regarded that as an advantage.",
+          "questions": [
+            {
+              "q": "What argument was made in favor of open voting?",
+              "skill": "detail",
+              "answer": "Those without a vote should be able to see how it was used.",
+              "wrong": ["Reading names aloud made elections quicker and less costly.", "Landlords were able to give good advice to their tenants.", "Private voting had been tried by the Romans and had failed."],
+              "why": "Defenders saw a vote as a public duty carried out partly on behalf of people who did not have one.",
+              "d": 3
+            },
+            {
+              "q": "According to the professor, what was new about the Australian system?",
+              "skill": "relationship",
+              "answer": "Official papers were used, and they were marked in private.",
+              "wrong": ["Political parties printed separate papers for their voters.", "Votes were spoken aloud, but only to a government official.", "Workers and tenants were given the right to vote."],
+              "why": "The government printed one paper with all the candidates, and the voter marked it alone.",
+              "d": 3
+            },
+            {
+              "q": "Why did the reform reduce bribery?",
+              "skill": "inference",
+              "answer": "Buyers could not confirm that they had received what they paid for.",
+              "wrong": ["Buyers were given much heavier punishments than they had been before.", "Voters had become wealthy enough to refuse the money offered to them.", "Voters were required to report anyone who had offered them any money."],
+              "why": "She says secrecy made vote buying a bad investment, since no one could tell whether a voter had kept the bargain.",
+              "d": 4
+            },
+            {
+              "q": "What does the professor imply about some American politicians?",
+              "skill": "attitude",
+              "answer": "They welcomed the exclusion of certain voters.",
+              "wrong": ["They wanted to bring back the older system.", "They supported lessons in reading for adults.", "They did not understand how the ballot worked."],
+              "why": "Printed ballots shut out voters who could not read, and some politicians regarded that as an advantage.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "How Recommendation Systems Work",
+          "subject": "Computer science",
+          "voice": "M",
+          "text": "You finish a film, and the screen says, \"You might also like...\" How does it know? The honest answer is that it doesn't know anything about you, not in the way a friend does. It's looking for patterns.\n\nThere are two classic approaches. In the first, called content-based filtering, the system describes each item: this film's a comedy, it's set in Paris, it's ninety minutes long. If you've enjoyed several like that, it finds you another. Sensible, but a little dull, because you'll never be offered anything very different from what you've already seen.\n\nThe second approach is collaborative filtering, and it ignores the content completely. It looks for people whose past choices resemble yours, and then suggests whatever they liked that you haven't tried. So it might notice that people who watch cooking shows also love a certain detective series. It has no idea why, and it doesn't need one.\n\nThat power comes with a weakness, known as the cold start problem. When a film is brand new, nobody's rated it, so the system has nothing to go on. The same is true of a brand-new user, which is why so many services ask you to pick three favorites when you sign up. In practice, then, most companies blend the two approaches.\n\nHere's something to think about, though. The system learns from what you click. But what you click depends on what it shows you. So if it puts one song at the top of the page, more people play it, and that looks like proof that the song deserved to be there. We have to be careful before we say that the data shows what people want. Some of it shows what they were handed.",
+          "questions": [
+            {
+              "q": "How does collaborative filtering differ from content-based filtering?",
+              "skill": "relationship",
+              "answer": "It relies on the behavior of similar users.",
+              "wrong": ["It asks experts to describe every item.", "It examines the features of an item in detail.", "It avoids suggesting items from other categories."],
+              "why": "Collaborative filtering ignores the content and looks for people whose past choices resemble yours.",
+              "d": 3
+            },
+            {
+              "q": "Why do many services ask new users to pick three favorites?",
+              "skill": "function",
+              "answer": "To obtain some information to base suggestions on",
+              "wrong": ["To find out which items should be removed", "To make users feel that they are among friends", "To test whether their descriptions are accurate"],
+              "why": "It addresses the cold start problem, in which the system has nothing to go on for a new user.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor consider a drawback of the content-based approach?",
+              "skill": "attitude",
+              "answer": "It rarely leads people to something unfamiliar.",
+              "wrong": ["It works poorly for films that have just come out.", "It needs far more users than the other approach.", "It cannot explain why an item has been suggested."],
+              "why": "He calls it a little dull because it never offers anything very different from what you have already seen.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor warn about at the end of the talk?",
+              "skill": "inference",
+              "answer": "Popularity may partly be a product of the system itself.",
+              "wrong": ["Companies may sell information about what users click on.", "Songs that deserve attention are always placed too low.", "Users may click on items at random to confuse the system."],
+              "why": "Items shown first get more clicks, which then look like proof that they deserved to be shown first.",
+              "d": 5
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "writing": {
+    "build": [
+      {
+        "context": "Where do we hand in the election forms?",
+        "chunks": ["I'm not", "sure", "which office", "is collecting", "them"],
+        "answer": "I'm not sure which office is collecting them.",
+        "alternatives": [],
+        "why": "In the embedded question, \"which office\" is the subject and is followed directly by the verb.",
+        "d": 2
+      },
+      {
+        "context": "Why couldn't you use the observatory on Friday?",
+        "chunks": ["the main", "telescope", "was being", "repaired", "when", "we arrived"],
+        "answer": "The main telescope was being repaired when we arrived.",
+        "alternatives": ["When we arrived, the main telescope was being repaired."],
+        "why": "The past continuous passive \"was being repaired\" describes an action in progress at the time of arrival.",
+        "d": 3
+      },
+      {
+        "context": "What did the travel office say about your visa?",
+        "chunks": ["they said", "that I", "needed", "two more", "photographs"],
+        "answer": "They said that I needed two more photographs.",
+        "alternatives": [],
+        "why": "The reported clause begins with \"that\", and \"two more\" goes before the noun.",
+        "d": 2
+      },
+      {
+        "context": "Is the desert really cold after sunset?",
+        "chunks": ["it gets", "much colder", "at night", "than most", "visitors", "expect"],
+        "answer": "It gets much colder at night than most visitors expect.",
+        "alternatives": ["At night it gets much colder than most visitors expect."],
+        "why": "The comparative \"much colder\" is completed by \"than most visitors expect\".",
+        "d": 3
+      },
+      {
+        "context": "Who won the student council election?",
+        "chunks": ["the candidate", "who promised", "cheaper", "bus fares", "was elected"],
+        "extra": "which",
+        "answer": "The candidate who promised cheaper bus fares was elected.",
+        "alternatives": [],
+        "why": "The relative clause \"who promised cheaper bus fares\" follows the person it describes and comes before the main verb.",
+        "d": 3
+      },
+      {
+        "context": "Something is wrong with our shared spreadsheet.",
+        "chunks": ["do you", "know", "who", "changed", "it last"],
+        "extra": "did",
+        "answer": "Do you know who changed it last?",
+        "alternatives": [],
+        "why": "Since \"who\" is the subject of the embedded question, the past verb \"changed\" follows without \"did\".",
+        "d": 3
+      },
+      {
+        "context": "My thesis is already fourteen thousand words long.",
+        "chunks": ["I wonder", "if", "the word limit", "has been", "changed"],
+        "answer": "I wonder if the word limit has been changed.",
+        "alternatives": [],
+        "why": "An indirect yes/no question begins with \"if\" and keeps the order subject + verb.",
+        "d": 2
+      },
+      {
+        "context": "Do I really need three liters for this trail?",
+        "chunks": ["unless you", "carry", "enough water", "you won't", "be allowed", "to start", "the hike"],
+        "answer": "Unless you carry enough water, you won't be allowed to start the hike.",
+        "alternatives": ["You won't be allowed to start the hike unless you carry enough water."],
+        "why": "\"Unless\" means \"if not\" and is followed by the present tense; the result uses \"won't\" with a passive verb.",
+        "d": 4
+      },
+      {
+        "context": "What was the astronomy lecture about?",
+        "chunks": ["he explained", "how", "distant planets", "are found", "without", "being seen"],
+        "extra": "do",
+        "answer": "He explained how distant planets are found without being seen.",
+        "alternatives": [],
+        "why": "After \"explained how\", the clause has statement order with a passive verb and needs no \"do\".",
+        "d": 4
+      },
+      {
+        "context": "Did you enjoy the debate last night?",
+        "chunks": ["it was", "the best one", "that I", "have ever", "attended"],
+        "answer": "It was the best one that I have ever attended.",
+        "alternatives": [],
+        "why": "A superlative is often followed by a relative clause in the present perfect with \"ever\".",
+        "d": 2
+      }
+    ],
+    "email": {
+      "situation": "You are a member of the student debating society. The society wants to hold a public debate about voting next month, and you think the old courtroom in the Law Building would be the perfect place. Student groups do not normally use this room, so you need special permission from the department that manages it. Write an email to the head of the department.",
+      "to": "Professor Judith Amsel, Head of the Law Department",
+      "requirements": ["Introduce yourself and describe the event", "Explain why this particular room is suitable", "Say how you will take care of the building", "Ask what you need to do to obtain permission"],
+      "sample": "Dear Professor Amsel,\n\nMy name is Farid Rahimi, and I am the events officer of the student debating society. On Thursday, March 19, we would like to hold a public debate on whether voting should be compulsory. We expect around eighty guests, and the event would last from 6 to 8 p.m.\n\nI am writing to ask whether we might use the old courtroom in the Law Building. Its layout, with two facing benches and a public gallery, is ideal for a debate, and the setting would remind everyone how serious the topic is.\n\nI realize that the room is historic. We would not allow food or drink inside, five volunteers would supervise the audience, and we would leave everything exactly as we found it.\n\nCould you tell me which forms I should complete and whether a deposit is required? I would be happy to come to your office to discuss the details.\n\nYours sincerely,\nFarid Rahimi"
+    },
+    "discussion": {
+      "course": "Political Sociology",
+      "professor": {
+        "name": "Professor Ferreira",
+        "text": "In Australia, citizens who fail to vote without a good reason can receive a small fine, and turnout there is very high. In most democracies, however, voting is a choice, and in some elections fewer than half of those eligible take part. This week, consider which system serves democracy better. Should voting be compulsory? Why or why not?"
+      },
+      "students": [
+        { "name": "Ingrid", "text": "I think it should be. When only half the population votes, politicians pay attention to that half, which is usually older and wealthier. If everybody had to take part, parties would need to offer something to young people and to the poor as well, and the results would be fairer." },
+        { "name": "Tariq", "text": "I disagree. A right to vote should include the right to stay at home. Forcing people who have no interest in politics to choose will only produce careless votes. I'd rather have a smaller number of citizens who have thought about the issues than a crowd ticking boxes to avoid a fine." }
+      ],
+      "sample": "I am against compulsory voting, although I share Ingrid's concern about unequal turnout. In my view, a fine treats the symptom rather than the cause. Many people fail to vote not because they are lazy, as is often assumed, but because voting is inconvenient. In my town, for instance, the polling station closes before nurses and factory workers finish their shifts. If elections were held on a weekend or a public holiday, and if registration were automatic, participation would probably rise without any punishment. A fine, on the other hand, would hit hardest the very people who are already struggling, since even a small sum matters to them. Tariq is right that citizens should be free to abstain, but that freedom means something only when everyone has had a real opportunity to vote."
+    }
+  },
+  "speaking": {
+    "repeat": {
+      "scenario": "A park ranger is speaking to visitors at a desert park. Listen and repeat what the ranger says.",
+      "voice": "F",
+      "sentences": [
+        "Welcome to the desert park.",
+        "Please stay on the marked paths.",
+        "Every visitor should carry plenty of water.",
+        "The oldest cactus here is taller than a house.",
+        "Most of our animals sleep underground during the hottest hours.",
+        "If you see a snake, stand still and give it time to move away.",
+        "Storms in the distant hills can send water rushing down these dry channels, even when the sky above you is clear."
+      ]
+    },
+    "interview": {
+      "topic": "News, information and opinions",
+      "intro": "Thanks for agreeing to speak with me today. I'm collecting opinions about how people get their news and decide what to believe.",
+      "voice": "M",
+      "questions": [
+        "Let's start with your own habits. How do you usually find out what is happening in the world?",
+        "Tell me about a piece of news that really interested or surprised you. How did you hear about it, and what did you do next?",
+        "Do you enjoy discussing current events with people who disagree with you? Why or why not?",
+        "Some people argue that social media companies should be responsible for removing false information, while others worry that this would limit free expression. What is your position, and how would you answer someone who disagrees?"
+      ]
+    }
+  }
+}

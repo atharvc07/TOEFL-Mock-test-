@@ -1,0 +1,1157 @@
+{
+  "number": 8,
+  "title": "Markets, Microbes and Music",
+  "topics": ["Public health", "Business", "Anthropology", "Linguistics"],
+  "reading": {
+    "router": {
+      "completeWords": [
+        {
+          "title": "An Accidental Discovery",
+          "subject": "Public health",
+          "text": "One of the most useful medicines in history was found by accident. A scientist returned from a holiday and noticed that mold had grown on a dish of bacteria. Around the mold, the bacteria had disappeared. He realized that the mold was producing a substance that could kill dangerous germs. However, he was unable to make it in large quantities. More than ten years passed before another team learned how to purify the drug and test it on patients. Penicillin soon saved many thousands of lives.",
+          "d": 2
+        },
+        {
+          "title": "Prices That Follow the Calendar",
+          "subject": "Business",
+          "text": "Many businesses change their prices according to the season. Hotels near the beach charge higher prices in summer because demand is strong and rooms are limited. In winter, the same rooms may be sold at half the price to attract visitors. The hotel still benefits, since an empty room earns nothing at all. Clothing stores follow a similar pattern when they reduce the cost of coats in spring. Customers who are willing to wait can often save a great deal of money.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Notice",
+          "title": "Flu Clinic at the Student Health Center",
+          "text": "STUDENT HEALTH CENTER\nFlu Clinic: October 6–17\n\nVaccinations are free for all enrolled students. Staff pay $15.\n\nWeekdays 9:00 a.m.–12:00 noon: no appointment necessary\nWeekdays 1:00 p.m.–4:00 p.m.: by appointment only\n\nPlease bring:\n- your university ID\n- a list of any medicines you take\n\nWear a shirt with loose sleeves. After the injection, you will be asked to remain in the waiting area for 15 minutes.\n\nIf you have a fever, please stay at home and come once you have recovered.",
+          "questions": [
+            {
+              "q": "Who can be vaccinated without paying or making an appointment?",
+              "skill": "detail",
+              "answer": "An enrolled student who comes at 10:00 a.m.",
+              "wrong": ["An enrolled student who comes at 2:00 p.m.", "A staff member who comes at 9:30 a.m.", "A staff member who comes at 3:00 p.m."],
+              "why": "Vaccinations are free for students, and mornings do not require an appointment.",
+              "d": 2
+            },
+            {
+              "q": "What are visitors asked to do after the injection?",
+              "skill": "detail",
+              "answer": "Stay at the center for a short time",
+              "wrong": ["Show a list of their medicines", "Go home and get some rest", "Return if they develop a fever"],
+              "why": "People are asked to remain in the waiting area for 15 minutes afterwards.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "Email",
+          "title": "Your refund request",
+          "text": "From: Box Office, Harlan Concert Hall\nTo: Nadia Petrova\nSubject: Your refund request\nDate: March 4\n\nDear Ms. Petrova,\n\nThank you for contacting us about the Delmar Quartet concert, which has been moved from March 12 to April 30 because of the violinist's illness.\n\nYour two tickets remain valid for the new date, and you do not need to do anything if you plan to attend. As you have told us that you will be abroad in April, we are glad to return the ticket price of $64. Please note that the $5 booking fee cannot be refunded.\n\nThe money should reach your card within ten working days. If you would prefer a voucher instead, we can offer one worth $75. Simply reply to this message by March 10.\n\nSincerely,\nColm Byrne\nBox Office Manager",
+          "questions": [
+            {
+              "q": "Why does Ms. Petrova want a refund?",
+              "skill": "detail",
+              "answer": "She will be away on the new concert date.",
+              "wrong": ["She has become ill and is unable to travel.", "She was charged twice for the same tickets.", "She did not enjoy the quartet's performance."],
+              "why": "The email repeats her explanation that she will be abroad in April.",
+              "d": 2
+            },
+            {
+              "q": "What is suggested about the voucher?",
+              "skill": "inference",
+              "answer": "It is worth more than the money she will get back.",
+              "wrong": ["It can be used only for the concert on April 30.", "It will be sent if she does not answer the email.", "It covers the ticket price but not the booking fee."],
+              "why": "The voucher is worth $75, whereas the refund to her card is $64.",
+              "d": 3
+            },
+            {
+              "q": "The word \"valid\" in the email is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "acceptable for use",
+              "wrong": ["reduced in price", "impossible to change", "ready to collect"],
+              "why": "Tickets that remain valid can still be used on the new date without any action.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "title": "When Medicines Stop Working",
+          "subject": "Public health",
+          "text": "Antibiotics are among the few medicines that become less effective the more they are used. The reason lies not in the patient but in the bacteria. In any large population of bacteria, a few individuals may carry a random genetic change that helps them survive a particular drug. [A] When the drug is taken, it kills the vulnerable cells and leaves these survivors with plenty of food and little competition. They multiply rapidly, and soon the resistant type is the common one.\n\nWhat makes the process especially fast is that bacteria do not only pass genes to their descendants. [B] They can also hand small rings of DNA directly to their neighbors, sometimes even to members of a different species. Resistance that evolves in a harmless microbe can therefore end up in a dangerous one. [C]\n\nHuman behavior adds to the pressure. Antibiotics have no effect on viruses, yet they are still sometimes requested for colds. In many countries, large quantities have also been given to farm animals, in some cases simply to make them grow faster. [D] Each unnecessary dose offers bacteria another chance to adapt.\n\nDeveloping new drugs is one response, but it is slow and expensive, and companies earn little from a medicine that doctors are urged to keep in reserve. For this reason, health authorities stress prevention: vaccination, clean hospitals, and careful prescribing all reduce the number of times an antibiotic is needed in the first place.",
+          "questions": [
+            {
+              "q": "According to the first paragraph, what is the direct effect of an antibiotic on a population of bacteria?",
+              "skill": "relationship",
+              "answer": "It removes competitors of the resistant cells.",
+              "wrong": ["It teaches individual cells to resist the drug.", "It reduces the amount of food left for survivors.", "It causes the vulnerable cells to change type."],
+              "why": "The drug kills vulnerable cells, leaving the survivors with plenty of food and little competition.",
+              "d": 3
+            },
+            {
+              "q": "Where would the following sentence best fit in the passage? \"This practice is now banned or restricted in a number of places, but it has not disappeared.\"",
+              "skill": "insertion",
+              "answer": "[D]",
+              "wrong": ["[A]", "[B]", "[C]"],
+              "why": "\"This practice\" refers to giving antibiotics to farm animals, which is mentioned in the sentence directly before this position.",
+              "d": 3
+            },
+            {
+              "q": "Why does the author mention \"a harmless microbe\"?",
+              "skill": "purpose",
+              "answer": "To show how resistance can move between species",
+              "wrong": ["To argue that most kinds of bacteria are useful", "To explain where new antibiotics are discovered", "To suggest that some infections need no treatment"],
+              "why": "The example follows the statement that bacteria can hand DNA even to members of a different species.",
+              "d": 3
+            },
+            {
+              "q": "The word \"urged\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "strongly advised",
+              "wrong": ["legally forbidden", "generously paid", "rarely permitted"],
+              "why": "Doctors who are urged to keep a drug in reserve are strongly encouraged to do so.",
+              "d": 2
+            },
+            {
+              "q": "What does the passage imply about drug companies?",
+              "skill": "inference",
+              "answer": "They have little financial reason to develop new antibiotics.",
+              "wrong": ["They have persuaded doctors to prescribe more antibiotics.", "They have stopped selling antibiotics for use on farms.", "They have found vaccines cheaper to make than antibiotics."],
+              "why": "The passage says development is expensive and that companies earn little from medicines that are kept in reserve.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "The Business of Giving Things Away",
+          "subject": "Business",
+          "text": "A company that hands out its products without charge appears to be acting against its own interests. In practice, a free item is usually one part of a larger plan, and the plans differ in important ways.\n\nThe simplest is the sample. A food company offers a small piece of cheese in a supermarket because tasting removes the uncertainty that keeps shoppers from trying something new. There may be a social effect as well: people who receive a gift, however small, often feel a mild obligation to give something in return, and buying the cheese is an easy way to do so.\n\nA second plan depends on goods that are used together. A coffee company may lend a machine to an office at no cost and earn its profit from the coffee that the machine requires. Here the free product is not a taste of the paid one but a doorway to it. The method works only if customers cannot easily buy suitable coffee elsewhere, which is why such firms often design machines that accept just one type of container.\n\nIn a third plan, the person who receives the product is not the one who pays. City newspapers handed out at train stations, like many websites, earn their income from advertisers. The readers are, in a sense, what is being sold, and a larger audience allows the publisher to charge more.\n\nWhat unites these cases is that the cost has not vanished. It has merely been shifted to another moment, another product, or another customer.",
+          "questions": [
+            {
+              "q": "What is the main point of the passage?",
+              "skill": "main_idea",
+              "answer": "Free products are paid for in less obvious ways.",
+              "wrong": ["Free products usually reduce a company's income.", "Companies should give away more of their products.", "Customers tend to distrust items that cost nothing."],
+              "why": "The passage explains three plans and concludes that the cost has merely been shifted.",
+              "d": 2
+            },
+            {
+              "q": "How is the passage organized?",
+              "skill": "organisation",
+              "answer": "It raises an apparent puzzle and then explains it through several types of case.",
+              "wrong": ["It presents a popular theory and then rejects it on the basis of new evidence.", "It describes the history of one company and then draws a lesson for others.", "It compares two business methods and then recommends the more profitable one."],
+              "why": "It opens with behavior that seems to be against a company's interests, then examines three different plans.",
+              "d": 3
+            },
+            {
+              "q": "According to the passage, why might a shopper buy cheese after tasting a sample?",
+              "skill": "detail",
+              "answer": "The shopper feels a slight duty to repay the gift.",
+              "wrong": ["The shopper is offered a lower price at the time.", "The shopper wants to compare it with other brands.", "The shopper believes the sample was too small."],
+              "why": "The second paragraph says that people who receive a gift often feel a mild obligation to give something in return.",
+              "d": 2
+            },
+            {
+              "q": "Why do some coffee companies design machines that accept only one type of container?",
+              "skill": "relationship",
+              "answer": "To stop offices from using a competitor's coffee",
+              "wrong": ["To make the machines cheaper to manufacture", "To let offices taste several kinds of coffee", "To reduce the waste that offices throw away"],
+              "why": "The method works only if customers cannot easily buy suitable coffee elsewhere.",
+              "d": 3
+            },
+            {
+              "q": "What does the author mean by saying that readers are \"what is being sold\"?",
+              "skill": "inference",
+              "answer": "Advertisers pay in order to reach them.",
+              "wrong": ["Readers are charged through higher train fares.", "Publishers sell their names to other papers.", "Readers are paid to give newspapers to others."],
+              "why": "Free newspapers earn their income from advertisers, and a larger audience allows a higher charge.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "completeWords": [
+        {
+          "title": "Music for Special Days",
+          "subject": "Anthropology",
+          "text": "Music plays a part in ceremonies all over the world. People sing at weddings, dance at harvest festivals, and play slow songs when someone has died. In many places, certain songs are used only for one event and are never heard at other times. Older members of the group teach these songs to children so that they will not be lost. Singing together also helps people feel close to each other. For this reason, music is often the part of a ceremony that guests remember best.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Announcement",
+          "title": "Longer loans for thesis students",
+          "text": "MAIN LIBRARY\nLonger loans for thesis students\n\nFrom January 15, students who are writing a thesis may keep books for 12 weeks instead of 4.\n\nHow to apply:\n1. Ask your thesis advisor to sign the yellow form.\n2. Take the form and your student card to the second-floor desk.\n\nPlease remember:\n- If another reader requests a book, you must return it within 7 days.\n- Magazines and DVDs are not included.\n\nLonger loans end on the day you hand in your thesis.",
+          "questions": [
+            {
+              "q": "What must students do before they go to the second-floor desk?",
+              "skill": "detail",
+              "answer": "Get a signature from an advisor",
+              "wrong": ["Return all the books they have", "Hand in a copy of their thesis", "Wait for a period of seven days"],
+              "why": "The first step is to have the yellow form signed by the thesis advisor.",
+              "d": 1
+            },
+            {
+              "q": "When might a thesis student have to return a book early?",
+              "skill": "detail",
+              "answer": "When someone else asks for it",
+              "wrong": ["When the student borrows a DVD", "When the library closes in January", "When the student changes advisor"],
+              "why": "A book must be returned within 7 days if another reader requests it.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "Workplace message",
+          "title": "Inventory day this Sunday",
+          "text": "To: All staff, Greenleaf Books\nFrom: Rosa Mendes, Store Manager\n\nHi team,\n\nThis Sunday is inventory day. The store will be closed to customers while we count everything on the shelves and in the back room.\n\n- Please arrive at 8:00 a.m. by the side entrance, as the front doors will stay locked.\n- You will work in pairs. One person counts and the other writes. Kenji will tell you which section you have.\n- Lunch is on me! Let me know by Friday if there is anything you can't eat.\n- We hope to finish by 3:00 p.m., but you will be paid until 4:00 whatever happens.\n\nIf you find a damaged book, do not count it. Put it in the red box by the office.\n\nThanks,\nRosa",
+          "questions": [
+            {
+              "q": "What will employees mainly do on Sunday?",
+              "skill": "main_idea",
+              "answer": "Record how many items are in the store",
+              "wrong": ["Move books to a different building", "Help customers find what they need", "Repair books that have been damaged"],
+              "why": "On inventory day the staff will count everything on the shelves and in the back room.",
+              "d": 1
+            },
+            {
+              "q": "What does Rosa mean when she writes \"Lunch is on me\"?",
+              "skill": "vocabulary",
+              "answer": "She will pay for the food.",
+              "wrong": ["She will eat in her office.", "She will cook at the store.", "She will choose the lunch hour."],
+              "why": "If a meal is \"on\" someone, that person pays for it.",
+              "d": 2
+            },
+            {
+              "q": "What will happen if the work is finished at 2:30 p.m.?",
+              "skill": "inference",
+              "answer": "Employees will still be paid until 4:00.",
+              "wrong": ["The store will open for customers at 3:00.", "Employees will start to clean the back room.", "The staff will count everything a second time."],
+              "why": "The message says that staff will be paid until 4:00 whatever happens.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "completeWords": [
+        {
+          "title": "Languages of the Hands",
+          "subject": "Linguistics",
+          "text": "Sign languages are complete languages with grammar of their own. They are not simply gestures that represent the words of a spoken language. Signers use the space in front of the body to show relationships between people, objects, and events, while movements of the face can turn a statement into a question. Because these languages developed within separate communities, a signer from one country may not understand a signer from another. Studies of the brain suggest that signing depends on many of the same regions as speech.",
+          "d": 4
+        }
+      ],
+      "academic": [
+        {
+          "title": "A Language Is Born",
+          "subject": "Linguistics",
+          "text": "Linguists can rarely watch a language come into existence. Most are descended from older ones, and their beginnings are lost. Nicaraguan Sign Language is a remarkable exception.\n\nUntil the 1970s, deaf people in Nicaragua generally had little contact with one another. At home they communicated with hearing relatives by means of improvised gestures that varied from family to family. This changed when new schools for deaf children opened in Managua in the late 1970s and early 1980s. Teachers concentrated on spoken Spanish and lip-reading, with limited success. In the playground and on the bus, however, pupils began to pool the gestures they had brought from home, and a shared system emerged.\n\nWhat happened next interested researchers even more. Younger children who joined the school did not merely copy the signing of older pupils; they reorganized it. Consider how an event such as a ball rolling down a hill was described. Older signers tended to express the rolling and the downward movement at the same time, much as a hearing person's gesture might. Those who had arrived later, at an early age, were more likely to produce two signs in sequence, one for the manner and one for the direction. Dividing an experience into separate units that can be recombined is a property found in languages everywhere.\n\nThe case is often cited in debates about whether children are born with abilities specific to language. It does not settle the matter, since general learning skills might produce similar results. It does show, though, that children can create structure that is absent from what they are shown, and that a community is needed for this to happen.",
+          "questions": [
+            {
+              "q": "Why was the opening of the schools important for the new language?",
+              "skill": "relationship",
+              "answer": "It brought together people who had previously been isolated.",
+              "wrong": ["It provided teachers who were skilled in sign languages.", "It enabled deaf children to become fluent in spoken Spanish.", "It encouraged families to use the same gestures at home."],
+              "why": "Deaf people had had little contact with each other; at school, pupils pooled their gestures and a shared system emerged.",
+              "d": 3
+            },
+            {
+              "q": "The word \"pool\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "combine",
+              "wrong": ["simplify", "conceal", "practice"],
+              "why": "The pupils put together the gestures that each had brought from home.",
+              "d": 3
+            },
+            {
+              "q": "Why does the author describe a ball rolling down a hill?",
+              "skill": "purpose",
+              "answer": "To illustrate a change in how signers structured information",
+              "wrong": ["To show that some events cannot be expressed clearly by signs", "To give an example of a game that pupils played outside class", "To prove that older pupils signed more accurately than others"],
+              "why": "The example contrasts older signers' single movement with younger signers' two separate signs.",
+              "d": 4
+            },
+            {
+              "q": "According to the passage, how did children who arrived later tend to describe the event?",
+              "skill": "detail",
+              "answer": "By using one sign after another for manner and direction",
+              "wrong": ["By making a single movement that expressed both ideas", "By adding a word borrowed from Spanish to each gesture", "By signing the direction and leaving out the manner"],
+              "why": "They were more likely to produce two signs in sequence, one for each aspect of the event.",
+              "d": 3
+            },
+            {
+              "q": "Which statement would the author most likely agree with?",
+              "skill": "inference",
+              "answer": "The case shows children's creativity, but its cause remains open to debate.",
+              "wrong": ["The case proves that human beings are born with knowledge of grammar.", "The case suggests that one child alone could invent an entire language.", "The case is of limited value because the language was poorly recorded."],
+              "why": "The author says the case does not settle the matter of inborn ability but does show that children create new structure.",
+              "d": 5
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "listening": {
+    "router": {
+      "respond": [
+        {
+          "say": "Is there any chance of getting two seats together for tonight's concert?",
+          "answer": "Only if you don't mind the back row.",
+          "wrong": ["They played together for ten years.", "I chanced upon it in a small shop.", "It lasted a little over two hours."],
+          "why": "The reply says that adjacent seats exist, but only at the back.",
+          "d": 3
+        },
+        {
+          "say": "What's the matter with the microscope in lab two?",
+          "answer": "Somebody dropped it, apparently.",
+          "wrong": ["It doesn't matter which one you pick.", "Yes, there are two labs downstairs.", "I'm studying a kind of bacteria."],
+          "why": "The question asks what is wrong, and the reply gives the cause of the damage.",
+          "d": 2
+        },
+        {
+          "say": "You're not allowed to bring coffee in here, I'm afraid.",
+          "answer": "Oh, sorry. I'll finish it outside.",
+          "wrong": ["No thanks, I've already had two.", "Don't be afraid, it's quite safe.", "I'd like it with a little sugar."],
+          "why": "The speaker points out a rule, and the reply apologizes and agrees to follow it.",
+          "d": 2
+        },
+        {
+          "say": "Whose violin is this on the piano?",
+          "answer": "Try asking the girl in the hallway.",
+          "wrong": ["She plays the violin beautifully.", "It's a piece for violin and piano.", "It was on the piano this morning."],
+          "why": "The reply suggests who may know, or be, the owner.",
+          "d": 3
+        },
+        {
+          "say": "Have the lab results come back yet?",
+          "answer": "They're promising them by Thursday.",
+          "wrong": ["Yes, I'm coming back on Thursday.", "The result was three goals to one.", "I left my notebook in the lab."],
+          "why": "A promise for Thursday means that the results have not arrived yet.",
+          "d": 2
+        },
+        {
+          "say": "Shall we practice our talk again, or are you ready to go in?",
+          "answer": "Let's just get it over with.",
+          "wrong": ["He practices law in the city.", "It went on for over an hour.", "They were talking about you."],
+          "why": "Wanting to get it over with means the person would rather go in now than practice again.",
+          "d": 4
+        },
+        {
+          "say": "I'm thinking of taking marketing next term.",
+          "answer": "You'd better sign up soon. It fills fast.",
+          "wrong": ["I took the bus to the market yesterday.", "The term ended with a big celebration.", "Thanks, but I've thought of one already."],
+          "why": "The reply gives useful advice in response to the plan.",
+          "d": 2
+        },
+        {
+          "say": "How come Diego isn't playing with the band tonight?",
+          "answer": "He's got an exam first thing tomorrow.",
+          "wrong": ["He plays the drums and the guitar.", "He came by bicycle, I think.", "They're playing three new songs."],
+          "why": "\"How come\" asks for a reason, and an early exam provides one.",
+          "d": 2
+        },
+        {
+          "say": "Do I need a prescription for these tablets?",
+          "answer": "Not for the small packets.",
+          "wrong": ["Take one after every meal.", "I've described it twice now.", "Yes, the tablet has a new screen."],
+          "why": "The reply answers the question about whether a prescription is required, with a condition.",
+          "d": 3
+        },
+        {
+          "say": "I could really use some help carrying these amplifiers.",
+          "answer": "Give me a second to put my bag down.",
+          "wrong": ["They were used by a famous band.", "It's louder than I expected it to be.", "No, I carried on without him."],
+          "why": "Asking for a second to put a bag down is an indirect way of agreeing to help.",
+          "d": 3
+        },
+        {
+          "say": "Shouldn't the store be open by now?",
+          "answer": "It's a public holiday, remember?",
+          "wrong": ["You should open it with a knife.", "I stored them in the freezer.", "They sell books and old records."],
+          "why": "The holiday explains why the store is still closed.",
+          "d": 2
+        },
+        {
+          "say": "I heard the statistics exam was easier than last year's.",
+          "answer": "That's not what my classmates are saying.",
+          "wrong": ["The exam is in the same room as last year.", "I haven't heard from them since Monday.", "It's easier to get there by the back road."],
+          "why": "The reply questions the claim by reporting that classmates disagree.",
+          "d": 3
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Booking a practice room",
+          "setting": "Listen to a conversation between a student and a clerk in the music department.",
+          "speakers": [{ "name": "Tomas", "role": "student", "voice": "M" }, { "name": "Clerk", "role": "music department clerk", "voice": "F" }],
+          "lines": [
+            ["Tomas", "Hello. I'd like to book a practice room for an hour every day this week, please."],
+            ["Clerk", "Are you a music major?"],
+            ["Tomas", "No, chemistry. But I'm playing the cello in the spring concert."],
+            ["Clerk", "Ah. Majors can book a week ahead, but everyone else can only book on the day itself."],
+            ["Tomas", "Hmm. So I'd have to come here every morning?"],
+            ["Clerk", "Well, not necessarily. If you're in the concert, the orchestra director can give you a performer's pass, and then you'd have the same rights as a major."],
+            ["Tomas", "Oh, nobody told me that. Is she in today?"],
+            ["Clerk", "She's rehearsing until noon, but she always stops by here afterwards to pick up her mail."],
+            ["Tomas", "Then I'll come back around twelve. Is there anything free right now, by any chance?"],
+            ["Clerk", "Room six, until eleven. The piano's out of tune, but I don't suppose that'll bother you."]
+          ],
+          "questions": [
+            {
+              "q": "How can Tomas get permission to book rooms in advance?",
+              "skill": "detail",
+              "answer": "By getting a pass from the orchestra director",
+              "wrong": ["By coming to the office early each morning", "By changing his main subject to music", "By paying a fee at the department office"],
+              "why": "The clerk says the director can give concert performers a pass with the same rights as a major.",
+              "d": 2
+            },
+            {
+              "q": "Why does the clerk think that room six will be suitable?",
+              "skill": "inference",
+              "answer": "Tomas does not need to use the piano.",
+              "wrong": ["Tomas wants to practice until noon.", "Tomas knows how to tune a piano.", "Tomas prefers a room near the office."],
+              "why": "She says the untuned piano won't bother him, since he plays the cello.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "The statistics assignment",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [{ "name": "Jun", "role": "student", "voice": "M" }, { "name": "Beatriz", "role": "student", "voice": "F" }],
+          "lines": [
+            ["Jun", "Beatriz, did you get a strange answer for question four? My average income came out at ninety thousand."],
+            ["Beatriz", "Mine was about thirty-four. Did you leave out the last person on the list?"],
+            ["Jun", "No, why would I?"],
+            ["Beatriz", "Look at the number. That one person earns two million a year. It drags the whole average up."],
+            ["Jun", "But can we just throw someone out because we don't like the result?"],
+            ["Beatriz", "Not without saying so. I wrote a note explaining it. Actually, though, now that you ask, maybe the median would be better. It hardly changes, with or without that person."],
+            ["Jun", "That's true. The question only says \"a typical income.\" It doesn't say which measure to use."],
+            ["Beatriz", "So we could both be marked wrong! I'm going to redo mine."],
+            ["Jun", "Me too. Do you want to compare answers again before class tomorrow?"],
+            ["Beatriz", "Sure. I'll be in the cafeteria from nine."]
+          ],
+          "questions": [
+            {
+              "q": "Why was Jun's average so high?",
+              "skill": "relationship",
+              "answer": "One person in the data earned far more than the rest.",
+              "wrong": ["One number in the list was entered twice by mistake.", "He used the median when he should have used the average.", "He left out the people with the lowest incomes."],
+              "why": "Beatriz points out that a single income of two million drags the whole average up.",
+              "d": 2
+            },
+            {
+              "q": "What will both students probably do next?",
+              "skill": "prediction",
+              "answer": "Work out the median income",
+              "wrong": ["Ask the instructor for advice", "Remove a person from the list", "Meet for lunch in the cafeteria"],
+              "why": "They agree the median would represent a typical income better, and both decide to redo the question.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "At the health center pharmacy",
+          "setting": "Listen to a conversation between a student and a pharmacist at a health center.",
+          "speakers": [{ "name": "Aisha", "role": "student", "voice": "F" }, { "name": "Pharmacist", "role": "pharmacist", "voice": "M" }],
+          "lines": [
+            ["Aisha", "Hi, I'm picking up some antibiotics. Aisha Rahman. It's for an ear infection."],
+            ["Pharmacist", "Here we are. One tablet twice a day for seven days. Have you taken these before?"],
+            ["Aisha", "Not these, no. Is it all right to take them with allergy pills? I use those every spring."],
+            ["Pharmacist", "That's no problem. What you should avoid is milk or yogurt for two hours either side. It stops the medicine from being absorbed."],
+            ["Aisha", "Oh. I usually have yogurt for breakfast."],
+            ["Pharmacist", "Then have it as a snack later in the morning."],
+            ["Aisha", "Okay. And if my ear feels better after a few days, can I stop?"],
+            ["Pharmacist", "The doctor's written seven days, so please finish the packet. If it's no better by day three, though, call us."],
+            ["Aisha", "Got it. Do I pay here?"],
+            ["Pharmacist", "No, it's covered by your student insurance. Just sign this form for me."]
+          ],
+          "questions": [
+            {
+              "q": "What does the pharmacist suggest about breakfast?",
+              "skill": "detail",
+              "answer": "Aisha should eat her yogurt at a different time.",
+              "wrong": ["Aisha should stop taking her allergy pills then.", "Aisha should take her tablet along with some milk.", "Aisha should wait two hours before eating anything."],
+              "why": "Milk products keep the medicine from being absorbed, so he tells her to have yogurt later in the morning.",
+              "d": 2
+            },
+            {
+              "q": "When should Aisha contact the health center?",
+              "skill": "detail",
+              "answer": "If there is no improvement after three days",
+              "wrong": ["If she feels better before the week is over", "If her insurance does not cover the cost", "If she forgets to take one of the tablets"],
+              "why": "The pharmacist asks her to call if the ear is no better by day three.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Flu Clinic Location",
+          "setting": "Listen to an announcement at a university.",
+          "voice": "M",
+          "text": "Good afternoon. This is a reminder about the flu clinic, which begins tomorrow. If you came last year, you'll remember the long line in the health center corridor. To avoid that, we've moved the clinic to the old gymnasium, just behind the swimming pool. Please don't go to the health center itself; the nurses won't be there. Enter through the north door, have your student card in your hand, and follow the blue arrows. Most people will be in and out within twenty minutes. The quietest time tends to be right after lunch, so if you hate waiting, that's when I'd go. The clinic runs until Friday.",
+          "questions": [
+            {
+              "q": "Why was the clinic moved?",
+              "skill": "relationship",
+              "answer": "To prevent the crowding that occurred last year",
+              "wrong": ["To allow the health center to be repaired", "To make it easier for swimmers to attend", "To give the nurses a quieter place to rest"],
+              "why": "The speaker recalls the long line in the corridor and says the move is meant to avoid it.",
+              "d": 2
+            },
+            {
+              "q": "What does the speaker recommend to people who dislike waiting?",
+              "skill": "detail",
+              "answer": "Coming early in the afternoon",
+              "wrong": ["Using a different entrance", "Making an appointment first", "Waiting until the final day"],
+              "why": "He says the quietest time is right after lunch and that this is when he would go.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Open Mic Night",
+          "setting": "Listen to an announcement in a student cafeteria.",
+          "voice": "F",
+          "text": "Hey, everybody, sorry to interrupt your lunch! Open mic night is back this Thursday, right here in the cafeteria, starting at eight. Singers, poets, comedians, people who can juggle: we want all of you. Each act gets five minutes, and I do mean five, because last time we were still going at midnight and the cleaning staff weren't too pleased. We'll provide a keyboard, two microphones, and a guitar, so leave your drum kit at home, please. To get on the list, find me at the table by the door before two o'clock today. If you'd rather just watch, there's no need to sign up. Just turn up and clap loudly.",
+          "questions": [
+            {
+              "q": "Why does the speaker mention the cleaning staff?",
+              "skill": "function",
+              "answer": "To explain why the time limit will be strict",
+              "wrong": ["To invite them to perform at the event", "To ask people to clear their own tables", "To thank them for preparing the cafeteria"],
+              "why": "The last event ran until midnight and annoyed the cleaners, so five minutes will really mean five.",
+              "d": 3
+            },
+            {
+              "q": "What should people who want to perform do?",
+              "skill": "detail",
+              "answer": "Speak to the organizer today",
+              "wrong": ["Arrive before eight on Thursday", "Bring their own microphone", "Send in a five-minute recording"],
+              "why": "Performers must find her at the table by the door before two o'clock today.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "Gut Bacteria and Digestion",
+          "subject": "Biology",
+          "voice": "F",
+          "text": "You had help with your breakfast this morning. If you ate whole-grain bread or an apple, part of it went straight past your own digestive system untouched, because the human body simply doesn't make the enzymes needed to break down most plant fiber. The job was done for you, by the trillions of bacteria living in your large intestine.\n\nHere's how it works. Sugar, fat, and most starch are absorbed earlier, in the small intestine. Fiber isn't, so it arrives in the large intestine more or less intact. There, bacteria ferment it, that is, they break it down without oxygen, and they release small molecules called short-chain fatty acids. For the bacteria, these are waste. For us, they're valuable. The cells lining the intestine actually use one of them as their main source of energy.\n\nNow, cows depend on microbes as well, but there's a big difference in the plumbing. A cow's bacteria work in a chamber that comes before the main stomach, so the cow gets a huge share of its energy that way. Ours sit near the end of the line. For us it's a useful bonus, not the main meal.\n\nWhich bacteria you have depends partly on what you eat. My favorite example comes from Japan, where researchers found gut bacteria carrying genes for digesting seaweed. The genes seem to have come from microbes in the ocean, presumably swallowed along with the seaweed itself. So a diet doesn't just feed us. Over time, it can change the abilities of the community we carry around.",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "How bacteria help people make use of food",
+              "wrong": ["Why whole-grain bread is good for the heart", "How harmful bacteria enter the human body", "Why cows are able to live entirely on grass"],
+              "why": "The professor explains how intestinal bacteria break down fiber and produce substances the body can use.",
+              "d": 2
+            },
+            {
+              "q": "Why does fiber reach the large intestine almost unchanged?",
+              "skill": "relationship",
+              "answer": "Humans lack the enzymes that would break it down.",
+              "wrong": ["Bacteria in the small intestine protect it from acids.", "It travels too quickly to be mixed with other food.", "Fat covers it and stops it from being absorbed."],
+              "why": "She says the human body doesn't make the enzymes needed to break down most plant fiber.",
+              "d": 2
+            },
+            {
+              "q": "Why does the professor compare humans with cows?",
+              "skill": "function",
+              "answer": "To show that microbes supply cows with a larger share of energy",
+              "wrong": ["To show that both of them rely on microbes to the same extent", "To show that cows have fewer kinds of bacteria than people do", "To show that human beings would benefit from eating more grass"],
+              "why": "A cow gets a huge share of its energy from microbes, while for humans it is only a useful bonus.",
+              "d": 3
+            },
+            {
+              "q": "What does the example from Japan suggest?",
+              "skill": "inference",
+              "answer": "What people eat can give their gut bacteria new abilities.",
+              "wrong": ["People in Japan produce enzymes that others do not have.", "Eating seaweed removes useful bacteria from the intestine.", "Bacteria in the ocean learned to digest food from humans."],
+              "why": "Genes from ocean microbes seem to have passed to gut bacteria through the seaweed that people ate.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "The Freemium Model",
+          "subject": "Business",
+          "voice": "M",
+          "text": "How many of you use a music app? Keep your hands up if you pay for it. Hmm, quite a few hands went down. So here's the question for today: why would a company be happy to serve people who never give it a cent?\n\nThe model is called freemium, a blend of \"free\" and \"premium.\" The basic version costs nothing, and a better version costs money. Typically only a small minority of users, often just a few percent, ever upgrade. For a bakery, that would be a disaster. Imagine giving away ninety-five loaves in order to sell five! But software is different. Once an app has been written, serving one more user costs almost nothing. So those few paying customers can support everybody else.\n\nThe free users aren't useless, either. They tell their friends, and in some services they make the product itself better. A messaging app with no free users would be a very lonely place.\n\nThe hard part is deciding where to draw the line. If the free version is too generous, nobody has a reason to pay. If it's too limited, people leave before they've formed a habit. A common solution is to restrict something that people only start to care about after they've used the service for a while, storage space, for example. By the time your photos fill up the free space, moving them somewhere else is a nuisance.\n\nAnd that raises a question I'd like you to discuss in your groups: at what point does a clever design become an unfair trap?",
+          "questions": [
+            {
+              "q": "Why does the professor mention a bakery?",
+              "skill": "function",
+              "answer": "To show why the model suits products that are cheap to copy",
+              "wrong": ["To show how a small shop could attract customers with samples", "To show that food companies invented the model before others", "To show that people will pay more for goods of better quality"],
+              "why": "Every loaf costs money to make, whereas serving one more app user costs almost nothing.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor say about users who do not pay?",
+              "skill": "detail",
+              "answer": "They can increase the value of the service.",
+              "wrong": ["They usually leave after a few weeks.", "They are expensive for the company to support.", "They complain more than paying customers do."],
+              "why": "He says free users tell their friends and, in some services, make the product itself better.",
+              "d": 2
+            },
+            {
+              "q": "According to the professor, what happens if the free version offers too much?",
+              "skill": "relationship",
+              "answer": "Users see no need to upgrade.",
+              "wrong": ["Users have trouble learning it.", "Users run out of storage space.", "Users leave without forming a habit."],
+              "why": "He says that if the free version is too generous, nobody has a reason to pay.",
+              "d": 2
+            },
+            {
+              "q": "What is the professor's attitude toward limits on storage space?",
+              "skill": "attitude",
+              "answer": "He finds them clever but possibly unfair.",
+              "wrong": ["He believes that they should be made illegal.", "He thinks they are too weak to affect users.", "He is confident that most customers like them."],
+              "why": "After describing the limit, he asks at what point a clever design becomes an unfair trap.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "respond": [
+        {
+          "say": "How much is a ticket for the jazz concert?",
+          "answer": "Eight dollars with a student card.",
+          "wrong": ["It starts at half past seven.", "I bought two of them online.", "There were a lot of people."],
+          "why": "The question asks for a price, and the reply gives one.",
+          "d": 1
+        },
+        {
+          "say": "Who's that playing the piano upstairs?",
+          "answer": "I think it's my roommate.",
+          "wrong": ["She's been upstairs twice.", "It's an old wooden piano.", "I played football at school."],
+          "why": "The question asks who, and the reply names a person.",
+          "d": 1
+        },
+        {
+          "say": "Excuse me, is this the line for the flu shot?",
+          "answer": "No, that one's by the other door.",
+          "wrong": ["Yes, I feel much better now.", "I took a really good shot of it.", "It's called the red line, I think."],
+          "why": "The reply says this is the wrong line and shows where the right one is.",
+          "d": 2
+        },
+        {
+          "say": "Could you work my shift on Friday evening?",
+          "answer": "Sorry, I've already made plans.",
+          "wrong": ["I shifted the boxes to the left.", "Friday comes after Thursday.", "It works on batteries, I think."],
+          "why": "Having plans is a polite reason for refusing the request.",
+          "d": 1
+        },
+        {
+          "say": "What kind of music do you usually listen to?",
+          "answer": "Anything I can dance to, really.",
+          "wrong": ["She's always very kind to me.", "On my phone or on my laptop.", "Usually on the way to class."],
+          "why": "The question asks about type, and the reply describes music that is good for dancing.",
+          "d": 2
+        },
+        {
+          "say": "This sweater's too small. Can I exchange it?",
+          "answer": "Of course. Do you have the receipt?",
+          "wrong": ["Yes, there's some change in my pocket.", "It's getting much colder, isn't it?", "I prefer the small one, thanks."],
+          "why": "The reply agrees to the exchange and asks for the receipt that a store would need.",
+          "d": 1
+        },
+        {
+          "say": "I couldn't hear a word at the back of the hall.",
+          "answer": "Next time, let's get there earlier.",
+          "wrong": ["I can't spell that word, either.", "I'll be back in a few minutes.", "The hall was painted last spring."],
+          "why": "Arriving earlier would allow them to sit nearer the front and hear better.",
+          "d": 3
+        },
+        {
+          "say": "When did you start learning the guitar?",
+          "answer": "When I was about ten.",
+          "wrong": ["For an hour every evening.", "From a friend of my father.", "In a small room downstairs."],
+          "why": "The question asks when, and the reply gives an age.",
+          "d": 1
+        },
+        {
+          "say": "Do you want to share a taxi to the festival?",
+          "answer": "Actually, my sister's driving me.",
+          "wrong": ["The taxi was bright yellow.", "Yes, I shared it on my page.", "It's a festival of old films."],
+          "why": "The reply politely declines by explaining that another ride is arranged.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Swapping a shift",
+          "setting": "Listen to a conversation between a student and a store manager.",
+          "speakers": [{ "name": "Paolo", "role": "student employee", "voice": "M" }, { "name": "Ms. Osei", "role": "store manager", "voice": "F" }],
+          "lines": [
+            ["Paolo", "Ms. Osei, do you have a minute? It's about my hours next week."],
+            ["Ms. Osei", "Sure, Paolo. What's up?"],
+            ["Paolo", "My biology class is going on a trip on Wednesday, so I can't work that afternoon. Lin said she'd take my place if I do her Saturday morning."],
+            ["Ms. Osei", "Saturday's our busiest day. Have you worked at the cash register before?"],
+            ["Paolo", "Only once or twice. I'm usually in the stock room."],
+            ["Ms. Osei", "Then come in half an hour early on Friday, and I'll go through it with you."],
+            ["Paolo", "That's great, thank you. Should I change the schedule on the wall?"],
+            ["Ms. Osei", "No, leave that to me. If everyone writes on it, nobody knows what's right. Just ask Lin to send me a message so I know she's agreed."],
+            ["Paolo", "I'll tell her tonight."]
+          ],
+          "questions": [
+            {
+              "q": "Why does Paolo want to change his schedule?",
+              "skill": "detail",
+              "answer": "He is going on a class trip.",
+              "wrong": ["He has to study for an exam.", "He wants a different kind of job.", "He is too tired to work on Saturdays."],
+              "why": "He says his biology class is going on a trip on Wednesday.",
+              "d": 1
+            },
+            {
+              "q": "What will happen on Friday?",
+              "skill": "detail",
+              "answer": "Paolo will practice using the cash register.",
+              "wrong": ["Lin will work in Paolo's place in the store.", "Paolo will write the new schedule on the wall.", "The manager will meet Lin to discuss her hours."],
+              "why": "The manager asks him to come early on Friday so that she can go through the register with him.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Choosing a podcast topic",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [{ "name": "Freya", "role": "student", "voice": "F" }, { "name": "Hassan", "role": "student", "voice": "M" }],
+          "lines": [
+            ["Freya", "So, Hassan, we need a topic for our podcast by tomorrow. Any ideas?"],
+            ["Hassan", "What about the history of pop music? There's so much to say."],
+            ["Freya", "That's the trouble. We've only got ten minutes."],
+            ["Hassan", "True. Okay, something smaller. How about one song?"],
+            ["Freya", "Hmm, but can we play it? The teacher said we mustn't use music we don't have the rights to."],
+            ["Hassan", "Oh, I forgot about that. A music podcast with no music would be pretty dull."],
+            ["Freya", "What about the street musicians downtown? We could interview one and record them playing, if they say yes."],
+            ["Hassan", "I love that. There's a man with a violin outside the station most afternoons."],
+            ["Freya", "Perfect. Let's go and talk to him after class. I'll bring my recorder."],
+            ["Hassan", "And I'll write some questions at lunch."]
+          ],
+          "questions": [
+            {
+              "q": "What is the problem with Hassan's first idea?",
+              "skill": "detail",
+              "answer": "It is too big for a short podcast.",
+              "wrong": ["It was already used by another group.", "It would be dull for young listeners.", "It is not connected with their class."],
+              "why": "Freya says there is so much to say but they only have ten minutes.",
+              "d": 2
+            },
+            {
+              "q": "What will Freya and Hassan do after class?",
+              "skill": "detail",
+              "answer": "Visit a man who plays the violin",
+              "wrong": ["Write questions for an interview", "Ask their teacher about a song", "Buy a recorder at the station"],
+              "why": "They plan to go and talk to the violinist outside the station.",
+              "d": 1
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Bookstore Return Policy",
+          "setting": "Listen to an announcement in a university bookstore.",
+          "voice": "F",
+          "text": "Welcome to the university bookstore. If you're buying textbooks today, please take a moment to listen to our return policy. You can bring a new textbook back within fourteen days and get your money back, as long as you haven't written in it. After fourteen days, we can only offer store credit. If your book came in a plastic cover, please don't open it until you're sure you need it, because we can't take back opened packages. And whatever you do, keep your receipt! If you've dropped a class, come to the desk at the back rather than the main counter. The line there is usually shorter. Thank you.",
+          "questions": [
+            {
+              "q": "What can customers get if they return a new textbook after three weeks?",
+              "skill": "inference",
+              "answer": "Credit to spend in the store",
+              "wrong": ["The full price in cash", "A free copy of another book", "Half of the money they paid"],
+              "why": "After fourteen days, the store offers only store credit.",
+              "d": 2
+            },
+            {
+              "q": "Where should students who have dropped a class go?",
+              "skill": "detail",
+              "answer": "To the desk at the back",
+              "wrong": ["To the main counter", "To the front entrance", "To their professor's office"],
+              "why": "The speaker sends them to the desk at the back, where the line is usually shorter.",
+              "d": 1
+            }
+          ]
+        },
+        {
+          "title": "International Food Fair",
+          "setting": "Listen to an announcement on a campus radio station.",
+          "voice": "M",
+          "text": "Are you hungry? Then come to the International Food Fair this Sunday on the square in front of the library. Students from more than twenty countries will be cooking dishes from home, from Peruvian soup to Turkish desserts. Entry is free, and you pay for food with paper tickets. One ticket costs a dollar, and most plates cost three or four tickets. We don't take cards, so stop at a cash machine on your way. Come early, too, because the most popular dishes sold out by one o'clock last year. All the money we make will go to the fund for students in financial difficulty.",
+          "questions": [
+            {
+              "q": "What should visitors bring with them?",
+              "skill": "detail",
+              "answer": "Cash",
+              "wrong": ["A dish", "A bank card", "Paper plates"],
+              "why": "Cards are not accepted, so visitors are told to stop at a cash machine.",
+              "d": 1
+            },
+            {
+              "q": "Why does the speaker suggest coming early?",
+              "skill": "relationship",
+              "answer": "Some food may run out.",
+              "wrong": ["Prices go up at one o'clock.", "Entry is free only at first.", "The library closes on Sunday."],
+              "why": "He says the most popular dishes sold out by one o'clock last year.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "respond": [
+        {
+          "say": "I don't suppose the refund's come through yet?",
+          "answer": "These things usually take a couple of weeks.",
+          "wrong": ["I came through the side entrance this time.", "I'm supposed to be at the station by four.", "Yes, we had a lot of fun there last night."],
+          "why": "The reply implies that the refund has not arrived and that this is normal.",
+          "d": 4
+        },
+        {
+          "say": "If I were you, I'd run that experiment again before showing anyone.",
+          "answer": "You think I've made a mistake somewhere?",
+          "wrong": ["I run every morning before breakfast.", "She showed everyone except for you.", "They experimented with several colors."],
+          "why": "The advice implies doubt about the results, and the reply asks about that doubt.",
+          "d": 4
+        },
+        {
+          "say": "The drummer was good, but the sound engineer should be looking for another job.",
+          "answer": "I know, I could barely make out the singer.",
+          "wrong": ["Really? What sort of job does she want?", "He's been studying engineering for years.", "I looked for it backstage but had no luck."],
+          "why": "The speaker is joking that the sound was terrible, and the reply agrees with an example.",
+          "d": 5
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Unexpected colony growth",
+          "setting": "Listen to a conversation between a student and a microbiology professor.",
+          "speakers": [{ "name": "Ravi", "role": "student", "voice": "M" }, { "name": "Professor Castellano", "role": "microbiology professor", "voice": "F" }],
+          "lines": [
+            ["Ravi", "Professor Castellano, could you look at this plate? It's supposed to be the control. Nothing should be growing on it at all."],
+            ["Professor Castellano", "And yet there's quite a garden here. Orange, too. Is that what you've got on your other plates?"],
+            ["Ravi", "No, those are white. That's what's confusing me. If my sample had spilled over, I'd expect white here as well."],
+            ["Professor Castellano", "Good reasoning. So what does that rule out?"],
+            ["Ravi", "Um, contamination from my own culture. It must have come from the air, or from the plate itself."],
+            ["Professor Castellano", "How would you tell those two apart?"],
+            ["Ravi", "I could take a couple of unused plates from the same batch and incubate them without opening them."],
+            ["Professor Castellano", "Now you're thinking like a microbiologist. And the rest of your data?"],
+            ["Ravi", "I was hoping to keep it. The other plates look fine."],
+            ["Professor Castellano", "Look fine, yes. But without a clean control, you can't tell me why they look the way they do."],
+            ["Ravi", "So I'm starting over."],
+            ["Professor Castellano", "I'm afraid so. But keep a photograph of this one. It belongs in your report."]
+          ],
+          "questions": [
+            {
+              "q": "Why does Ravi want to incubate unopened plates?",
+              "skill": "inference",
+              "answer": "To find out whether the batch was already contaminated",
+              "wrong": ["To see whether orange colonies grow faster than white ones", "To replace the plates that were spilled during the experiment", "To check whether the incubator is set to the right temperature"],
+              "why": "Growth on unopened plates would show that the microbes came from the plates themselves and not the air.",
+              "d": 4
+            },
+            {
+              "q": "What does the professor imply about Ravi's other plates?",
+              "skill": "inference",
+              "answer": "Their results cannot be interpreted with confidence.",
+              "wrong": ["Their color shows that they are also contaminated.", "They should be photographed and included in the report.", "They are good enough to be used in place of a control."],
+              "why": "She says that without a clean control he can't explain why the plates look the way they do.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Case study critique",
+          "setting": "Listen to a conversation between a student and a marketing professor.",
+          "speakers": [{ "name": "Simone", "role": "student", "voice": "F" }, { "name": "Professor Iyer", "role": "marketing professor", "voice": "M" }],
+          "lines": [
+            ["Simone", "You wanted to see me about my case study, Professor Iyer?"],
+            ["Professor Iyer", "Yes, come in. It's beautifully written. I read it twice, and that's partly why I'm worried."],
+            ["Simone", "Worried?"],
+            ["Professor Iyer", "You argue that the soup company's sales rose because of its new advertisement. How do you know?"],
+            ["Simone", "Well, the ad came out in October, and by December sales had gone up by a fifth."],
+            ["Professor Iyer", "And what else happens to soup between October and December?"],
+            ["Simone", "It gets cold. Oh. People buy more soup anyway."],
+            ["Professor Iyer", "They might. So what would you need?"],
+            ["Simone", "The figures for the same months in earlier years, I guess. Or a competitor's figures for the same winter."],
+            ["Professor Iyer", "Either would do. Both would be better. The company's annual reports go back a decade."],
+            ["Simone", "And if it turns out the ad made no difference?"],
+            ["Professor Iyer", "Then you'll have a much more interesting paper than this one."]
+          ],
+          "questions": [
+            {
+              "q": "What weakness does the professor find in the case study?",
+              "skill": "main_idea",
+              "answer": "It overlooks another possible cause of the sales increase.",
+              "wrong": ["It describes the advertisement in too much detail.", "It relies on sales figures that were recorded incorrectly.", "It fails to state how much the company's sales increased."],
+              "why": "He leads her to see that sales of soup may rise every winter whether or not there is an advertisement.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor suggest at the end of the conversation?",
+              "skill": "attitude",
+              "answer": "A result that contradicts her claim would still be worthwhile.",
+              "wrong": ["A paper about a different company would be easier to write.", "The advertisement almost certainly had no influence on sales.", "Her present version is interesting enough to receive a good grade."],
+              "why": "He says that finding no difference would give her a much more interesting paper.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Laboratory Waste Procedures",
+          "setting": "Listen to an announcement in a biology laboratory.",
+          "voice": "F",
+          "text": "Before you start today, I need to tell you about a change in how we deal with waste. Until now, used gloves have gone into the yellow bins with everything else. From this week, yellow is only for items that have touched living cultures: plates, swabs, and any gloves you wore while handling them. Clean packaging and gloves used just for washing up go into the ordinary gray bins. Why the fuss? Everything in a yellow bin is sterilized with high-pressure steam before it leaves the building, and last term over half of it didn't need to be. That's a lot of energy spent on cardboard. If you're honestly not sure about something, though, treat it as yellow.",
+          "questions": [
+            {
+              "q": "What is the main reason for the new procedure?",
+              "skill": "relationship",
+              "answer": "Material was being sterilized unnecessarily.",
+              "wrong": ["Students were wearing the wrong gloves.", "Dangerous items were found in the gray bins.", "The steam equipment had stopped working."],
+              "why": "She says over half of the yellow-bin waste did not need treatment, which wasted energy.",
+              "d": 3
+            },
+            {
+              "q": "What does the speaker imply when she says to treat doubtful items \"as yellow\"?",
+              "skill": "inference",
+              "answer": "Safety matters more than saving energy.",
+              "wrong": ["Most items belong in the yellow bins.", "Color labels will soon be removed.", "Students should ask before using a bin."],
+              "why": "Doubtful items go to be sterilized even at the risk of wasting energy, which puts safety first.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "Work Songs",
+          "subject": "Anthropology",
+          "voice": "M",
+          "text": "Think of the last time you moved a sofa with a friend. At some point one of you said, \"Ready? One, two, three, lift.\" Congratulations: you've performed a very small work song.\n\nAll over the world, people have sung while doing heavy or repetitive labor, and one obvious reason is timing. Take the shanties sung on large sailing ships. To raise a sail, a dozen people had to pull a rope at exactly the same instant. One singer, the shantyman, would deliver a line by himself, and the crew would answer, pulling on particular beats of the reply. A longer job called for a different song, with a different rhythm.\n\nBut if timing were the whole story, a drum would do just as well. So what do the words add? Well, consider the women of the Scottish islands who used to soften newly woven cloth by beating it against a table, for hours. They sang as they worked, and some of their songs contained local jokes and gossip, with verses that could be made up on the spot. The song made a dull task bearable, and it turned a group of tired individuals into company.\n\nThere's a third function that's easily missed. In situations where workers couldn't complain openly, a song could say what a conversation couldn't. A verse about a cruel captain in some old story might be aimed at the one standing on deck.\n\nWhy did these traditions fade? Largely because engines arrived. A machine sets its own rhythm, and it's usually too loud to sing over. Recordings survive, but remember that what you hear on them is a performance. The other half of the song, the work, is missing.",
+          "questions": [
+            {
+              "q": "Why does the speaker mention moving a sofa?",
+              "skill": "function",
+              "answer": "To connect an unfamiliar tradition with everyday experience",
+              "wrong": ["To argue that modern people do too little physical work", "To give an example of a job that is best done in silence", "To show that songs are less effective than spoken orders"],
+              "why": "Counting before a lift is presented as a very small work song that students already know.",
+              "d": 3
+            },
+            {
+              "q": "What point does the speaker make by referring to a drum?",
+              "skill": "relationship",
+              "answer": "Keeping time cannot be the only purpose of work songs.",
+              "wrong": ["Drums were too expensive for most groups of workers.", "Sailors preferred drums to songs for the longest jobs.", "Rhythm was less important on ships than people assume."],
+              "why": "If timing were the whole story, a drum would do just as well, so the words must add something.",
+              "d": 4
+            },
+            {
+              "q": "What does the speaker suggest about a verse criticizing a captain in an old story?",
+              "skill": "inference",
+              "answer": "It could be an indirect complaint about a real person.",
+              "wrong": ["It was meant to warn new sailors about life at sea.", "It was usually written by the captain of another ship.", "It shows that sailors knew a great deal about history."],
+              "why": "He says such a verse might be aimed at the captain standing on deck, when open complaint was impossible.",
+              "d": 4
+            },
+            {
+              "q": "What is the speaker's opinion of recordings of work songs?",
+              "skill": "attitude",
+              "answer": "They leave out an essential part of the tradition.",
+              "wrong": ["They are of poor quality because of engine noise.", "They are more enjoyable than the original singing.", "They prove that the songs were rarely improvised."],
+              "why": "He says that what you hear is a performance and that the other half of the song, the work, is missing.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Herd Immunity",
+          "subject": "Public health",
+          "voice": "F",
+          "text": "Here's a puzzle. A newborn baby is too young to be vaccinated against measles. How can we protect that baby? The answer is: vaccinate everybody else.\n\nAn infection spreads like a chain. Each sick person passes it to others, who pass it on again. Now suppose most of the people in the chain are immune. The virus reaches them and stops. If there are enough of these dead ends, an outbreak dies out by itself, and even people with no protection of their own are unlikely to meet the disease. That's herd immunity.\n\nHow many is enough? It depends on how contagious the disease is. Let's do some quick arithmetic. Imagine a disease in which one person typically infects four others. To stop it from growing, you need at least three of those four to be immune, so that each case leads to no more than one new one. That's seventy-five percent. Measles is far worse. One person can infect a dozen or more, and that pushes the target to around ninety-five percent. So a small drop in vaccination that hardly matters for one disease can bring another one roaring back.\n\nTwo warnings. First, the calculation assumes that people mix evenly, and they don't. A country can hit its national target and still have a town, or a single school, where the virus finds plenty of fuel.\n\nSecond, it doesn't apply to everything. Tetanus, for instance, comes from bacteria in soil, not from other people. You could be the only unvaccinated person in the entire country, and your risk from a dirty wound would be exactly the same.",
+          "questions": [
+            {
+              "q": "Why does the professor describe a disease in which one person infects four others?",
+              "skill": "function",
+              "answer": "To show how the necessary level of immunity is worked out",
+              "wrong": ["To show that measles is less contagious than many people think", "To show how quickly a new vaccine can be tested and approved", "To show why some people never catch an infectious disease"],
+              "why": "She uses the example to do some quick arithmetic that leads to a target of seventy-five percent.",
+              "d": 3
+            },
+            {
+              "q": "Why is a small fall in vaccination more dangerous in the case of measles?",
+              "skill": "relationship",
+              "answer": "Measles requires a very high level of immunity to be controlled.",
+              "wrong": ["Measles vaccines lose their effect more quickly than others do.", "Measles is caused by bacteria that can survive for a long time in soil.", "Measles affects adults as severely as it affects newborn babies."],
+              "why": "Because one person can infect a dozen or more, about ninety-five percent must be immune, so small drops matter.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor imply about a country that has reached its national target?",
+              "skill": "inference",
+              "answer": "It could still experience local outbreaks.",
+              "wrong": ["It can safely stop vaccinating children.", "It must have calculated the target incorrectly.", "It no longer has any unvaccinated people."],
+              "why": "People do not mix evenly, so a town or school may still have many people who are not immune.",
+              "d": 4
+            },
+            {
+              "q": "Why does the professor discuss tetanus?",
+              "skill": "function",
+              "answer": "As an illness against which other people's immunity offers no protection",
+              "wrong": ["As an illness that has disappeared because of successful vaccination", "As an illness that spreads even more easily between people than measles", "As an illness for which vaccination has been shown to be unnecessary"],
+              "why": "Tetanus is picked up from soil and not from people, so vaccinating others does not reduce anyone's risk.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "writing": {
+    "build": [
+      {
+        "context": "Why is the piano room still locked?",
+        "chunks": ["I don't", "know", "who has", "the key", "to that room"],
+        "answer": "I don't know who has the key to that room.",
+        "alternatives": [],
+        "why": "When \"who\" is the subject of the embedded question, the verb follows it directly: who has.",
+        "d": 2
+      },
+      {
+        "context": "Why did the concert start so late?",
+        "chunks": ["the singer's", "flight", "was delayed", "by a storm", "over the coast"],
+        "answer": "The singer's flight was delayed by a storm over the coast.",
+        "alternatives": ["The singer's flight over the coast was delayed by a storm."],
+        "why": "In the passive, the cause is introduced with \"by\" after the verb \"was delayed\".",
+        "d": 2
+      },
+      {
+        "context": "Did the pharmacist give you any advice?",
+        "chunks": ["she told me", "not to take", "the tablets", "on an", "empty stomach"],
+        "extra": "don't",
+        "answer": "She told me not to take the tablets on an empty stomach.",
+        "alternatives": [],
+        "why": "A negative instruction is reported with \"told me not to\" plus the base verb.",
+        "d": 3
+      },
+      {
+        "context": "The bacteria are growing really slowly.",
+        "chunks": ["if the lab", "were", "warmer", "they would", "grow", "much faster"],
+        "answer": "If the lab were warmer, they would grow much faster.",
+        "alternatives": ["They would grow much faster if the lab were warmer."],
+        "why": "An unreal present condition uses the past form \"were\" and \"would\" in the result clause.",
+        "d": 3
+      },
+      {
+        "context": "What are you doing on Saturday night?",
+        "chunks": ["I'm seeing", "the band", "whose singer", "used to", "study here"],
+        "extra": "which",
+        "answer": "I'm seeing the band whose singer used to study here.",
+        "alternatives": [],
+        "why": "\"Whose\" shows possession and connects the singer to the band.",
+        "d": 3
+      },
+      {
+        "context": "Did the store take back the headphones?",
+        "chunks": ["they asked", "me why", "I wanted", "to return", "them"],
+        "answer": "They asked me why I wanted to return them.",
+        "alternatives": [],
+        "why": "A reported question uses statement order after the question word: why I wanted.",
+        "d": 2
+      },
+      {
+        "context": "The lecture hall was packed, wasn't it?",
+        "chunks": ["I've never", "seen", "so many", "people", "in one room", "before"],
+        "answer": "I've never seen so many people in one room before.",
+        "alternatives": ["I've never before seen so many people in one room."],
+        "why": "\"I've never seen\" takes the object \"so many people\", followed by the place and then \"before\".",
+        "d": 2
+      },
+      {
+        "context": "Are you coming to the food fair with us?",
+        "chunks": ["it depends", "on", "what time", "it", "finishes"],
+        "extra": "does",
+        "answer": "It depends on what time it finishes.",
+        "alternatives": [],
+        "why": "After \"depends on\", the embedded question has normal word order and needs no \"does\".",
+        "d": 3
+      },
+      {
+        "context": "Is the podcast assignment a lot of work?",
+        "chunks": ["it isn't", "as difficult", "as the report", "we wrote", "last month"],
+        "answer": "It isn't as difficult as the report we wrote last month.",
+        "alternatives": [],
+        "why": "The pattern \"not as ... as\" is completed by a noun and its relative clause, \"we wrote last month\".",
+        "d": 3
+      },
+      {
+        "context": "The flu clinic wasn't in its usual place this morning.",
+        "chunks": ["did anyone", "explain", "why", "it had", "been moved"],
+        "answer": "Did anyone explain why it had been moved?",
+        "alternatives": [],
+        "why": "Only the main clause has question order; the embedded clause keeps \"it had been moved\".",
+        "d": 4
+      }
+    ],
+    "email": {
+      "situation": "You are the secretary of the student jazz club. Three weeks ago, you booked the Riverside Hall for the club's concert on Friday, May 9. Today you looked at the online calendar and saw that the hall has been given to another group on the same evening. You have already sold more than a hundred tickets. Write an email to the campus events office.",
+      "to": "Campus Events Office",
+      "requirements": ["Give the details of your original booking", "Explain the problem you have discovered", "Describe why changing the date would be difficult", "Ask the office to suggest a solution"],
+      "sample": "Dear Events Office,\n\nMy name is Oliver Nkemelu, and I am the secretary of the student jazz club. On April 11, I booked the Riverside Hall for our spring concert on Friday, May 9, from 6 to 10 p.m. I have attached your confirmation message.\n\nThis morning I noticed that the online calendar now shows a dance rehearsal in the hall at the same time. I wonder whether our booking was removed by mistake.\n\nUnfortunately, we cannot easily move the concert. We have sold 120 tickets, and our guest pianist is traveling from another city and is only free that evening.\n\nCould you please check what has happened and let me know how it can be solved? If the hall is no longer available, we would consider another room with at least 150 seats and a piano. As the posters go to print on Wednesday, I would be grateful for a reply before then.\n\nBest regards,\nOliver Nkemelu"
+    },
+    "discussion": {
+      "course": "Introduction to Business",
+      "professor": {
+        "name": "Professor Halloran",
+        "text": "Children see a great deal of advertising, from television commercials for toys to videos in which popular young stars open presents. Some countries have placed limits on advertising directed at young children, while others leave the matter to companies and families. I'd like to hear your views. Should advertising aimed at children be banned? Explain your reasoning."
+      },
+      "students": [
+        { "name": "Yara", "text": "I would ban it. Young children can't tell the difference between a program and an advertisement, so they believe whatever they are told. Selling to people who don't understand that they are being sold to is simply unfair, and it causes arguments at home when parents have to say no." },
+        { "name": "Dmitri", "text": "A ban goes too far, in my opinion. Advertising pays for many children's programs, and without that money some of them would disappear. Besides, children will meet advertisements sooner or later. Parents and schools should teach them to question what they see instead of hiding it from them." }
+      ],
+      "sample": "I support a ban, but only on advertising aimed at children under about ten. Dmitri is right that young people must learn to question advertisements; however, that kind of teaching works only when a child is old enough to understand another person's motives. An aspect that has not been mentioned yet is health. Much of the advertising that children see promotes sweets, soft drinks, and fast food, and habits formed early in life are hard to change. When I was seven, I begged for a certain cereal purely because of the cartoon tiger on television, and I ate it every day for years. A limited ban would protect the youngest viewers from this pressure. Broadcasters could still earn money from advertisements directed at parents, who, after all, are the ones paying for the products."
+    }
+  },
+  "speaking": {
+    "repeat": {
+      "scenario": "A volunteer is giving directions to visitors at a music festival. Listen and repeat what the volunteer says.",
+      "voice": "F",
+      "sentences": [
+        "Welcome to the summer festival.",
+        "The main stage is straight ahead.",
+        "You'll find free water behind the food tents.",
+        "Turn left at the big oak tree for the campsite.",
+        "If you lose your friends, wait for them beside the blue tower.",
+        "The last bus back to the city leaves from the north gate at midnight.",
+        "Children can borrow ear protection from the first aid tent, which is just past the smaller stage on your right."
+      ]
+    },
+    "interview": {
+      "topic": "Music, entertainment and leisure",
+      "intro": "Hello, and thanks for taking part. We're interested in how people spend their free time, so I'll ask you about music and entertainment.",
+      "voice": "M",
+      "questions": [
+        "First of all, what kind of entertainment do you enjoy most when you have a free evening?",
+        "Can you describe a concert, film, or show that you remember particularly well? What made it special?",
+        "Some people say that watching a live performance is far better than watching a recording at home. Do you agree? Why or why not?",
+        "Governments sometimes spend public money on theaters, orchestras, and festivals. Do you think this is a good use of money when there are other needs, such as hospitals and schools? Explain your view."
+      ]
+    }
+  }
+}

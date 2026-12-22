@@ -1,0 +1,1156 @@
+{
+  "number": 7,
+  "title": "Rumours, Robots and Rivers",
+  "topics": ["Technology and society", "Psychology", "Geography", "Engineering"],
+  "reading": {
+    "router": {
+      "completeWords": [
+        {
+          "title": "Robots on the Sidewalk",
+          "subject": "Technology and society",
+          "text": "Small delivery robots now carry meals across many university campuses. These machines move slowly along the sidewalk and use cameras to avoid people and other obstacles. When a robot reaches a busy road, it stops and waits until the way is clear. Customers follow its progress on their phones and unlock the lid when it arrives. Supporters believe that the robots reduce traffic because fewer cars are needed for short trips. Critics reply that crowded sidewalks were designed for walking, not for machines.",
+          "d": 2
+        },
+        {
+          "title": "Why Rumors Travel",
+          "subject": "Psychology",
+          "text": "Rumors tend to spread most quickly in times of uncertainty. When people lack reliable information about an important event, they often try to explain it together. Sharing a possible answer can reduce anxiety, even if nobody knows whether the story is true. Each person who repeats the message may also leave out small details and make the main point stronger. As a result, the final version is usually shorter and more dramatic than the original. Clear and early statements from trusted sources can stop this process.",
+          "d": 3
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Notice",
+          "title": "Robotics Lab Safety Training",
+          "text": "ROBOTICS LAB – SAFETY TRAINING\n\nAll students who plan to use the lab this semester must complete a 90-minute safety session, even if they attended one last year.\n\nSessions (Room E14):\n- Monday, September 8, 4:00 p.m.\n- Thursday, September 11, 10:00 a.m.\n- Friday, September 12, 1:00 p.m.\n\nReserve a place at the front desk. Each session is limited to 12 people.\n\nWear closed shoes and tie back long hair. Safety glasses will be supplied.\n\nYour ID card will open the lab door from the morning after your session.",
+          "questions": [
+            {
+              "q": "What is indicated about students who were trained last year?",
+              "skill": "detail",
+              "answer": "They have to attend a session again.",
+              "wrong": ["They may use the lab without a card.", "They can take a shorter session.", "They should help to train new users."],
+              "why": "The notice says everyone must complete a session, even those who attended one last year.",
+              "d": 2
+            },
+            {
+              "q": "A student attends the session on September 11. When can the student first enter the lab with an ID card?",
+              "skill": "inference",
+              "answer": "On September 12",
+              "wrong": ["On September 8", "On September 11", "On September 15"],
+              "why": "Cards work from the morning after the session, so a session on September 11 gives access on September 12.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "kind": "Email",
+          "title": "Change of roles",
+          "text": "From: Ingrid Solberg\nTo: Mateo Ruiz; Priya Nair\nSubject: Who does what now\nDate: October 21\n\nHi both,\n\nAs you may have heard, Tom has dropped the course, so we need to divide up his part of the river project. He had already collected the water samples but hadn't started on the charts.\n\nMateo, since you know the software, could you take over the charts? I'll write the introduction in your place so that you don't end up with extra work. Priya, nothing changes for you.\n\nWe still have to submit a draft on November 3, but Dr. Lund has agreed to move our presentation back a week, to November 17.\n\nCan we talk on Thursday after class? If either of you would rather swap tasks, tell me before then.\n\nIngrid",
+          "questions": [
+            {
+              "q": "Why did Ingrid write the email?",
+              "skill": "purpose",
+              "answer": "To reassign work after a member left the group",
+              "wrong": ["To ask for help with collecting water samples", "To complain that a teammate has missed a deadline", "To invite two classmates to join a new project"],
+              "why": "Tom has dropped the course, and Ingrid is dividing his part among those who remain.",
+              "d": 2
+            },
+            {
+              "q": "Which task was Mateo originally going to do?",
+              "skill": "inference",
+              "answer": "Write the introduction",
+              "wrong": ["Prepare the charts", "Gather the samples", "Contact Dr. Lund"],
+              "why": "Ingrid says she will write the introduction in Mateo's place, which means it had been his job.",
+              "d": 3
+            },
+            {
+              "q": "What is true about the group's deadlines?",
+              "skill": "detail",
+              "answer": "Only the presentation has been postponed.",
+              "wrong": ["Only the draft has been postponed.", "Both dates have been moved back a week.", "Neither of the dates has been changed."],
+              "why": "The draft is still due on November 3, while the presentation has moved back a week to November 17.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "title": "Bank Tellers and the Cash Machine",
+          "subject": "Technology and society",
+          "text": "When automated teller machines, or ATMs, began to appear in large numbers in the 1970s, many observers expected human bank tellers to vanish. The machines could count and hand out cash, the very task that filled most of a teller's day, and they could do so at any hour. Yet in the United States the number of tellers did not collapse. For several decades, in fact, it grew slightly.\n\nThe explanation lies in how banks responded to lower costs. With machines handling routine withdrawals, a typical city branch could operate with fewer tellers than before. Because each branch had become cheaper to run, banks opened many more of them in order to compete for customers. Fewer workers per branch, multiplied by more branches, left total employment roughly stable.\n\nThe work itself, however, was transformed. Tellers spent less time counting notes and more time answering questions, solving problems, and introducing customers to services such as loans and credit cards. Skills that a machine could not easily imitate, including patience and persuasion, became more valuable.\n\nThis story is often used to argue that automation need not destroy jobs, but it should be handled with care. Since about 2010, as customers have turned to banking on their phones, branches have closed and teller numbers have dropped considerably. A technology that takes over one task may reshape an occupation; one that removes the need to visit a branch at all may shrink it.",
+          "questions": [
+            {
+              "q": "What is the passage mainly about?",
+              "skill": "main_idea",
+              "answer": "How automation changed the number and duties of bank tellers",
+              "wrong": ["Why customers preferred cash machines to human bank tellers", "How banks trained their tellers to repair automated machines", "Why early cash machines failed to reduce the costs of banks"],
+              "why": "The passage traces what happened to teller employment and to the tasks tellers perform as machines arrived.",
+              "d": 2
+            },
+            {
+              "q": "According to the passage, why did total teller employment remain roughly stable for years?",
+              "skill": "relationship",
+              "answer": "Banks opened additional branches that each needed a smaller staff.",
+              "wrong": ["Banks decided to keep the same number of tellers in every branch.", "Customers refused to use the machines for routine cash withdrawals.", "Tellers were moved to jobs building and maintaining the machines."],
+              "why": "Cheaper branches led banks to open more of them, which balanced the reduced staff in each one.",
+              "d": 3
+            },
+            {
+              "q": "The word \"imitate\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "copy",
+              "wrong": ["measure", "reward", "notice"],
+              "why": "Skills a machine could not imitate are ones it could not reproduce or copy.",
+              "d": 2
+            },
+            {
+              "q": "What can be inferred about mobile banking from the passage?",
+              "skill": "inference",
+              "answer": "It has threatened teller jobs more seriously than ATMs did.",
+              "wrong": ["It has encouraged banks to open more branches in large cities.", "It was developed mainly to give tellers time for other duties.", "It has proved less popular with customers than cash machines."],
+              "why": "Teller numbers held steady with ATMs but have dropped considerably as customers have turned to phones.",
+              "d": 3
+            },
+            {
+              "q": "How does the final paragraph relate to the rest of the passage?",
+              "skill": "organisation",
+              "answer": "It limits a conclusion that readers might draw from the earlier account.",
+              "wrong": ["It gives a second example that supports the claim made in the introduction.", "It summarizes the main causes that were described in the second paragraph.", "It corrects a factual mistake about how the first cash machines operated."],
+              "why": "The paragraph warns that the hopeful story should be handled with care because recent technology has cut teller numbers.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "The Wandering River",
+          "subject": "Geography",
+          "text": "Rivers that cross flat valleys rarely follow a straight line for long. A small irregularity, such as a fallen tree or a patch of harder soil, is enough to push the main current toward one side. [A] Once deflected, the flow strikes one bank and then swings across to strike the opposite bank farther downstream. A slight curve develops and, over time, grows into a pronounced bend known as a meander.\n\nWithin a bend, water does not move at a uniform speed. The fastest current is thrown toward the outside, where it scrapes away soil and cuts into the base of the bank. [B] Along the inside of the curve, by contrast, the water is shallow and slow and cannot carry as much sand and gravel. This material settles and builds a gently sloping deposit called a point bar. [C] Because erosion on one side and deposition on the other tend to proceed at similar rates, the channel keeps roughly the same width even as the entire bend creeps sideways across the valley floor.\n\nMeanders do not grow forever. A loop may become so curved that only a narrow neck of land separates its two ends. During a flood, the river can break through this neck and adopt the shorter, steeper route. [D] Sediment gradually seals off the abandoned loop, leaving a curved body of water called an oxbow lake. In time most of these lakes fill with mud and plants, but their outlines often remain visible from the air, recording where the river used to run.",
+          "questions": [
+            {
+              "q": "According to the passage, what can start the formation of a meander?",
+              "skill": "detail",
+              "answer": "An obstacle that turns the current to one side",
+              "wrong": ["A flood that washes away a narrow neck of land", "A deposit of mud that fills an abandoned loop", "A sudden increase in the slope of the valley"],
+              "why": "The first paragraph says a small irregularity such as a fallen tree is enough to push the current toward one side.",
+              "d": 2
+            },
+            {
+              "q": "Why does sand collect along the inside of a bend?",
+              "skill": "relationship",
+              "answer": "The slower water there cannot hold as much material.",
+              "wrong": ["The bank there is made of softer soil than elsewhere.", "The strongest current pushes loose material toward it.", "The plants growing there trap whatever is floating past."],
+              "why": "The passage states that the water on the inside is shallow and slow and cannot carry as much sand and gravel.",
+              "d": 2
+            },
+            {
+              "q": "Where would the following sentence best fit in the passage? \"Eventually the overhanging section collapses and is carried away.\"",
+              "skill": "insertion",
+              "answer": "[B]",
+              "wrong": ["[A]", "[C]", "[D]"],
+              "why": "An overhang is created when the current cuts into the base of the outer bank, which is described in the sentence just before this position.",
+              "d": 3
+            },
+            {
+              "q": "What does the passage suggest about the width of a river as a bend moves?",
+              "skill": "inference",
+              "answer": "It would change if erosion greatly exceeded deposition.",
+              "wrong": ["It grows steadily because both banks are worn away.", "It shrinks each year because of the growing point bar.", "It depends mainly on the distance to the nearest lake."],
+              "why": "The width stays similar because the two processes proceed at similar rates, which implies an imbalance would alter it.",
+              "d": 4
+            },
+            {
+              "q": "The word \"adopt\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "begin to use",
+              "wrong": ["block completely", "return to", "move away from"],
+              "why": "After breaking through the neck, the river starts to follow the shorter route.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "completeWords": [
+        {
+          "title": "Land Built by Rivers",
+          "subject": "Geography",
+          "text": "A delta forms where a river meets the sea or a lake. As the water enters this larger body, it slows down and can no longer carry its load of sand and mud. The heavy sand drops first, while the lighter mud travels farther from the shore. Over many years, these layers build new land that is flat and very fertile. Farmers have settled in such places since ancient times because the soil is rich. However, low land near the coast is easily covered by floods and storms.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Advertisement",
+          "title": "Speak Up! Language Tutoring",
+          "text": "SPEAK UP! LANGUAGE TUTORING\nStudent Center, 2nd floor\n\nPractice Spanish, Arabic, Korean, or French with trained student tutors.\n\n- One-to-one: $12 per hour\n- Small groups (3–5 people): $5 per person per hour\n- First 30-minute meeting: free\n\nWe focus on conversation. We do not correct written homework, but the Writing Center next door does.\n\nOpen Monday to Thursday, 3 p.m. to 8 p.m.\nSend a text to 555-0142 to choose a tutor and a time.",
+          "questions": [
+            {
+              "q": "What should students do to arrange a session?",
+              "skill": "detail",
+              "answer": "Send a text message",
+              "wrong": ["Visit the Writing Center", "Complete an online form", "Speak to a language teacher"],
+              "why": "The advertisement asks students to send a text to choose a tutor and a time.",
+              "d": 1
+            },
+            {
+              "q": "Who would find this service most useful?",
+              "skill": "inference",
+              "answer": "A student who wants to speak Korean more fluently",
+              "wrong": ["A student who wants a French essay to be corrected", "A student who can only meet a tutor on weekends", "A student who needs to learn Italian before a trip"],
+              "why": "Korean is offered and the focus is conversation; written work, weekends, and Italian are not covered.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "Course message",
+          "title": "Online exam instructions",
+          "text": "GEOG 110 – Course message\nPosted by: Professor Amara Diallo\n\nDear students,\n\nOur midterm will be held online this Friday. Please read the following carefully.\n\n- The exam opens at 9:00 a.m. and closes at 9:00 p.m. You may begin at any point, but you will have only 75 minutes once you start.\n- You may use your own notes. Working with another person is not permitted.\n- Answers are saved automatically every minute. If your connection fails, simply log in again; the clock will keep running.\n- For technical trouble, call the Help Desk at extension 400. Do not email me, as I will be traveling.\n\nA practice quiz is available now so that you can test your browser.\n\nGood luck!",
+          "questions": [
+            {
+              "q": "How long do students have to complete the exam?",
+              "skill": "detail",
+              "answer": "75 minutes from the time they begin",
+              "wrong": ["75 minutes from nine in the morning", "Twelve hours from the time they begin", "As long as they like before 9:00 p.m."],
+              "why": "The exam can be started at any point in the day, but the student has only 75 minutes once it starts.",
+              "d": 2
+            },
+            {
+              "q": "What will happen if a student's Internet connection fails?",
+              "skill": "detail",
+              "answer": "The student will lose some working time.",
+              "wrong": ["The student will have to start all over again.", "The exam clock will stop until the student returns.", "The professor will offer the student a new date."],
+              "why": "Students can log in again, but the clock keeps running, so the minutes offline are lost.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor mention a practice quiz?",
+              "skill": "purpose",
+              "answer": "To let students check that their browser works",
+              "wrong": ["To give students a chance to earn extra points", "To show students which topics will be on the exam", "To replace the exam for students who are traveling"],
+              "why": "The message says the quiz is available so that students can test their browser.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "completeWords": [
+        {
+          "title": "Silence from Sound",
+          "subject": "Engineering",
+          "text": "Noise-cancelling headphones use sound itself to create quiet. Tiny microphones on the outside detect noise from the surrounding environment before it reaches the listener. A processor then generates a second wave that is the exact opposite of the first, so that its peaks match the valleys of the incoming noise. When the two waves meet, they largely cancel each other out. This technique works best with steady, low sounds such as the hum of an engine. Sudden noises, including human speech, change too rapidly to be removed completely.",
+          "d": 4
+        }
+      ],
+      "academic": [
+        {
+          "title": "Why Repetition Feels Like Truth",
+          "subject": "Psychology",
+          "text": "People like to think that they judge a claim by its evidence. Psychologists have found, however, that something far simpler also plays a part: whether the claim has been encountered before. In experiments first reported in the 1970s, participants rated statements they had already seen as more likely to be true than new ones, even though they had been given no additional proof. This tendency is called the illusory truth effect.\n\nThe usual explanation involves ease of processing. A sentence that we have met before is read and understood with slightly less effort the second time. The mind appears to interpret this smoothness as a sign of accuracy. In daily life the shortcut is not unreasonable, since true statements are probably repeated more often than any particular false one. It fails, though, when a falsehood is circulated widely, whether by careless sharing or by deliberate design.\n\nOne might assume that knowledge offers protection. The evidence is less comforting. Repetition can raise the credibility of statements that contradict facts participants demonstrably know, which suggests that people do not always consult what is stored in memory. Even labels warning that a story is disputed do not reliably eliminate the effect.\n\nThe picture is not hopeless. When people are asked to evaluate the accuracy of a statement the first time they see it, later repetition has a weaker influence. Such findings also carry a lesson for those who correct misinformation: repeating a false claim prominently in order to deny it may be less wise than leading with the fact itself.",
+          "questions": [
+            {
+              "q": "According to the second paragraph, why does a repeated statement seem more accurate?",
+              "skill": "relationship",
+              "answer": "The mind treats easy understanding as evidence of truth.",
+              "wrong": ["The reader remembers who first presented the statement.", "The mind compares it carefully with other stored claims.", "The reader finds additional proof with each new reading."],
+              "why": "The passage says the mind interprets the smoothness of processing a familiar sentence as a sign of accuracy.",
+              "d": 3
+            },
+            {
+              "q": "Why does the author say that the shortcut is \"not unreasonable\"?",
+              "skill": "purpose",
+              "answer": "To suggest that familiarity is often a fair guide to what is true",
+              "wrong": ["To argue that people should rely on familiarity more than evidence", "To show that false claims are usually repeated more than true ones", "To criticize psychologists who regard human judgment as unreliable"],
+              "why": "The author explains that true statements are probably repeated more often than any particular false one.",
+              "d": 4
+            },
+            {
+              "q": "What does the third paragraph imply about people who know the correct fact?",
+              "skill": "inference",
+              "answer": "They may fail to apply their knowledge when judging a claim.",
+              "wrong": ["They are the only people who benefit from warning labels.", "They tend to forget the fact once they meet a false version.", "They are more easily misled than people who know nothing."],
+              "why": "Repetition affects even statements that contradict known facts, suggesting people do not always consult their memory.",
+              "d": 4
+            },
+            {
+              "q": "The word \"circulated\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "spread",
+              "wrong": ["doubted", "revised", "defended"],
+              "why": "A falsehood that is circulated widely is passed around, or spread, among many people.",
+              "d": 3
+            },
+            {
+              "q": "Which correction would best follow the advice in the final paragraph?",
+              "skill": "inference",
+              "answer": "A headline that gives the true figure before any mention of the error",
+              "wrong": ["A headline that quotes the false figure in full and then rejects it", "A report that lists each place where the false figure has appeared", "A poster that shows the false figure many times with a line through it"],
+              "why": "The author recommends leading with the fact rather than repeating the false claim prominently.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "listening": {
+    "router": {
+      "respond": [
+        {
+          "say": "Do you know when the robotics lab closes tonight?",
+          "answer": "There's a schedule taped to the door.",
+          "wrong": ["Yes, I closed the window last night.", "It's close to the chemistry building.", "I built the robot in two weeks."],
+          "why": "Pointing to the schedule tells the speaker where to find the closing time.",
+          "d": 2
+        },
+        {
+          "say": "Who's going to present our findings on Wednesday?",
+          "answer": "Didn't Farah volunteer for that?",
+          "wrong": ["We found them under the desk.", "It was a lovely present, thanks.", "On Wednesday, right after lunch."],
+          "why": "The question asks who, and the reply suggests Farah has already volunteered.",
+          "d": 2
+        },
+        {
+          "say": "There's no picture on this screen, only a blue light.",
+          "answer": "Have you checked the switch on the wall?",
+          "wrong": ["She painted the picture herself.", "Turn left at the traffic light.", "I prefer the green one, actually."],
+          "why": "The speaker reports a fault, and the reply offers a possible solution.",
+          "d": 2
+        },
+        {
+          "say": "Would you mind if I sat here?",
+          "answer": "Sorry, I'm saving it for a friend.",
+          "wrong": ["Yes, I heard about that as well.", "No, I've never been there before.", "I don't mind what time we start."],
+          "why": "The reply politely explains that the seat is not available.",
+          "d": 2
+        },
+        {
+          "say": "How did your interview with the engineering firm go?",
+          "answer": "They want me back for a second round.",
+          "wrong": ["I went by train and then walked.", "The firm has around forty engineers.", "It's scheduled for next Friday morning."],
+          "why": "Being invited to a second round shows that the interview went well.",
+          "d": 2
+        },
+        {
+          "say": "The river walk's been canceled because of the weather, hasn't it?",
+          "answer": "Only if it's still raining at noon.",
+          "wrong": ["I walk along the river every day.", "It's much warmer than last week.", "Yes, I'd be happy to come along."],
+          "why": "The reply corrects the assumption: a final cancellation depends on the rain at noon.",
+          "d": 3
+        },
+        {
+          "say": "How about sharing one textbook between the two of us?",
+          "answer": "That would save us both some money.",
+          "wrong": ["Because the bookstore was closed.", "It's sitting between the windows.", "About two hundred and fifty pages."],
+          "why": "The speaker makes a suggestion, and the reply welcomes it.",
+          "d": 2
+        },
+        {
+          "say": "Have you heard that Professor Okoye might be leaving?",
+          "answer": "I wouldn't believe that until she says so herself.",
+          "wrong": ["She usually leaves her office door open.", "Yes, I can hear the lecture from here.", "I might leave my bag in the car, too."],
+          "why": "The reply treats the news as an unconfirmed rumor.",
+          "d": 3
+        },
+        {
+          "say": "Which of these two map projections should I use?",
+          "answer": "It depends on what you want to show.",
+          "wrong": ["Yes, I think you should use it.", "The projector is in the other room.", "I used up both of them yesterday."],
+          "why": "The speaker must choose between two maps, and the reply gives the basis for choosing.",
+          "d": 3
+        },
+        {
+          "say": "I thought the assignment was due next Monday, not today.",
+          "answer": "The professor moved it up last week.",
+          "wrong": ["I'll be free on Monday afternoon.", "It was assigned to a small group.", "No, Monday comes before Tuesday."],
+          "why": "The reply explains that the deadline was made earlier, which accounts for the confusion.",
+          "d": 3
+        },
+        {
+          "say": "Could you take a look at my slides before class?",
+          "answer": "I've got ten minutes now, if that helps.",
+          "wrong": ["I took the photos with my phone.", "Class begins at a quarter past two.", "They look for new members in spring."],
+          "why": "Offering ten minutes now is an indirect way of agreeing to look at the slides.",
+          "d": 3
+        },
+        {
+          "say": "It's awfully noisy in here for studying.",
+          "answer": "The third floor's usually quieter.",
+          "wrong": ["I study noise and vibration.", "My phone is in my other bag.", "I'm sorry you didn't enjoy it."],
+          "why": "The complaint implies a wish to move, and the reply recommends a quieter place.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Joining the robotics club mid-year",
+          "setting": "Listen to a conversation between a student and the leader of a robotics club.",
+          "speakers": [{ "name": "Hana", "role": "student", "voice": "F" }, { "name": "Luis", "role": "club leader", "voice": "M" }],
+          "lines": [
+            ["Hana", "Hi, are you Luis? I saw your robot at the science fair, and I was wondering if it's too late to join the club."],
+            ["Luis", "It's never too late, but I should be honest. The competition team was set in September, so you couldn't compete this year."],
+            ["Hana", "Oh, that's fine. I've never built anything anyway. I study graphic design."],
+            ["Luis", "Really? Then we need you more than you think. Our project notebook gets judged too, and right now it's just pages of messy text."],
+            ["Hana", "So I could work on the layout and the drawings?"],
+            ["Luis", "Exactly. And if you'd like to learn the building side, we run a beginners' evening every other Tuesday."],
+            ["Hana", "I'd love that. Is there a fee?"],
+            ["Luis", "Normally twenty dollars, but for the second half of the year it's ten."],
+            ["Hana", "Great. When can I start?"],
+            ["Luis", "Come tonight at six. I'll show you last year's notebook so you can see what the judges expect."]
+          ],
+          "questions": [
+            {
+              "q": "Why is Luis especially interested in having Hana join?",
+              "skill": "inference",
+              "answer": "Her design skills could improve the club's notebook.",
+              "wrong": ["Her building experience could help the competition team.", "She could present the robot at the next science fair.", "She could teach drawing at the beginners' evenings."],
+              "why": "When Hana says she studies graphic design, Luis explains that the notebook is judged and currently looks messy.",
+              "d": 3
+            },
+            {
+              "q": "What will Hana probably do this evening?",
+              "skill": "prediction",
+              "answer": "Look at a notebook from last year",
+              "wrong": ["Attend a class for beginners", "Compete against another team", "Pay the full membership fee"],
+              "why": "Luis invites her to come at six so that he can show her last year's notebook.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Comparing note-taking apps",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [{ "name": "Omar", "role": "student", "voice": "M" }, { "name": "Chloe", "role": "student", "voice": "F" }],
+          "lines": [
+            ["Omar", "Chloe, is that the note app everyone's talking about? The one that records the lecture while you type?"],
+            ["Chloe", "Yeah, I switched last month. You tap a word in your notes and it plays what the professor was saying at that moment."],
+            ["Omar", "Wow. Mine just stores text. So you'd recommend it?"],
+            ["Chloe", "Well, sort of. The recording's brilliant, but I've noticed I pay less attention in class because I know I can listen again later."],
+            ["Omar", "And do you listen again?"],
+            ["Chloe", "Hardly ever! That's the problem."],
+            ["Omar", "Ha. What about sharing? My lab group passes notes around all the time."],
+            ["Chloe", "That's where it's weak. You can only send a picture of the page, so nobody else can edit it."],
+            ["Omar", "Hmm, then I'd better stay with what I've got. We edit each other's stuff constantly."],
+            ["Chloe", "Makes sense. You could always try the free version for the lectures you find hardest."]
+          ],
+          "questions": [
+            {
+              "q": "What disadvantage of the recording feature does Chloe mention?",
+              "skill": "detail",
+              "answer": "It makes her less attentive in class.",
+              "wrong": ["It uses up her battery too quickly.", "It misses parts of what is being said.", "It is only included in the paid version."],
+              "why": "Chloe says she pays less attention because she knows she can listen again later.",
+              "d": 2
+            },
+            {
+              "q": "Why does Omar decide to keep his current app?",
+              "skill": "relationship",
+              "answer": "His group needs to edit notes together.",
+              "wrong": ["He prefers to write his notes by hand.", "He does not want to pay for a new app.", "His professors do not allow recordings."],
+              "why": "Omar says he had better stay with his app because his group constantly edits each other's notes.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "The map assignment",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [{ "name": "Yusuf", "role": "student", "voice": "M" }, { "name": "Professor Lindqvist", "role": "geography professor", "voice": "F" }],
+          "lines": [
+            ["Yusuf", "Professor Lindqvist, do you have a second? I'm a bit lost with the map assignment."],
+            ["Professor Lindqvist", "Lost with a map? Well, let's fix that. What's the trouble?"],
+            ["Yusuf", "I've drawn the river as it is today, with the towns and roads. But the instructions say to show change, and I'm not sure what that means."],
+            ["Professor Lindqvist", "Ah. You only used the current satellite image, didn't you?"],
+            ["Yusuf", "Um, yes. Was there something else?"],
+            ["Professor Lindqvist", "There's a survey from nineteen thirty-six in the same folder. The idea is to trace the old channel first and then lay the modern one over it."],
+            ["Yusuf", "Oh, so you can see where the bends have moved."],
+            ["Professor Lindqvist", "Right. And then write a paragraph on which towns ought to be worried."],
+            ["Yusuf", "Okay, so what I've drawn isn't wasted. I just need another layer underneath."],
+            ["Professor Lindqvist", "Precisely. Use a different color for it, and leave out the roads. They only make it harder to read."]
+          ],
+          "questions": [
+            {
+              "q": "What did Yusuf fail to do?",
+              "skill": "detail",
+              "answer": "Use an older map of the river",
+              "wrong": ["Mark the towns near the river", "Read a chapter on river bends", "Download the satellite image"],
+              "why": "He worked only from the current satellite image and missed the nineteen thirty-six survey in the folder.",
+              "d": 2
+            },
+            {
+              "q": "What does the professor imply about the map Yusuf has already drawn?",
+              "skill": "inference",
+              "answer": "It can still be used with some changes.",
+              "wrong": ["It should be started again from the beginning.", "It needs more detail about the local roads.", "It shows the old channel in the wrong place."],
+              "why": "She answers \"Precisely\" when he says his work isn't wasted, and then suggests adjustments.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Robot Demonstration Day",
+          "setting": "Listen to an announcement at a university.",
+          "voice": "F",
+          "text": "Good morning, everyone. This Saturday the engineering department is opening its doors for Robot Demonstration Day. From eleven until four, you can watch student-built machines climb stairs, sort recycling, and even play table tennis. If you'd like to drive one of the robots yourself, you'll need to sign up for a ten-minute slot, and those go fast, so I'd get to the welcome desk early. Children are very welcome, but please note that the drone area is for visitors over twelve. Oh, and in past years we've been outside on the main lawn. This time, because of the forecast, you'll find us in the sports hall. Hope to see you there.",
+          "questions": [
+            {
+              "q": "What does the speaker advise people to do if they want to drive a robot?",
+              "skill": "detail",
+              "answer": "Arrive early to reserve a time",
+              "wrong": ["Sign up on the department website", "Bring an adult over the age of twelve", "Attend a short training session first"],
+              "why": "Slots go fast, so the speaker recommends getting to the welcome desk early.",
+              "d": 2
+            },
+            {
+              "q": "What is different about this year's event?",
+              "skill": "detail",
+              "answer": "It will be held indoors.",
+              "wrong": ["It will last two days.", "It will not admit children.", "It will have no drones."],
+              "why": "The event used to be on the main lawn, but this year it is in the sports hall because of the forecast.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Riverside Path Flood Warning",
+          "setting": "Listen to an announcement on a campus radio station.",
+          "voice": "M",
+          "text": "Here's an important message from campus security. After three days of heavy rain, the river is rising, and it's expected to reach its highest level at around nine tonight. The lower riverside path will be closed from five this afternoon, and gates will be locked at both ends. If you normally walk that way to the east dormitories, please take the bridge on Mill Street instead and allow an extra fifteen minutes. The upper path stays open for now, though that could change, so check the university app before you set out. And please, don't climb the gates for a better photo. The water moves much faster than it looks.",
+          "questions": [
+            {
+              "q": "What are students who live in the east dormitories told to do?",
+              "skill": "detail",
+              "answer": "Use a different route home",
+              "wrong": ["Return home before five", "Stay in another building", "Wait for a campus bus"],
+              "why": "They are asked to use the Mill Street bridge because the lower path will be closed.",
+              "d": 2
+            },
+            {
+              "q": "Why does the speaker mention taking a photo?",
+              "skill": "function",
+              "answer": "To discourage people from taking a dangerous risk",
+              "wrong": ["To ask listeners to send in pictures of the flood", "To explain how the river level is being recorded", "To describe the view from the upper riverside path"],
+              "why": "He tells people not to climb the gates for a photo because the water is faster than it looks.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "How Robots Keep Their Balance",
+          "subject": "Engineering",
+          "voice": "M",
+          "text": "Let's start with a small experiment. Stand on one foot and pay attention to your ankle. It never stops moving, does it? Balance isn't a position you hold; it's a series of tiny corrections. And that's exactly the problem engineers face when they build a robot that walks on two legs.\n\nThere are two broad approaches. The older one is called static balance. The robot keeps its center of mass directly above its feet at every moment, a bit like a table. You could switch the power off halfway through a step and it wouldn't fall. It's safe, but it's painfully slow, and it doesn't cope well with rough ground.\n\nThe other approach is dynamic balance. Here the robot is actually allowed to fall. It tips forward and then puts a foot out in time to catch itself, which is really what you and I do when we walk. To manage that, it needs to know how it's moving. So it carries sensors that measure rotation and acceleration, and these do roughly the job of the inner ear in humans. A computer reads them hundreds of times a second and adjusts the motors in the legs.\n\nSuppose someone gives the robot a push. A statically balanced machine can only resist, and if the push is hard enough, over it goes. A dynamic one takes a quick step in the direction of the push. So, oddly enough, the robot that's always falling is the one that's harder to knock down.",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "Two ways of keeping walking robots upright",
+              "wrong": ["Reasons why walking robots need more power", "How the human inner ear inspired computers", "Methods for testing robots on rough ground"],
+              "why": "The speaker describes and compares static and dynamic balance in two-legged robots.",
+              "d": 2
+            },
+            {
+              "q": "Why does the speaker ask students to stand on one foot?",
+              "skill": "function",
+              "answer": "To show that balance requires constant adjustment",
+              "wrong": ["To prove that humans balance better than robots", "To demonstrate how a table remains steady", "To test how long students can avoid falling"],
+              "why": "The moving ankle illustrates his point that balance is a series of tiny corrections.",
+              "d": 2
+            },
+            {
+              "q": "What does the speaker say about a robot that uses static balance?",
+              "skill": "detail",
+              "answer": "It would stay standing if its power were cut.",
+              "wrong": ["It relies on sensors that measure rotation.", "It moves quickly but only over flat ground.", "It takes a step whenever someone pushes it."],
+              "why": "He says you could switch the power off halfway through a step and it wouldn't fall.",
+              "d": 3
+            },
+            {
+              "q": "What does the speaker find surprising?",
+              "skill": "attitude",
+              "answer": "A robot that keeps falling forward is actually more stable when pushed.",
+              "wrong": ["A robot that copies human walking needs no information about its motion.", "A robot that stands like a table is more expensive than one that walks.", "A robot that has two legs can resist a harder push than one with four."],
+              "why": "He ends by saying that, oddly enough, the robot that's always falling is harder to knock down.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Why Deltas Are Sinking",
+          "subject": "Geography",
+          "voice": "F",
+          "text": "Last week we saw how rivers build deltas. Today, the bad news: a lot of them are sinking. And I don't just mean that the sea is rising, although it is. The land itself is going down.\n\nNow, some of this is perfectly natural. A delta is a pile of loose, wet mud. As new layers arrive, they press on the older ones, water gets squeezed out, and the whole pile settles. Think of a stack of wet sponges. In a healthy delta, that isn't a problem, because each flood spreads fresh sediment on top and makes up for the loss.\n\nSo what's changed? Two things, mainly. First, supply. Dams upstream trap sediment in their reservoirs, so less of it ever reaches the coast. The Nile's a famous case. Since the high dam at Aswan was completed around nineteen seventy, very little new mud has arrived, and parts of the coastline have been eaten away by waves. Walls along river banks have a similar effect, by the way. They keep floods out of towns, but they keep sediment off the land as well.\n\nSecond, extraction. When cities and farms pump water from underground, the layers beneath them collapse a little, like a sponge being wrung out. In parts of the Mekong delta in Vietnam, this now lowers the ground faster than the sea is rising.\n\nThat second point is actually a reason for some hope. No single country can stop the ocean from rising, but a local government can decide to pump less.",
+          "questions": [
+            {
+              "q": "What is the main topic of the talk?",
+              "skill": "main_idea",
+              "answer": "Causes of falling land levels in deltas",
+              "wrong": ["Ways in which rivers create new deltas", "Effects of rising seas on coastal cities", "Benefits of building dams near deltas"],
+              "why": "The professor explains why the land in many deltas is going down, both naturally and through human activity.",
+              "d": 2
+            },
+            {
+              "q": "Why does the professor mention wet sponges?",
+              "skill": "function",
+              "answer": "To help students picture how mud settles under pressure",
+              "wrong": ["To explain why farmers prefer to grow crops in wet soil", "To suggest a material that could protect river banks", "To describe how floods soak the houses in a delta"],
+              "why": "The comparison illustrates layers losing water and becoming compressed by the weight above.",
+              "d": 2
+            },
+            {
+              "q": "What do dams and river walls have in common, according to the professor?",
+              "skill": "relationship",
+              "answer": "Both keep sediment from being added to a delta.",
+              "wrong": ["Both increase the amount of water underground.", "Both protect the coastline from strong waves.", "Both were first built to help farmers in Egypt."],
+              "why": "Dams trap sediment in reservoirs, and walls keep it off the land when they hold back floods.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor say there is some reason for hope?",
+              "skill": "inference",
+              "answer": "One major cause can be controlled locally.",
+              "wrong": ["The sea is rising more slowly than expected.", "New mud has started to reach the Nile delta.", "Several countries have agreed to remove dams."],
+              "why": "She points out that a local government can decide to pump less water, unlike the rise of the ocean.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "respond": [
+        {
+          "say": "Where can I print this essay?",
+          "answer": "There's a printer next to the café.",
+          "wrong": ["It's about eight pages long.", "I finished my essay on Sunday.", "Black and white is fine for me."],
+          "why": "The question asks for a place, and the reply names one.",
+          "d": 1
+        },
+        {
+          "say": "How often do you have lab classes?",
+          "answer": "Twice a week, in the mornings.",
+          "wrong": ["It's a very well-equipped lab.", "With Professor Hughes, I think.", "For nearly three years now."],
+          "why": "How often is answered with a frequency.",
+          "d": 1
+        },
+        {
+          "say": "Are you coming to the study group tonight?",
+          "answer": "I have to work until nine.",
+          "wrong": ["We studied rivers last week.", "Yes, it came this morning.", "There are six of us in it."],
+          "why": "Having to work is an indirect way of saying no.",
+          "d": 2
+        },
+        {
+          "say": "Can I borrow your headphones for a minute?",
+          "answer": "Sure, they're in my bag.",
+          "wrong": ["I heard it on the phone.", "No, I bought it last year.", "It takes about ten minutes."],
+          "why": "The reply agrees to the request and says where the headphones are.",
+          "d": 1
+        },
+        {
+          "say": "Was the woman from the robot company interesting?",
+          "answer": "I wish she'd talked for longer.",
+          "wrong": ["She's interested in history, too.", "The company moved here last year.", "I guess about fifty people came."],
+          "why": "The reply gives a positive opinion of the talk.",
+          "d": 2
+        },
+        {
+          "say": "I'm afraid I've lost my student card.",
+          "answer": "You can get a new one at the front office.",
+          "wrong": ["That's a nice picture of you, by the way.", "It has space for three more students.", "Don't worry, I'm not afraid of the dark."],
+          "why": "The speaker has a problem, and the reply explains how to solve it.",
+          "d": 2
+        },
+        {
+          "say": "When do we have to choose our project topics?",
+          "answer": "By the end of this week.",
+          "wrong": ["I chose the blue folder.", "With two other students.", "It's about delivery robots."],
+          "why": "The question asks when, and the reply gives a time limit.",
+          "d": 1
+        },
+        {
+          "say": "Let's rent a kayak on Saturday if it's sunny.",
+          "answer": "Good idea. I'll check the forecast.",
+          "wrong": ["My rent is due on the first.", "No, it was sunny on Saturday.", "It's the one with the red roof."],
+          "why": "The reply accepts the plan and responds to the condition about the weather.",
+          "d": 2
+        },
+        {
+          "say": "Didn't you bring a copy of the reading?",
+          "answer": "I thought we could share yours.",
+          "wrong": ["I prefer to drink it with milk.", "Yes, the reading room is open.", "She copied the date incorrectly."],
+          "why": "The reply admits, indirectly, that no copy was brought and says why.",
+          "d": 3
+        }
+      ],
+      "conversations": [
+        {
+          "title": "After-hours access",
+          "setting": "Listen to a conversation between a student and a security guard.",
+          "speakers": [{ "name": "Mei", "role": "student", "voice": "F" }, { "name": "Guard", "role": "security guard", "voice": "M" }],
+          "lines": [
+            ["Mei", "Excuse me, my card won't open the engineering building, and I really need to get in."],
+            ["Guard", "It's after ten, miss. Student cards stop working at ten unless you're on the late list."],
+            ["Mei", "But my professor put me on it. Dr. Haddad. I've got an experiment running upstairs."],
+            ["Guard", "Let me look. What's the name?"],
+            ["Mei", "Mei Tanaka."],
+            ["Guard", "Hmm. You're here, but it starts tomorrow. See? The fourteenth."],
+            ["Mei", "Oh no. He must have written the wrong date. If I don't turn the heater off, the samples will be ruined."],
+            ["Guard", "All right. I can't let you in alone, but I can walk up with you. How long do you need?"],
+            ["Mei", "Five minutes. Honestly."],
+            ["Guard", "Okay. Sign the visitor book first, and ask your professor to correct that date in the morning."]
+          ],
+          "questions": [
+            {
+              "q": "Why can't Mei enter the building with her card?",
+              "skill": "detail",
+              "answer": "Her permission does not begin until the next day.",
+              "wrong": ["Her professor forgot to put her name on the list.", "Her card was damaged during an experiment.", "Her building closes earlier than the others do."],
+              "why": "The guard finds her name on the late list but points out that it starts tomorrow.",
+              "d": 2
+            },
+            {
+              "q": "What does the guard agree to do?",
+              "skill": "detail",
+              "answer": "Go upstairs with her",
+              "wrong": ["Turn off the heater himself", "Call her professor", "Change the date on the list"],
+              "why": "He says he can't let her in alone but can walk up with her.",
+              "d": 1
+            }
+          ]
+        },
+        {
+          "title": "Returning the kayaks",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [{ "name": "Ben", "role": "student", "voice": "M" }, { "name": "Anika", "role": "student", "voice": "F" }],
+          "lines": [
+            ["Ben", "That was amazing. My arms are killing me, though. What time do these have to be back?"],
+            ["Anika", "Four o'clock. It's twenty to four now, so we'd better hurry or they'll charge us for another hour."],
+            ["Ben", "Relax, the rental place is just around the bend."],
+            ["Anika", "Yes, but they said we have to rinse the kayaks before we return them. Remember the sign?"],
+            ["Ben", "Oh, right, the mud. Okay, you go ahead and find the hose. I'll carry the paddles."],
+            ["Anika", "Wait, where's your life jacket?"],
+            ["Ben", "Uh, I took it off when we stopped for lunch. It must still be on that rock."],
+            ["Anika", "Ben! They keep the deposit if anything's missing."],
+            ["Ben", "Okay, okay. I'll paddle back and get it. You take yours in and tell them I'm on my way."],
+            ["Anika", "Fine. But if we're late, you're paying for the extra hour!"]
+          ],
+          "questions": [
+            {
+              "q": "What did Ben leave behind?",
+              "skill": "detail",
+              "answer": "A life jacket",
+              "wrong": ["A paddle", "His lunch", "The deposit"],
+              "why": "He took off his life jacket at lunch and thinks it is still on a rock.",
+              "d": 1
+            },
+            {
+              "q": "What will Anika probably do next?",
+              "skill": "prediction",
+              "answer": "Take her kayak to the rental place",
+              "wrong": ["Go back to where they had lunch", "Pay for another hour of rental", "Wait for Ben beside the river"],
+              "why": "Ben tells her to take hers in and say that he is on his way, and she agrees.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Newspaper Seeks Editors",
+          "setting": "Listen to an announcement in a lecture hall.",
+          "voice": "F",
+          "text": "Hi, everyone. Before class starts, I have a quick message from the student newspaper. We're looking for two new editors for the spring semester, one for sports and one for science. You don't need any experience in journalism. What we do need is people who write clearly and can finish work on time. Editors meet every Sunday evening, and there's a small payment each month. If you're interested, send us one page about a story you'd like to see in the paper. Please don't send old essays; we get plenty of those! The deadline is December first. Thanks for listening.",
+          "questions": [
+            {
+              "q": "What should interested students send?",
+              "skill": "detail",
+              "answer": "A page describing an idea for a story",
+              "wrong": ["An essay from one of their courses", "A list of the newspapers they read", "A letter from a journalism professor"],
+              "why": "The speaker asks for one page about a story the student would like to see in the paper.",
+              "d": 2
+            },
+            {
+              "q": "What is said about the editor positions?",
+              "skill": "detail",
+              "answer": "They are paid.",
+              "wrong": ["They last one year.", "They require experience.", "They are all in sports."],
+              "why": "The speaker says there is a small payment each month.",
+              "d": 1
+            }
+          ]
+        },
+        {
+          "title": "Printer Credit Policy",
+          "setting": "Listen to an announcement in a library.",
+          "voice": "M",
+          "text": "Attention, library users. Starting this Monday, the way you pay for printing is changing. At the moment, every student gets one hundred free pages a semester, and any pages you don't use disappear when the semester ends. Under the new system, you'll still get one hundred pages, but unused pages will carry over until the end of the school year. Color printing will no longer be free, however. Each color page will cost thirty cents. You can add money to your account at the front desk or on the library website. If you have questions, just ask any member of staff.",
+          "questions": [
+            {
+              "q": "What will improve for students under the new system?",
+              "skill": "detail",
+              "answer": "They can keep unused pages for longer.",
+              "wrong": ["They will receive more free pages.", "They can print in color for free.", "They will be able to print at home."],
+              "why": "Unused pages will now carry over until the end of the school year instead of disappearing.",
+              "d": 2
+            },
+            {
+              "q": "Why would a student need to add money to an account?",
+              "skill": "inference",
+              "answer": "To print a page in color",
+              "wrong": ["To borrow a library book", "To use the library website", "To print the first ten pages"],
+              "why": "Color pages will cost thirty cents each, while the first hundred ordinary pages are free.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "respond": [
+        {
+          "say": "You wouldn't happen to have the notes from Tuesday's seminar, would you?",
+          "answer": "I was going to ask you the same thing.",
+          "wrong": ["No, it didn't happen on Tuesday.", "The seminar room holds about twenty.", "Yes, I noticed that she was absent."],
+          "why": "The reply implies that this person does not have the notes either.",
+          "d": 4
+        },
+        {
+          "say": "I still can't believe they gave the design award to that chair.",
+          "answer": "Well, have you actually tried sitting in it?",
+          "wrong": ["She has been the chair for three years.", "I'll move it closer to the window, then.", "They're giving it to him this weekend."],
+          "why": "The speaker criticizes the decision, and the reply suggests the chair may deserve its award.",
+          "d": 4
+        },
+        {
+          "say": "We could always postpone the river survey until the water level drops.",
+          "answer": "Not if we want the data in this year's report.",
+          "wrong": ["I dropped that course in the first week.", "The post office shuts at half past five.", "It has always been one of the longest rivers."],
+          "why": "The reply objects to delaying by pointing out a consequence for the report.",
+          "d": 4
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Verifying a source",
+          "setting": "Listen to a conversation between a student and a journalism professor.",
+          "speakers": [{ "name": "Dara", "role": "student", "voice": "F" }, { "name": "Professor Whitlock", "role": "journalism professor", "voice": "M" }],
+          "lines": [
+            ["Dara", "Professor Whitlock, I've got three separate websites saying the footbridge was closed for safety reasons. That's enough to run the story, right?"],
+            ["Professor Whitlock", "Three websites, or one website and two echoes?"],
+            ["Dara", "Sorry, echoes?"],
+            ["Professor Whitlock", "Have a look at the wording. All three say \"serious structural concerns.\" What are the chances of that?"],
+            ["Dara", "Oh. So they've probably copied it from one another."],
+            ["Professor Whitlock", "Or from the same press release. Repetition isn't confirmation. Where did the phrase start?"],
+            ["Dara", "The earliest one is a local blog, but it doesn't name anybody."],
+            ["Professor Whitlock", "Then what you've got is a rumor in good clothes. Who would actually know why a bridge was closed?"],
+            ["Dara", "The city engineer, I suppose. There'd be an inspection report."],
+            ["Professor Whitlock", "Which is a public document. You could have it by Thursday."],
+            ["Dara", "That means missing this week's issue, though."],
+            ["Professor Whitlock", "Better a week late than a correction on the front page."]
+          ],
+          "questions": [
+            {
+              "q": "What does the professor mean when he mentions \"one website and two echoes\"?",
+              "skill": "function",
+              "answer": "The three reports may share a single origin.",
+              "wrong": ["The three reports contradict one another.", "The student has miscounted her sources.", "The websites are difficult to find again."],
+              "why": "He points out the identical wording, which suggests the sites repeated the same source.",
+              "d": 4
+            },
+            {
+              "q": "What does the professor suggest that Dara do?",
+              "skill": "inference",
+              "answer": "Delay the story until she has seen an official report",
+              "wrong": ["Publish the story now and print a correction later", "Ask the writer of the blog to reveal a source's name", "Replace the story with one about press releases"],
+              "why": "He directs her to the inspection report and says being a week late is better than printing a correction.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Switching specialization",
+          "setting": "Listen to a conversation between a student and an engineering advisor.",
+          "speakers": [{ "name": "Kofi", "role": "student", "voice": "M" }, { "name": "Ms. Brandt", "role": "engineering advisor", "voice": "F" }],
+          "lines": [
+            ["Kofi", "Thanks for seeing me, Ms. Brandt. I'm thinking about moving from civil to robotics, but I'm in my third year already."],
+            ["Ms. Brandt", "It's not unheard of. What's behind it?"],
+            ["Kofi", "I did a summer placement on a bridge inspection team, and the part I loved was the drone, not the bridge."],
+            ["Ms. Brandt", "Fair enough. Well, your math and physics would transfer. What you're missing is the control systems sequence, and that's two courses, one after the other, starting only in the fall."],
+            ["Kofi", "So I'd graduate a year late."],
+            ["Ms. Brandt", "A semester, probably, if you took programming this summer. But can I offer you another thought? You could stay in civil and take robotics as a minor."],
+            ["Kofi", "Would employers take that seriously?"],
+            ["Ms. Brandt", "Inspection firms would. They can find people who fly drones, and people who understand bridges. It's finding both in one person that's hard."],
+            ["Kofi", "Huh. I'd been thinking of my civil courses as wasted time."],
+            ["Ms. Brandt", "Sit in on a control systems lecture this week, and then come back and tell me which way you're leaning."]
+          ],
+          "questions": [
+            {
+              "q": "Why does the advisor mention inspection firms?",
+              "skill": "function",
+              "answer": "To show the value of combining two fields",
+              "wrong": ["To recommend another summer placement", "To warn that few robotics jobs are available", "To explain why drones are replacing engineers"],
+              "why": "She says such firms struggle to find one person who understands both drones and bridges.",
+              "d": 4
+            },
+            {
+              "q": "What can be inferred about Kofi at the end of the conversation?",
+              "skill": "attitude",
+              "answer": "He sees his earlier studies in a more positive way.",
+              "wrong": ["He has made up his mind to change to robotics.", "He regrets having taken part in the placement.", "He is annoyed that he will graduate a year late."],
+              "why": "He admits he had been thinking of his civil courses as wasted time, which shows that his view is shifting.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Patent Workshop",
+          "setting": "Listen to an announcement at a university innovation center.",
+          "voice": "F",
+          "text": "If you've designed something this year, whether it's an app, a gadget, or a better coffee lid, this one's for you. On Thursday the innovation center is hosting a workshop on patents, led by a lawyer who used to examine applications for the patent office. She'll cover what can be protected, what can't, and how to search for earlier inventions. She will not, I should stress, give advice on individual projects, so please don't describe your idea during the session. In many countries, revealing an invention in public before you apply can cost you the right to protect it. For that reason, private appointments will be available on Friday, and everyone involved will sign a confidentiality agreement first.",
+          "questions": [
+            {
+              "q": "Why are participants asked not to describe their ideas at the workshop?",
+              "skill": "relationship",
+              "answer": "Doing so could prevent them from getting a patent.",
+              "wrong": ["The lawyer has heard about most of the ideas already.", "There will not be enough time for everyone to speak.", "The workshop deals only with inventions from the past."],
+              "why": "The speaker explains that public disclosure before applying can cost inventors the right to protection.",
+              "d": 3
+            },
+            {
+              "q": "Who should make an appointment for Friday?",
+              "skill": "inference",
+              "answer": "A student who wants guidance on a particular invention",
+              "wrong": ["A student who missed the general session on Thursday", "A student who hopes to work for the national patent office", "A student who has not yet thought of anything to design"],
+              "why": "Individual projects cannot be discussed on Thursday, and private appointments are offered for that reason.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "Confirmation Bias",
+          "subject": "Psychology",
+          "voice": "F",
+          "text": "I'm going to give you three numbers: two, four, six. They follow a rule that I have in mind, and your job is to discover it by suggesting other sets of three. I'll only tell you whether each set fits.\n\nThis is a task that the psychologist Peter Wason used around nineteen sixty. Most people immediately guess \"even numbers going up by two,\" so they offer eight, ten, twelve. Yes, it fits. Twenty, twenty-two, twenty-four. Yes again. After a few of those, they announce the rule with great confidence, and they're wrong. The rule was simply any three numbers in increasing order.\n\nWhat went wrong? They only proposed sets they expected to fit. Hardly anyone tried, say, one, two, three. That set would also have fitted, and it would have killed their theory on the spot.\n\nWe call this confirmation bias, the tendency to look for, notice, and remember evidence that agrees with what we already think. Now, it's easy to hear that and imagine stubborn people who refuse to face facts. But notice that nobody in Wason's task had any emotional stake in even numbers. The bias showed up anyway. It seems to be partly a matter of habit, of how we go about asking questions in the first place.\n\nAnd that's why science, at its best, is organized the way it is. A good experiment is one that could prove you wrong. Better still, let your rivals design it. They'll hunt for the weak point far more energetically than you ever will.",
+          "questions": [
+            {
+              "q": "Why did most people in the number task reach the wrong conclusion?",
+              "skill": "relationship",
+              "answer": "They tested only examples that matched their first guess.",
+              "wrong": ["They were not told whether their examples followed the rule.", "They changed their theory each time an example was accepted.", "They found it hard to calculate with large even numbers."],
+              "why": "The professor says they only proposed sets they expected to fit, so their theory was never challenged.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor mention the numbers one, two, three?",
+              "skill": "function",
+              "answer": "As an example that would have revealed the mistake",
+              "wrong": ["As an example that breaks the rule she has in mind", "As the most common answer given by participants", "As proof that the rule was impossible to discover"],
+              "why": "That set fits the real rule but not the \"going up by two\" theory, so it would have disproved the theory.",
+              "d": 4
+            },
+            {
+              "q": "What does the professor say about emotion and confirmation bias?",
+              "skill": "inference",
+              "answer": "The bias can occur even when people have no strong feelings.",
+              "wrong": ["The bias disappears as soon as people control their feelings.", "The bias affects stubborn people but not careful thinkers.", "The bias was caused by the pressure of being in a study."],
+              "why": "She notes that nobody had an emotional stake in even numbers, yet the bias showed up anyway.",
+              "d": 4
+            },
+            {
+              "q": "Why does the professor recommend letting rivals design an experiment?",
+              "skill": "detail",
+              "answer": "They are more motivated to look for its flaws.",
+              "wrong": ["They are less likely to know what is being tested.", "They can usually complete the work at a lower cost.", "They will remember the results more accurately."],
+              "why": "She says rivals will hunt for the weak point far more energetically.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "QWERTY and Path Dependence",
+          "subject": "Technology and society",
+          "voice": "M",
+          "text": "Look down at your keyboard. Top row, left-hand side: Q, W, E, R, T, Y. Hardly anyone would arrange letters that way if they were starting fresh today. So why is it still there?\n\nThe layout goes back to American typewriters of the eighteen seventies. You've probably heard that it was invented to slow typists down so the metal arms wouldn't jam. That's repeated everywhere, but the evidence for it is thin, and historians still argue about how the arrangement came about. What matters for us is what happened next.\n\nOnce those machines began to sell, typing schools taught that layout. Because there were trained typists, offices bought machines that suited them. Because offices had those machines, people learned that layout. You see the circle. Economists call this path dependence: early events, even fairly accidental ones, can lock in an outcome that's costly to change later.\n\nIn the nineteen thirties, August Dvorak patented a rival keyboard that he claimed was far quicker. It never caught on. For some economists, that's the perfect illustration of a market stuck with an inferior standard. Others aren't so sure. They've pointed out that some of the most impressive tests of the new layout were connected with Dvorak himself, and that the real gains may have been modest. If so, people weren't trapped at all; switching just wasn't worth the trouble.\n\nEither way, compare it with something like a light bulb. If a better bulb comes out, you simply buy it. You don't have to retrain your fingers, and it doesn't matter what your neighbors use.",
+          "questions": [
+            {
+              "q": "What is the speaker's view of the claim that the layout was meant to slow typists down?",
+              "skill": "attitude",
+              "answer": "He considers it popular but poorly supported.",
+              "wrong": ["He accepts it as the most likely explanation.", "He thinks it has been proved false by typists.", "He regards it as the key point of the lecture."],
+              "why": "He says the claim is repeated everywhere, but the evidence for it is thin.",
+              "d": 3
+            },
+            {
+              "q": "How did typing schools help the layout to survive?",
+              "skill": "relationship",
+              "answer": "They produced workers whose skills suited one kind of machine.",
+              "wrong": ["They persuaded manufacturers to lower the price of machines.", "They showed that other layouts caused more typing mistakes.", "They tested several layouts and recommended the fastest one."],
+              "why": "Schools trained typists on the layout, offices bought machines to match them, and so more people learned it.",
+              "d": 3
+            },
+            {
+              "q": "Why do some economists question the usual story about Dvorak's keyboard?",
+              "skill": "detail",
+              "answer": "Its advantage may have been exaggerated.",
+              "wrong": ["It was too expensive to manufacture.", "It was patented after computers appeared.", "It was never tested on real typists."],
+              "why": "They note that impressive tests were connected with Dvorak himself and that the real gains may have been modest.",
+              "d": 4
+            },
+            {
+              "q": "What point does the speaker make by mentioning light bulbs?",
+              "skill": "function",
+              "answer": "Some products can be replaced without retraining or coordination.",
+              "wrong": ["Some inventions succeed because their inventors advertise them well.", "Some old technologies remain cheaper than their modern replacements.", "Some standards are set by governments rather than by the market."],
+              "why": "With a bulb you need not relearn anything, and other people's choices do not matter, unlike with keyboards.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "writing": {
+    "build": [
+      {
+        "context": "Why is Lena still waiting outside the lab?",
+        "chunks": ["she can't", "remember", "where she", "put", "her key card"],
+        "answer": "She can't remember where she put her key card.",
+        "alternatives": [],
+        "why": "An embedded question keeps statement order: where + subject + verb.",
+        "d": 2
+      },
+      {
+        "context": "Did the technician find out what was wrong?",
+        "chunks": ["he said", "that the printer", "had been", "unplugged", "by mistake"],
+        "extra": "was being",
+        "answer": "He said that the printer had been unplugged by mistake.",
+        "alternatives": [],
+        "why": "Reported speech about an earlier event uses the past perfect passive: had been unplugged.",
+        "d": 3
+      },
+      {
+        "context": "Which robot won the race on Saturday?",
+        "chunks": ["the one", "that was", "built by", "first-year students", "won easily"],
+        "answer": "The one that was built by first-year students won easily.",
+        "alternatives": [],
+        "why": "The relative clause \"that was built by first-year students\" follows \"the one\" and comes before the main verb.",
+        "d": 3
+      },
+      {
+        "context": "Can we still sign up for the kayak trip?",
+        "chunks": ["I'll ask", "the organizer", "whether", "there are", "any places", "left"],
+        "answer": "I'll ask the organizer whether there are any places left.",
+        "alternatives": [],
+        "why": "\"Whether\" introduces an indirect question, which uses the order \"there are\", not \"are there\".",
+        "d": 2
+      },
+      {
+        "context": "Is the new mapping software any good?",
+        "chunks": ["it is", "much easier", "to use", "than the one", "we had", "before"],
+        "answer": "It is much easier to use than the one we had before.",
+        "alternatives": [],
+        "why": "The comparison is \"much easier to use than\", followed by the thing compared and its relative clause.",
+        "d": 2
+      },
+      {
+        "context": "It's a shame we had to take the bus.",
+        "chunks": ["if it", "had not rained", "so heavily", "we could", "have walked", "home"],
+        "answer": "If it had not rained so heavily, we could have walked home.",
+        "alternatives": ["We could have walked home if it had not rained so heavily."],
+        "why": "An unreal past condition uses \"had not rained\" with \"could have walked\" in the result clause.",
+        "d": 4
+      },
+      {
+        "context": "What does Professor Adeyemi want to discuss with us?",
+        "chunks": ["she wants", "to know", "how we", "checked", "the river data"],
+        "extra": "did",
+        "answer": "She wants to know how we checked the river data.",
+        "alternatives": [],
+        "why": "In an indirect question no auxiliary \"did\" is needed: how we checked.",
+        "d": 3
+      },
+      {
+        "context": "Will the lab be ready by next week?",
+        "chunks": ["nobody", "has told us", "when", "the equipment", "will be", "delivered"],
+        "answer": "Nobody has told us when the equipment will be delivered.",
+        "alternatives": [],
+        "why": "After \"told us when\", the subject comes before the passive verb \"will be delivered\".",
+        "d": 3
+      },
+      {
+        "context": "I just read a fascinating article about rumors.",
+        "chunks": ["could you", "tell me", "where", "it was", "published"],
+        "extra": "was it",
+        "answer": "Could you tell me where it was published?",
+        "alternatives": [],
+        "why": "The polite indirect question needs statement order, \"where it was published\", so \"was it\" is not used.",
+        "d": 3
+      },
+      {
+        "context": "Why was the talk moved to the main hall?",
+        "chunks": ["the first room", "was too small", "for everyone", "who had", "registered"],
+        "answer": "The first room was too small for everyone who had registered.",
+        "alternatives": [],
+        "why": "\"Too small for\" is completed by \"everyone\", which the relative clause \"who had registered\" describes.",
+        "d": 3
+      }
+    ],
+    "email": {
+      "situation": "You are working as a student assistant on a research project supervised by Dr. Elena Marsh. You were supposed to finish an experiment by Friday, but the machine that keeps the samples at a constant temperature stopped working yesterday. Some of the samples can no longer be used, and the technician cannot repair the machine until Monday. Write an email to Dr. Marsh.",
+      "to": "Dr. Elena Marsh",
+      "requirements": ["Explain what happened to the equipment", "Describe how the problem has affected the experiment", "Suggest how you could still complete the work", "Ask for a new deadline"],
+      "sample": "Dear Dr. Marsh,\n\nI am writing to let you know about a problem with our experiment. Yesterday afternoon the temperature unit in Room 212 stopped working. I reported it immediately, but the technician cannot repair it until Monday.\n\nUnfortunately, the unit had already been warm for several hours when I noticed. Eight of the twenty samples are spoiled, and I have moved the remaining twelve to the refrigerator in the biology lab, where they appear to be safe.\n\nI would like to suggest preparing eight new samples this week so that they are ready when the machine is running again. In the meantime, I could analyze the data from the first round and draft the methods section, so no time would be wasted.\n\nWould it be possible to extend the deadline from this Friday to the following Friday? If that causes difficulties, I would be glad to meet and discuss other options.\n\nKind regards,\nSamira Khoury"
+    },
+    "discussion": {
+      "course": "Technology and Society",
+      "professor": {
+        "name": "Professor Tanaka",
+        "text": "Many countries have a growing number of older citizens and too few people to care for them. Some companies now offer robots that remind patients to take medicine, lift them out of bed, or simply keep them company. Supporters see a practical answer to a serious shortage, while others feel uncomfortable with the idea. Should robots be used to care for older people? Why or why not?"
+      },
+      "students": [
+        { "name": "Marek", "text": "I'm in favor. Lifting patients injures a lot of nurses, and a machine never gets tired or loses patience at three in the morning. If robots handle the heavy, repetitive jobs, human staff will have more energy left for conversation and kindness, which is what older people value most." },
+        { "name": "Leila", "text": "I'm not convinced. My grandmother looks forward to her caregiver's visits because they laugh together, and no machine can offer that. Once robots are available, I suspect managers will use them to cut staff, and many older people will end up lonelier than they already are." }
+      ],
+      "sample": "I believe robots should have a place in elder care, but only if older people themselves decide how they are used. Marek and Leila both talk about what is good for patients or staff, yet neither mentions independence. Many older adults dislike asking another person for help with private tasks such as washing or getting out of bed. For them, a machine may actually protect their dignity. My great-uncle, for example, refused help at home for months because he felt embarrassed, and a simple lifting device allowed him to stay in his own apartment. However, robots that record video or health data could also threaten privacy, so patients must be able to switch them off. In short, the question is less whether we use robots than who controls them, and I think the answer should be the person receiving the care."
+    }
+  },
+  "speaking": {
+    "repeat": {
+      "scenario": "A technician is showing library staff how to use a new printer. Listen and repeat what the technician says.",
+      "voice": "M",
+      "sentences": [
+        "Here is your new printer.",
+        "The paper goes in the bottom drawer.",
+        "Press the green button to wake it up.",
+        "A red light means that the ink is running low.",
+        "If a page gets stuck, open the side door and pull gently.",
+        "You can print from your phone once you have connected it to the network.",
+        "Please don't switch the machine off at night, because it installs its updates while the building is empty."
+      ]
+    },
+    "interview": {
+      "topic": "Technology in everyday life",
+      "intro": "Thank you for joining our study on how people use technology in their daily lives. I'd like to ask you a few questions about your habits and opinions.",
+      "voice": "F",
+      "questions": [
+        "To begin, which device do you use most often, and what do you mainly use it for?",
+        "Tell me about a time when a piece of technology let you down. What happened, and how did you deal with it?",
+        "Some people try to spend one day a week without any screens. Do you think that is a good idea? Why or why not?",
+        "Many everyday services, such as banking and buying tickets, are moving entirely online. How might this affect people who are not comfortable with technology, and what should companies or governments do about it?"
+      ]
+    }
+  }
+}

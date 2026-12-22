@@ -1,0 +1,1187 @@
+{
+  "number": 18,
+  "title": "Attention, Authorship and Algorithms",
+  "topics": ["Technology and society", "History of authorship", "Computer science", "Psychology of attention", "Media and business"],
+  "reading": {
+    "router": {
+      "completeWords": [
+        {
+          "title": "Paying with Attention",
+          "subject": "Technology and society",
+          "text": "Many online services charge their users nothing at all. Their income comes instead from advertisers, who pay to place messages in front of people. In effect, the attention of the audience becomes the product that is sold. Companies therefore have a strong interest in keeping visitors on the screen for as long as possible. Videos begin automatically, pages have no end, and frequent alerts invite people to return. Critics argue that such designs exploit human weakness, while defenders reply that nobody is forced to watch.",
+          "d": 3
+        },
+        {
+          "title": "A Limited Right",
+          "subject": "History",
+          "text": "Copyright gives authors control over the use of their work. For a limited period, nobody else may copy or sell the work without permission. The first modern copyright law appeared in Britain in the early eighteenth century and moved rights from publishers toward writers. Supporters hoped that legal protection would encourage people to produce useful books. The law also served the public, because protection eventually ended and the work became free for all to use. That balance between private reward and public access is still debated today.",
+          "d": 3
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Administrative email",
+          "title": "New authorship policy",
+          "text": "From: Office of Research Integrity\nTo: All research staff and graduate students\nSubject: Authorship policy from 1 October\nDate: 12 September\n\nDear colleagues,\n\nFollowing several disputes last year, the university has adopted a single authorship policy. From 1 October:\n\n- Everyone named as an author must have contributed to the ideas, data or analysis and must have approved the final text.\n- Providing funding, equipment or general supervision does not by itself justify authorship. Such help should be recognized in the acknowledgments.\n- Teams must agree on the order of names in writing before a paper is submitted.\n\nPapers already submitted are not affected. If your field follows a different custom, your department may apply for an exception by 25 September.\n\nDisagreements should first be discussed within the team. If that fails, this office will appoint a mediator.\n\nHelena Strand\nDirector",
+          "questions": [
+            {
+              "q": "Under the new policy, how should a professor who only paid for a project's equipment be treated?",
+              "skill": "inference",
+              "answer": "The professor should be thanked in the acknowledgments.",
+              "wrong": ["The professor should be listed as the final author.", "The professor should approve the text before submission.", "The professor should act as mediator in any dispute."],
+              "why": "Providing equipment does not by itself justify authorship but should be recognized in the acknowledgments.",
+              "d": 3
+            },
+            {
+              "q": "What does the email say about departments with different customs?",
+              "skill": "detail",
+              "answer": "They may request special treatment before a deadline.",
+              "wrong": ["They must abandon those customs by 25 September.", "They will be visited by a mediator from the office.", "They are free to ignore the policy until next year."],
+              "why": "Such departments may apply for an exception by 25 September.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "Notice",
+          "title": "Usability lab seeks participants",
+          "text": "DO YOU GET LOST ON WEBSITES? GOOD. WE NEED YOU.\n\nThe Usability Lab is testing a new version of the university's course registration site, and we are looking for 30 participants.\n\nWhat happens: You will complete eight short tasks while describing your thoughts aloud. We record the screen and your voice, but not your face. Allow 50 minutes.\n\nWho can take part: Students who have registered for courses at least once. Computer science majors are not eligible for this study.\n\nWhen: 4-15 November, weekdays, 9:00 a.m.-6:00 p.m.\nWhere: Marlow Hall 027\nThank-you: a $15 bookstore voucher, given even if you decide to stop early\n\nRemember, it is the website that is being tested, not you. Any task you cannot finish tells us something useful.\n\nTo book, scan the code below or email usability@marlow.example",
+          "questions": [
+            {
+              "q": "What is the purpose of the study?",
+              "skill": "purpose",
+              "answer": "To find out how well a redesigned website works for students",
+              "wrong": ["To measure how quickly students learn to use computers", "To compare the skills of students in different majors", "To teach students how to register for their courses"],
+              "why": "The lab is testing a new version of the registration site, and the notice stresses that the website, not the student, is tested.",
+              "d": 2
+            },
+            {
+              "q": "Which of these people could take part?",
+              "skill": "inference",
+              "answer": "A second-year history student who has often chosen courses online",
+              "wrong": ["A second-year computer science student who dislikes the present site", "A new biology student who has not yet signed up for any courses", "A chemistry student who is free only on Saturday mornings"],
+              "why": "Participants must have registered before, must not major in computer science and must be free on a weekday.",
+              "d": 3
+            },
+            {
+              "q": "What does the notice suggest about participants who fail to complete a task?",
+              "skill": "inference",
+              "answer": "Their difficulty provides valuable information.",
+              "wrong": ["They will receive a smaller voucher than the others.", "They may be asked to come back for a second session.", "Their recordings will be removed from the study."],
+              "why": "The notice says any task a person cannot finish tells the researchers something useful.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "title": "Inventing the Author",
+          "subject": "History",
+          "text": "It seems obvious that a book has an author, and that the author deserves the credit. Yet the idea that writing belongs to one original mind is comparatively recent. Medieval scholars in Europe thought in different terms. In the thirteenth century, the theologian Bonaventure listed four ways of making a book: a person might copy the words of others, assemble them, add explanations to them, or write mainly his own words supported by those of others. Even the last of these, the author, was expected to lean on earlier authorities. Novelty was more likely to raise suspicion than admiration.\n\nPrinting altered the economics of writing before it altered beliefs about it. A printer who had paid to set a text in type wanted protection against rivals who might copy it, and governments often granted exclusive privileges to printers. Writers, by contrast, typically sold a manuscript once and earned nothing from later editions. A British law of 1710 was therefore a turning point, since it named authors as the first holders of a right that lasted for a fixed number of years.\n\nLaw needed a justification, and eighteenth-century critics supplied one. If a poem grew from the unique personality of the poet, as many now argued, then it could be owned in a way that a mere arrangement of borrowed materials could not. The Romantic image of the solitary genius thus flourished alongside the growing trade in books.\n\nThat image has never described all writing well. Films, encyclopedias, scientific papers and computer programs are produced by groups, and even novels are shaped by editors. The single name on the cover is less a record of how a text was made than a convention for deciding who will answer for it.",
+          "questions": [
+            {
+              "q": "What is the main idea of the passage?",
+              "skill": "main_idea",
+              "answer": "The notion of the author as an original creator arose under particular historical conditions.",
+              "wrong": ["The invention of printing allowed writers to earn a reliable living for the first time.", "The best books have always been produced by individuals and not by groups of people.", "The medieval method of making books was more honest than the methods that replaced it."],
+              "why": "The passage traces how law, trade and criticism turned the writer into an individual owner of original work.",
+              "d": 3
+            },
+            {
+              "q": "What does the passage suggest about medieval readers?",
+              "skill": "inference",
+              "answer": "They tended to value a text for its agreement with respected sources.",
+              "wrong": ["They were unable to tell the work of an author from that of a copyist.", "They preferred short texts because books were copied out by hand.", "They admired writers whose ideas had never been expressed before."],
+              "why": "Authors were expected to lean on earlier authorities, and novelty was likely to raise suspicion.",
+              "d": 4
+            },
+            {
+              "q": "According to the passage, what was new about the British law of 1710?",
+              "skill": "detail",
+              "answer": "It gave a right to writers in the first instance and not to printers.",
+              "wrong": ["It allowed printers to protect a text for an unlimited period.", "It required printers to pay writers for each copy that was sold.", "It prevented writers from selling a manuscript more than once."],
+              "why": "The law named authors as the first holders of the right, whereas earlier privileges had gone to printers.",
+              "d": 3
+            },
+            {
+              "q": "How are the ideas of eighteenth-century critics related to copyright law?",
+              "skill": "relationship",
+              "answer": "They offered a reason for treating writing as personal property.",
+              "wrong": ["They showed that the law had failed to protect poets.", "They persuaded governments to end the trade in books.", "They were rejected by the lawyers who wrote the law."],
+              "why": "The third paragraph says law needed a justification, which critics supplied by linking a poem to a unique personality.",
+              "d": 4
+            },
+            {
+              "q": "Why does the author mention films and scientific papers?",
+              "skill": "purpose",
+              "answer": "To show that the idea of a single creator does not fit many works",
+              "wrong": ["To argue that copyright should not apply to modern forms of work", "To explain why editors have become more powerful than authors", "To compare the income of modern writers with that of early printers"],
+              "why": "They are examples of works produced by groups, which the image of the solitary genius does not describe well.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Easy to Check, Hard to Find",
+          "subject": "Computer science",
+          "text": "A delivery driver must leave home, visit 19 other towns and return by the shortest possible route. The obvious method is to list every route and compare them. Unfortunately, there are about 60 million billion. A computer testing a billion routes per second would need nearly two years, and adding a single town would multiply the time by 20. Faster machines offer little relief when the work grows at such a pace.\n\n[A] Computer scientists therefore care less about how long a program takes on one occasion than about how its running time increases as the problem gets larger. [B] Sorting a list of names is considered manageable, because doubling the list only slightly more than doubles the work. [C] For the driver's problem, no method is known that is guaranteed to find the best route and that avoids explosive growth in every case. [D]\n\nThe problem has a curious feature. Suppose someone claims to have a route shorter than 500 kilometers. Finding such a route may be extremely hard, but confirming the claim is trivial: one simply adds up the distances. Thousands of problems in scheduling, packing and design share this character, and many of them are linked so closely that a fast method for one would yield a fast method for all. Whether such a method exists is among the most famous open questions in mathematics. Most experts suspect that it does not, but nobody has proved it.\n\nNone of this means that delivery companies give up. Exact answers can often be found for the particular cases that arise in practice, and quick approximate methods commonly produce routes only a few percent longer than the best one. For a driver with a van full of parcels, that is good enough.",
+          "questions": [
+            {
+              "q": "Why does the author say that adding one town would multiply the time by 20?",
+              "skill": "purpose",
+              "answer": "To show how quickly the number of possible routes grows",
+              "wrong": ["To suggest that drivers should visit fewer than 20 towns", "To prove that computers are slower than people expect", "To recommend that companies purchase faster machines"],
+              "why": "The example supports the point that faster machines help little when the work grows at such a pace.",
+              "d": 3
+            },
+            {
+              "q": "Where would the following sentence best fit in the passage? \"Other tasks are far less forgiving.\"",
+              "skill": "insertion",
+              "answer": "[C]",
+              "wrong": ["[A]", "[B]", "[D]"],
+              "why": "\"Other tasks\" contrasts with sorting, the manageable task just described, and leads into the driver's problem, which grows explosively.",
+              "d": 4
+            },
+            {
+              "q": "The word \"trivial\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "very easy",
+              "wrong": ["not useful", "rather risky", "often ignored"],
+              "why": "Confirming the claim is contrasted with something extremely hard and requires only adding distances.",
+              "d": 3
+            },
+            {
+              "q": "What does the passage say about the thousands of related problems?",
+              "skill": "detail",
+              "answer": "Solving one of many of them quickly would make it possible to solve others quickly.",
+              "wrong": ["Most of them were first noticed by companies that deliver parcels to small towns.", "Mathematicians have proved that none of them can ever be solved by a fast method.", "Their solutions are as difficult to confirm as they are to discover in the first place."],
+              "why": "Many are linked so closely that a fast method for one would yield a fast method for all.",
+              "d": 4
+            },
+            {
+              "q": "What can be inferred about the routes that delivery companies actually use?",
+              "skill": "inference",
+              "answer": "They may not always be the shortest ones possible.",
+              "wrong": ["They are usually checked by comparing every alternative.", "They are chosen by drivers without the use of computers.", "They tend to be much longer than those found by exact methods."],
+              "why": "Approximate methods give routes a few percent longer than the best, which the author calls good enough.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "completeWords": [
+        {
+          "title": "A Smarter Search",
+          "subject": "Computer science",
+          "text": "A good method can matter more than a fast machine. Imagine that you are looking for a word in a long list. If the list has no order, you may have to check every line until you find it. If the words are in alphabetical order, you can open the list in the middle and ignore half of it at once. Each step removes half of what is left, so even a very long list can be searched quickly. The computer is the same in both cases, but the method is better.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Campus advertisement",
+          "title": "Clear Page editing service",
+          "text": "CLEAR PAGE: EDITING FOR STUDENT WRITERS\nStudent Union, Office 9 | Monday-Friday, 10-5\n\nWorried about grammar? Not sure your sentences make sense? Our trained editors can help.\n\nWhat we do:\n- correct spelling, grammar and punctuation\n- mark sentences that are hard to follow\n- check that your references use one style\n\nWhat we don't do:\n- write or rewrite your paper\n- check whether your facts are correct\n\nPrices: $4 per page (3-day service) or $7 per page (next-day service). First-time customers get two pages free.\n\nImportant: Some instructors do not allow editing help on graded work. Please ask yours first. We will give you a signed statement showing exactly what we changed.",
+          "questions": [
+            {
+              "q": "Which task would Clear Page do for a student?",
+              "skill": "detail",
+              "answer": "Point out sentences that are difficult to understand",
+              "wrong": ["Make sure that the information in a paper is true", "Rewrite a paragraph that is not very convincing", "Find new references to support an argument"],
+              "why": "The advertisement says editors mark sentences that are hard to follow but do not rewrite or check facts.",
+              "d": 2
+            },
+            {
+              "q": "Why does the advertisement mention a signed statement?",
+              "skill": "purpose",
+              "answer": "It lets students show instructors what help they had.",
+              "wrong": ["It proves that the student has paid for the service.", "It promises that the paper will receive a good grade.", "It gives new customers the right to two free pages."],
+              "why": "The statement is offered right after the warning that some instructors limit editing help, and it lists the changes made.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "kind": "Course message",
+          "title": "Class wiki project",
+          "text": "From: Dr. Naledi Khumalo\nTo: Media Studies 140\nSubject: Our class wiki: how it will be graded\n\nHello all,\n\nInstead of a final essay, we will build a class wiki about the history of advertising. Here is how it works:\n\n- Each of you starts one page (about 600 words) by 4 November.\n- After that, you improve at least three pages written by classmates.\n- The wiki closes on 25 November at midnight.\n\nYour grade: 50% for your own page, 40% for your changes to other pages, 10% for a short report on what you learned.\n\nThe wiki saves every version, so I can see who wrote what. Please don't be upset if someone changes your sentences. That's the point! But if you delete something, explain why on the discussion tab.\n\nChoose your topic in class on Thursday.\n\nDr. Khumalo",
+          "questions": [
+            {
+              "q": "What is the message mainly about?",
+              "skill": "main_idea",
+              "answer": "The rules for a shared writing project",
+              "wrong": ["The history of a well-known advertisement", "The reasons that some essays got low grades", "The best way to write a final report"],
+              "why": "Dr. Khumalo explains how the class wiki works and how it will be graded.",
+              "d": 1
+            },
+            {
+              "q": "What must students do after 4 November?",
+              "skill": "detail",
+              "answer": "Work on pages that other students began",
+              "wrong": ["Write a second page of about 600 words", "Choose a topic in Thursday's class", "Turn their wiki page into an essay"],
+              "why": "After starting their own page by 4 November, they improve at least three pages by classmates.",
+              "d": 2
+            },
+            {
+              "q": "How will Dr. Khumalo know what each student has done?",
+              "skill": "detail",
+              "answer": "By looking at the saved versions of the wiki",
+              "wrong": ["By reading the messages on the discussion tab", "By asking students to grade one another's work", "By talking to each of the students in class"],
+              "why": "The wiki saves every version, so she can see who wrote what.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "completeWords": [
+        {
+          "title": "The Cost of Switching",
+          "subject": "Psychology",
+          "text": "What people call multitasking is usually rapid switching. The brain rarely performs two demanding tasks at the same moment; instead, it abandons one and takes up the other, losing a little time with every change. The cost seems trivial when measured in fractions of a second, yet it accumulates over a day of constant interruption. Part of the difficulty is that thoughts about the previous task linger after attention has supposedly moved on. Routine activities are an exception, since a skill that has become automatic, such as walking, leaves enough capacity for conversation.",
+          "d": 4
+        }
+      ],
+      "academic": [
+        {
+          "title": "More Choice, Less Variety?",
+          "subject": "Technology and society",
+          "text": "When music and film moved online, some observers predicted a golden age for minority tastes. A shop has limited shelves, but a website can offer millions of titles, and recommender systems would guide each user to obscure works that suited them perfectly. The outcome has been more complicated.\n\nMany such systems rely on a simple principle: people who agreed in the past will probably agree again. If listeners who share your favorites also enjoy a certain singer, the singer is suggested to you. The method requires no understanding of music, only records of behavior. For the same reason, it favors what is already well recorded. A song with a million plays has left abundant evidence of who likes it, while a new song by an unknown artist has left almost none. Once recommended, moreover, the popular song gathers further plays, which the system then reads as fresh proof of its appeal.\n\nThe effect on diversity depends on where one looks. Modeling studies have shown that a recommender can lead each individual to a wider range of works than before while making the population as a whole more alike, because everyone is being introduced to the same additional works. A user may sincerely feel that her horizons have expanded, and she may be right, even as the total number of artists who find an audience declines.\n\nIt would be wrong to treat this as the inevitable result of automation. Radio stations and bookshops concentrated attention long before computers did. Engineers can instruct a system to reserve space for unfamiliar items, or to reward variety as well as accuracy. Such adjustments may slightly reduce the number of clicks in the short term. Whether companies accept that price is a commercial decision and not a technical necessity.",
+          "questions": [
+            {
+              "q": "How does the author develop the argument in the passage?",
+              "skill": "organisation",
+              "answer": "By setting an early hope against its actual results and then considering whether they could be avoided",
+              "wrong": ["By tracing the history of recorded music and then predicting which kinds of artist will succeed", "By listing the advantages of online shops and then describing the disadvantages of physical ones", "By presenting two competing recommender systems and then judging which one is more accurate"],
+              "why": "The passage moves from the predicted golden age, through the mechanism and its effects, to the claim that these are not inevitable.",
+              "d": 4
+            },
+            {
+              "q": "According to the passage, why is a new song by an unknown artist at a disadvantage?",
+              "skill": "relationship",
+              "answer": "There is little information about which users enjoy it.",
+              "wrong": ["The system judges the quality of its music to be low.", "Most users refuse to listen to artists they do not know.", "Websites have too little space to store unpopular songs."],
+              "why": "The method depends on records of behavior, and a new song has left almost no evidence of who likes it.",
+              "d": 3
+            },
+            {
+              "q": "What does the passage say about the feeling that one's horizons have expanded?",
+              "skill": "inference",
+              "answer": "It can be accurate even if culture as a whole is becoming less varied.",
+              "wrong": ["It is an illusion that companies create in order to attract more users.", "It is more common among people who listen to little-known artists.", "It shows that recommender systems increase the total number of artists heard."],
+              "why": "The user \"may be right\" about her own experience even as fewer artists find an audience overall.",
+              "d": 5
+            },
+            {
+              "q": "Why does the author mention radio stations and bookshops?",
+              "skill": "purpose",
+              "answer": "To show that the concentration of attention is not unique to computers",
+              "wrong": ["To suggest that people should return to older ways of finding new works", "To explain where recommender systems obtained their first information", "To give examples of businesses that were damaged by online services"],
+              "why": "They concentrated attention \"long before computers did,\" so the effect cannot be blamed on automation alone.",
+              "d": 4
+            },
+            {
+              "q": "What is the author's view of designing recommenders to promote variety?",
+              "skill": "attitude",
+              "answer": "It is possible, but it depends on what companies are willing to give up.",
+              "wrong": ["It is desirable, but engineers have not yet discovered how it can be done.", "It is unnecessary, because users already receive enough unfamiliar works.", "It is likely to happen soon, because variety brings in more clicks at once."],
+              "why": "The author says engineers can make the adjustments and that accepting fewer clicks is a commercial decision.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "listening": {
+    "router": {
+      "respond": [
+        {
+          "say": "What did the tutor think of your introduction?",
+          "answer": "She said it took too long to reach the point.",
+          "wrong": ["She introduced me to two of her colleagues.", "I think he tutors chemistry on Mondays.", "It was nice to finally meet her in person."],
+          "why": "The question asks for an opinion of a piece of writing, and the reply reports the tutor's criticism.",
+          "d": 3
+        },
+        {
+          "say": "My phone's been buzzing all through the lecture.",
+          "answer": "There is a silent mode, you know.",
+          "wrong": ["No, I didn't hear any bees outside.", "I'll phone you when the lecture's over.", "It was a good lecture, wasn't it?"],
+          "why": "The reply hints that the speaker could stop the interruptions by changing a setting.",
+          "d": 3
+        },
+        {
+          "say": "Are we allowed to use this photograph on the poster?",
+          "answer": "Only if we credit the person who took it.",
+          "wrong": ["Yes, I can see it from where I'm sitting.", "It's a poster for the spring film festival.", "He wasn't allowed to park there, either."],
+          "why": "The reply gives the condition under which the photograph may be used.",
+          "d": 3
+        },
+        {
+          "say": "Weren't you going to delete that app?",
+          "answer": "I did, and then I reinstalled it a day later.",
+          "wrong": ["It's going to be ready sometime next month.", "No, I haven't applied for that position.", "The delay was only about ten minutes."],
+          "why": "The reply confirms the plan was carried out but did not last.",
+          "d": 3
+        },
+        {
+          "say": "I can't get this program to stop running.",
+          "answer": "Have you tried closing the window?",
+          "wrong": ["I usually run about five kilometers.", "The program starts at eight tonight.", "It's the last stop on the green line."],
+          "why": "The speaker describes a computer problem, and the reply suggests a way to end the program.",
+          "d": 3
+        },
+        {
+          "say": "Who came up with the title for your short film?",
+          "answer": "My roommate, though she denies it.",
+          "wrong": ["It lasts for just under nine minutes.", "She's coming up the stairs right now.", "About a boy who loses his shadow."],
+          "why": "\"Who\" asks for the person responsible for the title, and the reply names one.",
+          "d": 3
+        },
+        {
+          "say": "It might be worth saving a copy of that before you edit it.",
+          "answer": "Good point. I'll do that now.",
+          "wrong": ["It isn't worth more than ten dollars.", "I'd like my coffee with milk, please.", "The editor's office is just upstairs."],
+          "why": "The advice is accepted and will be followed immediately.",
+          "d": 2
+        },
+        {
+          "say": "Did the debate change your mind at all?",
+          "answer": "Not really, but it made me less sure of myself.",
+          "wrong": ["No, I don't mind if you open the door.", "I think I've got some change in my pocket.", "It was in the main hall instead of the theater."],
+          "why": "The reply says the listener's opinion stayed the same, although with less certainty.",
+          "d": 4
+        },
+        {
+          "say": "How often do they update the campus map?",
+          "answer": "Not often enough. It still shows the old gym.",
+          "wrong": ["You can pick one up at the information desk.", "It takes twenty minutes to cross the campus.", "I got up at seven, the same as always."],
+          "why": "The reply addresses frequency and supports it with an example of outdated information.",
+          "d": 3
+        },
+        {
+          "say": "I'd rather not have my name in the article, if that's all right.",
+          "answer": "Of course. We can call you a second-year student.",
+          "wrong": ["The article is on the second page of the paper.", "Yes, that's a lovely name. Is it Spanish?", "I'd rather have the vegetable soup myself."],
+          "why": "The speaker asks to stay anonymous, and the reply agrees and proposes a description to use instead.",
+          "d": 4
+        },
+        {
+          "say": "Do you want to work in the library or at my place?",
+          "answer": "Your place, if your neighbor's stopped drilling.",
+          "wrong": ["Yes, I've been working there since May.", "The library was built on the site of a farm.", "I put it back in its usual place."],
+          "why": "The reply chooses one of the two locations and adds a condition.",
+          "d": 3
+        },
+        {
+          "say": "There are six names on this paper, and I only recognize two.",
+          "answer": "Maybe the others ran the experiments.",
+          "wrong": ["I need two more sheets of paper, please.", "My name is easy to spell, luckily.", "Yes, I recognized you from your picture."],
+          "why": "The speaker is puzzled by the unfamiliar authors, and the reply suggests what they contributed.",
+          "d": 4
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Too close to the source",
+          "setting": "Listen to a conversation between a student and a writing center tutor.",
+          "speakers": [
+            { "name": "Tutor", "role": "writing center tutor", "voice": "F" },
+            { "name": "Emeka", "role": "student", "voice": "M" }
+          ],
+          "lines": [
+            ["Tutor", "So, Emeka, your instructor asked you to come in about paragraph three. Do you know why?"],
+            ["Emeka", "She wrote \"too close to the source\" next to it. But I gave the reference, and I changed most of the words."],
+            ["Tutor", "Let's put them side by side. The original says, \"Early advertisers quickly learned that repetition builds trust.\" And you wrote?"],
+            ["Emeka", "\"The first advertisers rapidly learned that repeating creates trust.\" Oh. It's the same sentence wearing a different hat."],
+            ["Tutor", "Nice way to put it. It's called patchwriting. The reference tells us where the idea came from, but the sentence structure isn't yours either."],
+            ["Emeka", "I honestly wasn't trying to cheat."],
+            ["Tutor", "I believe you. It usually happens when you write with the book open in front of you."],
+            ["Emeka", "That's exactly what I do."],
+            ["Tutor", "Try this instead. Read the paragraph, close the book, and explain it to me as if I'd never heard of it."],
+            ["Emeka", "Okay. Um, so, basically, people started believing in brands simply because they kept seeing them."],
+            ["Tutor", "There. Write that down before you forget it."]
+          ],
+          "questions": [
+            {
+              "q": "What was wrong with the student's paragraph?",
+              "skill": "main_idea",
+              "answer": "It kept the sentence pattern of the original text.",
+              "wrong": ["It did not say where the information came from.", "It misunderstood what the original author meant.", "It contained too many quotations from one book."],
+              "why": "The tutor explains that he gave a reference and changed words, but the structure of the sentence was not his own.",
+              "d": 3
+            },
+            {
+              "q": "Why does the tutor ask the student to close the book?",
+              "skill": "function",
+              "answer": "To help him express the idea in his own way",
+              "wrong": ["To test whether he has read the whole chapter", "To show him that the book is not very reliable", "To encourage him to choose a different source"],
+              "why": "Patchwriting often happens with the book open, so explaining from memory leads him to use his own words.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "The missing credit",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [
+            { "name": "Lucia", "role": "student", "voice": "F" },
+            { "name": "Ravi", "role": "student", "voice": "M" }
+          ],
+          "lines": [
+            ["Lucia", "Ravi, have you got a second? I watched the final version of the documentary last night. The credits say \"edited by Ravi Menon.\""],
+            ["Ravi", "Yeah, looks good, doesn't it?"],
+            ["Lucia", "I cut the entire first half. That was three weekends."],
+            ["Ravi", "Oh no. I made that credits page in September, before you joined, and I never went back to it."],
+            ["Lucia", "So it wasn't on purpose."],
+            ["Ravi", "No! I'd never do that. Give me ten minutes and I'll add you."],
+            ["Lucia", "It's not that simple, though. You already sent it to the festival, didn't you?"],
+            ["Ravi", "On Monday. Ugh. Okay, their website says you can replace a file until the deadline, and that's Friday."],
+            ["Lucia", "Then let's do it today. And could we check the other names while we're in there? I don't think the composer's listed at all."],
+            ["Ravi", "She isn't? Right, I'm opening the file now. Read me the names."]
+          ],
+          "questions": [
+            {
+              "q": "Why was the woman's name left out?",
+              "skill": "relationship",
+              "answer": "The man wrote the list before she began to help.",
+              "wrong": ["The man believed that her work was of poor quality.", "The festival allows only one editor to be named.", "The woman had asked not to be mentioned in it."],
+              "why": "He made the credits page in September, before she joined, and never updated it.",
+              "d": 3
+            },
+            {
+              "q": "What will the speakers do next?",
+              "skill": "prediction",
+              "answer": "Check that everyone involved is listed",
+              "wrong": ["Ask the festival to extend its deadline", "Edit the first half of the film once more", "Look for someone to write new music"],
+              "why": "The man opens the file and asks her to read him the names, since the composer may be missing as well.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "One box to tick",
+          "setting": "Listen to a conversation between a student and a researcher.",
+          "speakers": [
+            { "name": "Researcher", "role": "usability researcher", "voice": "M" },
+            { "name": "Freya", "role": "student", "voice": "F" }
+          ],
+          "lines": [
+            ["Researcher", "Thanks for coming, Freya. Before we start the test, I need you to read this consent form and sign it."],
+            ["Freya", "Sure. It says you'll record my voice. Who gets to listen to that?"],
+            ["Researcher", "Just the three of us on the project. We type it up, take out anything personal, and erase the audio after ninety days."],
+            ["Freya", "Okay. And what's this box at the bottom? \"I agree that short clips may be used in teaching.\""],
+            ["Researcher", "That one's optional. Sometimes I play a clip in class, so students can hear what confusion sounds like."],
+            ["Freya", "Ha. I'd rather not be the sound of confusion."],
+            ["Researcher", "Then leave it blank. It makes no difference to the test, and you still get paid."],
+            ["Freya", "And if I get stuck halfway and want to go home?"],
+            ["Researcher", "You can walk out whenever you like. You can even email me next week and ask me to throw your data away."],
+            ["Freya", "All right, that's fair. Do you have a pen?"]
+          ],
+          "questions": [
+            {
+              "q": "What does the student decide about the box at the bottom of the form?",
+              "skill": "inference",
+              "answer": "She will not give permission for clips to be used in class.",
+              "wrong": ["She will tick it after she has heard the recording.", "She will tick it because it is needed for payment.", "She will ask for it to be explained in more detail."],
+              "why": "She says she would rather not be the sound of confusion, and the researcher tells her to leave the box blank.",
+              "d": 3
+            },
+            {
+              "q": "What does the researcher say about leaving the study?",
+              "skill": "detail",
+              "answer": "A participant can withdraw even after the test is over.",
+              "wrong": ["A participant who leaves early must return the payment.", "A participant may leave only after finishing one task.", "A participant's data will be kept for at least ninety days."],
+              "why": "He says she could email him the following week and have her data thrown away.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Focus hours",
+          "setting": "Listen to an announcement at a university library.",
+          "voice": "F",
+          "text": "Good morning, and welcome to the library. Starting today, we're trying something new on the fourth floor. Between two and five every afternoon, we'll have what we're calling focus hours. When you come in, you put your phone in a small locked pouch. You keep the pouch with you, so nobody else is looking after your phone, but it only opens at the desk by the exit. You can leave at any time, of course. Laptops are fine, although the wireless network on that floor will be switched off, so download what you need beforehand. Students helped us test this last month, and most said the first twenty minutes were awful and the rest was wonderful. If it isn't for you, floors one to three are unchanged.",
+          "questions": [
+            {
+              "q": "What happens to a student's phone during focus hours?",
+              "skill": "detail",
+              "answer": "It stays with the student but cannot be used.",
+              "wrong": ["It is kept by a librarian at the desk by the exit.", "It must be left in a locker on another floor.", "It can be used if the sound is switched off."],
+              "why": "The phone goes into a locked pouch that the student keeps but that opens only at the desk.",
+              "d": 3
+            },
+            {
+              "q": "What does the speaker imply about the students who tested the program?",
+              "skill": "inference",
+              "answer": "They needed some time to get used to it.",
+              "wrong": ["They wanted it to begin earlier in the day.", "They found it harder as the afternoon went on.", "They preferred to work on the lower floors."],
+              "why": "Most said the first twenty minutes were awful and the rest was wonderful.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Film copyright clinic",
+          "setting": "Listen to an announcement in a film class.",
+          "voice": "M",
+          "text": "One thing before we watch today's clips. If you're entering the short film competition, listen carefully, because last year four films were disqualified, and not one of them was a bad film. The problem was music. People used songs they'd paid to download and assumed that was enough. It isn't. Buying a song lets you listen to it. It doesn't let you put it in a film. So the law school is running a copyright clinic next Monday from noon to two, in the media lab. Bring a list of everything in your film that you didn't make yourself: music, photographs, even a painting on a wall in the background. They'll tell you what needs permission and show you where to find music that's free to use.",
+          "questions": [
+            {
+              "q": "Why were four films disqualified last year?",
+              "skill": "detail",
+              "answer": "They included music without the right permission.",
+              "wrong": ["They were handed in after the competition closed.", "They used songs that had been copied illegally.", "They were judged to be badly made by the jury."],
+              "why": "The students had paid for the songs, but buying a song does not allow its use in a film.",
+              "d": 4
+            },
+            {
+              "q": "What should students take to the clinic?",
+              "skill": "detail",
+              "answer": "A list of material created by other people",
+              "wrong": ["A copy of the film with the music removed", "Receipts for the songs they have bought", "Written permission from everyone in the film"],
+              "why": "They should list everything in the film that they did not make themselves.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "Change blindness",
+          "subject": "Psychology",
+          "voice": "F",
+          "text": "A man with a map stops you on campus and asks for directions. While you're explaining, two workers rudely carry a door between the two of you. The door passes, and you go on talking. Would you notice if the man was now a different person? You're nodding, of course you would. But when Daniel Simons and Daniel Levin staged exactly this in the nineteen nineties, about half of the people didn't.\n\nThis is called change blindness, the failure to notice a large change in something you're looking at. Now, there's nothing wrong with the eyes here. Normally, when something changes, there's a small flash of movement, and that flash pulls your attention to the right place. Take the flash away, by hiding it behind a door, or a blink, or a cut in a film, and you have to rely on comparing what you see now with what you remember. And you remember far less than you think.\n\nThat's the part I find most interesting. If you ask people beforehand, nearly all of them predict that they'd notice. We seem to believe that we carry a full, detailed picture of the world in our heads. It's more likely that we store a rough outline and look again whenever we need a detail, and since looking again is so easy, we never catch ourselves out.\n\nDon't confuse this with a related effect, where people counting basketball passes miss a person in a gorilla suit. There, nothing has to be compared with memory. The gorilla is in plain view, but attention is busy elsewhere.",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "Why people can overlook major changes in what they see",
+              "wrong": ["Why people find it hard to give directions to strangers", "How the eyes can be trained to notice fast movement", "How attention improves when people count something"],
+              "why": "The speaker defines change blindness, explains its cause and separates it from a related effect.",
+              "d": 2
+            },
+            {
+              "q": "According to the speaker, what role does the door play in the experiment?",
+              "skill": "relationship",
+              "answer": "It hides the movement that would normally draw attention.",
+              "wrong": ["It makes the person giving directions feel annoyed.", "It allows the person giving directions to rest their eyes.", "It gives the person a new object to remember."],
+              "why": "A change usually makes a flash of movement that attracts attention; the door covers it.",
+              "d": 3
+            },
+            {
+              "q": "What does the speaker find most interesting?",
+              "skill": "attitude",
+              "answer": "People are mistaken about how much they retain.",
+              "wrong": ["People can recall faces better than other objects.", "People tend to be polite even when interrupted.", "People notice more when they are warned beforehand."],
+              "why": "Nearly everyone predicts that they would notice, although we remember far less than we think.",
+              "d": 3
+            },
+            {
+              "q": "How does the gorilla example differ from change blindness?",
+              "skill": "detail",
+              "answer": "It does not depend on comparing the present with the past.",
+              "wrong": ["It shows that memory is more accurate than expected.", "It involves something that is partly hidden from view.", "It happens only to people who are watching a film."],
+              "why": "She says nothing has to be compared with memory; the gorilla is visible, but attention is elsewhere.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "The halting problem",
+          "subject": "Computer science",
+          "voice": "M",
+          "text": "We've all stared at a frozen screen and wondered, is it still working, or is it stuck? Wouldn't it be nice to have a tool that could look at any program and tell you in advance whether it'll ever finish? In nineteen thirty-six, before modern computers even existed, Alan Turing proved that no such tool is possible. That's the halting problem.\n\nHere's the idea, without the mathematics. Suppose somebody sells you a perfect checker. You feed it a program, and it says \"stops\" or \"runs forever.\" Now I write a nasty little program that asks the checker about itself, and then does the opposite. If the checker says I'll stop, I run forever. If it says I'll run forever, I stop. Whatever the checker says about my program, it's wrong. So a perfect checker can't exist.\n\nPlease notice what this does not say. It doesn't say we can never tell. For lots of programs it's easy. A program that prints \"hello\" once obviously stops. What Turing ruled out is one method that gives the right answer for every program.\n\nAnd this isn't like other hard problems we've met, where the answer exists but takes a very long time to compute. Faster machines help a little there. Here they don't help at all, because the barrier is logical and has nothing to do with speed.\n\nSo what do real software tools do? They compromise. They say \"this will stop,\" \"this won't,\" or, quite often, \"I can't tell.\" That third answer isn't laziness. It's what keeps the tool honest.",
+          "questions": [
+            {
+              "q": "What did Turing prove?",
+              "skill": "main_idea",
+              "answer": "No single method can correctly judge whether every program will finish.",
+              "wrong": ["No program can be certain to finish once it has begun to examine itself.", "No computer can run fast enough to check a very long program in advance.", "No programmer can write a program that is completely free of mistakes."],
+              "why": "The speaker says Turing ruled out one method that gives the right answer for every program.",
+              "d": 3
+            },
+            {
+              "q": "Why does the speaker describe a \"nasty little program\"?",
+              "skill": "function",
+              "answer": "To show that a perfect checker would contradict itself",
+              "wrong": ["To warn students about software that damages computers", "To give an example of a program that is badly written", "To show how frozen screens can be repaired quickly"],
+              "why": "The program does the opposite of whatever the checker predicts, so the checker is always wrong about it.",
+              "d": 4
+            },
+            {
+              "q": "How does the halting problem differ from other hard problems mentioned?",
+              "skill": "relationship",
+              "answer": "Greater computing speed makes no difference to it.",
+              "wrong": ["It becomes easier when the program is shorter.", "It has an answer that takes many years to compute.", "It concerns only computers built before modern times."],
+              "why": "He says faster machines don't help at all because the barrier is logical.",
+              "d": 3
+            },
+            {
+              "q": "What is the speaker's opinion of tools that say \"I can't tell\"?",
+              "skill": "attitude",
+              "answer": "They are being appropriately truthful about their limits.",
+              "wrong": ["They have been designed by programmers who are careless.", "They will be replaced when better methods are discovered.", "They are less useful than tools that always give an answer."],
+              "why": "He says that this answer isn't laziness but what keeps the tool honest.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "respond": [
+        {
+          "say": "What time does the media office close?",
+          "answer": "At four on Fridays.",
+          "wrong": ["It's close to the bank.", "For about two hours.", "The door is still open."],
+          "why": "The question asks for a time, and the reply gives one.",
+          "d": 1
+        },
+        {
+          "say": "Your presentation was really clear.",
+          "answer": "Thanks. I was so nervous!",
+          "wrong": ["Yes, the sky is clear today.", "I'll present it to them.", "No, I can't see it either."],
+          "why": "The reply accepts the compliment and adds how the speaker felt.",
+          "d": 1
+        },
+        {
+          "say": "Do you mind if I switch off the radio?",
+          "answer": "Not at all. I wasn't listening.",
+          "wrong": ["I heard it on the news today.", "I've changed my mind again.", "The light switch is behind you."],
+          "why": "The reply gives permission, and the speaker adds that nobody was listening.",
+          "d": 2
+        },
+        {
+          "say": "Have you finished your page for the class wiki?",
+          "answer": "Almost. I just need a picture.",
+          "wrong": ["Yes, the class was too long.", "It's on page forty-two.", "He finished second in the race."],
+          "why": "The reply says how close the page is to being finished.",
+          "d": 2
+        },
+        {
+          "say": "I don't know which camera to borrow.",
+          "answer": "The small one is easier to carry.",
+          "wrong": ["You can keep it until next Friday.", "I didn't know her very well.", "Yes, I borrowed it last week."],
+          "why": "The speaker needs help choosing, and the reply gives a reason for one of the cameras.",
+          "d": 2
+        },
+        {
+          "say": "Why did you turn off all your notifications?",
+          "answer": "I couldn't concentrate on anything.",
+          "wrong": ["Yes, I noticed that as well.", "It's the button on the left side.", "I turned around and went home."],
+          "why": "The question asks for a reason, and the reply gives one.",
+          "d": 2
+        },
+        {
+          "say": "There's a line of code here that I don't understand.",
+          "answer": "Show me. Maybe I can help.",
+          "wrong": ["The line for tickets is outside.", "I understand three languages.", "It's cold in here, isn't it?"],
+          "why": "The speaker has a difficulty with a program, and the reply offers help.",
+          "d": 2
+        },
+        {
+          "say": "Is this seat taken?",
+          "answer": "No, let me move my bag.",
+          "wrong": ["Yes, I took the bus here.", "It takes about ten minutes.", "I'd like to sit down, please."],
+          "why": "The reply shows the seat is free and makes room.",
+          "d": 1
+        },
+        {
+          "say": "We could ask Mateo to film the interview.",
+          "answer": "He's away until Sunday, isn't he?",
+          "wrong": ["The film was a bit too long.", "I have an interview tomorrow.", "He asked me the same question."],
+          "why": "The reply points out a possible problem with the suggestion.",
+          "d": 3
+        }
+      ],
+      "conversations": [
+        {
+          "title": "An interview for the news page",
+          "setting": "Listen to a conversation between a student and a university media office employee.",
+          "speakers": [
+            { "name": "Bridget", "role": "media office employee", "voice": "F" },
+            { "name": "Tariq", "role": "student", "voice": "M" }
+          ],
+          "lines": [
+            ["Bridget", "Hi, is that Tariq? This is Bridget from the university media office. Congratulations on winning the coding prize!"],
+            ["Tariq", "Oh, thank you! I'm still a little surprised."],
+            ["Bridget", "We'd like to interview you for the university news page. It would take about twenty minutes."],
+            ["Tariq", "Um, would it be on video? I get really shy in front of a camera."],
+            ["Bridget", "No, just a chat, and then I'll write it up. We'd only need one photo."],
+            ["Tariq", "That's fine, then. But I had a partner, Joanna. She did half the work."],
+            ["Bridget", "Nobody told me that! Can she come too?"],
+            ["Tariq", "She has classes in the morning, but she's free after two."],
+            ["Bridget", "Then let's say tomorrow at two thirty, in my office. It's above the bookstore."],
+            ["Tariq", "Great. Could I read the article before it goes online?"],
+            ["Bridget", "Of course. I'll email it to both of you."]
+          ],
+          "questions": [
+            {
+              "q": "What was the student worried about at first?",
+              "skill": "detail",
+              "answer": "Being filmed",
+              "wrong": ["Missing a class", "Losing the prize", "Writing an article"],
+              "why": "He asks whether it would be on video because he gets shy in front of a camera.",
+              "d": 2
+            },
+            {
+              "q": "Why will the interview take place in the afternoon?",
+              "skill": "relationship",
+              "answer": "His partner is not free earlier in the day.",
+              "wrong": ["The media office does not open until two.", "The photographer has to work in the morning.", "The student has to finish some code first."],
+              "why": "Joanna has classes in the morning but is free after two.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "A weekend without a phone",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [
+            { "name": "Jonas", "role": "student", "voice": "M" },
+            { "name": "Mina", "role": "student", "voice": "F" }
+          ],
+          "lines": [
+            ["Jonas", "Mina, I sent you about five messages on Saturday. Were you okay?"],
+            ["Mina", "Sorry! I put my phone in a drawer for the whole weekend. I wanted to try a digital detox."],
+            ["Jonas", "The whole weekend? How was it?"],
+            ["Mina", "Saturday morning was terrible. I kept reaching for my pocket. But by the evening I'd read half a novel."],
+            ["Jonas", "Wow. I haven't finished a book since the summer."],
+            ["Mina", "The hard part was meeting people. I waited forty minutes for my cousin because she couldn't tell me her bus was late."],
+            ["Jonas", "See, that's why I couldn't do it."],
+            ["Mina", "You don't have to do two days. Next time I'm just going to do Sunday mornings."],
+            ["Jonas", "That I could manage. I'm usually asleep then anyway."],
+            ["Mina", "Ha! That doesn't count. Let's meet for breakfast on Sunday, no phones."],
+            ["Jonas", "All right. Nine thirty at the café on Mill Street. And please be on time!"]
+          ],
+          "questions": [
+            {
+              "q": "What problem did the woman have without her phone?",
+              "skill": "detail",
+              "answer": "She did not know that someone would be late.",
+              "wrong": ["She got lost on the way to a café.", "She could not finish the novel she had started.", "She missed a bus because she had no clock."],
+              "why": "Her cousin could not tell her that the bus was late, so she waited forty minutes.",
+              "d": 2
+            },
+            {
+              "q": "What will the speakers do on Sunday?",
+              "skill": "prediction",
+              "answer": "Have breakfast without their phones",
+              "wrong": ["Read a novel together at the café", "Send each other fewer messages", "Visit the woman's cousin by bus"],
+              "why": "She suggests breakfast on Sunday with no phones, and he agrees on a time and place.",
+              "d": 1
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Campus map app",
+          "setting": "Listen to an announcement to new students.",
+          "voice": "F",
+          "text": "Hi, everyone, and welcome to your first week. I know a lot of you got lost this morning, so here's some good news. The university has a new map app, and it's free. Type in the number of a room, and it shows you the way, even inside buildings. It can also find a route without stairs, which is useful if you have a wheelchair or a heavy suitcase. The app works without the internet once you've downloaded the map, so do that here, where the signal is good. One warning. The science building is still being repaired, so the app may send you to a door that's locked. If that happens, use the entrance on Park Street.",
+          "questions": [
+            {
+              "q": "What does the speaker tell students to do now?",
+              "skill": "detail",
+              "answer": "Download the map while the signal is strong",
+              "wrong": ["Walk to the science building in a group", "Report any doors that they find locked", "Write down the numbers of their rooms"],
+              "why": "She says to download the map here, where the signal is good, because the app then works offline.",
+              "d": 2
+            },
+            {
+              "q": "What problem might students have with the app?",
+              "skill": "detail",
+              "answer": "It could lead them to a closed entrance.",
+              "wrong": ["It does not show the inside of buildings.", "It costs money after the first week.", "It cannot find a way without stairs."],
+              "why": "Because of repairs to the science building, the app may direct people to a locked door.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Debate final",
+          "setting": "Listen to an announcement on a campus radio station.",
+          "voice": "M",
+          "text": "And now some campus news. The debate club's final is this Thursday at seven in the evening in Baker Hall. The question is a good one: should phones be banned in classrooms? Here's the interesting part. The two teams won't know which side they have to argue for until half an hour before the start. So a student who loves her phone may have to say it should be banned! You can take part, too. Everyone in the audience votes before the debate and then again afterward, and the team that changes the most minds wins. Entry is free, but please come by a quarter to seven, because the doors close when the first vote begins.",
+          "questions": [
+            {
+              "q": "How is the winning team chosen?",
+              "skill": "detail",
+              "answer": "By how many opinions it changes",
+              "wrong": ["By a small group of teachers", "By the total number of votes", "By how long its members speak"],
+              "why": "The audience votes twice, and the team that changes the most minds wins.",
+              "d": 2
+            },
+            {
+              "q": "What is unusual about the preparation for the debate?",
+              "skill": "detail",
+              "answer": "Teams learn which side they are on only shortly before it.",
+              "wrong": ["Teams choose the question together with the audience.", "Teams must prepare without using phones or computers.", "Teams are allowed to change sides during the debate."],
+              "why": "They find out which side to argue half an hour before the start.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "respond": [
+        {
+          "say": "I take it the publisher wasn't thrilled about the extra illustrations.",
+          "answer": "Let's just say the budget came up more than once.",
+          "wrong": ["Yes, I'll take two of them if they're on sale.", "It's a thriller, but the ending is quite sad.", "They illustrated it with examples from history."],
+          "why": "The reply indirectly confirms that the publisher was unhappy, for reasons of cost.",
+          "d": 5
+        },
+        {
+          "say": "Wouldn't it be simpler to rewrite the whole function from scratch?",
+          "answer": "Simpler, yes, but we'd have to test everything again.",
+          "wrong": ["The function is on the ground floor, by the garden.", "No, the cat only scratched the leg of the table.", "I wrote to them twice and never got an answer."],
+          "why": "The reply grants the point but gives the drawback of starting over.",
+          "d": 4
+        },
+        {
+          "say": "Honestly, I skimmed the terms and clicked accept.",
+          "answer": "You and everybody else, I suspect.",
+          "wrong": ["Yes, the spring term is the shortest one.", "I'd accept it if they offered more money.", "The keys always click when I'm typing."],
+          "why": "The reply responds to the confession by suggesting that most people do the same.",
+          "d": 4
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Worst case or average?",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [
+            { "name": "Professor Vasquez", "role": "algorithms professor", "voice": "F" },
+            { "name": "Kofi", "role": "student", "voice": "M" }
+          ],
+          "lines": [
+            ["Kofi", "Professor Vasquez, you took points off because I said this sorting method is fast. But I timed it on a thousand random lists, and it was the fastest of the lot."],
+            ["Professor Vasquez", "I believe your timings. What did the question ask for?"],
+            ["Kofi", "Um, the worst case."],
+            ["Professor Vasquez", "And did any of your thousand lists arrive already sorted?"],
+            ["Kofi", "No, they were random. Why, wouldn't that be the easiest one?"],
+            ["Professor Vasquez", "You'd think so. Your version always picks the first item to divide the list. Try it by hand on one, two, three, four, five."],
+            ["Kofi", "One goes on this side, and everything else goes on the other. Then two, and everything else. Oh, it never splits anything in half."],
+            ["Professor Vasquez", "So the friendliest-looking list is the one that ruins it."],
+            ["Kofi", "Okay, but honestly, how often does that come up?"],
+            ["Professor Vasquez", "In real life? All the time. People sort things that are nearly sorted already. Still, you have a point about averages. If you choose the dividing item at random, the bad case becomes very unlikely."],
+            ["Kofi", "So can I have the points back?"],
+            ["Professor Vasquez", "For a better answer to a different question? No."]
+          ],
+          "questions": [
+            {
+              "q": "What did the student fail to notice about his test?",
+              "skill": "relationship",
+              "answer": "It did not include the kind of list that slows the method down.",
+              "wrong": ["It compared his method with others that are not used for sorting.", "It used so many lists that the timings could not be trusted.", "It divided every list by choosing an item from it at random."],
+              "why": "All his lists were random, whereas his version performs badly on a list that is already sorted.",
+              "d": 5
+            },
+            {
+              "q": "Why does the professor refuse to change the grade?",
+              "skill": "inference",
+              "answer": "The student's evidence concerned average performance only.",
+              "wrong": ["The student had made errors when he timed the method.", "The student had chosen the slowest of several methods.", "The student had asked for the points after the deadline."],
+              "why": "The question asked for the worst case, and she says he gave a better answer to a different question.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Three images",
+          "setting": "Listen to a conversation between a student and a copyright librarian.",
+          "speakers": [
+            { "name": "Librarian", "role": "copyright librarian", "voice": "M" },
+            { "name": "Noor", "role": "student", "voice": "F" }
+          ],
+          "lines": [
+            ["Noor", "I've got three images in my thesis, and the graduate office says I need permission for them. The thing is, one of them is a painting from sixteen forty."],
+            ["Librarian", "The painter's rights are long gone, then. Where did you get the picture of it?"],
+            ["Noor", "From the museum's website. So that's fine?"],
+            ["Librarian", "Possibly. Some museums ask for a fee or a credit line for their photographs, even when the painting itself is free. Look for their image policy."],
+            ["Noor", "Okay. The second's a chart from a journal article published two years ago."],
+            ["Librarian", "Could you make your own chart from the same figures? Facts aren't protected, but that particular drawing is."],
+            ["Noor", "Oh, that's easy, I have the numbers. And the last one is a photo I took of a poster at a bus stop."],
+            ["Librarian", "Ah. Your photo, their poster. That's the one I'd worry about."],
+            ["Noor", "Even though I took it myself?"],
+            ["Librarian", "Whoever designed the poster still has rights in the design. Write to the agency. Students often get a yes, but it can take weeks, so I'd start there."],
+            ["Noor", "And I thought that was the safe one."]
+          ],
+          "questions": [
+            {
+              "q": "What does the librarian suggest doing about the chart?",
+              "skill": "detail",
+              "answer": "Creating a new one based on the same data",
+              "wrong": ["Asking the journal for a copy of better quality", "Leaving it out because the article is too recent", "Adding a credit line under the original drawing"],
+              "why": "He says facts aren't protected, so she can draw her own chart from the figures.",
+              "d": 3
+            },
+            {
+              "q": "Why should the student deal with the poster first?",
+              "skill": "relationship",
+              "answer": "Permission is needed and may be slow to arrive.",
+              "wrong": ["The agency is likely to refuse her request.", "The poster will soon be removed from the bus stop.", "The fee for it will be higher than for the painting."],
+              "why": "The designer has rights in the poster, and a reply from the agency can take weeks.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Declaring AI use",
+          "setting": "Listen to an announcement in a university class.",
+          "voice": "F",
+          "text": "Let me say a word about artificial intelligence and your term papers, because the faculty finally has a common rule. You're not forbidden to use these tools. What you are required to do is tell me. On the last page, put a short statement: which tool, for which task, and what you did with the result. If you didn't use any, say that, too. A paper without a statement comes back to you unread. Now, some of you are thinking, if I admit it, I'll lose points. You won't, provided the argument is yours. What does cost you points is a source that turns out not to exist, whether a machine invented it or you did. You're responsible for every line you hand in. Spell-checkers, by the way, don't count.",
+          "questions": [
+            {
+              "q": "What will happen to a paper that has no statement?",
+              "skill": "detail",
+              "answer": "The instructor will return it without reading it.",
+              "wrong": ["The instructor will assume that no tool was used.", "The instructor will report it to the whole faculty.", "The instructor will take off a few points for it."],
+              "why": "She says a paper without a statement comes back unread, and even students who used no tool must say so.",
+              "d": 3
+            },
+            {
+              "q": "What does the speaker imply about false sources?",
+              "skill": "inference",
+              "answer": "Blaming a tool for them will not be accepted as an excuse.",
+              "wrong": ["Declaring them on the last page will prevent a penalty.", "Finding them is mainly the job of the instructor.", "Using a spell-checker is a good way to avoid them."],
+              "why": "They cost points whether a machine or the student invented them, since the student is responsible for every line.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "Pricing attention",
+          "subject": "Business",
+          "voice": "M",
+          "text": "In eighteen thirty-three a New York printer named Benjamin Day started selling a newspaper for one cent, when most papers cost six. He couldn't make much of a profit on the paper itself. What he had worked out was that readers weren't only his customers. They were also what he had to sell. The bigger the crowd, the more he could charge advertisers for a few lines on the page.\n\nThe principle hasn't changed much, but the pricing has. Day's advertisers bought space and hoped. Today, in the moment it takes a web page to load, an automatic auction decides which advertisement you'll see. And advertisers can choose what they pay for. If a company simply wants to be known, say a new soft drink, it may pay for every thousand times the advertisement appears. If it wants action, it may pay only when somebody clicks.\n\nNow think about who carries the risk. When you pay per appearance, a dull advertisement is your problem, because you've paid whether anybody cares or not. When you pay per click, it's the website that loses, since a dull advertisement fills the space and earns nothing. That's why websites that charge by the click don't just accept the highest offer. They also estimate how likely people are to respond, and a modest bid for an interesting advertisement can beat a large bid for a boring one.\n\nSo is attention really being sold? Strictly speaking, no. Nobody can guarantee attention. What's being sold is a chance of it, and the price reflects how good that chance looks.",
+          "questions": [
+            {
+              "q": "Why did Benjamin Day sell his newspaper so cheaply?",
+              "skill": "relationship",
+              "answer": "A larger readership would bring in more from advertisers.",
+              "wrong": ["He wanted to force the more expensive papers out of business.", "His paper contained fewer pages than those of his competitors.", "Printing had become cheaper than it had been in earlier years."],
+              "why": "The bigger the crowd of readers, the more he could charge advertisers.",
+              "d": 3
+            },
+            {
+              "q": "Why does the speaker mention a new soft drink?",
+              "skill": "function",
+              "answer": "To illustrate a product whose maker wants to be widely seen",
+              "wrong": ["To illustrate a product that people buy as soon as they see it", "To give an example of an advertisement that failed to interest people", "To show that small companies cannot afford to pay for every click"],
+              "why": "It is the example of a company that simply wants to be known and may pay for appearances.",
+              "d": 3
+            },
+            {
+              "q": "Why might a website that charges per click reject the highest bid?",
+              "skill": "inference",
+              "answer": "It might earn less in total if few people responded.",
+              "wrong": ["It might lose the advertisers who are paying per appearance.", "It might need more time to hold a second auction.", "It might be unable to check whether the bidder can pay."],
+              "why": "A dull advertisement that nobody clicks earns nothing, so the site considers likely responses as well as price.",
+              "d": 5
+            },
+            {
+              "q": "What conclusion does the speaker reach?",
+              "skill": "main_idea",
+              "answer": "Advertisers buy a possibility of attention and not attention itself.",
+              "wrong": ["Advertisers have less influence now than they had in the past.", "Advertisers should pay only when they are certain of a sale.", "Advertisers and readers want the same things from a newspaper."],
+              "why": "He ends by saying that nobody can guarantee attention and that what is sold is a chance of it.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "The Encyclopédie",
+          "subject": "History",
+          "voice": "F",
+          "text": "When you think of a huge reference work written by a crowd of volunteers and argued over constantly, you probably think of the internet. I'd like you to think of Paris in the seventeen fifties.\n\nThe French encyclopedia edited by Denis Diderot began as something quite modest, a plan to translate an English work in two volumes. It ended, more than twenty years later, as seventeen volumes of text and eleven of pictures, with well over a hundred contributors. Some were famous, like Voltaire. Others were doctors, engineers, even a clockmaker. One of them, Louis de Jaucourt, wrote roughly a quarter of all the articles, and I'd bet most of you have never heard his name.\n\nWhat held it together? Partly alphabetical order, which sounds dull but was rather daring. It put a king's title and a tool for making stockings on the same level. And partly the cross-references, those little notes saying \"see also.\" Diderot admitted that some of these were there to make trouble. A perfectly respectful article could send you to another one that quietly undermined it. This mattered, because the authorities were reading as well, and at one point they withdrew permission for the whole project. It was finished half in secret.\n\nSo how far does the comparison with today's online encyclopedias go? In both, knowledge is assembled by many hands. But Diderot's contributors generally had opinions and showed them. A modern volunteer is asked to hide hers and cite a source. The old work wanted to change how people thought. The new one, at least officially, only wants to be reliable.",
+          "questions": [
+            {
+              "q": "What does the speaker imply about Louis de Jaucourt?",
+              "skill": "inference",
+              "answer": "His contribution deserves to be better known.",
+              "wrong": ["His articles were less reliable than Voltaire's.", "His name was kept off the project for his own safety.", "His work on the pictures was especially important."],
+              "why": "He wrote about a quarter of the articles, yet she bets that most of her listeners have never heard of him.",
+              "d": 3
+            },
+            {
+              "q": "Why does the speaker describe alphabetical order as daring?",
+              "skill": "function",
+              "answer": "It gave ordinary subjects the same standing as grand ones.",
+              "wrong": ["It made the encyclopedia harder for the authorities to read.", "It had never been used before in any book of reference.", "It allowed the editor to leave out subjects he disliked."],
+              "why": "It put a king's title and a tool for making stockings on the same level.",
+              "d": 4
+            },
+            {
+              "q": "How did some cross-references cause trouble?",
+              "skill": "relationship",
+              "answer": "They led readers to articles that challenged what they had just read.",
+              "wrong": ["They sent readers to volumes that had not been published at that time.", "They named the contributors who had criticized the government in public.", "They pointed to the English work from which articles had been copied."],
+              "why": "A respectful article could send the reader to another that quietly undermined it.",
+              "d": 4
+            },
+            {
+              "q": "According to the speaker, how do modern online encyclopedias differ from Diderot's?",
+              "skill": "detail",
+              "answer": "Their contributors are expected to keep personal views out.",
+              "wrong": ["Their contributors are chosen because they are experts.", "Their articles are written by a much smaller number of people.", "Their main aim is to change the way that readers think."],
+              "why": "A modern volunteer is asked to hide her opinions and cite a source.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "writing": {
+    "build": [
+      {
+        "context": "Whose picture is that? It's beautiful.",
+        "chunks": ["I can't", "remember", "who took", "the photograph", "on", "the cover"],
+        "extra": "did",
+        "answer": "I can't remember who took the photograph on the cover.",
+        "alternatives": [],
+        "why": "\"Who\" is the subject of the embedded question, so \"took\" follows it without \"did\".",
+        "d": 3
+      },
+      {
+        "context": "Your group's documentary was excellent!",
+        "chunks": ["the student", "who edited", "the film", "deserves", "most of", "the credit"],
+        "answer": "The student who edited the film deserves most of the credit.",
+        "alternatives": [],
+        "why": "The relative clause \"who edited the film\" describes the student and comes before the main verb \"deserves\".",
+        "d": 3
+      },
+      {
+        "context": "Can we put this drawing on our website?",
+        "chunks": ["you should", "ask", "the librarian", "what", "the license", "allows"],
+        "answer": "You should ask the librarian what the license allows.",
+        "alternatives": [],
+        "why": "The embedded question \"what the license allows\" keeps subject-verb order after \"ask the librarian\".",
+        "d": 3
+      },
+      {
+        "context": "This assignment is taking me all day.",
+        "chunks": ["if you", "turned off", "your notifications", "you would", "finish", "much sooner"],
+        "answer": "If you turned off your notifications, you would finish much sooner.",
+        "alternatives": ["You would finish much sooner if you turned off your notifications."],
+        "why": "An unreal present condition uses the simple past in the if-clause and \"would\" in the main clause.",
+        "d": 3
+      },
+      {
+        "context": "Can we start recording right away?",
+        "chunks": ["the consent form", "must be", "signed", "before", "the session", "begins"],
+        "answer": "The consent form must be signed before the session begins.",
+        "alternatives": ["Before the session begins, the consent form must be signed."],
+        "why": "The passive \"must be signed\" is followed by a time clause in the present tense.",
+        "d": 3
+      },
+      {
+        "context": "What did you talk about in the meeting?",
+        "chunks": ["the instructor", "asked us", "how we", "had divided", "the work"],
+        "extra": "did we",
+        "answer": "The instructor asked us how we had divided the work.",
+        "alternatives": [],
+        "why": "A reported question uses statement order and the past perfect: \"how we had divided\".",
+        "d": 4
+      },
+      {
+        "context": "Did fixing that one line of code help?",
+        "chunks": ["the program", "runs", "much faster", "than", "I thought", "it would"],
+        "extra": "as",
+        "answer": "The program runs much faster than I thought it would.",
+        "alternatives": [],
+        "why": "The comparative \"much faster\" is followed by \"than\", not \"as\", and a clause.",
+        "d": 4
+      },
+      {
+        "context": "The online encyclopedia looks shorter than before.",
+        "chunks": ["several articles", "were removed", "because", "their sources", "could not be", "checked"],
+        "answer": "Several articles were removed because their sources could not be checked.",
+        "alternatives": ["Because their sources could not be checked, several articles were removed."],
+        "why": "Two passive clauses are joined by \"because\", which introduces the reason.",
+        "d": 3
+      },
+      {
+        "context": "Your phone has restarted three times today.",
+        "chunks": ["do you", "have", "any idea", "why", "it", "keeps doing that"],
+        "answer": "Do you have any idea why it keeps doing that?",
+        "alternatives": [],
+        "why": "After \"any idea why\" the embedded question uses normal order: subject \"it\" and then the verb.",
+        "d": 3
+      },
+      {
+        "context": "Is Paloma coming to the study group tonight?",
+        "chunks": ["she said", "she would", "rather", "work", "without", "any distractions"],
+        "answer": "She said she would rather work without any distractions.",
+        "alternatives": ["She would rather work without any distractions, she said."],
+        "why": "\"Would rather\" is followed by the base form of the verb, here inside reported speech.",
+        "d": 4
+      }
+    ],
+    "email": {
+      "situation": "You are the editor of a new student journal called Open Margins. You would like to reprint an illustrated map from a book that your university published twelve years ago. The university's copyright and publications office owns the rights. The journal is free, it is read mainly by students, and the first issue goes to the printer in five weeks. You decide to write to the office to request permission.",
+      "to": "Mr. Desmond Clarke, Copyright and Publications Office",
+      "requirements": ["Introduce yourself and the journal", "Identify the material and explain how you want to use it", "Say when you need an answer and why", "Ask about any conditions or fees"],
+      "sample": "Dear Mr. Clarke,\n\nMy name is Ximena Duarte, and I edit Open Margins, a new student journal of history and literature. It is distributed free of charge, mainly to students on our campus.\n\nI am writing to request permission to reprint one illustration: the hand-drawn map of the old harbor on page 46 of River City, which the university published twelve years ago. We would like to print it in black and white beside an article about the city's fishing families, in an issue of about 400 copies. A digital version would also appear on our website.\n\nBecause the issue goes to the printer in five weeks, a reply by the end of this month would be extremely helpful.\n\nCould you also tell me whether there is a fee, and how the artist should be credited? I would be happy to send you the page design before printing.\n\nYours sincerely,\nXimena Duarte"
+    },
+    "discussion": {
+      "course": "Technology and Society",
+      "professor": {
+        "name": "Professor Nakamura",
+        "text": "Social media companies often say that they merely host what other people write. However, their algorithms decide which posts are shown to millions of users and which are hardly seen at all. When harmful or false material spreads in this way, opinions differ about who is to blame. Should social media platforms be held responsible for what their algorithms promote? Why or why not? Please support your position with reasons or examples."
+      },
+      "students": [
+        {
+          "name": "Clément",
+          "text": "Yes, I think they should. A newspaper editor who puts a false story on the front page cannot say that somebody else wrote it. An algorithm that pushes a post to millions of people is making the same kind of choice. If companies had to pay for the damage, they would design their systems more carefully."
+        },
+        {
+          "name": "Adwoa",
+          "text": "I see a danger in that. Billions of posts appear every day, and no company can judge all of them correctly. If platforms could be punished for every mistake, they would hide anything controversial, including honest criticism of the powerful. Users should learn to question what they read and take responsibility for what they share."
+        }
+      ],
+      "sample": "I think platforms should be responsible, but for the way their systems are designed and not for each individual post. Clément compares an algorithm to an editor, yet an editor reads every story, while an algorithm reads nothing; it simply rewards whatever keeps people watching. That reward is a deliberate business decision, and it is the part that a company can fairly be asked to defend. We treat car makers in a similar way. They are not blamed for every accident, but they must test their vehicles, publish the results and repair known faults. Platforms could likewise be required to let independent researchers examine what their systems amplify and to correct serious problems within a fixed period. This approach would also ease Adwoa's concern, because companies would have no reason to remove controversial opinions one by one."
+    }
+  },
+  "speaking": {
+    "repeat": {
+      "scenario": "You are learning to use new video editing software. Listen to the trainer and repeat what the trainer says.",
+      "voice": "F",
+      "sentences": [
+        "Open the project folder.",
+        "Drag your first clip into the timeline.",
+        "Press the space bar to watch it.",
+        "The blue line shows you where the sound begins.",
+        "To remove a section, mark both ends and choose the cut tool.",
+        "You can undo any change you make, so feel free to try things out.",
+        "When you are satisfied with the result, export the film in the format that your instructor asked for."
+      ]
+    },
+    "interview": {
+      "topic": "Media, attention and creativity",
+      "intro": "Welcome, and thank you for your time. Our research team is studying how people use media and how it affects their creativity.",
+      "voice": "F",
+      "questions": [
+        "Let's start with your own habits. What kind of media do you spend the most time on during a typical day, and why?",
+        "Think of a time when you were completely absorbed in an activity. What were you doing, and what helped you stay focused?",
+        "Some people believe that being bored now and then makes us more creative. What is your opinion?",
+        "Computer programs can now produce images, music and stories within seconds. How do you think this will change the value that society gives to human artists?"
+      ]
+    }
+  }
+}

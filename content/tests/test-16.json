@@ -1,0 +1,1186 @@
+{
+  "number": 16,
+  "title": "Uncertainty and the Unseen",
+  "topics": ["Climate science", "Astronomy", "Psychology of judgment", "Business forecasting", "Risk and safety"],
+  "reading": {
+    "router": {
+      "completeWords": [
+        {
+          "title": "Clouds in Climate Models",
+          "subject": "Climate science",
+          "text": "Clouds are among the hardest features of the climate to simulate. Many of them are far smaller than the regions into which a computer model divides the atmosphere, so their behavior cannot be calculated directly. Instead, scientists use simplified rules that estimate how much cloud will form under given conditions. These rules matter because low clouds reflect sunlight and cool the surface, whereas high, thin clouds tend to trap heat. Small differences in the rules can therefore produce large differences in the warming that a model predicts.",
+          "d": 3
+        },
+        {
+          "title": "Judging Danger",
+          "subject": "Psychology",
+          "text": "People rarely judge danger by studying statistics. Instead, they often rely on how easily an example comes to mind. A dramatic plane crash, for instance, receives wide media coverage, and many travelers then overestimate the chance of dying in the air. Driving feels safer because it is familiar and because the person behind the wheel has a sense of control. As a result, common hazards are frequently ignored, while rare events that attract public attention cause considerable fear.",
+          "d": 3
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Administrative email",
+          "title": "Grant reporting",
+          "text": "From: Research Finance Office\nTo: Holders of Small Research Grants\nSubject: Interim reports due 14 March\nDate: 20 February\n\nDear grant holder,\n\nOur records show that your award has passed its halfway point. Under the terms of the grant, you must now submit an interim report consisting of:\n\n- a one-page summary of progress\n- a statement of spending to date\n- a note of any change to the original plan\n\nReceipts should be kept but not sent; we will request them only if your project is selected for audit. If less than 40 percent of the budget has been used, please add a sentence explaining why. This will not affect your remaining funds.\n\nThe second payment will be released once your report has been approved, normally within ten working days.\n\nMarguerite Osei\nResearch Finance Officer",
+          "questions": [
+            {
+              "q": "What must happen before a grant holder receives the second payment?",
+              "skill": "detail",
+              "answer": "The finance office must approve the interim report.",
+              "wrong": ["The project must be selected for a financial audit.", "At least 40 percent of the budget must be spent.", "All receipts must be sent to the finance office."],
+              "why": "The email says the second payment will be released once the report has been approved.",
+              "d": 3
+            },
+            {
+              "q": "What can be inferred about a grant holder who has spent very little so far?",
+              "skill": "inference",
+              "answer": "The holder can keep the rest of the money but must account for the delay.",
+              "wrong": ["The holder should return the unused money before the report is submitted.", "The holder is more likely than others to be asked for original receipts.", "The holder may wait until spending increases before sending a report."],
+              "why": "Low spenders must add a sentence of explanation, and the email states that this will not affect their remaining funds.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "kind": "Notice",
+          "title": "Relocation of hazardous materials",
+          "text": "NOTICE TO ALL USERS OF THE HOLLIS SCIENCE BUILDING\n\nThe solvent store in Room B12 will move to the new annex on Thursday, 9 October.\n\n- 7:00-11:00 a.m.: Trained contractors will transfer the containers. The basement corridor and the freight elevator will be closed. The passenger elevators will run as usual.\n- 11:00 a.m.-1:00 p.m.: Ventilation checks in the annex. No solvents may be collected.\n- From 1:00 p.m.: Collection resumes at the annex. Bring your current store card.\n\nBefore Wednesday at noon, laboratories must return any unlabeled bottles to B12, where staff will identify them or arrange for their disposal. Unlabeled bottles will not be accepted at the annex.\n\nDo not attempt to carry chemicals to the annex yourself, however small the quantity.\n\nQuestions: Building Safety, extension 4410",
+          "questions": [
+            {
+              "q": "What is the main purpose of the notice?",
+              "skill": "purpose",
+              "answer": "To explain how a chemical store's move will affect building users",
+              "wrong": ["To ask laboratory members to help transfer chemical containers", "To announce new rules for labeling bottles kept in laboratories", "To report that a basement store has failed a ventilation check"],
+              "why": "The notice gives the schedule of the move, the closures and what laboratories must do because of it.",
+              "d": 2
+            },
+            {
+              "q": "When is the earliest time that a researcher could collect solvents on 9 October?",
+              "skill": "detail",
+              "answer": "1:00 p.m.",
+              "wrong": ["7:00 a.m.", "11:00 a.m.", "12:00 noon"],
+              "why": "Collection is not possible during the transfer or the ventilation checks and resumes at 1:00 p.m.",
+              "d": 2
+            },
+            {
+              "q": "A laboratory finds an unlabeled bottle on Thursday afternoon. What does the notice suggest about this situation?",
+              "skill": "inference",
+              "answer": "The laboratory has missed its chance to hand the bottle in as instructed.",
+              "wrong": ["The laboratory should take the bottle to the annex along with its store card.", "The laboratory can still leave the bottle in Room B12 until the end of the day.", "The laboratory may label the bottle by guessing at what it probably contains."],
+              "why": "Unlabeled bottles had to be returned to B12 before Wednesday noon and will not be accepted at the annex.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "title": "Blaming the Weather",
+          "subject": "Climate science",
+          "text": "When a severe flood or heatwave strikes, people naturally ask whether climate change was to blame. For many years scientists replied that no single event could be linked to a warming climate, because unusual weather has always occurred. That answer was not wrong, but it treated the question as if it had only two possible replies. Event attribution, a field that took shape in the early 2000s, asks something more precise: how much has human influence altered the probability or the intensity of an event of this kind?\n\nTo find out, researchers compare two worlds. [A] The first is the world as it is, represented by observations and by climate models that include present levels of greenhouse gases. [B] The second is an imagined world in which industrial emissions never took place, and it can exist only inside a computer. [C] Both are simulated many times, so that rare events appear often enough to be counted. [D] If a certain temperature is exceeded in one simulated summer out of ten in the first world but in only one out of fifty in the second, warming is said to have made such heat five times as likely.\n\nConfidence in these results varies with the type of event. Heatwaves are the most tractable cases, since higher average temperatures raise the odds of extreme heat in a direct way and long temperature records are widely available. Individual thunderstorms and tornadoes are far harder, because they are too small for most global models to reproduce. The wording of the question also matters. A drought may have been made only slightly more severe, yet considerably more frequent, and two teams reporting these different measures can seem to disagree when they do not.",
+          "questions": [
+            {
+              "q": "What is the passage mainly about?",
+              "skill": "main_idea",
+              "answer": "How scientists estimate the effect of human influence on types of extreme weather",
+              "wrong": ["Why scientists still refuse to connect any extreme event with a warming climate", "How climate models have become accurate enough to forecast individual storms", "Why observations of past weather are more reliable than computer simulations"],
+              "why": "The passage introduces event attribution, explains its method and discusses how confidence in its results varies.",
+              "d": 3
+            },
+            {
+              "q": "Where would the following sentence best fit in the passage? \"It has to be constructed by removing the added greenhouse gases from a model while leaving natural influences, such as volcanic eruptions, in place.\"",
+              "skill": "insertion",
+              "answer": "[C]",
+              "wrong": ["[A]", "[B]", "[D]"],
+              "why": "\"It\" refers to the imagined world without industrial emissions, which has just been described as existing only inside a computer; the next sentence moves on to both worlds.",
+              "d": 4
+            },
+            {
+              "q": "The word \"tractable\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "manageable",
+              "wrong": ["destructive", "typical", "controversial"],
+              "why": "Heatwaves are contrasted with storms that are \"far harder\" to study, so tractable means easy to deal with.",
+              "d": 4
+            },
+            {
+              "q": "According to the passage, why are tornadoes difficult to attribute?",
+              "skill": "detail",
+              "answer": "Most global models cannot represent events of their size.",
+              "wrong": ["They occur too rarely for scientists to observe directly.", "They are not influenced by the temperature of the air.", "They leave no written records in the areas they strike."],
+              "why": "The third paragraph says thunderstorms and tornadoes are too small for most global models to reproduce.",
+              "d": 3
+            },
+            {
+              "q": "What does the author imply about two studies of the same drought that appear to conflict?",
+              "skill": "inference",
+              "answer": "They may both be correct because they measured different things.",
+              "wrong": ["They probably relied on temperature records of unequal length.", "They show that droughts cannot be studied through simulation.", "They should be repeated until one of the results is rejected."],
+              "why": "One team may report severity and another frequency, so they \"can seem to disagree when they do not.\"",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Missing Mass or Mistaken Laws?",
+          "subject": "Astronomy",
+          "text": "In the 1930s the astronomer Fritz Zwicky measured how fast galaxies were moving within the Coma cluster. Their speeds were so great that the cluster should have flown apart, unless it contained far more mass than its light suggested. His conclusion attracted little support at the time. In the 1970s, however, Vera Rubin and Kent Ford showed that stars in the outer parts of spiral galaxies orbit about as quickly as those much nearer the center. If visible matter were all that existed, the outer stars should move more slowly.\n\nMost astronomers account for such findings by proposing dark matter, a substance that exerts gravity but gives off no light. A minority have taken another path. In 1983 Mordehai Milgrom suggested that the laws of motion themselves might need adjusting where accelerations are extremely small. His proposal predicts the rotation of many individual galaxies remarkably well without any invisible material. It is less successful with clusters of galaxies, where even its supporters generally have to assume that some mass is unseen.\n\nOne widely discussed test comes from the Bullet Cluster, the product of a collision between two clusters. The hot gas, which makes up most of the ordinary matter, was slowed by the impact and now lies toward the middle. Yet the way the system bends light from more distant galaxies shows that most of its mass lies on either side, alongside the galaxies. This is what one would expect if dark matter had passed through the collision almost undisturbed. The case is not closed, since no dark matter particle has been detected in a laboratory. Any rival theory, though, must explain all of these observations at once, not merely the one it handles best.",
+          "questions": [
+            {
+              "q": "How is the passage organized?",
+              "skill": "organisation",
+              "answer": "A puzzle is presented, two explanations are compared, and evidence bearing on them is assessed.",
+              "wrong": ["A theory is stated, its history is traced, and reasons for abandoning it are then listed.", "Two discoveries are described, and the passage argues that the later one disproved the earlier.", "An experiment is explained step by step, and its practical uses are considered at the end."],
+              "why": "The first paragraph gives the puzzling motions, the second sets dark matter against modified laws, and the third weighs the Bullet Cluster evidence.",
+              "d": 4
+            },
+            {
+              "q": "What did Rubin and Ford observe?",
+              "skill": "detail",
+              "answer": "Outer stars in spiral galaxies move faster than visible matter alone can explain.",
+              "wrong": ["Stars near the centers of spiral galaxies move more slowly than was once assumed.", "Galaxies in the Coma cluster are gradually drifting away from one another.", "The outer parts of spiral galaxies contain more stars than their centers do."],
+              "why": "They found the outer stars orbiting about as quickly as inner ones, although visible matter alone would make them slower.",
+              "d": 3
+            },
+            {
+              "q": "Why does the author mention clusters of galaxies in the second paragraph?",
+              "skill": "purpose",
+              "answer": "To point out a weakness in Milgrom's proposal",
+              "wrong": ["To give an example of a place without gravity", "To explain where Milgrom made his observations", "To show that most astronomers misunderstood Zwicky"],
+              "why": "The author says the proposal is \"less successful\" with clusters, where some unseen mass must still be assumed.",
+              "d": 3
+            },
+            {
+              "q": "What feature of the Bullet Cluster is presented as evidence for dark matter?",
+              "skill": "relationship",
+              "answer": "Most of its mass is located away from most of its ordinary matter.",
+              "wrong": ["Its hot gas has been pushed to the outer edges of the system.", "Its galaxies were brought to a halt when the two clusters met.", "Its gas bends the light of distant galaxies more than expected."],
+              "why": "The gas, most of the ordinary matter, lies toward the middle, while light bending shows most of the mass on either side.",
+              "d": 5
+            },
+            {
+              "q": "With which statement would the author most likely agree?",
+              "skill": "inference",
+              "answer": "A theory that fits one kind of evidence very well may still be inadequate.",
+              "wrong": ["Dark matter should be rejected until a particle is found in a laboratory.", "Milgrom's proposal fails because it cannot describe any single galaxy.", "The question was effectively settled by the measurements made in the 1930s."],
+              "why": "The final sentence says a rival theory must explain all the observations at once, not merely the one it handles best.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "completeWords": [
+        {
+          "title": "Matter We Cannot See",
+          "subject": "Astronomy",
+          "text": "Most of the matter in the universe cannot be seen. It gives off no light, so telescopes do not show it directly. Scientists believe it exists because its gravity pulls on objects that we can see. Stars at the edge of a galaxy, for example, move much faster than they should if only visible matter were present. Something else must be holding them in place. Many teams have built sensitive machines to catch a piece of this hidden material, but nobody has found any yet.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Workplace message",
+          "title": "Forecast revision meeting",
+          "text": "From: Tomasz Wilk\nTo: Sales Planning Team\nSent: Monday, 9:12 a.m.\n\nHi all,\n\nNovember sales came in 18 percent below what we predicted, mainly because the new heaters arrived three weeks late. I'd like us to revise the winter forecast before the warehouse places its next order on Friday.\n\nCan everyone meet on Wednesday at 2:00 p.m. in Room 5? Please bring:\n\n- your region's figures for the last six weeks\n- one thing you think the old forecast missed\n\nInes has a client visit that afternoon, so she'll send me her numbers beforehand. If anyone else can't come, please do the same by Wednesday morning.\n\nThis isn't about finding someone to blame. I just want numbers we can trust.\n\nTomasz",
+          "questions": [
+            {
+              "q": "Why does Tomasz want to hold the meeting this week?",
+              "skill": "detail",
+              "answer": "A new warehouse order will be placed on Friday.",
+              "wrong": ["The new heaters are expected to arrive on Friday.", "A client is going to visit the office this week.", "The November figures have to be published soon."],
+              "why": "He wants to revise the forecast before the warehouse places its next order on Friday.",
+              "d": 2
+            },
+            {
+              "q": "What should a team member who cannot attend do?",
+              "skill": "detail",
+              "answer": "Send regional figures to Tomasz in advance",
+              "wrong": ["Ask Ines to present the numbers instead", "Suggest a different time for the meeting", "Report directly to the warehouse staff"],
+              "why": "Anyone who cannot come should do the same as Ines, who is sending her numbers to Tomasz beforehand.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "Event information",
+          "title": "Seminar: Talking about Risk",
+          "text": "TALKING ABOUT RISK: A HALF-DAY SEMINAR\nSaturday, 22 November, 9:30 a.m.-1:00 p.m.\nPublic Health Building, Room 210\n\nHow do you tell people about a danger without causing panic or being ignored? This practical seminar is for students in health, journalism and engineering.\n\n9:30 Why numbers confuse people\n10:30 Group task: rewrite a real warning label\n11:30 Coffee\n11:45 Handling difficult questions: practice interviews on camera\n\nPlaces: 24. Free for students, but a $10 deposit is required and will be returned when you attend.\nBring a laptop for the group task. Cameras are provided.\n\nThe video recordings are yours to keep; the organizers will delete their copies the same day.\n\nSign up at the Public Health front desk by 17 November.",
+          "questions": [
+            {
+              "q": "What will participants mainly learn to do?",
+              "skill": "main_idea",
+              "answer": "Explain dangers to the public clearly",
+              "wrong": ["Collect accurate data about accidents", "Produce short films about public health", "Stay calm during a medical emergency"],
+              "why": "The seminar is about telling people about a danger without causing panic or being ignored.",
+              "d": 2
+            },
+            {
+              "q": "What is true about the $10?",
+              "skill": "detail",
+              "answer": "Students get it back if they go to the seminar.",
+              "wrong": ["It pays for the use of a camera and a laptop.", "Only people who are not students have to pay it.", "It covers the cost of coffee and printed materials."],
+              "why": "The deposit is required but will be returned when the student attends.",
+              "d": 2
+            },
+            {
+              "q": "Why does the notice mention that the organizers will delete their copies of the recordings?",
+              "skill": "purpose",
+              "answer": "To reassure participants about their privacy",
+              "wrong": ["To encourage participants to buy a recording", "To warn participants to arrive before 11:45", "To explain why the number of places is limited"],
+              "why": "Saying that copies are deleted the same day tells people who are filmed that the videos will not be kept or shared.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "completeWords": [
+        {
+          "title": "Guessing What Buyers Want",
+          "subject": "Business",
+          "text": "Forecasting demand is rarely a purely statistical exercise. Past sales provide a useful baseline, yet they describe only the purchases that customers made, not those they would have made if more goods had been available. A shop that ran out of umbrellas, for example, may conclude that interest was modest when it was actually intense. Experienced analysts therefore adjust the raw figures before building a model. They also express each prediction as a range, because a single number conceals the uncertainty that managers must consider when deciding how much to order.",
+          "d": 4
+        }
+      ],
+      "academic": [
+        {
+          "title": "Knowing How Much You Know",
+          "subject": "Psychology",
+          "text": "An expert who says that rain is 70 percent likely is not proved wrong by a dry afternoon. A single outcome says almost nothing about the quality of a probability judgment. What can be tested is a long series of them. If it rains on roughly seven of every ten days that receive a 70 percent forecast, and on about two of every ten that receive a 20 percent forecast, the forecaster is described as well calibrated. Calibration, in other words, is a match between stated confidence and actual frequency.\n\nCalibration alone does not make a forecaster useful. Someone who knew only that it rains on 30 percent of days in a region could announce \"30 percent\" every morning and be perfectly calibrated over the years, while telling the public nothing about any particular day. A valuable forecaster must also discriminate, assigning high probabilities to the days when rain comes and low ones to the days when it does not.\n\nWeather forecasters perform well by both standards, at least over short periods, and the reason seems to lie less in their talent than in their circumstances. They make similar judgments daily, express them as numbers, and learn within hours whether they were right. Specialists who predict political or economic developments rarely enjoy such conditions. Their forecasts are often phrased loosely (\"a serious possibility\"), concern events years away, and can be reinterpreted once the outcome is known. In a long-running study of political experts, the psychologist Philip Tetlock found that many were overconfident, and that those who applied one grand idea to every question tended to do worse than those who drew on many. Later research by Tetlock and his colleagues offers some encouragement: people who received brief training in probability, and who revised their estimates in small steps as news arrived, made measurably more accurate predictions.",
+          "questions": [
+            {
+              "q": "Why does the author describe a person who announces \"30 percent\" every morning?",
+              "skill": "purpose",
+              "answer": "To show that good calibration can coexist with uninformative forecasts",
+              "wrong": ["To show that most regions have less rain than the public tends to believe", "To argue that forecasters should avoid stating their predictions as numbers", "To explain how beginners can become well calibrated by daily practice"],
+              "why": "This person would be perfectly calibrated while telling the public nothing about any particular day.",
+              "d": 4
+            },
+            {
+              "q": "The word \"discriminate\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "distinguish",
+              "wrong": ["exclude", "criticize", "persuade"],
+              "why": "The rest of the sentence explains the term as giving high probabilities to rainy days and low ones to dry days, that is, telling them apart.",
+              "d": 4
+            },
+            {
+              "q": "According to the passage, what mainly explains the strong performance of weather forecasters?",
+              "skill": "relationship",
+              "answer": "They receive rapid, clear feedback on frequent numerical judgments.",
+              "wrong": ["They are selected for an unusual natural ability to judge probability.", "They predict events that are simpler than those in most other fields.", "They are free to reinterpret their forecasts after seeing the outcome."],
+              "why": "The author credits circumstances rather than talent: similar daily judgments, given as numbers, with results known within hours.",
+              "d": 4
+            },
+            {
+              "q": "What can be inferred about a forecast such as \"a serious possibility\"?",
+              "skill": "inference",
+              "answer": "It is hard to test because it does not commit the speaker to a clear claim.",
+              "wrong": ["It is preferable to a number when an event is expected to be years away.", "It shows that the speaker has drawn on many ideas and not just one.", "It is usually understood by the public as meaning close to 70 percent."],
+              "why": "The phrase is given as an example of loose wording, and such forecasts can be reinterpreted once the outcome is known.",
+              "d": 4
+            },
+            {
+              "q": "Which of the following best expresses the author's view of expert prediction in politics?",
+              "skill": "attitude",
+              "answer": "It has often been poor, but suitable habits can improve it.",
+              "wrong": ["It is so unreliable that experts should stop attempting it.", "It is better than critics claim and needs little adjustment.", "It will equal weather forecasting once more data are collected."],
+              "why": "The author reports widespread overconfidence but calls the later findings on training and gradual revision encouraging.",
+              "d": 5
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "listening": {
+    "router": {
+      "respond": [
+        {
+          "say": "How reliable is the data from the older weather stations?",
+          "answer": "Good enough for long-term trends, but not for daily values.",
+          "wrong": ["There are about forty of them along the coast.", "The oldest one was built on a hill outside town.", "I usually check the weather before I leave home."],
+          "why": "The question asks about reliability, and the reply says what the data can and cannot be trusted for.",
+          "d": 3
+        },
+        {
+          "say": "I thought you were presenting at the conference this morning.",
+          "answer": "They moved my session to tomorrow afternoon.",
+          "wrong": ["Yes, it was a lovely present, thank you.", "The conference center is near the station.", "I think mornings suit most people better."],
+          "why": "The speaker is surprised to see the other person, who explains that the session was moved.",
+          "d": 3
+        },
+        {
+          "say": "Would it be a problem if I handed in the risk assessment on Monday?",
+          "answer": "Not at all, as long as it's before the experiment starts.",
+          "wrong": ["The biggest risk is probably the electrical equipment.", "Yes, I handed mine to the assistant last Monday.", "The assessment form has four separate sections."],
+          "why": "The speaker asks whether a later date is acceptable, and the reply agrees with a condition.",
+          "d": 3
+        },
+        {
+          "say": "Who should I talk to about getting my telescope time changed?",
+          "answer": "Dr. Lindqvist handles the observing schedule.",
+          "wrong": ["The telescope was repaired over the summer.", "You can see Saturn quite clearly this month.", "I'd talk for about ten minutes at the most."],
+          "why": "The question asks for a person, and the reply names whoever is in charge of the schedule.",
+          "d": 2
+        },
+        {
+          "say": "This spreadsheet has crashed three times since lunch.",
+          "answer": "Try splitting it into two smaller files.",
+          "wrong": ["I had soup and a sandwich, actually.", "Nobody was hurt in the crash, luckily.", "Three copies should be enough for us."],
+          "why": "The complaint about a crashing file calls for a suggestion, and splitting the file is a sensible one.",
+          "d": 3
+        },
+        {
+          "say": "Do you want to come to the planetarium with us on Friday night?",
+          "answer": "I'd love to, but I'm covering a shift at the café.",
+          "wrong": ["It has more than two hundred seats, I believe.", "Yes, we went there on Friday and really enjoyed it.", "The show about black holes was made last year."],
+          "why": "The reply politely declines the invitation and gives a reason.",
+          "d": 2
+        },
+        {
+          "say": "Didn't Professor Adeyemi say the quiz would cover chapter nine?",
+          "answer": "Only the first half of it, if I remember right.",
+          "wrong": ["She's been teaching here for about nine years.", "The cover was damaged when I bought the book.", "No, I didn't say anything during the lecture."],
+          "why": "The reply confirms the statement in part by saying how much of chapter nine is included.",
+          "d": 3
+        },
+        {
+          "say": "What made you switch from finance to environmental science?",
+          "answer": "A summer job measuring river pollution, believe it or not.",
+          "wrong": ["The switch is on the wall behind the door.", "I'll have to pay the first fee in September.", "Environmental science is in the east building."],
+          "why": "The question asks for the cause of a decision, and the reply names the experience that led to it.",
+          "d": 3
+        },
+        {
+          "say": "The bus company says there's a two-hour delay because of ice.",
+          "answer": "Then we'd better let the hostel know.",
+          "wrong": ["No ice for me, thanks, just water.", "It only takes two hours to get there.", "I've worked for that company before."],
+          "why": "The news about a long delay implies a consequence, and the reply suggests telling the hostel about a late arrival.",
+          "d": 4
+        },
+        {
+          "say": "Could you have a quick look at my graph before I print the poster?",
+          "answer": "Sure, but the labels are already a bit hard to read from here.",
+          "wrong": ["The printer on this floor takes both sizes of paper.", "I put the poster up next to the main entrance.", "It was a quick meeting, only fifteen minutes."],
+          "why": "The reply agrees to look at the graph and at once offers a comment on it.",
+          "d": 3
+        },
+        {
+          "say": "How come the insurance form asks for my landlord's address?",
+          "answer": "They have to check that he agrees to the repairs.",
+          "wrong": ["He came by to collect the rent on Tuesday.", "It's the gray house at the end of the street.", "You can fill it in with either blue or black ink."],
+          "why": "\"How come\" asks for a reason, and the reply explains why the address is required.",
+          "d": 3
+        },
+        {
+          "say": "Is it just me, or does this forecast look far too optimistic?",
+          "answer": "I was about to say the same thing.",
+          "wrong": ["No, there were several of us there.", "It should be sunny by the weekend.", "I'm looking for a different one, too."],
+          "why": "The speaker is seeking agreement about the forecast, and the reply shares that opinion.",
+          "d": 4
+        }
+      ],
+      "conversations": [
+        {
+          "title": "The jump in 1987",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [
+            { "name": "Yusuf", "role": "student", "voice": "M" },
+            { "name": "Professor Brandt", "role": "climate professor", "voice": "F" }
+          ],
+          "lines": [
+            ["Yusuf", "Professor Brandt, I've plotted the temperature records from the mountain station, and there's something odd. The average jumps by almost a degree in nineteen eighty-seven and then just stays there."],
+            ["Professor Brandt", "Overnight, more or less? Not a gradual climb?"],
+            ["Yusuf", "Right, like a step. I wondered if it was an unusually warm year."],
+            ["Professor Brandt", "A warm year would come back down again. Do the neighboring stations show it?"],
+            ["Yusuf", "No, I checked two of them. They look smooth."],
+            ["Professor Brandt", "Then I'd suspect the station and not the climate. They get moved, you know, or a parking lot appears beside them, or someone installs a new thermometer."],
+            ["Yusuf", "So should I just delete everything before that date?"],
+            ["Professor Brandt", "Oh, don't throw it away. The weather service keeps a history file for every station, with dates of moves and repairs. See whether anything happened that year. If it did, you can apply a correction and say so in your methods section."],
+            ["Yusuf", "And if there's nothing in the file?"],
+            ["Professor Brandt", "Then you report the jump, and you say you can't explain it. That's perfectly respectable."]
+          ],
+          "questions": [
+            {
+              "q": "Why does the professor doubt that the change reflects the real climate?",
+              "skill": "inference",
+              "answer": "It appears at only one station and does not reverse.",
+              "wrong": ["It began in a year that was known to be very cold.", "It is much smaller than the changes found elsewhere.", "It was recorded by an instrument no longer in use."],
+              "why": "She notes that a warm year would come back down, and nearby stations show no such step.",
+              "d": 4
+            },
+            {
+              "q": "What does the professor tell the student to do next?",
+              "skill": "detail",
+              "answer": "Look up the station's record of moves and repairs",
+              "wrong": ["Remove the measurements taken before the jump", "Collect new readings at the mountain station", "Replace the data with those of a nearby station"],
+              "why": "She directs him to the history file for the station to see whether anything happened that year.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Two hundred words",
+          "setting": "Listen to a conversation between two graduate students.",
+          "speakers": [
+            { "name": "Leilani", "role": "graduate student", "voice": "F" },
+            { "name": "Marco", "role": "graduate student", "voice": "M" }
+          ],
+          "lines": [
+            ["Leilani", "Marco, have you sent your abstract for the Lisbon conference yet? The deadline's midnight."],
+            ["Marco", "I'm still cutting. The limit is two hundred words and I'm at three hundred and ten."],
+            ["Leilani", "Ouch. Read me the first bit?"],
+            ["Marco", "Okay. It starts with, um, the history of demand forecasting since the nineteen fifties, then a definition, then why it matters for hospitals."],
+            ["Leilani", "And where's your actual result?"],
+            ["Marco", "Last sentence. I say that the results will be discussed."],
+            ["Leilani", "Well, there's your problem. Reviewers read hundreds of these. They want to know what you found, not that you found something."],
+            ["Marco", "But it's only based on two hospitals so far. I didn't want to sound too sure."],
+            ["Leilani", "So say it's two hospitals. That's honest, and it's still a finding. Drop the history, they all know it."],
+            ["Marco", "That gets rid of about a hundred words right there. Would you look at it again in half an hour?"],
+            ["Leilani", "Make it twenty minutes. I've got a train to catch."]
+          ],
+          "questions": [
+            {
+              "q": "What is the woman's main criticism of the abstract?",
+              "skill": "main_idea",
+              "answer": "It does not say what the study discovered.",
+              "wrong": ["It is based on too small a number of hospitals.", "It does not define its most important term.", "It makes claims that sound far too certain."],
+              "why": "She says reviewers want to know what he found, while his text only promises that results will be discussed.",
+              "d": 3
+            },
+            {
+              "q": "What will the man probably do in the next few minutes?",
+              "skill": "prediction",
+              "answer": "Take out the historical background",
+              "wrong": ["Ask for more time to submit his work", "Go with the woman to the train station", "Collect figures from another hospital"],
+              "why": "She tells him to drop the history, and he agrees that this removes about a hundred words before she checks it again.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "A soaked laptop",
+          "setting": "Listen to a telephone conversation between a student and an insurance office employee.",
+          "speakers": [
+            { "name": "Agent", "role": "insurance office employee", "voice": "M" },
+            { "name": "Priya", "role": "student", "voice": "F" }
+          ],
+          "lines": [
+            ["Agent", "Student Cover, this is Daniel. How can I help?"],
+            ["Priya", "Hi, I filed a claim for a laptop two weeks ago. A pipe burst in my dorm and it got soaked. I just got a letter saying it's been, um, suspended?"],
+            ["Agent", "Let me look. Okay, suspended isn't refused. It means we're waiting for something."],
+            ["Priya", "I sent the receipt and photos, though."],
+            ["Agent", "Yes, both are here. What's missing is a statement from the building manager saying the leak actually took place."],
+            ["Priya", "Couldn't you just call the dorm?"],
+            ["Agent", "I'm afraid it has to be in writing. An email is fine, as long as it comes from their official address."],
+            ["Priya", "All right, I can ask today. My worry is I've got a thesis draft due and no computer."],
+            ["Agent", "I understand. Once that email arrives, payment usually takes five days. And your policy does include equipment rental, up to a hundred dollars, while a claim is open."],
+            ["Priya", "Seriously? Nobody told me that."],
+            ["Agent", "It's on page six. Just keep the rental receipt."]
+          ],
+          "questions": [
+            {
+              "q": "Why has the student's claim been delayed?",
+              "skill": "detail",
+              "answer": "The office has no written confirmation of the leak.",
+              "wrong": ["The office has not received a receipt for the laptop.", "The policy does not normally cover damage by water.", "The building manager gave a different account of it."],
+              "why": "The employee says the missing item is a statement from the building manager that the leak took place.",
+              "d": 3
+            },
+            {
+              "q": "What does the student learn that she did not know before?",
+              "skill": "detail",
+              "answer": "Her policy can help pay for a temporary computer.",
+              "wrong": ["Her claim will be paid before her draft is due.", "Her photographs were not clear enough to be used.", "Her dorm must pay for the damage to the laptop."],
+              "why": "He tells her the policy includes equipment rental while a claim is open, and she says nobody had told her.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Severe weather protocol",
+          "setting": "Listen to an announcement at a university.",
+          "voice": "F",
+          "text": "Good afternoon, everyone. Before we start today's class, I've been asked to go over the new severe weather protocol. In the past, a siren meant one thing: go to the basement. From this week there are two signals. A steady tone means a storm watch. Classes continue, but instructors should keep the doors clear and stop any outdoor work. A rising and falling tone is a warning, and that's when you move, right away, to the shelter area marked in yellow on each floor plan. Please don't use the elevators, and don't go to your car. The all-clear will come by text message and not by siren, so if you haven't registered your phone number with campus safety, do that today.",
+          "questions": [
+            {
+              "q": "What has changed about the siren system?",
+              "skill": "detail",
+              "answer": "Different sounds now call for different actions.",
+              "wrong": ["Sirens will now sound only in the basement.", "A siren will now signal that a storm has ended.", "Instructors will now decide when to use it."],
+              "why": "A steady tone now means a watch, with classes continuing, while a rising and falling tone means moving to shelter.",
+              "d": 3
+            },
+            {
+              "q": "Why should students register their phone numbers?",
+              "skill": "purpose",
+              "answer": "To find out when it is safe to leave the shelter",
+              "wrong": ["To receive a map of the shelter areas on each floor", "To let instructors know that they have arrived safely", "To be told whether the parking lots are still open"],
+              "why": "The all-clear is sent only by text message, so registration is needed to receive it.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Particle physics exhibit",
+          "setting": "Listen to an announcement at a science museum.",
+          "voice": "M",
+          "text": "Welcome to the Museum of Science. Our new exhibit, Catching the Invisible, opens today on the third floor. You'll see how physicists detect particles that no microscope could ever show, by studying the trails they leave behind. The highlight is a working cloud chamber, where thin white streaks appear every few seconds as particles from space and from the rocks around us pass through. Because the room has to be kept dark and cool, we're admitting twenty visitors at a time, and there's currently a wait of around forty minutes. If you'd prefer not to stand in line, pick up a free timed ticket at the third-floor desk and enjoy the rest of the museum until your slot. Flash photography isn't allowed inside the chamber room.",
+          "questions": [
+            {
+              "q": "What will visitors see in the cloud chamber?",
+              "skill": "detail",
+              "answer": "Marks left by particles as they travel through it",
+              "wrong": ["Magnified images of particles collected from rocks", "Photographs of particles recorded during space flights", "A film about how early physicists made discoveries"],
+              "why": "White streaks appear as particles pass through, and the speaker says physicists study the trails particles leave.",
+              "d": 3
+            },
+            {
+              "q": "What does the speaker suggest visitors do to avoid waiting in line?",
+              "skill": "detail",
+              "answer": "Get a ticket for a particular time",
+              "wrong": ["Come back on a less popular day", "Join a tour of twenty people", "Start with the exhibits downstairs"],
+              "why": "Visitors can pick up a free timed ticket at the third-floor desk and return for their slot.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "Planning for several futures",
+          "subject": "Business",
+          "voice": "M",
+          "text": "Let's talk about what a company can do when forecasting stops working. In the nineteen sixties, oil companies had it easy, in a sense. Demand rose smoothly every year, so planners simply extended the line on the graph. At Shell, though, a small group led by Pierre Wack began to question that line. They didn't claim to know what would happen. What they did was write several stories about the future, each one different and each one internally consistent. In one of them, the oil-producing countries of the Middle East decided to limit supply and raise prices.\n\nNow, writing the stories was the easy part. Wack found that managers would nod politely and go back to their usual plans. So he changed his aim. He wanted to alter how managers saw their own business, by asking, what would you do on Monday morning if this were true? When prices really did jump in nineteen seventy-three, Shell had not predicted the date or the event, but its managers recognized the situation, and they generally adapted more quickly than their competitors.\n\nSo how is a scenario different from a forecast? A forecast gives you one answer and invites you to rely on it. A set of scenarios gives you several and invites you to prepare. That's why good planners resist labeling one story as most likely. The moment they do, everybody in the room ignores the others, and you're back to extending a line on a graph.",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "A method of preparing managers for more than one possible future",
+              "wrong": ["The reasons that oil prices rose so sharply in the early nineteen seventies", "A way of making long-term forecasts of oil demand more exact", "The competition between oil companies during a period of growth"],
+              "why": "The speaker explains how scenario planning arose, how it was used and how it differs from forecasting.",
+              "d": 3
+            },
+            {
+              "q": "What problem did Pierre Wack face at first?",
+              "skill": "detail",
+              "answer": "Managers heard the scenarios but did not act on them.",
+              "wrong": ["Managers demanded stories that agreed with one another.", "Managers thought that limits on supply were too likely.", "Managers wanted to write the scenarios by themselves."],
+              "why": "The speaker says managers would nod politely and go back to their usual plans.",
+              "d": 3
+            },
+            {
+              "q": "What does the speaker say about Shell and the events of 1973?",
+              "skill": "relationship",
+              "answer": "Earlier thinking helped the company respond, though it had not foreseen the timing.",
+              "wrong": ["Accurate prediction of the date allowed the company to sell its oil in advance.", "Close links with producing countries protected the company from higher prices.", "Poor preparation forced the company to begin using scenarios for the first time."],
+              "why": "Shell had not predicted the date or event, but its managers recognized the situation and generally adapted more quickly.",
+              "d": 4
+            },
+            {
+              "q": "Why should planners avoid calling one scenario the most likely?",
+              "skill": "inference",
+              "answer": "It would be treated as a forecast, and the others would be forgotten.",
+              "wrong": ["It would nearly always turn out to be the least accurate of them.", "It would make managers argue about how the stories were written.", "It would take too long to calculate the chances of each story."],
+              "why": "Once one is labeled most likely, everybody ignores the others, returning the company to relying on a single line.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Tipping points and ice sheets",
+          "subject": "Climate science",
+          "voice": "F",
+          "text": "If you lean back slowly in a chair, for a while nothing much happens. Let go, and you return to where you began. But lean a little too far, and the chair goes over by itself. That's a tipping point: past a certain threshold, a system keeps changing under its own momentum, even if you stop pushing.\n\nClimate scientists worry that parts of the great ice sheets behave like this. Take West Antarctica. Much of its ice doesn't rest on land above the sea. It sits on rock that lies below sea level, and in many places that rock slopes downward as you go inland. Now, where the ice meets the ocean and starts to float, warm water can melt it from beneath, so the edge retreats. On a downward slope, the edge retreats into deeper water, where the ice is thicker, and thicker ice flows out faster. So retreat causes more ice loss, and ice loss causes more retreat.\n\nCompare that with sea ice, the thin frozen layer on the ocean surface. Summer sea ice shrinks as the world warms, but models suggest that if temperatures fell again, it would grow back within years. An ice sheet built from thousands of years of snowfall wouldn't.\n\nI should be careful here. Tipping doesn't mean sudden. For an ice sheet, the process could take centuries, and we don't know exactly where the threshold lies. But, um, to me that uncertainty isn't comforting. If you can't see the edge of a cliff, you don't walk faster.",
+          "questions": [
+            {
+              "q": "Why does the speaker talk about leaning back in a chair?",
+              "skill": "function",
+              "answer": "To illustrate how change can continue without further pushing",
+              "wrong": ["To suggest that most natural systems return to normal", "To show that ice sheets are heavier than people imagine", "To explain why ice moves slowly before it reaches water"],
+              "why": "The chair falls by itself once it passes a certain point, which is how she defines a tipping point.",
+              "d": 3
+            },
+            {
+              "q": "According to the speaker, why does the downward slope of the rock matter?",
+              "skill": "relationship",
+              "answer": "Retreat exposes thicker ice, which then flows out more quickly.",
+              "wrong": ["Melted water runs inland and freezes again under the ice sheet.", "Snow slides toward the coast and hides the thinning of the ice.", "The ice is lifted off the rock and stops losing mass to the ocean."],
+              "why": "As the edge moves inland it reaches deeper water and thicker ice, which flows faster and causes still more retreat.",
+              "d": 4
+            },
+            {
+              "q": "How does summer sea ice differ from an ice sheet, according to the talk?",
+              "skill": "detail",
+              "answer": "It could recover fairly soon if temperatures dropped.",
+              "wrong": ["It is less affected by warming of the atmosphere.", "It is formed mainly from snow that fell long ago.", "It would raise the level of the sea much further."],
+              "why": "Models suggest sea ice would grow back within years, whereas an ice sheet would not.",
+              "d": 3
+            },
+            {
+              "q": "What is the speaker's attitude toward the uncertainty about the threshold?",
+              "skill": "attitude",
+              "answer": "She regards it as a reason for greater caution.",
+              "wrong": ["She expects it to be removed in the near future.", "She thinks it has been exaggerated by the media.", "She believes it makes the subject less urgent."],
+              "why": "She says it isn't comforting and compares it to not walking faster when the edge of a cliff is hidden.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "respond": [
+        {
+          "say": "Where do I report a broken smoke alarm?",
+          "answer": "There's a form on the housing website.",
+          "wrong": ["It went off at about three this morning.", "No, smoking isn't allowed in here.", "I set my alarm for half past six."],
+          "why": "The reply tells the speaker where a report can be made.",
+          "d": 2
+        },
+        {
+          "say": "Have you ever done any volunteer work at the observatory?",
+          "answer": "Just once, on a school open day.",
+          "wrong": ["It opens at eight in the evening.", "Yes, the work was finally finished.", "I can observe it from my window."],
+          "why": "The question asks about past experience, and the reply gives it.",
+          "d": 2
+        },
+        {
+          "say": "My flight's been canceled because of the storm.",
+          "answer": "Oh no. When's the next one?",
+          "wrong": ["Yes, I like flying as well.", "The storm was on the news.", "You can cancel it online."],
+          "why": "The reply shows sympathy and asks the natural follow-up question.",
+          "d": 2
+        },
+        {
+          "say": "Can we sit somewhere quieter? I can hardly hear you.",
+          "answer": "Sure, there's a table by the window.",
+          "wrong": ["No, I haven't heard from her yet.", "It was very quiet over the holidays.", "This chair is harder than it looks."],
+          "why": "The reply accepts the request and points out a place to sit.",
+          "d": 2
+        },
+        {
+          "say": "How long does it take to process an insurance claim?",
+          "answer": "Usually about three weeks.",
+          "wrong": ["It costs forty dollars a year.", "You'll find it on the second floor.", "I claimed for a lost suitcase."],
+          "why": "\"How long\" asks for a period of time.",
+          "d": 1
+        },
+        {
+          "say": "I'm not sure these safety goggles fit me.",
+          "answer": "Try the ones with the adjustable strap.",
+          "wrong": ["Yes, safety is really important here.", "I'm sure you'll pass the fitness test.", "They were made in a different country."],
+          "why": "The speaker has a problem with size, and the reply suggests a pair that can be adjusted.",
+          "d": 2
+        },
+        {
+          "say": "Do you want to go first, or shall I?",
+          "answer": "You go. I'm still checking my slides.",
+          "wrong": ["Yes, I want to go there someday.", "The first one was very interesting.", "We went there two weeks ago."],
+          "why": "The question is about who will start, and the reply asks the other person to do so and gives a reason.",
+          "d": 2
+        },
+        {
+          "say": "Why is the main gate locked today?",
+          "answer": "They're repairing the road outside.",
+          "wrong": ["The key is about this long.", "It's usually open until ten.", "Yes, I locked my bike there."],
+          "why": "The question asks for a reason, and road repairs would explain the closed gate.",
+          "d": 2
+        },
+        {
+          "say": "You're taking the statistics course with Dr. Romero, aren't you?",
+          "answer": "I was, but I had to drop it.",
+          "wrong": ["He took the bus to campus.", "Of course you can join us.", "The numbers don't look right."],
+          "why": "The reply corrects the assumption by saying the course was dropped.",
+          "d": 3
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Lab access",
+          "setting": "Listen to a conversation between a student and a lab safety officer.",
+          "speakers": [
+            { "name": "Officer", "role": "lab safety officer", "voice": "F" },
+            { "name": "Kenji", "role": "student", "voice": "M" }
+          ],
+          "lines": [
+            ["Kenji", "Hi, I tried to get into the chemistry lab this morning, but my card didn't work."],
+            ["Officer", "What's your name? Let me check the list. Ah, here. Your safety training ran out on Sunday."],
+            ["Kenji", "Already? I did it when I started here."],
+            ["Officer", "It lasts one year, and then you take a short refresher. We sent you two reminders."],
+            ["Kenji", "Oh. I probably thought they were advertisements. How long does the refresher take?"],
+            ["Officer", "About forty minutes, online. There's a quiz at the end, and you need eighty percent."],
+            ["Kenji", "Okay. The thing is, I have samples in there that need to be checked at noon today."],
+            ["Officer", "I can't open the door for you, but your lab partner can check them if her training is still valid."],
+            ["Kenji", "It should be. She only joined in the spring."],
+            ["Officer", "Good. Do the course now, and your card will work again about an hour after you pass."]
+          ],
+          "questions": [
+            {
+              "q": "Why did the student's card not work?",
+              "skill": "detail",
+              "answer": "His safety training was out of date.",
+              "wrong": ["He failed a quiz about lab safety.", "The lab was closed to all students.", "He had lost his original lab card."],
+              "why": "The officer finds that his training ran out on Sunday.",
+              "d": 2
+            },
+            {
+              "q": "What will the student probably ask his lab partner to do?",
+              "skill": "prediction",
+              "answer": "Check his samples at noon",
+              "wrong": ["Open the lab door for him", "Take the refresher with him", "Lend him her card for an hour"],
+              "why": "The officer says the partner can check the samples, and the student believes her training is still valid.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Museum night",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [
+            { "name": "Amara", "role": "student", "voice": "F" },
+            { "name": "Felix", "role": "student", "voice": "M" }
+          ],
+          "lines": [
+            ["Amara", "Felix, did you know the science museum stays open until eleven this Thursday?"],
+            ["Felix", "On a Thursday? Don't they normally close at five?"],
+            ["Amara", "Yeah, but once a month they have a late opening. It's half price after seven, and there's live music."],
+            ["Felix", "Sounds fun, but I have a lab report due Friday morning."],
+            ["Amara", "How much is left?"],
+            ["Felix", "Just the conclusion, really. And I need to check the references."],
+            ["Amara", "So finish it on Wednesday! We could meet at seven thirty and only stay a couple of hours."],
+            ["Felix", "Hmm. Is the space gallery open too? Last time I went, it was closed for repairs."],
+            ["Amara", "It opened again last month. That's the main reason I want to go. They have a real moon rock."],
+            ["Felix", "Okay, you've got me. But if I'm not done by Wednesday night, you're going without me."],
+            ["Amara", "Deal. I'll text you on Wednesday to see how it's going."]
+          ],
+          "questions": [
+            {
+              "q": "Why is the man unsure about going at first?",
+              "skill": "detail",
+              "answer": "He has to finish an assignment.",
+              "wrong": ["He thinks the tickets cost too much.", "He does not enjoy live music.", "He has seen the moon rock before."],
+              "why": "He says he has a lab report due on Friday morning.",
+              "d": 2
+            },
+            {
+              "q": "What do the speakers finally agree?",
+              "skill": "inference",
+              "answer": "They will go if the man's work is done in time.",
+              "wrong": ["They will go next month instead of this week.", "They will meet at the museum on Wednesday night.", "They will work on the man's report together."],
+              "why": "He agrees but says she must go without him if he is not done by Wednesday night.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Seminar series moves",
+          "setting": "Listen to an announcement in a university department.",
+          "voice": "M",
+          "text": "Hello, everybody. A quick word about the Friday astronomy seminars. For the rest of this semester they won't be in the Tower Room, because workers found a problem with the ceiling there. From this Friday we'll meet in Lecture Hall Two, in the library building. The time is the same, four o'clock, and there will still be tea and cookies, but we'll have them after the talk instead of before, because the hall is being used by another class until four. Please don't go in early. This week's speaker is Dr. Nakagawa, who will talk about searching for small, dark planets. If you usually watch online, the link hasn't changed.",
+          "questions": [
+            {
+              "q": "Why has the seminar been moved?",
+              "skill": "detail",
+              "answer": "The usual room has a damaged ceiling.",
+              "wrong": ["The usual room is too small for the audience.", "Another class needs the usual room at four.", "The library has better equipment for online talks."],
+              "why": "The speaker says workers found a problem with the ceiling in the Tower Room.",
+              "d": 2
+            },
+            {
+              "q": "What will be different about the refreshments?",
+              "skill": "detail",
+              "answer": "They will be served after the talk.",
+              "wrong": ["They will no longer be free.", "They will be served in the Tower Room.", "They will not include any cookies."],
+              "why": "Tea and cookies will now come after the talk because the hall is in use until four.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Weather observers wanted",
+          "setting": "Listen to an announcement on a campus radio station.",
+          "voice": "F",
+          "text": "Do you look out of the window every morning and wonder how much rain fell last night? Then the geography department needs you! We're looking for thirty volunteers to measure rainfall around the city this spring. You don't need any experience. We'll give you a simple rain gauge and show you how to use it. All you have to do is read it at the same time each morning and enter the number in our app, which takes about two minutes. Even a zero is useful, so please report dry days, too. You do need a garden, a yard or a flat roof, away from tall trees. To join, come to the training session next Tuesday at noon in the geography building.",
+          "questions": [
+            {
+              "q": "What do volunteers need to have?",
+              "skill": "detail",
+              "answer": "An open outdoor space",
+              "wrong": ["Some experience of science", "Their own rain gauge", "A window facing tall trees"],
+              "why": "Volunteers need a garden, a yard or a flat roof away from tall trees.",
+              "d": 2
+            },
+            {
+              "q": "What does the speaker say about days without rain?",
+              "skill": "detail",
+              "answer": "Volunteers should still record them.",
+              "wrong": ["They are not expected this spring.", "Volunteers can take those days off.", "They make the gauge harder to read."],
+              "why": "She says that even a zero is useful and asks people to report dry days, too.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "respond": [
+        {
+          "say": "I'd have expected the committee to at least mention the margin of error.",
+          "answer": "It's there, but buried in a footnote.",
+          "wrong": ["They've left a wide margin on each page.", "I expect the committee meets once a month.", "You should apologize for the error, then."],
+          "why": "The speaker is complaining of an omission, and the reply corrects this by saying where it is mentioned.",
+          "d": 4
+        },
+        {
+          "say": "I don't suppose anyone printed an extra copy of the revised protocol.",
+          "answer": "Mine's covered in notes, but you're welcome to it.",
+          "wrong": ["Yes, the printer is on the second floor.", "I suppose it was revised a little late.", "Everyone followed it without any trouble."],
+          "why": "This is an indirect request for a copy, and the reply offers one with a small warning.",
+          "d": 4
+        },
+        {
+          "say": "At this rate, we'll be lucky to finish the simulation by spring.",
+          "answer": "Unless we get time on the faster cluster.",
+          "wrong": ["Spring is usually my favorite season.", "The rate went up by two percent.", "Good luck, I hope you win it."],
+          "why": "The speaker fears a long delay, and the reply names something that could prevent it.",
+          "d": 5
+        }
+      ],
+      "conversations": [
+        {
+          "title": "The model that knew too much",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [
+            { "name": "Ingrid", "role": "student", "voice": "F" },
+            { "name": "Professor Okafor", "role": "forecasting professor", "voice": "M" }
+          ],
+          "lines": [
+            ["Ingrid", "Professor Okafor, I'm confused. My model for bicycle rentals matched last year's numbers almost perfectly, and then for January it was way off."],
+            ["Professor Okafor", "How many variables did you put in?"],
+            ["Ingrid", "Twenty-six. Every time I added one, the fit got better, so I kept going."],
+            ["Professor Okafor", "Mm-hmm. And how many weeks of data?"],
+            ["Ingrid", "Fifty-two. Oh. That's not a lot, is it?"],
+            ["Professor Okafor", "Two weeks for every variable. Think of a tailor who fits a suit so tightly that it only works while you're standing in one position."],
+            ["Ingrid", "So it learned the accidents of last year, not the pattern."],
+            ["Professor Okafor", "Exactly that. One street festival in June, and your model thinks June is magical."],
+            ["Ingrid", "Then how do I know which variables to keep? The fit can't tell me."],
+            ["Professor Okafor", "Not the fit to data it has already seen, no. Hide the last ten weeks, build the model on the rest, and see which version predicts the hidden part best."],
+            ["Ingrid", "I'll probably end up with something embarrassingly simple."],
+            ["Professor Okafor", "I'd be more embarrassed by the twenty-six."]
+          ],
+          "questions": [
+            {
+              "q": "Why does the professor mention a tailor?",
+              "skill": "function",
+              "answer": "To show why matching old data too closely can be harmful",
+              "wrong": ["To suggest that each city needs a model of its own", "To explain why building a good model takes so much time", "To encourage the student to add variables more carefully"],
+              "why": "A suit that fits only one position is like a model that fits only last year's data.",
+              "d": 4
+            },
+            {
+              "q": "What does the professor imply at the end of the conversation?",
+              "skill": "inference",
+              "answer": "A simpler model would be nothing to be ashamed of.",
+              "wrong": ["The student should have asked for his help much sooner.", "A model with few variables would be marked down.", "The student's model has too few weeks to be repaired."],
+              "why": "He says he would be more embarrassed by the twenty-six variables than by something simple.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Reading a decision letter",
+          "setting": "Listen to a conversation between a student and a journal editor.",
+          "speakers": [
+            { "name": "Rafael", "role": "student", "voice": "M" },
+            { "name": "Dr. Whitcombe", "role": "journal editor", "voice": "F" }
+          ],
+          "lines": [
+            ["Rafael", "Dr. Whitcombe, thanks for taking my call. I got your letter about my article and, well, I wasn't sure whether to be pleased or not."],
+            ["Dr. Whitcombe", "Revise and resubmit? Be pleased. We turn down most papers at that stage."],
+            ["Rafael", "Okay, good. It's just that the two reviewers want opposite things. One says the literature review is too long, and the other wants five more studies in it."],
+            ["Dr. Whitcombe", "Yes, I noticed that. You don't have to obey both of them, you know. You have to answer both of them."],
+            ["Rafael", "Meaning what, exactly?"],
+            ["Dr. Whitcombe", "You send a letter with the new version. Go through the comments one at a time, say what you changed, and where you didn't, give your reasons."],
+            ["Rafael", "So I could add, say, the two most relevant studies and explain why I left out the rest."],
+            ["Dr. Whitcombe", "That's the sort of thing I'd find persuasive. What I wouldn't ignore is the point they do agree on, the sample."],
+            ["Rafael", "Right, the missing details about how people were recruited."],
+            ["Dr. Whitcombe", "Without those I can't send it back to them. You've got ninety days."]
+          ],
+          "questions": [
+            {
+              "q": "What does the editor mean when she says the student must \"answer\" both reviewers?",
+              "skill": "function",
+              "answer": "He must respond to each comment, even if he does not follow it.",
+              "wrong": ["He must accept whichever changes both reviewers would like.", "He must contact the reviewers and settle their disagreement.", "He must write a separate version of the article for each one."],
+              "why": "She explains that he should go through the comments and give reasons where he made no change.",
+              "d": 4
+            },
+            {
+              "q": "What does the editor regard as essential in the new version?",
+              "skill": "detail",
+              "answer": "Information about how participants were found",
+              "wrong": ["A literature review that is noticeably shorter", "Five additional studies that support the argument", "A larger sample collected in the next ninety days"],
+              "why": "She says she can't send the article back to the reviewers without the details of how people were recruited.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Open data for theses",
+          "setting": "Listen to an announcement to graduate students.",
+          "voice": "F",
+          "text": "I have one item from the graduate school that affects anyone submitting a thesis after the first of June. From that date, the data behind your thesis must be placed in the university's open archive, so that other researchers can check and reuse it. Now, I can see some worried faces. If your data involve interviews or medical records, nobody is asking you to publish private information. You may deposit a version with the names removed, or, where even that would identify people, a description of the data and a contact address. You can also delay public access for up to two years if you have an article in preparation. What you can't do is leave the section blank. The library will hold drop-in sessions throughout April, and I'd go before you finish your analysis, not after.",
+          "questions": [
+            {
+              "q": "What may a student do if removing names would not protect the people in a study?",
+              "skill": "detail",
+              "answer": "Supply an account of the data in place of the data",
+              "wrong": ["Leave the data section of the thesis form empty", "Ask the library to keep the data private for good", "Submit the thesis before the end of the two years"],
+              "why": "Where even anonymous data would identify people, a description and a contact address may be deposited.",
+              "d": 4
+            },
+            {
+              "q": "What does the speaker imply about the drop-in sessions?",
+              "skill": "inference",
+              "answer": "They are most useful while there is still time to organize the data.",
+              "wrong": ["They are intended mainly for students with an article in preparation.", "They are required for any student whose study includes interviews.", "They will be repeated in June for students who miss the first ones."],
+              "why": "She advises going before the analysis is finished, not after, which suggests that early preparation helps.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "The planning fallacy",
+          "subject": "Psychology",
+          "voice": "F",
+          "text": "Here's a question I ask every year. How long will your final paper take? And every year the answers are wrong in the same direction. In a well-known study from the nineteen nineties, students predicted when they would finish their theses. On average they expected to need about five weeks. They actually took about eight. What's striking is that people in such studies often know perfectly well that earlier projects ran late, and they still expect this one to go smoothly.\n\nDaniel Kahneman and Amos Tversky called this the planning fallacy, and they explained it by contrasting two points of view. From the inside, you look at the task itself: I'll read on Monday, write on Tuesday. You're building a story, and stories don't usually include the flu or a broken printer. From the outside, you ignore the details and ask, how long did similar projects take other people? It feels almost rude, treating your special project as one of a crowd. But it's usually the better guide.\n\nNotice something else. When we judge strangers, we take the outside view quite naturally. Ask students when a classmate will finish, and the optimism tends to disappear.\n\nSo what can be done? Some governments now require planners of large projects, railways for instance, to begin with the actual costs of comparable railways and only then adjust for local conditions. The order matters. Start with your own story, and the statistics become something to argue with. Start with the statistics, and the story has to earn its place.",
+          "questions": [
+            {
+              "q": "According to the speaker, what is striking about people who make overly hopeful plans?",
+              "skill": "detail",
+              "answer": "They are often aware that their past projects were late.",
+              "wrong": ["They are usually less experienced than other planners.", "They tend to finish sooner than those who plan carefully.", "They rarely think about the separate steps of a task."],
+              "why": "She says people often know perfectly well that earlier projects ran late and still expect this one to go smoothly.",
+              "d": 3
+            },
+            {
+              "q": "Why does the speaker mention the flu and a broken printer?",
+              "skill": "function",
+              "answer": "To give examples of delays that an inside view leaves out",
+              "wrong": ["To list the excuses that students give for late papers", "To show that most delays could be avoided by planning", "To suggest that stories help people remember problems"],
+              "why": "She says the plans we build are stories, and stories do not usually include such interruptions.",
+              "d": 4
+            },
+            {
+              "q": "What does the talk suggest about asking a classmate to estimate your finishing date?",
+              "skill": "inference",
+              "answer": "The estimate would probably be more realistic than your own.",
+              "wrong": ["The estimate would probably be too early by several weeks.", "The estimate would be based on the details of your schedule.", "The estimate would be influenced by a wish to seem polite."],
+              "why": "People naturally take the outside view of others, so the optimism tends to disappear.",
+              "d": 4
+            },
+            {
+              "q": "Why does the speaker say \"The order matters\"?",
+              "skill": "relationship",
+              "answer": "Beginning with comparable cases keeps personal expectations in check.",
+              "wrong": ["Railways must be planned before local conditions can be studied.", "Governments approve projects more quickly when costs are listed first.", "People remember the first figure they hear better than later ones."],
+              "why": "If you start with the statistics, your own story has to earn its place; if you start with the story, you argue against the statistics.",
+              "d": 5
+            }
+          ]
+        },
+        {
+          "title": "Gravitational lensing",
+          "subject": "Astronomy",
+          "voice": "M",
+          "text": "Hold a wine glass over a printed page, look down through the base, and the letters stretch into curves. Now imagine that the glass is a cluster of galaxies, and the printed page is a galaxy billions of light-years behind it. That's gravitational lensing. Mass bends the space around it, and light passing by follows a curved path.\n\nThe idea was tested in nineteen nineteen, when astronomers photographed stars near the sun during a total eclipse and found their positions very slightly shifted, roughly as Einstein had predicted. Einstein himself later doubted that we'd ever see one star act as a lens for another, because the alignment would have to be so exact. What he didn't foresee was how useful whole galaxies would be.\n\nThere are two versions I'd like you to keep separate. In strong lensing, the alignment is close and the lens is massive, so you get spectacular effects: long arcs, or several images of the same object. In weak lensing, each background galaxy is distorted by perhaps one percent. You could stare at a single one all night and learn nothing, because galaxies aren't perfectly round to begin with. But average the shapes of thousands of them, and a common pattern emerges.\n\nAnd here's why we go to the trouble. A lens doesn't care whether its mass shines. Stars, gas, dark matter, everything bends light in the same way. So by working backward from the distortion, we can draw a map of where the mass is, including the part no telescope has ever seen. Next time we'll look at one of those maps and compare it with an ordinary photograph.",
+          "questions": [
+            {
+              "q": "What is the main purpose of the talk?",
+              "skill": "main_idea",
+              "answer": "To explain how the bending of light can reveal the location of mass",
+              "wrong": ["To describe how Einstein's ideas were rejected and later accepted", "To compare the telescopes used to observe extremely distant galaxies", "To argue that dark matter is needed to explain the nineteen nineteen eclipse"],
+              "why": "The speaker explains lensing and its two forms and concludes that it lets astronomers map mass, seen or unseen.",
+              "d": 4
+            },
+            {
+              "q": "What does the speaker say about Einstein?",
+              "skill": "detail",
+              "answer": "He underestimated how helpful lensing could become.",
+              "wrong": ["He took photographs of stars during a total eclipse.", "He believed that only galaxies were able to bend light.", "He predicted that arcs would be seen around clusters."],
+              "why": "Einstein doubted that one star would be seen lensing another and did not foresee how useful galaxies would be.",
+              "d": 4
+            },
+            {
+              "q": "Why must astronomers study thousands of galaxies in weak lensing?",
+              "skill": "relationship",
+              "answer": "A slight distortion cannot be told apart from a single galaxy's natural shape.",
+              "wrong": ["Most of the background galaxies are hidden behind the lens at any one time.", "Several images of the same galaxy have to be matched with one another.", "The light of one galaxy is too faint to be recorded in a photograph."],
+              "why": "Galaxies are not perfectly round to begin with, so only an average over many shows the common pattern.",
+              "d": 5
+            },
+            {
+              "q": "What will the speaker probably do in the next class?",
+              "skill": "prediction",
+              "answer": "Show where mass and visible light do and do not match",
+              "wrong": ["Demonstrate lensing with a wine glass and a printed page", "Explain how eclipses are used to measure the sun's mass", "Teach students how to photograph distant galaxies"],
+              "why": "He says they will compare a mass map with an ordinary photograph next time.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "writing": {
+    "build": [
+      {
+        "context": "Did the weather office give you any details?",
+        "chunks": ["they couldn't", "tell us", "when", "the storm", "would reach", "the coast"],
+        "answer": "They couldn't tell us when the storm would reach the coast.",
+        "alternatives": [],
+        "why": "In an embedded question the subject comes before the verb: \"when the storm would reach\".",
+        "d": 3
+      },
+      {
+        "context": "Why are you going through the whole dataset again?",
+        "chunks": ["the professor", "asked me", "where", "the missing values", "had come", "from"],
+        "extra": "did",
+        "answer": "The professor asked me where the missing values had come from.",
+        "alternatives": [],
+        "why": "A reported question uses statement order and no \"did\": \"where the missing values had come from\".",
+        "d": 4
+      },
+      {
+        "context": "Is there anything wrong with our paperwork?",
+        "chunks": ["the report", "that was", "submitted", "last week", "contained", "two errors"],
+        "answer": "The report that was submitted last week contained two errors.",
+        "alternatives": ["Last week the report that was submitted contained two errors.", "The report that was submitted contained two errors last week."],
+        "why": "The relative clause \"that was submitted last week\" follows the noun it describes, before the main verb.",
+        "d": 3
+      },
+      {
+        "context": "It took you four hours to get home?",
+        "chunks": ["if we", "had left", "earlier", "we would", "have avoided", "the flooding"],
+        "answer": "If we had left earlier, we would have avoided the flooding.",
+        "alternatives": ["We would have avoided the flooding if we had left earlier."],
+        "why": "An unreal past condition uses \"had left\" in the if-clause and \"would have avoided\" in the main clause.",
+        "d": 4
+      },
+      {
+        "context": "What happened in the physics lab yesterday?",
+        "chunks": ["nobody", "has explained", "why", "the experiment", "was stopped", "so suddenly"],
+        "extra": "was it",
+        "answer": "Nobody has explained why the experiment was stopped so suddenly.",
+        "alternatives": [],
+        "why": "After \"why\" the embedded clause keeps normal order, with the passive \"was stopped\" after its subject.",
+        "d": 3
+      },
+      {
+        "context": "Are you happy with the updated software?",
+        "chunks": ["the new model", "is", "far", "more accurate", "than", "I expected"],
+        "extra": "most",
+        "answer": "The new model is far more accurate than I expected.",
+        "alternatives": [],
+        "why": "\"Far\" strengthens a comparative, which is completed by \"than\" and a clause.",
+        "d": 3
+      },
+      {
+        "context": "You look lost. Can I help you?",
+        "chunks": ["could you", "tell me", "who is", "responsible for", "the safety", "check"],
+        "answer": "Could you tell me who is responsible for the safety check?",
+        "alternatives": [],
+        "why": "The polite question \"Could you tell me\" is followed by an embedded question introduced by \"who\".",
+        "d": 3
+      },
+      {
+        "context": "Can I put these tubes in the freezer now?",
+        "chunks": ["all the samples", "have to be", "labeled", "before", "they go", "into storage"],
+        "answer": "All the samples have to be labeled before they go into storage.",
+        "alternatives": ["Before they go into storage, all the samples have to be labeled."],
+        "why": "The passive \"have to be labeled\" is followed by a time clause with its own subject and verb.",
+        "d": 3
+      },
+      {
+        "context": "Is Hana worried about the water damage?",
+        "chunks": ["she said", "that", "she had", "already", "renewed", "her insurance policy"],
+        "answer": "She said that she had already renewed her insurance policy.",
+        "alternatives": [],
+        "why": "In reported speech the past perfect is used, with \"already\" between \"had\" and the participle.",
+        "d": 3
+      },
+      {
+        "context": "Their forecast matched the final sales figure exactly!",
+        "chunks": ["I wonder", "how", "they managed", "to predict", "it", "so accurately"],
+        "answer": "I wonder how they managed to predict it so accurately.",
+        "alternatives": [],
+        "why": "\"I wonder\" introduces an embedded question, and \"managed\" takes an infinitive.",
+        "d": 4
+      }
+    ],
+    "email": {
+      "situation": "You are working on a research project about how households in your city prepare for floods. Your supervisor, Dr. Valentina Rossi, approved a plan based on a large online survey. After a month, only a small number of people have replied, but several of them have offered to talk to you at length. You now believe that detailed interviews would produce better results, and you want permission to change the direction of the project.",
+      "to": "Dr. Valentina Rossi, research supervisor",
+      "requirements": ["Explain the problem with the current plan", "Describe the change you would like to make and why it would help", "Say how you will still finish the project on time", "Ask for a decision or a meeting"],
+      "sample": "Dear Dr. Rossi,\n\nI am writing to ask whether I may change the direction of my flood preparation project.\n\nAs you know, my plan depended on a large online survey. After four weeks, however, only 31 people have responded, which is far too few for the statistical analysis we discussed. On the other hand, nine of them have offered to speak with me at length, and their comments are surprisingly rich.\n\nI would therefore like to replace the survey with about fifteen detailed interviews. This would allow me to explore why some families prepare carefully while others do nothing, a question that a questionnaire cannot answer well.\n\nThe change should not delay the project. I could complete the interviews by the end of next month, and the background chapter needs only minor adjustments.\n\nWould you be willing to approve this, or could we meet briefly this week to discuss it? I can bring a revised plan.\n\nBest regards,\nSamir Haddad"
+    },
+    "discussion": {
+      "course": "Introduction to Psychology",
+      "professor": {
+        "name": "Professor Lindgren",
+        "text": "This week we have been reading about judgment. Experts have training and access to evidence, yet they can be overconfident, and they sometimes disagree with one another. Personal experience is vivid and directly relevant to our own lives, but it rests on a very small number of cases. When the two conflict, for example over health, money or education, should people generally trust experts more than their own experience? Why or why not?"
+      },
+      "students": [
+        {
+          "name": "Beatriz",
+          "text": "I would go with the experts. What happens to me could easily be a coincidence. If I recover from a cold after drinking a certain tea, I may believe the tea cured me, although I would have recovered anyway. Researchers compare hundreds of cases, so they can rule out mistakes like that one."
+        },
+        {
+          "name": "Tunde",
+          "text": "I am less convinced. Expert advice is usually designed for an average person, and nobody is exactly average. My teachers recommended studying in the early morning, but years of trying taught me that I concentrate far better at night. In everyday matters, I know my own situation better than any specialist does."
+        }
+      ],
+      "sample": "In my view, the answer depends on how quickly and clearly life tells us that we are wrong. Tunde can trust his experience of studying at night because he receives feedback every week: if the habit failed, his grades would soon show it. Many important decisions are different. Someone who saves too little for retirement, or who ignores a symptom that causes no pain, may feel perfectly fine for decades and discover the mistake only when it is too late to correct it. In such cases experience is not just limited, as Beatriz suggests, but actively misleading, because the absence of trouble feels like proof of a good choice. I would therefore rely on experts whenever consequences are delayed or hidden, and use my own experience for choices that I can test cheaply and repeat often."
+    }
+  },
+  "speaking": {
+    "repeat": {
+      "scenario": "You are attending a staff briefing on severe weather. Listen to the emergency officer and repeat what the officer says.",
+      "voice": "M",
+      "sentences": [
+        "Keep your radio switched on.",
+        "The shelter is below the gymnasium.",
+        "Move everyone away from the glass doors.",
+        "Count your group before you leave the building.",
+        "If the power fails, use the lamps stored beside each exit.",
+        "Do not let anyone return for belongings until the warning has been lifted.",
+        "Once the storm has passed, report any damage to me before you allow visitors back inside."
+      ]
+    },
+    "interview": {
+      "topic": "Making decisions and taking risks",
+      "intro": "Thank you for joining this study of how people make decisions. I'd like to ask you a few questions about choices and risks.",
+      "voice": "F",
+      "questions": [
+        "To begin, tell me about a decision you made recently that took you a long time. What made it difficult?",
+        "When you have an important choice to make, do you prefer to ask other people for advice or to decide alone? Why?",
+        "Some people say that young adults should take more risks, such as moving abroad or starting a business. Do you agree with them? Why or why not?",
+        "Governments sometimes limit risky behavior, for instance by requiring helmets or banning dangerous sports. How far should a society go in protecting people from the consequences of their own choices?"
+      ]
+    }
+  }
+}

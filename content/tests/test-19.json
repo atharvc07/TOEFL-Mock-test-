@@ -1,0 +1,383 @@
+{
+"number": 19,
+"title": "Plagues, Ports and Policy",
+"topics": ["Public health", "Environmental science", "Economics", "Geography"],
+"reading": {
+ "router": {
+  "completeWords": [
+   {"title": "The Origins of Quarantine", "subject": "Public health", "d": 3,
+    "text": "Quarantine began as a practical response to an invisible threat. Officials in busy ports noticed that outbreaks of plague often began soon after foreign ships had docked. They could not explain the disease, but they understood that a period of waiting would reveal which travelers were sick. Crews therefore had to remain on board or on a nearby island for several weeks before entering the city. The policy was expensive for merchants, who frequently tried to avoid it, yet it shaped the way governments still respond to epidemics today."},
+   {"title": "Ports Without Dockworkers", "subject": "Geography", "d": 4,
+    "text": "The shipping container changed cities as well as trade. Before its introduction, goods were loaded by hand, and large numbers of workers lived close to the docks. Containers could be moved by cranes in a matter of hours, so ports needed far fewer people but much more land. As a result, many harbors moved away from crowded city centers to deeper water and open space. The old waterfronts were left empty for years, until developers turned the abandoned warehouses into apartments, offices and museums."}
+  ],
+  "dailyLife": [
+   {"kind": "Notice", "title": "Before You Leave the Wetland Site",
+    "text": "WETLAND FIELD STATION\nBiosecurity rules for boots and equipment\n\nA fungus that kills amphibians has been confirmed in two ponds north of the road. You cannot see it on your boots, so please treat all footwear as contaminated.\n\n- Scrub off mud at the outdoor tap first. Disinfectant does not work through dirt.\n- Stand in the blue tray for a full five minutes.\n- Let boots dry completely before visiting another site.\n- Nets and buckets stay here. Borrow a set at each location instead of carrying your own.\n\nVisiting both sides of the road in one day? Go to the southern ponds first.\n\nQuestions: ask the duty warden in Hut 3.",
+    "questions": [
+     {"q": "Why are visitors told to scrub their boots before using the blue tray?", "skill": "detail", "answer": "Mud would stop the disinfectant from working.", "wrong": ["The tray must be kept clean for the warden.", "Dry mud spreads the fungus through the air.", "Dirty boots take longer than clean ones to dry."], "why": "The notice says that disinfectant does not work through dirt, so the mud has to come off first.", "d": 3},
+     {"q": "What is the most likely reason for visiting the southern ponds first?", "skill": "inference", "answer": "To avoid carrying the fungus to uninfected water", "wrong": ["To collect clean nets that are only stored there", "To give the disinfectant time to reach the ponds", "To reach the busier ponds before they get crowded"], "why": "The infected ponds are north of the road, so going south first keeps contamination from being carried to clean ponds.", "d": 4}
+    ]},
+   {"kind": "Email", "title": "Travel risk assessment returned", "text": "From: Research Travel Office\nTo: Ines Carvalho\nSubject: Your risk assessment - action needed\nDate: March 4\n\nDear Ines,\n\nThank you for submitting a risk assessment for your trip to the river delta (April 9-27). We cannot approve it yet. The section on medical care names a clinic, but the clinic is four hours from your field site by boat. Please explain what your team would do in the first hours of an emergency.\n\nThe remaining sections are thorough, and your plan for storing drinking water is a model we would like to share with other groups, if you agree.\n\nPlease send the revised form by March 14. Flights should not be booked until you have our written approval, as the university will not reimburse tickets bought earlier.\n\nRegards,\nTomasz Zielinski\nResearch Travel Office",
+    "questions": [
+     {"q": "What is the main purpose of the email?", "skill": "purpose", "answer": "To request a change to one part of a form", "wrong": ["To cancel a trip because of its medical risks", "To confirm that a travel plan has been approved", "To recommend a clinic close to the field site"], "why": "The office cannot approve the assessment until Ines explains the emergency arrangements in the medical section.", "d": 3},
+     {"q": "What does the office want permission to do?", "skill": "detail", "answer": "Show other teams part of Ines's plan", "wrong": ["Visit the site before the team arrives", "Move the trip to a later date in April", "Contact the clinic on the team's behalf"], "why": "The writer would like to share the drinking water plan with other groups if Ines agrees.", "d": 3},
+     {"q": "What can be inferred about a ticket bought on March 10?", "skill": "inference", "answer": "Ines would probably have to pay for it herself.", "wrong": ["It would be cheaper than one bought in April.", "It would be refunded once the form was approved.", "It would prove that the revised form was sent."], "why": "Tickets bought before written approval are not reimbursed, and on March 10 the form would most likely still be under revision or review.", "d": 4}
+    ]}
+  ],
+  "academic": [
+   {"title": "Reading the Sewers", "subject": "Public health",
+    "text": "Most disease statistics begin with a person who feels unwell, visits a clinic and is tested. Each step introduces delay and leaves people out. Wastewater surveillance takes a different route. People infected with many viruses and bacteria shed fragments of the pathogen's genetic material in their waste, often before symptoms appear and sometimes without ever having any. By sampling the water that enters a treatment plant, laboratories can follow the rise and fall of an infection across a whole community, including residents who would never see a doctor. The method is not new: it has been used for decades to detect the silent circulation of poliovirus.\n\nThe data are nevertheless awkward to interpret. Heavy rain dilutes samples, and fragments decay as they travel through warm pipes. Analysts therefore often compare the target with a harmless virus found in peppers, which passes through the human gut in fairly steady amounts. If both signals fall together, the likely explanation is dilution rather than recovery. Even so, the results cannot easily be converted into a number of patients, because individuals shed very different quantities.\n\nFor this reason, specialists regard sewage as a complement to clinical testing, not a substitute for it. A trend may tell a hospital to prepare for more admissions, but it cannot say which patients are at risk. The scale of sampling matters as well. Data from a city of half a million people identify nobody; data from a single dormitory or prison come much closer to doing so, and raise questions about consent that the technique's supporters have only begun to address.",
+    "questions": [
+     {"q": "What is the passage mainly about?", "skill": "main_idea", "answer": "The value and the limits of tracking disease through sewage", "wrong": ["The reasons clinical testing should be replaced in large cities", "The discovery of a new way to remove viruses from wastewater", "The history of attempts to prevent polio in crowded communities"], "why": "The passage explains what wastewater can reveal, then discusses interpretation problems, its complementary role and privacy concerns.", "d": 3},
+     {"q": "Why does the author mention a virus found in peppers?", "skill": "purpose", "answer": "To show how analysts recognize the effect of dilution", "wrong": ["To give an example of a pathogen that spreads in food", "To explain why some samples decay faster than others", "To warn that harmless viruses can cause false alarms"], "why": "The pepper virus is a steady reference: if it falls along with the target, dilution is the likely cause.", "d": 4},
+     {"q": "The word \"shed\" in the passage is closest in meaning to", "skill": "vocabulary", "answer": "release", "wrong": ["destroy", "absorb", "combine"], "why": "Infected people let fragments of the pathogen pass out of the body in their waste.", "d": 3},
+     {"q": "According to the passage, why is it hard to calculate the number of patients from wastewater data?", "skill": "detail", "answer": "Infected people release widely varying amounts of the pathogen.", "wrong": ["Treatment plants remove the fragments before sampling begins.", "Many residents are connected to more than one treatment plant.", "Laboratories cannot tell one kind of virus from another kind."], "why": "The second paragraph says results cannot easily be converted because individuals shed very different quantities.", "d": 3},
+     {"q": "What does the author imply about sampling a single dormitory?", "skill": "inference", "answer": "It could reveal health information about identifiable people.", "wrong": ["It would give more reliable trends than sampling a large city.", "It would be pointless because too few people would be infected.", "It should be used to decide which students need treatment."], "why": "Such data come much closer to identifying someone than city data do, which is why consent becomes an issue.", "d": 4}
+    ]},
+   {"title": "Stowaways in Ballast", "subject": "Environmental science",
+    "text": "A cargo ship that has delivered its load rides dangerously high in the water. To stay stable, it pumps seawater into tanks in its hull and releases it again when new cargo is taken on. [A] The practice is essential for safety, but it also moves larvae, algae and small animals between harbors that nature had kept apart. [B]\n\nMost of these passengers die. [C] The few that survive, however, may arrive in a place without the predators and parasites that limited them at home. Zebra mussels, native to the region of the Black and Caspian Seas, appeared in the North American Great Lakes in the 1980s and soon clogged the intake pipes of power stations. In the same decade an American comb jelly multiplied in the Black Sea, where it ate fish eggs and the plankton on which young fish feed. Anchovy catches collapsed, although overfishing had already weakened the stock, and scientists still debate how much blame each factor deserves.\n\nPrevention is far cheaper than removal, which is rarely possible once a species is established. [D] An early approach asked ships to exchange their ballast in the open ocean, because coastal organisms seldom survive there and oceanic ones seldom survive in port. Exchange is incomplete, however, and can be hazardous in storms. An international convention that came into force in 2017 therefore moves the industry toward treatment systems on board, which typically filter the water and then disinfect it with ultraviolet light or chemicals. Treatment does not guarantee sterile water; it lowers the number of arrivals, and with it the probability that any of them will found a population.",
+    "questions": [
+     {"q": "Where would the following sentence best fit in the passage? \"What kills them is usually the darkness, the changing temperature or the lack of food inside the tank.\"", "skill": "insertion", "answer": "[C]", "wrong": ["[A]", "[B]", "[D]"], "why": "\"What kills them\" needs the statement that most passengers die just before it, and the text then turns to the few that survive.", "d": 4},
+     {"q": "How is the passage organized?", "skill": "organisation", "answer": "A process is described, then its consequences, then ways to limit them.", "wrong": ["Two species are compared, then a theory about their success is tested.", "A regulation is introduced, then arguments for and against it are listed.", "An old belief is presented, then evidence is used to show it was false."], "why": "The paragraphs move from how ballast works, to the harm done by invaders, to prevention by exchange and treatment.", "d": 4},
+     {"q": "What does the author suggest about the collapse of anchovy catches?", "skill": "inference", "answer": "The comb jelly was probably not the only cause.", "wrong": ["The comb jelly arrived only after the collapse.", "Overfishing began once the jelly had disappeared.", "Scientists now agree that fishing had no effect."], "why": "The text says overfishing had already weakened the stock and that the share of blame is still debated.", "d": 3},
+     {"q": "According to the passage, why does exchanging ballast in the open ocean help?", "skill": "relationship", "answer": "Organisms from the coast and the ocean do poorly in each other's habitat.", "wrong": ["The open ocean contains predators that eat whatever ships release there.", "Water taken from the open ocean contains no living organisms of any kind.", "Ships become stable enough at sea to travel with their tanks left empty."], "why": "Coastal organisms seldom survive in the open ocean, and oceanic ones seldom survive in port.", "d": 3},
+     {"q": "The word \"found\" in the passage is closest in meaning to", "skill": "vocabulary", "answer": "establish", "wrong": ["discover", "support", "disturb"], "why": "Here the verb \"found\" means to start something, in this case a new population.", "d": 4}
+    ]}
+  ]
+ },
+ "lower": {
+  "completeWords": [
+   {"title": "When Species Move", "subject": "Environmental science", "d": 3,
+    "text": "Not every plant that arrives in a new country becomes a problem. Many species need special conditions and die within a few years. Others live quietly in gardens and never spread to the wild. A small number, however, grow quickly and produce a huge amount of seed. Because the insects that normally eat them are missing, nothing slows them down. They take light and water from local plants, and the animals that depend on those plants also suffer. For this reason, it is important to report a new invader early."}
+  ],
+  "dailyLife": [
+   {"kind": "Message", "title": "Customs forms for Friday", "text": "Team chat - Dispatch desk\nLeila, Tuesday 9:12 a.m.\n\nHi Marek, two of the boxes for the Oslo museum came back this morning. Nothing is broken. The customs form just said \"parts\", and the officer needs to know exactly what is inside.\n\nCould you fix this today?\n- Write a full description, for example \"metal display stands, used\".\n- Add the value of each item, even if we are not selling it.\n- Put one copy inside the box and one in the clear pocket outside.\n\nThe driver comes on Friday at 11:00, but I need to check the forms on Thursday, so please leave them on my desk by then. Thanks!",
+    "questions": [
+     {"q": "Why were the boxes returned?", "skill": "detail", "answer": "The contents were not described clearly.", "wrong": ["Some of the display stands were broken.", "The museum had ordered different items.", "The driver arrived later than expected."], "why": "The form only said \"parts\", but the officer needs to know exactly what is inside.", "d": 2},
+     {"q": "When does Leila want to look at the forms?", "skill": "detail", "answer": "On Thursday", "wrong": ["On Tuesday", "On Wednesday", "On Friday"], "why": "Leila writes that the forms need to be checked on Thursday, before the driver comes on Friday.", "d": 2}
+    ]},
+   {"kind": "Event information", "title": "Policy Hackathon", "text": "48-HOUR POLICY HACKATHON\nClean Air for Harbor Cities\n\nFriday, October 16, 6 p.m. - Sunday, October 18, 6 p.m.\nInnovation Hall, 2nd floor\n\nWork in a team of four to design one realistic policy that a port city could afford. No coding is needed! We welcome students from every subject.\n\nWhat we provide: data, meals and expert mentors\nWhat you bring: a laptop and a sleeping bag if you want to stay overnight\n\nCome alone or with friends. Anyone without a full team will be matched on Friday evening.\n\nJudges will give most of their points for cost and fairness, not for the look of your slides.\n\nFree, but places are limited. Register by October 9.",
+    "questions": [
+     {"q": "What will teams do at the event?", "skill": "main_idea", "answer": "Plan a policy for a city with a port", "wrong": ["Write a computer program about clean air", "Collect air samples around the harbor", "Learn how to design attractive slides"], "why": "Teams of four design one realistic policy that a port city could afford.", "d": 2},
+     {"q": "What happens to a student who registers alone?", "skill": "detail", "answer": "The student joins a team on Friday.", "wrong": ["The student has to work with a mentor.", "The student must find three friends.", "The student can take part only as a judge."], "why": "Anyone without a full team is matched on Friday evening.", "d": 2},
+     {"q": "Which idea would the judges probably like best?", "skill": "inference", "answer": "A cheap plan that treats residents equally", "wrong": ["A costly plan presented with beautiful slides", "A plan that uses the newest computer software", "A long plan that covers every city in the country"], "why": "Most points are given for cost and fairness, not for the look of the slides.", "d": 3}
+    ]}
+  ]
+ },
+ "upper": {
+  "completeWords": [
+   {"title": "Who Pays a Tariff?", "subject": "Economics", "d": 5,
+    "text": "A tariff is a tax on goods that enter a country. Although it is collected from the importing company, the burden is usually shared. Firms may raise their prices, accept lower profits or demand discounts from foreign suppliers. The outcome depends on how easily buyers can switch to an alternative. If domestic producers face less competition, they too may charge more, so consumers can end up paying extra even for goods that never crossed a border. Governments must weigh these hidden costs against the jobs that protection is meant to preserve."}
+  ],
+  "academic": [
+   {"title": "Why Clusters Endure", "subject": "Economics",
+    "text": "If distance has become cheap to overcome, firms in the same trade should be free to scatter toward low rents. Many do the opposite. Software companies crowd into valleys where office space is ruinously expensive, and makers of ceramic tiles, violins or racing cars remain packed into a handful of districts. The economist Alfred Marshall offered a classic explanation in 1890. Neighboring firms share a pool of skilled workers, support specialized suppliers that no single customer could sustain, and absorb one another's ideas, which are, in Marshall's phrase, \"in the air.\"\n\nThese advantages explain why a cluster is efficient once it exists; they do not explain why it stands where it does. The original reason is often trivial or obsolete: a stream that once powered mills, or the home town of an early entrepreneur. What matters is that each arrival makes the place more attractive to the next. A firm that considers leaving must therefore compare its rent not merely with rent elsewhere but with the loss of everything its neighbors provide. Since no company can move the whole network, each stays, even if all might be better off in another location.\n\nThe same mechanism can turn into a trap. When suppliers, schools and habits of thought are tuned to one technology, a district may refine it brilliantly while overlooking its replacement. Comparisons of high-technology regions in the United States suggest that openness is the difference: areas where employees changed jobs often and firms cooperated with outsiders tended to adapt better than those dominated by large, secretive companies. Governments that hope to manufacture a cluster by constructing a science park should take note. Buildings are easily copied; relationships are not.",
+    "questions": [
+     {"q": "Which statement best expresses the main idea of the passage?", "skill": "main_idea", "answer": "Clusters last because of mutual advantages, which may also make them rigid.", "wrong": ["Clusters form where natural resources give firms a lasting cost advantage.", "Clusters are disappearing because distance has become cheaper to overcome.", "Clusters succeed mainly when governments invest in suitable buildings."], "why": "The passage explains the shared benefits that hold clusters together and then shows how the same mechanism can become a trap.", "d": 4},
+     {"q": "Why does the author mention a stream that once powered mills?", "skill": "purpose", "answer": "To show that the first cause of a location may no longer matter", "wrong": ["To prove that early factories chose their sites more carefully", "To argue that energy costs still determine where firms settle", "To contrast natural advantages with those created by the state"], "why": "It is an example of an original reason that is \"trivial or obsolete\" while the cluster itself endures.", "d": 4},
+     {"q": "What can be inferred about a cluster whose firms would all benefit from relocating?", "skill": "inference", "answer": "It may stay where it is because no firm gains by moving alone.", "wrong": ["It will move as soon as its largest company decides to leave.", "It must have been created by a government rather than by firms.", "It will lose its skilled workers to districts with lower rents."], "why": "No company can move the whole network, so each stays even if all might be better off elsewhere.", "d": 5},
+     {"q": "According to the passage, what did more adaptable regions have in common?", "skill": "detail", "answer": "Workers and ideas moved freely between organizations.", "wrong": ["Large companies protected their discoveries carefully.", "Local schools specialized in a single technology.", "Rents were kept low enough to attract new firms."], "why": "Areas with frequent job changes and cooperation with outsiders tended to adapt better.", "d": 4},
+     {"q": "What is the author's attitude toward government science parks?", "skill": "attitude", "answer": "Doubtful that construction alone can produce a cluster", "wrong": ["Confident that they will soon rival older districts", "Concerned that they draw workers away from industry", "Impressed by how closely they copy successful regions"], "why": "The passage ends with the warning that buildings are easily copied but relationships are not.", "d": 4}
+    ]}
+  ]
+ }
+},
+"listening": {
+ "router": {
+  "respond": [
+   {"say": "Do you know if the ferry runs on public holidays?", "answer": "I'd check the website; the timetable changes a lot.", "wrong": ["Yes, I ran all the way to the harbor.", "The holiday was wonderful, thanks.", "It's a very fair price for a ticket."], "why": "Suggesting where to check is a helpful answer from someone who is not certain.", "d": 3},
+   {"say": "Who's supposed to be locking up the lab tonight?", "answer": "Didn't Farida say she'd be here late?", "wrong": ["The lock is on the left side of the door.", "It's supposed to rain later tonight.", "Usually at about half past nine."], "why": "The reply implies that Farida, who is staying late, will lock up.", "d": 3},
+   {"say": "I can't believe they've moved the deadline forward again.", "answer": "I know, that leaves us barely a week.", "wrong": ["Great, so we've got plenty of extra time.", "They moved into the flat next to mine.", "I believe the line starts over there."], "why": "Moving a deadline forward means less time, and the reply shares the complaint.", "d": 4},
+   {"say": "Is it all right if I take these charts home over the weekend?", "answer": "As long as they're back by Monday morning.", "wrong": ["Yes, turn right and it's the first house.", "I stayed at home for most of the weekend.", "The chart shows an increase since April."], "why": "The speaker asks for permission, and the reply gives it on one condition.", "d": 3},
+   {"say": "How did your presentation on trade policy go?", "answer": "Better than I'd feared, actually.", "wrong": ["By train, and then on foot.", "It goes on until four o'clock.", "The policy starts next month."], "why": "\"How did it go\" asks about success, and the reply evaluates it.", "d": 3},
+   {"say": "It's odd that the grant office hasn't been in touch yet.", "answer": "They did warn us it could take a month.", "wrong": ["No, I've never been back to that office.", "Sure, I can hear you perfectly well.", "The grant was twice as large last year."], "why": "The reply explains the silence by recalling that a long wait was expected.", "d": 4},
+   {"say": "The printer on the second floor is out of toner.", "answer": "There's another one next to the elevator.", "wrong": ["I printed it on both sides of the paper.", "He's gone out, but he'll be back soon.", "The second one was much easier to read."], "why": "The statement presents a problem and the reply offers another printer.", "d": 3},
+   {"say": "Which of these two maps should I put in the report?", "answer": "Whichever one shows the shipping lanes.", "wrong": ["Yes, I think you definitely should.", "I reported it to the front desk.", "Two copies will be enough, I think."], "why": "The reply gives a rule for choosing between the two maps.", "d": 3},
+   {"say": "I was hoping to borrow your notes from Monday's seminar.", "answer": "I'm afraid I wasn't there either.", "wrong": ["I hope the seminar is on Monday.", "You can keep the change, it's fine.", "I noticed that as well, actually."], "why": "Having missed the seminar too explains why there are no notes to lend.", "d": 4},
+   {"say": "What if we shared a taxi down to the port?", "answer": "Fine by me, as long as we leave by six.", "wrong": ["Because the port closed several years ago.", "I shared the photos with my whole class.", "I paid the fine before the end of the day."], "why": "The question is a suggestion, and the reply accepts it with a condition.", "d": 3},
+   {"say": "Has anyone told Professor Lindqvist that the room's been changed?", "answer": "I sent her an email this morning.", "wrong": ["No, she hasn't changed at all.", "There's room for one more person.", "She told us a very funny story."], "why": "Sending an email means that the professor has been informed.", "d": 3},
+   {"say": "You're not still working on that data set, are you?", "answer": "I wish I could say I'd finished.", "wrong": ["Yes, the table is already set.", "It's still a nice place to work.", "I'll set the alarm for seven."], "why": "The reply admits indirectly that the work is still going on.", "d": 5}
+  ],
+  "conversations": [
+   {"title": "The wrong denominator", "setting": "Listen to a conversation between a student and a professor.",
+    "speakers": [{"name": "Hana", "role": "student", "voice": "F"}, {"name": "Professor Osei", "role": "professor", "voice": "M"}],
+    "lines": [
+     ["Hana", "Professor Osei, you wrote \"check your denominator\" next to my graph. I've checked the arithmetic twice, and it's right."],
+     ["Professor Osei", "The arithmetic's fine. Tell me what you divided by."],
+     ["Hana", "The population of each district. Cases over population, so I'd get a rate."],
+     ["Professor Osei", "And the disease is passed on by... what, exactly?"],
+     ["Hana", "Ticks. Mostly people who work in the forest."],
+     ["Professor Osei", "So a district with one big city and one small forest..."],
+     ["Hana", "Oh. Most of those people never go near a tick. They'd make the rate look tiny, even if every forester got sick."],
+     ["Professor Osei", "Exactly. You'd tell the health service that the most dangerous district is the safest one."],
+     ["Hana", "Then I need the number of people exposed. Is that even published?"],
+     ["Professor Osei", "Not directly. But the labor survey counts forestry workers by district. It misses hikers, so say that openly in your limitations."],
+     ["Hana", "Okay. I'll recalculate it tonight and leave the old version in the appendix."]
+    ],
+    "questions": [
+     {"q": "What was wrong with the student's calculation?", "skill": "main_idea", "answer": "It included many people who were not at risk.", "wrong": ["It relied on figures that were out of date.", "It contained an error in basic arithmetic.", "It left out the districts that had large cities."], "why": "Dividing by the whole population counted city residents who never go near a tick, which made the rate look small.", "d": 4},
+     {"q": "What does the professor say about the labor survey?", "skill": "detail", "answer": "It is useful but does not cover everyone exposed.", "wrong": ["It is too inaccurate to be used in a report.", "It gives the number of people who became ill.", "It has to be requested from the health service."], "why": "The survey counts forestry workers by district but misses hikers, which should be stated as a limitation.", "d": 3}
+    ]},
+   {"title": "A gap in the team", "setting": "Listen to a conversation between two students.",
+    "speakers": [{"name": "Mateo", "role": "student", "voice": "M"}, {"name": "Priya", "role": "student", "voice": "F"}],
+    "lines": [
+     ["Mateo", "Priya, are you doing the policy hackathon? We've got three people and we need a fourth."],
+     ["Priya", "I saw the poster, but I'm in linguistics. What would I do, correct your commas?"],
+     ["Mateo", "Honestly? We've got two economists and an engineer. Last year our numbers were great and nobody understood them."],
+     ["Priya", "So you want someone to do the talking."],
+     ["Mateo", "Not only that. Somebody who stops us when we're not making sense, before the judges do."],
+     ["Priya", "Hmm. That does sound like my family dinners. How late does it go, though? I've got a shift at the bakery on Saturday morning."],
+     ["Mateo", "It's the whole weekend, but people come and go. The only thing you can't miss is Sunday afternoon."],
+     ["Priya", "Saturday I could be there from one."],
+     ["Mateo", "That's perfect. We'll only be arguing about data before then."],
+     ["Priya", "All right, put my name down. But I'm not making the slides."]
+    ],
+    "questions": [
+     {"q": "Why does the man want the woman on the team?", "skill": "inference", "answer": "She can help make the team's ideas clear to others.", "wrong": ["She has more experience with data than the others.", "She has won a similar competition in the past.", "She is known for designing attractive slides."], "why": "Last year nobody understood the numbers, so the team needs someone who notices when it is not making sense.", "d": 3},
+     {"q": "What will the woman most likely do on Saturday morning?", "skill": "prediction", "answer": "Work at a bakery", "wrong": ["Discuss data with the team", "Have a meal with relatives", "Present to the judges"], "why": "She has a bakery shift on Saturday morning and can join the team from one o'clock.", "d": 2}
+    ]},
+   {"title": "Soil in the post", "setting": "Listen to a conversation between a student and a member of staff at the international office.",
+    "speakers": [{"name": "Officer", "role": "international office adviser", "voice": "F"}, {"name": "Kwame", "role": "student", "voice": "M"}],
+    "lines": [
+     ["Officer", "Hello there. What can I help you with?"],
+     ["Kwame", "I'm coming back from fieldwork in Ghana in June, and I need to get about ten kilos of soil samples here. Can I just put them in my suitcase?"],
+     ["Officer", "I'm glad you asked first! Soil's one of the things border officers worry about most. It can carry insects, seeds, all kinds of plant disease."],
+     ["Kwame", "Even if it's completely dry?"],
+     ["Officer", "Even then. You'd need an import permit, and the lab that receives it has to be licensed to handle foreign soil."],
+     ["Kwame", "I think ours is. Dr. Moreau gets samples from Chile."],
+     ["Officer", "Good, then half the work's done. Ask Dr. Moreau for the license number, because the permit form won't go through without it."],
+     ["Kwame", "And how long does the permit take?"],
+     ["Officer", "Six to eight weeks. So if you're flying home in June, I wouldn't leave it past the end of March."],
+     ["Kwame", "That's next week! I'd better go and knock on Dr. Moreau's door."]
+    ],
+    "questions": [
+     {"q": "Why does the woman mention insects and seeds?", "skill": "function", "answer": "To explain why soil is strictly controlled", "wrong": ["To suggest a better topic for fieldwork", "To describe what the student has collected", "To show that dry samples are usually safe"], "why": "She is giving the reasons that border officers worry about soil entering the country.", "d": 3},
+     {"q": "What will the student probably do next?", "skill": "prediction", "answer": "Get a license number from Dr. Moreau", "wrong": ["Send the finished permit form to Ghana", "Change the date of the flight in June", "Look for another laboratory in Chile"], "why": "The form needs the laboratory's license number, and he says he will go to Dr. Moreau's door.", "d": 3}
+    ]}
+  ],
+  "announcements": [
+   {"title": "Boot-washing stations", "setting": "Listen to an announcement at a nature reserve.", "voice": "M",
+    "text": "Good morning, everyone, and welcome to the reserve. You'll notice something new at each of our three gates: a boot-washing station with a brush, a tap and a shallow tray. Please use it on your way in, and, just as importantly, on your way out. We're trying to keep out a water mold that rots the roots of our oldest trees, and it travels in mud. Washing takes about two minutes. If you've come in sandals, I'm afraid you'll need to stay on the wooden walkway today, since bare skin and disinfectant don't mix. Dogs are welcome on the walkway too, but we'll ask you to wipe their paws. Thank you for helping us protect the forest.",
+    "questions": [
+     {"q": "What is the purpose of the washing stations?", "skill": "purpose", "answer": "To prevent a tree disease from spreading", "wrong": ["To keep the wooden walkway free of mud", "To protect visitors from harmful plants", "To stop dogs from damaging tree roots"], "why": "The stations are meant to keep out a water mold that rots tree roots and travels in mud.", "d": 2},
+     {"q": "What are visitors wearing sandals asked to do?", "skill": "detail", "answer": "Remain on the walkway", "wrong": ["Wash their feet twice", "Borrow a pair of boots", "Enter by another gate"], "why": "The speaker says that people in sandals need to stay on the wooden walkway.", "d": 2}
+    ]},
+   {"title": "Harbour cruise tickets", "setting": "Listen to an announcement from a student club.", "voice": "F",
+    "text": "Hi, all, a quick word from the Geography Society about Saturday's harbor cruise. We asked for sixty tickets, and the boat company has just told us it can only give us forty-five, because one deck is being repaired. We could have picked names out of a hat, but we've come up with something kinder. There'll be two shorter trips instead of one long one: the first at ten, the second at noon. That way everybody who's paid gets on the water. You do need to tell us which one you prefer, so look for the form in your inbox and reply by Thursday evening. If we don't hear from you, we'll put you on the noon trip. And do bring a jacket, whatever the forecast says!",
+    "questions": [
+     {"q": "Why has the plan for the cruise been changed?", "skill": "detail", "answer": "Fewer places are available on the boat.", "wrong": ["Bad weather has been forecast for Saturday.", "Some members have asked for their money back.", "The company raised the price of the long trip."], "why": "One deck is being repaired, so the company can offer only forty-five tickets instead of sixty.", "d": 3},
+     {"q": "What will happen to members who do not return the form?", "skill": "detail", "answer": "They will be given a place on the later trip.", "wrong": ["They will lose their places on both trips.", "They will have their names picked from a hat.", "They will be sent a reminder on Thursday."], "why": "The speaker says that people who do not reply will be put on the noon trip, which is the second one.", "d": 3}
+    ]}
+  ],
+  "talks": [
+   {"title": "Contact tracing", "subject": "Public health", "voice": "F",
+    "text": "Contact tracing sounds almost too simple. You find a sick person, you ask who they've been close to, and you reach those people before they infect anybody else. The interesting question is why it works brilliantly for some diseases and barely at all for others. Take smallpox, which was declared eradicated in nineteen eighty. A smallpox patient became infectious at about the time the fever and rash appeared. So the disease announced itself. Health workers could spot a case, trace the contacts and vaccinate everybody around them, and the chain was broken. Now compare that with influenza, or with COVID nineteen. There, people can pass on the virus a day or two before they feel anything, and some never feel anything at all. By the time a patient picks up the phone, the contacts may already have contacts of their own. You're always one step behind. Speed, then, matters enormously. A tracing team that needs four days to make its calls may achieve very little, however careful it is. So does trust. People won't name their friends if they think it'll cost those friends a week's wages, which is why some programs offered pay to anyone asked to stay home. And there's a problem of numbers. With fifty cases a day, tracing is realistic. With five thousand, the staff simply drown. That's why I'd describe tracing as a tool for the beginning and the end of an epidemic. In the middle, when infection is everywhere, you generally need broader measures.",
+    "questions": [
+     {"q": "What is the talk mainly about?", "skill": "main_idea", "answer": "The conditions under which contact tracing is effective", "wrong": ["The steps by which smallpox was removed from the world", "The reasons people refuse to cooperate with health workers", "The technology used to follow the movements of patients"], "why": "The professor asks why tracing works for some diseases and not others, then discusses timing, speed, trust and numbers.", "d": 3},
+     {"q": "Why does the professor compare smallpox with influenza?", "skill": "relationship", "answer": "To show the importance of when a patient becomes infectious", "wrong": ["To show that vaccines are more useful than tracing contacts", "To show how the severity of a disease affects public behavior", "To show that modern viruses are harder to treat than old ones"], "why": "Smallpox patients were infectious once symptoms showed, while influenza can spread before symptoms.", "d": 4},
+     {"q": "According to the professor, why did some programs offer pay?", "skill": "detail", "answer": "To remove a reason for hiding the names of contacts", "wrong": ["To persuade more people to be trained as tracers", "To reward tracers who made their calls within a day", "To cover the medical costs of the sickest patients"], "why": "People will not name friends if it could cost them a week's wages, so pay removes that fear.", "d": 4},
+     {"q": "What does the professor mean by \"the staff simply drown\"?", "skill": "function", "answer": "There are too many cases for the team to handle.", "wrong": ["The team becomes infected by its own contacts.", "The team loses interest in repeating the same work.", "There is too little evidence for the team to use."], "why": "The phrase contrasts fifty daily cases with five thousand, a number that overwhelms the workers.", "d": 3}
+    ]},
+   {"title": "Biological control gone wrong", "subject": "Environmental science", "voice": "M",
+    "text": "In nineteen thirty-five, sugar growers in northeastern Australia thought they'd found an elegant solution to a beetle problem. Beetle larvae were eating the roots of the cane, and somebody suggested bringing in the cane toad, a large amphibian from the Americas with an enormous appetite. About a hundred were imported, bred and released. The plan failed almost at once. The adult beetles spent their time high on the plants, and the toads, well, toads don't climb very well. The larvae were underground, where the toads didn't dig. So the beetles were fine. The toads, meanwhile, ate practically everything else, and they multiplied into the millions. Worse, they're poisonous. Native predators that had never met a toad, such as the northern quoll, bit into them and died. Now, you might conclude that importing a natural enemy is always foolish. But hold on. A decade earlier, Australia had an even bigger problem: prickly pear cactus had covered a vast area of farmland. Scientists introduced a small moth whose caterpillars eat that kind of cactus and very little else in Australia. Within several years, most of the cactus was gone. So what's the difference? Partly testing: the moth was studied before release, whereas the toad was rushed. But above all, it's diet. A specialist is tied to its target. When the target becomes rare, so does the specialist. A generalist just moves on to the next meal. Today, any candidate species goes through years of feeding trials, and most of them, quite rightly, never leave the laboratory.",
+    "questions": [
+     {"q": "What is the speaker's main point about biological control?", "skill": "main_idea", "answer": "It depends on choosing an enemy that feeds on little else.", "wrong": ["It should be abandoned because it always harms wildlife.", "It works better against insects than it does against plants.", "It succeeds only when many animals are released at once."], "why": "The contrast between toad and moth leads to the claim that diet matters above all, since a specialist is tied to its target.", "d": 3},
+     {"q": "Why did the toads fail to control the beetles?", "skill": "detail", "answer": "They could not reach the places where the beetles lived.", "wrong": ["They were poisoned by chemicals used on the sugar cane.", "They were eaten by quolls before they could multiply.", "They were released after the beetles had already left."], "why": "Adult beetles were high on the plants and larvae were underground, while toads neither climb well nor dig for them.", "d": 3},
+     {"q": "Why does the speaker say \"But hold on\"?", "skill": "function", "answer": "To challenge a conclusion that listeners may have reached", "wrong": ["To correct a date that was given earlier in the lecture", "To ask the listeners to wait before they write anything", "To admit that the story of the toads may be inaccurate"], "why": "The phrase follows the idea that importing enemies is always foolish and introduces a successful counterexample.", "d": 3},
+     {"q": "What can be inferred about the moth after most of the cactus had gone?", "skill": "inference", "answer": "Its numbers probably fell.", "wrong": ["It probably attacked sugar cane.", "It probably became poisonous.", "It probably spread to the Americas."], "why": "The speaker says that when the target becomes rare, so does the specialist.", "d": 4}
+    ]}
+  ]
+ },
+ "lower": {
+  "respond": [
+   {"say": "Where can I pick up my visitor pass?", "answer": "At the desk by the main entrance.", "wrong": ["Yes, it's a lovely place to visit.", "I passed all of my exams, thanks.", "It's valid until the end of May."], "why": "The question asks for a place, and the reply names one.", "d": 1},
+   {"say": "These boxes are too heavy for me to carry alone.", "answer": "Sure, where do you want them?", "wrong": ["No, I was alone all day yesterday.", "They were given to me by my aunt.", "There are twelve in each of the boxes."], "why": "The speaker is hinting at a need for help, and the reply offers it by asking where to put the boxes.", "d": 2},
+   {"say": "What time does the harbor museum close?", "answer": "At five, but last entry's at four.", "wrong": ["It's very close to the station.", "I closed it when I left the room.", "About ten dollars for students."], "why": "The reply gives the closing time that was asked for.", "d": 1},
+   {"say": "Have you seen my green scarf anywhere?", "answer": "Isn't that it, under your coat?", "wrong": ["I've seen that film twice, actually.", "The green line goes to the airport.", "It's too warm to wear one today."], "why": "The reply points out where the scarf may be.", "d": 2},
+   {"say": "Would you like to join us for the boat trip on Sunday?", "answer": "I'd love to, but my parents are visiting.", "wrong": ["Yes, I joined two of the pieces together.", "It was a long trip, but we enjoyed it.", "The boat looks a lot like the old one."], "why": "The reply politely refuses the invitation and gives a reason.", "d": 2},
+   {"say": "How often do you have to water that plant?", "answer": "Only about once a week.", "wrong": ["With warm water and soap.", "It's been there since June.", "For almost twenty minutes."], "why": "\"How often\" asks about frequency, and the reply says once a week.", "d": 1},
+   {"say": "The heating in our seminar room isn't working.", "answer": "Let's ask if we can use another room.", "wrong": ["Yes, I'm working there this summer.", "I'll heat up the soup in a minute.", "The seminar was about renewable energy."], "why": "The reply suggests a practical solution to the cold room.", "d": 2},
+   {"say": "Did you remember to send the form to the insurance company?", "answer": "Oh no, I'll do it right now.", "wrong": ["Yes, I'm sure he'll remember you.", "It's a form of public transport.", "The company has four hundred workers."], "why": "\"Oh no\" shows that the person forgot, and the reply promises to act.", "d": 2},
+   {"say": "Whose bicycle is blocking the gate?", "answer": "It might be Goran's; I'll ask him.", "wrong": ["It's about three blocks from here.", "I usually ride to work on Mondays.", "The gate opens at eight every day."], "why": "\"Whose\" asks for the owner, and the reply suggests one.", "d": 2}
+  ],
+  "conversations": [
+   {"title": "Port tour booking", "setting": "Listen to a telephone conversation between a student and a tour organizer.",
+    "speakers": [{"name": "Organizer", "role": "port tour organizer", "voice": "M"}, {"name": "Yuki", "role": "student", "voice": "F"}],
+    "lines": [
+     ["Organizer", "Port visitor center, good afternoon."],
+     ["Yuki", "Hi, I'm calling about the tour on the twelfth. We booked for twenty students, but now we're twenty-six. Is that all right?"],
+     ["Organizer", "Let me see. The bus that goes around the port has twenty-four seats, so not on one tour, no."],
+     ["Yuki", "Oh dear. Could we have two buses?"],
+     ["Organizer", "I've only got one that day. But I could take half of you at ten, and the other half at eleven."],
+     ["Yuki", "What would the second group do while they're waiting?"],
+     ["Organizer", "There's a small exhibition here about the old docks. It's free, and most people enjoy it."],
+     ["Yuki", "That sounds good. Let's do that."],
+     ["Organizer", "Great. One more thing: everyone needs a photo ID, and closed shoes. No ID, no entry, I'm afraid."],
+     ["Yuki", "I'll tell everybody today. Thank you!"]
+    ],
+    "questions": [
+     {"q": "Why does the woman call the visitor center?", "skill": "purpose", "answer": "Her group has become larger.", "wrong": ["Her group cannot find the port.", "She wants to change the date.", "She has lost her photo ID."], "why": "The group was booked for twenty students, but now there are twenty-six.", "d": 2},
+     {"q": "What will one group do while the other is on the bus?", "skill": "detail", "answer": "See an exhibition about the docks", "wrong": ["Walk around the port on foot", "Have their photographs taken", "Wait outside the main entrance"], "why": "The man offers a free exhibition about the old docks for the waiting group.", "d": 2}
+    ]},
+   {"title": "The new cat", "setting": "Listen to a conversation between two students who share a flat.",
+    "speakers": [{"name": "Nadia", "role": "student", "voice": "F"}, {"name": "Tom", "role": "student", "voice": "M"}],
+    "lines": [
+     ["Nadia", "Tom, you look terrible! Your eyes are all red."],
+     ["Tom", "I know. I've been sneezing since Sunday. I thought it was a cold."],
+     ["Nadia", "Sunday? That's the day I brought Pepper home."],
+     ["Tom", "Oh. You don't think it's the cat, do you? I really like her!"],
+     ["Nadia", "Did you have a cat when you were little?"],
+     ["Tom", "No, only fish. And I was fine at my grandmother's all weekend, until I came back here."],
+     ["Nadia", "Then you should see a doctor and have a test. Until we know, I'll keep her out of your room and the kitchen."],
+     ["Tom", "Thanks. What if I am allergic, though? I don't want you to give her away."],
+     ["Nadia", "My sister's always wanted a cat. She lives ten minutes from here, so we could still visit."],
+     ["Tom", "Okay. I'll call the clinic after lunch."]
+    ],
+    "questions": [
+     {"q": "What makes the students think the cat is the problem?", "skill": "relationship", "answer": "The man became ill when the cat arrived.", "wrong": ["The man was ill at his grandmother's house.", "The cat has been sleeping in the man's room.", "The man had the same problem as a child."], "why": "His sneezing started on Sunday, the day the woman brought the cat home.", "d": 2},
+     {"q": "What might happen if the man is allergic?", "skill": "inference", "answer": "The woman's sister may take the cat.", "wrong": ["The man may move to another flat.", "The cat may go back to the clinic.", "The woman may buy some fish instead."], "why": "The woman says her sister has always wanted a cat and lives nearby.", "d": 2}
+    ]}
+  ],
+  "announcements": [
+   {"title": "Translation volunteers", "setting": "Listen to an announcement in a university class.", "voice": "F",
+    "text": "Before we start, I've got a request from the city health center. They're looking for students who speak a second language, especially Arabic, Vietnamese or Portuguese. You wouldn't be working with patients or doctors. The job is to check short leaflets that a company has already translated, and to tell the center if anything sounds strange or unclear. It takes about two hours a week, and you can do it at home. The center can't pay you, but you will get a certificate, and they'll cover your bus fare to the first meeting. That meeting is next Wednesday at five. If you're interested, please write your name and your language on the sheet by the door.",
+    "questions": [
+     {"q": "What would the volunteers do?", "skill": "detail", "answer": "Read leaflets and report problems", "wrong": ["Help patients talk to their doctors", "Teach a language at a health center", "Deliver leaflets around the city"], "why": "Volunteers check translated leaflets and tell the center if anything sounds strange or unclear.", "d": 2},
+     {"q": "What will volunteers receive?", "skill": "detail", "answer": "A certificate", "wrong": ["A weekly payment", "A free bus pass", "A language course"], "why": "The center cannot pay, but volunteers will get a certificate. Only the fare to the first meeting is covered.", "d": 2}
+    ]},
+   {"title": "Health data workshop", "setting": "Listen to an announcement in a library.", "voice": "M",
+    "text": "Hello, everyone. This is a reminder that our workshop on health data begins at two o'clock this afternoon in the training room on the lower floor. You'll learn how to find official health figures, how to make a simple chart, and how to notice when a chart is trying to fool you. You don't need any experience with statistics. We do have a small problem today: six of our computers are being updated, so if you've got your own laptop, please bring it with you. There are still a few seats left. You don't have to register; just come downstairs a little before two. And if you can't make it, we'll run the same workshop again on the twentieth.",
+    "questions": [
+     {"q": "Why should people bring a laptop?", "skill": "detail", "answer": "Some of the training computers cannot be used today.", "wrong": ["The workshop is given completely online.", "The training room does not have a screen.", "They need one to register for the workshop."], "why": "The speaker says that some of the room's computers are being updated.", "d": 2},
+     {"q": "Who is the workshop probably best for?", "skill": "inference", "answer": "People who are new to working with data", "wrong": ["People who teach statistics at a college", "People who repair computers for a living", "People who work as doctors in a hospital"], "why": "The workshop covers simple skills and needs no experience with statistics.", "d": 2}
+    ]}
+  ]
+ },
+ "upper": {
+  "respond": [
+   {"say": "I'd have thought the committee would jump at a proposal like yours.", "answer": "So did I, until I saw their questions.", "wrong": ["Yes, it's a bit too high to jump from.", "I'd like to propose someone else, then.", "The committee has twelve members, I think."], "why": "The speaker is surprised by a cool reception; the reply agrees and hints at why the committee had doubts.", "d": 5},
+   {"say": "Is there any point in appealing against the permit decision?", "answer": "You've got nothing to lose but the postage.", "wrong": ["It's a very appealing idea for a poster.", "The point on this pencil is always breaking.", "They permitted us to park behind the hall."], "why": "The reply encourages an appeal by saying that trying costs almost nothing.", "d": 5},
+   {"say": "If it weren't for the customs strike, we'd have the samples by now.", "answer": "Let's hope they're still frozen when they turn up.", "wrong": ["It's a good thing they arrived last week, then.", "I didn't know that custom was so old.", "We could strike that name off the list."], "why": "The samples are still delayed, and the reply worries about their condition on arrival.", "d": 4}
+  ],
+  "conversations": [
+   {"title": "Unintended consequences", "setting": "Listen to a conversation between a student and a professor.",
+    "speakers": [{"name": "Dmitri", "role": "student", "voice": "M"}, {"name": "Professor Amari", "role": "policy professor", "voice": "F"}],
+    "lines": [
+     ["Dmitri", "I've rewritten my paper on the plastic bag ban, Professor Amari, but I'm worried it now argues against itself."],
+     ["Professor Amari", "In what way?"],
+     ["Dmitri", "Well, the ban worked. Fewer thin bags in the river. But sales of heavier garbage bags went up, because people had been reusing the thin ones as bin liners."],
+     ["Professor Amari", "So does that make the ban a failure?"],
+     ["Dmitri", "That's what I can't decide. If I count plastic by weight, a chunk of the gain disappears."],
+     ["Professor Amari", "And if you count what ends up in the river?"],
+     ["Dmitri", "Then it's still a success, since the heavy bags go to landfill. Oh, I see. It depends what the policy was for."],
+     ["Professor Amari", "Which is a sentence I couldn't find anywhere in your draft. You've got four pages of side effects and not one line on the goal."],
+     ["Dmitri", "So I'm not contradicting myself. I just never said what I was measuring against."],
+     ["Professor Amari", "Put that on page one, and I suspect the rest will fall into place."]
+    ],
+    "questions": [
+     {"q": "What was missing from the student's draft?", "skill": "main_idea", "answer": "A statement of what the policy aimed to achieve", "wrong": ["Evidence that the ban changed people's behavior", "An explanation of why heavier bags were bought", "A comparison with bans introduced in other cities"], "why": "The professor could not find any line on the goal, without which the results cannot be judged.", "d": 4},
+     {"q": "What does the student realize about the heavier garbage bags?", "skill": "relationship", "answer": "They matter less if the aim was a cleaner river.", "wrong": ["They were sold in smaller numbers than expected.", "They prove that the ban made river pollution worse.", "They should have been included in the original ban."], "why": "The heavy bags go to landfill, so in terms of river litter the ban is still a success.", "d": 5}
+    ]},
+   {"title": "Permit refused", "setting": "Listen to a conversation between a student and a field coordinator.",
+    "speakers": [{"name": "Coordinator", "role": "field coordinator", "voice": "M"}, {"name": "Saoirse", "role": "student", "voice": "F"}],
+    "lines": [
+     ["Coordinator", "Saoirse, have you seen the letter from the marine park? They've turned us down for the reef transects."],
+     ["Saoirse", "What? They approved exactly the same method two years ago!"],
+     ["Coordinator", "They did, but turtles have started nesting on that beach, and we'd be landing the boat right there in July."],
+     ["Saoirse", "Ah. So it's the landing they object to, not the diving."],
+     ["Coordinator", "That's how I read it. The word \"reef\" hardly comes up."],
+     ["Saoirse", "Could we go in from the north side, then? It's a longer swim, but there's no sand for them to nest on."],
+     ["Coordinator", "Possible. It would eat up air, though. You'd manage three transects per dive instead of five."],
+     ["Saoirse", "I'd rather have fewer transects than wait until October, when the visibility's hopeless."],
+     ["Coordinator", "Okay. Draw me a map with the new route, and I'll ring them before we resubmit. A refusal's easier to reverse if they feel we've listened."],
+     ["Saoirse", "You'll have it by tonight."]
+    ],
+    "questions": [
+     {"q": "Why was the permit most likely refused?", "skill": "inference", "answer": "The boat would disturb animals on the shore.", "wrong": ["The diving method was judged to be unsafe.", "The reef had been damaged by earlier studies.", "The application arrived too late in the year."], "why": "Turtles are nesting on the beach where the boat would land, and the letter hardly mentions the reef.", "d": 4},
+     {"q": "What disadvantage of the new plan do the speakers accept?", "skill": "detail", "answer": "Less data will be collected on each dive.", "wrong": ["The work will be postponed until October.", "The water will be too cloudy for good photos.", "The team will need a larger boat than before."], "why": "The longer swim uses more air, so only three transects per dive are possible instead of five.", "d": 4}
+    ]}
+  ],
+  "announcements": [
+   {"title": "Overseas fieldwork insurance", "setting": "Listen to an announcement from a university office.", "voice": "F",
+    "text": "This is for anyone planning fieldwork abroad after the first of August. Until now, the university's insurance has covered you automatically from the moment your department signed your travel form. That's changing. From August, cover begins only when you've registered the trip yourself on the insurer's website and received a reference number. The department's signature is still required, but on its own it won't protect you. Two further points. Equipment worth over two thousand dollars must now be listed item by item, and side trips for pleasure, even a weekend, are no longer included, so you'll need a private policy for those. If your trip starts in July and ends in August, relax: the old rules apply until you're home. Details went out in this morning's email.",
+    "questions": [
+     {"q": "What is the most important change?", "skill": "main_idea", "answer": "Travelers must register trips themselves in order to be insured.", "wrong": ["Departments no longer have to sign any forms for travel abroad.", "Students must buy private insurance for the whole of their trip.", "Equipment can no longer be insured under the university's policy."], "why": "From August, cover begins only once the traveler has registered on the insurer's site and received a number.", "d": 4},
+     {"q": "What is true of a trip from July twentieth to August tenth?", "skill": "inference", "answer": "It is covered without registration on the website.", "wrong": ["It is covered only until the last day of July.", "It has to be registered again on August first.", "It includes cover for expensive items only."], "why": "Trips that start in July and end in August stay under the old rules, where the signed form was enough.", "d": 4}
+    ]}
+  ],
+  "talks": [
+   {"title": "Comparative advantage", "subject": "Economics", "voice": "M",
+    "text": "Here's a puzzle that bothers almost everyone the first time they meet it. Suppose one country is better than its neighbor at producing absolutely everything. Why on earth would it bother to trade? David Ricardo gave the answer in eighteen seventeen, and it turns on one word: cost. Not cost in money, but cost in what you give up. Let me bring it down to two people. Say Ana's a surgeon who also happens to type twice as fast as her assistant, Ben. Should Ana do her own typing? Of course not. Every hour at the keyboard is an hour away from the operating room. Ben, on the other hand, gives up very little when he types. So Ana has the absolute advantage in both jobs, but Ben has the comparative advantage in typing, because his sacrifice is smaller. Countries are no different. Each gains by concentrating on what it gives up least to produce, and exchanging the rest. Notice something that students often miss: nobody can have a comparative advantage in everything, and as long as two people's trade-offs differ, each of them has one in something. Being good at one thing makes the other relatively expensive. Now, does it follow that trade makes everybody happy? I'd be careful there. The theory says that the total grows. It's silent about how the total's divided. When a textile town loses its mill, the workers don't turn into programmers overnight, and the gains may land hundreds of miles away. Ricardo's logic is sound, in other words, but it's an argument about the size of the cake, not about who gets a slice.",
+    "questions": [
+     {"q": "What does the professor use the example of Ana and Ben to show?", "skill": "function", "answer": "That a more skilled person can still gain by leaving work to others", "wrong": ["That a skilled worker should be paid according to hours of training", "That an assistant can become as productive as an expert with practice", "That tasks should always be given to the person who does them fastest"], "why": "Ana types faster but gives up surgery to do so, so it pays to let Ben type.", "d": 4},
+     {"q": "What does the professor say that students often fail to notice?", "skill": "detail", "answer": "Everyone must have a comparative advantage in something.", "wrong": ["Everyone must have an absolute advantage in something.", "Countries rarely trade with neighbors that are poorer.", "Costs are best understood when measured in money."], "why": "The professor says nobody can have a comparative advantage in everything, but where trade-offs differ each person has one in something.", "d": 5},
+     {"q": "What is the professor's view of Ricardo's theory?", "skill": "attitude", "answer": "It is correct but leaves an important question open.", "wrong": ["It is outdated because workers now change jobs easily.", "It is persuasive for individuals but not for countries.", "It is flawed because it exaggerates the gains from trade."], "why": "The logic is called sound, but it says nothing about how the gains are divided.", "d": 4},
+     {"q": "Why does the professor mention a textile town?", "skill": "purpose", "answer": "To illustrate that some people may lose from trade", "wrong": ["To show why some industries never become efficient", "To suggest that programmers should replace workers", "To give a case in which the total did not increase"], "why": "The mill workers bear the loss while the gains may appear hundreds of miles away.", "d": 4}
+    ]},
+   {"title": "Canals and trade routes", "subject": "Geography", "voice": "F",
+    "text": "We tend to think of a canal as a shortcut, and of course it is. When the Suez Canal opened in eighteen sixty-nine, the voyage from London to Bombay became thousands of miles shorter. But a canal does more than save distance. It decides which ships, and which towns, have a future. Consider the ships first. Sailing vessels couldn't make good use of Suez. The winds in the Red Sea are awkward, and being towed through the canal was slow and costly. Steamships, on the other hand, had always struggled with the long route around Africa, since they needed so much coal. So the canal handed the Asian trade to steam. The technology was already there; geography tipped the balance. Now the towns. Before nineteen fourteen, ships going between the Atlantic and the Pacific went around the tip of South America, and ports such as Punta Arenas, in southern Chile, did very nicely by supplying them. Then the Panama Canal opened, and within a few years much of that traffic had gone. Nothing in Punta Arenas had changed. The map had changed around it. There's a price for all this efficiency, though. When traffic is squeezed into a narrow channel, it can also be stopped there. In twenty twenty-one, one container ship ran aground in Suez and held up hundreds of others for the better part of a week. And at Panama, where the locks are filled from a lake, drought has forced the authorities to limit crossings. So, some shippers are now asking a question that would've seemed absurd a century ago: is the long way around sometimes the safer bet?",
+    "questions": [
+     {"q": "What is the main idea of the talk?", "skill": "main_idea", "answer": "Canals reshape trade by creating winners, losers and new risks.", "wrong": ["Canals have lost their importance now that ships are larger.", "Canals were built mainly to help towns that lacked trade.", "Canals succeed only where the climate and winds are suitable."], "why": "The professor discusses ships and towns that gained or lost and then the dangers of concentrating traffic.", "d": 4},
+     {"q": "According to the professor, how did the Suez Canal affect steamships?", "skill": "relationship", "answer": "It made an existing technology competitive on routes to Asia.", "wrong": ["It led engineers to invent engines that used far less coal.", "It forced them to be towed because of the difficult winds.", "It moved most of their business from Asia to South America."], "why": "Steamships already existed but struggled with the long route; the canal tipped the balance in their favor.", "d": 5},
+     {"q": "What does the professor imply about the decline of Punta Arenas?", "skill": "inference", "answer": "It resulted from events beyond the town's control.", "wrong": ["It could have been avoided with better harbor services.", "It began several decades before the canal was opened.", "It was caused by a shortage of supplies in the town."], "why": "Nothing in the town had changed; the map had changed around it when the Panama Canal opened.", "d": 4},
+     {"q": "Why does the professor mention a drought at Panama?", "skill": "function", "answer": "To give another example of how a narrow route can fail", "wrong": ["To explain why ships of the past avoided the Panama Canal", "To show that Suez is a more reliable passage than Panama", "To describe an effect of canal traffic on the environment"], "why": "It follows the grounding in Suez as a second case of traffic being limited at a narrow channel.", "d": 4}
+    ]}
+  ]
+ }
+},
+"writing": {
+ "build": [
+  {"context": "The courier sent our parcel back this morning.", "chunks": ["did they", "tell you", "why the", "parcel had", "been rejected"], "answer": "Did they tell you why the parcel had been rejected?", "alternatives": [], "why": "After \"tell you\", the embedded question keeps statement word order: \"why the parcel had been rejected\".", "d": 3},
+  {"context": "Are you coming on the harbor cruise?", "chunks": ["I'm still", "wondering", "whether", "the sea", "will be", "calm enough"], "answer": "I'm still wondering whether the sea will be calm enough.", "alternatives": [], "why": "\"Whether\" introduces the embedded question, which keeps the statement order \"the sea will be\".", "d": 3},
+  {"context": "Who is the woman standing beside the crane?", "chunks": ["she is", "the engineer", "who", "designed", "the new", "terminal"], "answer": "She is the engineer who designed the new terminal.", "alternatives": [], "why": "The relative clause \"who designed the new terminal\" directly follows the noun it describes.", "d": 3},
+  {"context": "Why is the laboratory closed today?", "chunks": ["the samples", "are being", "moved", "to", "a larger", "freezer"], "extra": "moving", "answer": "The samples are being moved to a larger freezer.", "alternatives": [], "why": "The samples do not move themselves, so the continuous passive \"are being moved\" is needed.", "d": 4},
+  {"context": "Our package got lost somewhere in Rotterdam.", "chunks": ["if we", "had checked", "the address", "it would", "have arrived", "safely"], "answer": "If we had checked the address, it would have arrived safely.", "alternatives": ["It would have arrived safely if we had checked the address."], "why": "An unreal past condition uses \"had checked\" in the if-clause and \"would have arrived\" in the result.", "d": 4},
+  {"context": "What did the adviser say about our insurance?", "chunks": ["she said", "that", "the policy", "did not", "cover", "laboratory equipment"], "answer": "She said that the policy did not cover laboratory equipment.", "alternatives": [], "why": "Reported speech uses \"said that\" plus a full clause with the verb in the past.", "d": 3},
+  {"context": "How was the hackathon this time?", "chunks": ["it was", "far more", "demanding", "than", "the one", "last year"], "extra": "most", "answer": "It was far more demanding than the one last year.", "alternatives": [], "why": "\"Far\" strengthens the comparative \"more demanding\", which is followed by \"than\".", "d": 3},
+  {"context": "Is Professor Okoye in her office today?", "chunks": ["I'm not", "sure when", "she will", "be back", "from", "the conference"], "answer": "I'm not sure when she will be back from the conference.", "alternatives": [], "why": "In the embedded question the subject comes before the verb: \"when she will be back\".", "d": 3},
+  {"context": "You look a little lost. Do you need anything?", "chunks": ["could you", "show me", "where the", "customs forms", "are kept"], "extra": "do", "answer": "Could you show me where the customs forms are kept?", "alternatives": [], "why": "The embedded question does not take \"do\" and keeps the order subject plus verb.", "d": 4},
+  {"context": "Why did the fishermen object to the new channel?", "chunks": ["they were", "worried about", "a species", "that", "had already", "spread", "upstream"], "answer": "They were worried about a species that had already spread upstream.", "alternatives": [], "why": "\"That had already spread upstream\" is a relative clause describing \"a species\".", "d": 4}
+ ],
+ "email": {
+  "situation": "You are leaving in three weeks to do fieldwork abroad for your degree. The international office prepared an official letter of support, which the host country requires at the border. When the letter arrived, you noticed that your passport number was wrong and that the dates covered only the first half of your stay. The office is usually slow to reply, so you decide to write an email.",
+  "to": "Ms. Halloran, International Office",
+  "requirements": ["Explain what is wrong with the letter", "Describe what could happen if it is not corrected", "Ask for a corrected letter by a specific date", "Offer to provide something that would speed up the process"],
+  "sample": "Subject: Corrections needed to my fieldwork letter\n\nDear Ms. Halloran,\n\nThank you for preparing my letter of support for fieldwork in Kenya. Unfortunately, I found two errors when I compared it with my documents. The last two digits of my passport number have been reversed, and the letter covers only June 5 to 25, whereas my approved stay lasts until July 16.\n\nBecause border officers check the letter against the passport, I could be refused entry, or be required to leave halfway through my data collection. Either outcome would delay my thesis by a year.\n\nI fly on June 4, so could you please send me a corrected version by May 25? That would leave time to courier the original if necessary. To save you some work, I have attached a scan of my passport and the approval form showing the full dates. I could also collect the letter in person on any afternoon.\n\nThank you very much for your help.\n\nKind regards,\nLucia Ferrante"
+ },
+ "discussion": {
+  "course": "Introduction to Public Health",
+  "professor": {"name": "Professor Nakagawa", "text": "Several countries and cities now place a special tax on drinks with added sugar. Supporters point out that sales of these drinks tend to fall when the price goes up, and that the income can pay for health programs. Critics reply that such taxes interfere with personal choice and weigh most heavily on people with low incomes. In your opinion, should governments tax sugary drinks? Why or why not?"},
+  "students": [
+   {"name": "Amina", "text": "I support the tax. Sugary drinks have almost no nutritional value, and their real cost, in diabetes and dental treatment, is paid by everyone through the health system. A higher price simply makes that cost visible. We already accept the same logic for tobacco, so I don't see why soda should be different."},
+   {"name": "Henrik", "text": "I'm not convinced. People who want sugar will just buy cheap candy or cake instead, so their health won't improve. Meanwhile, a family with little money loses more of its budget than a rich one does. I think clear labels and better education would respect people's choices and work better in the long run."}
+  ],
+  "sample": "I believe a tax is justified, but mainly because of its effect on companies rather than on shoppers. Amina and Henrik both focus on whether consumers will change their habits. However, if the tax rises with the amount of sugar in a drink, manufacturers have a strong reason to change the recipe. A producer who cuts the sugar content by a third can avoid the higher rate, and customers end up with a healthier product even if they never look at a label. Henrik's concern about poorer families is reasonable, yet this design reduces the problem, since reformulated drinks need not become more expensive. The money that is still collected could also fund free drinking water in schools. For these reasons, I would support a tax with several levels, not a single flat charge."
+ }
+},
+"speaking": {
+ "repeat": {
+  "scenario": "You are helping a port officer who guides groups of visitors around a harbor. Listen to the officer and repeat what they say.",
+  "voice": "M",
+  "sentences": [
+   "Welcome to the port.",
+   "Please keep your helmet on.",
+   "The yellow lines show where it's safe to walk.",
+   "Those tall cranes can lift two containers at the same time.",
+   "Every box is scanned before it leaves the yard on a truck or train.",
+   "If you hear a siren, stop where you are and wait until the vehicle has passed.",
+   "The building on your left is where inspectors check plants and food that arrive from other countries."
+  ]
+ },
+ "interview": {
+  "topic": "Travel, health and global society",
+  "intro": "Thank you for joining our study. I'd like to ask you a few questions about travel and health.",
+  "voice": "F",
+  "questions": [
+   "To begin, tell me about a trip you've taken, long or short, that you remember well. Where did you go, and what was it like?",
+   "What do you usually do to stay healthy when you're away from home? Has that changed over the years?",
+   "Some people say that travelers should have to prove they're vaccinated against certain diseases before entering a country. Do you agree with that? Why or why not?",
+   "During a serious outbreak, governments have to balance public health against people's freedom to move and earn a living. How should they decide where to draw the line, and who should have a say?"
+  ]
+ }
+}
+}

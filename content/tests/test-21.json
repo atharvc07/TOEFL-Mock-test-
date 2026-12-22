@@ -1,0 +1,381 @@
+{
+"number": 21,
+"title": "Final Series I: Systems under Pressure",
+"topics": ["Engineering", "Sociology", "Biology", "Business"],
+"reading": {
+ "router": {
+  "completeWords": [
+   {"title": "Why Power Grids Fail", "subject": "Engineering", "d": 4,
+    "text": "Electricity is difficult to store, so supply must match demand at every moment. When a large power station stops without warning, the remaining generators have to work harder. If they cannot fill the gap within seconds, automatic switches disconnect some customers in order to protect the rest of the network. A small blackout is therefore often a sign that the safety system has done its job. The greater danger arises when equipment fails in several places at once, because operators may not understand what is happening until the problem has spread."},
+   {"title": "Neighbors Who Help", "subject": "Sociology", "d": 3,
+    "text": "After a flood or an earthquake, the first rescuers are usually neighbors. They know who lives alone, which roads are blocked and where tools can be found. Professional teams arrive later with better equipment but less local knowledge. In the following days, thousands of volunteers may offer their help, and this generosity can create problems of its own. Untrained visitors need food, beds and clear instructions. Cities that prepare in advance, by registering volunteers and giving them simple tasks, make much better use of public goodwill."}
+  ],
+  "dailyLife": [
+   {"kind": "Email", "title": "Emergency funding: revised criteria", "text": "From: Student Finance Office\nTo: All graduate students\nSubject: Emergency Fund - changes from January 11\nDate: December 14\n\nDear students,\n\nDemand for the Emergency Fund doubled this year, and we have revised the rules so that money reaches people faster.\n\n- Grants of up to $400 will be decided by one adviser within two working days.\n- Larger requests will still go to the full panel, which meets every second Thursday.\n- The fund covers sudden costs such as urgent travel, repairs or medical bills. Tuition and predictable expenses, including rent increases announced in advance, are not covered.\n- You may now apply twice in one academic year, provided the reasons are different.\n\nApplications received before January 11 will be judged under the current rules.\n\nMireille Fontaine\nStudent Finance Office",
+    "questions": [
+     {"q": "Why have the rules been changed?", "skill": "purpose", "answer": "To allow urgent requests to be handled more quickly", "wrong": ["To reduce the number of students who ask for help", "To increase the largest sum that a student can receive", "To give the full panel control of all applications"], "why": "The email says the rules were revised so that money reaches people faster.", "d": 3},
+     {"q": "Which request would most likely be accepted under the new rules?", "skill": "inference", "answer": "$350 to replace a laptop damaged by a burst pipe", "wrong": ["$300 toward a rent increase announced last summer", "$250 to pay the final part of a semester's tuition", "$200 for a second repair of the same broken bicycle"], "why": "A burst pipe causes a sudden repair cost, while tuition, announced rent increases and a second request for the same reason are excluded.", "d": 4}
+    ]},
+   {"kind": "Notice", "title": "Generator test", "text": "SCIENCE CENTER - GENERATOR TEST\nSunday, March 7, 6:00-9:00 a.m.\n\nOnce a year we cut the main supply on purpose to check that the backup generators start. Expect about fifteen seconds of darkness at the beginning and again at the end.\n\nDuring the test:\n- RED sockets will have power after the first fifteen seconds. Freezers and incubators should be plugged into these.\n- WHITE sockets will have no power at all.\n- Elevators will be parked on the ground floor and will not run.\n\nComputers dislike even a short interruption. Please shut them down on Saturday evening, whichever socket they use.\n\nIf an alarm is still sounding after 9:15, call the control room on extension 4410. Alarms before that time are part of the test.",
+    "questions": [
+     {"q": "What will happen to equipment plugged into red sockets?", "skill": "detail", "answer": "It will lose power briefly at two points.", "wrong": ["It will run without any interruption.", "It will be without power for three hours.", "It will be switched off by control room staff."], "why": "There are fifteen seconds of darkness at the beginning and the end, and red sockets have power between them.", "d": 4},
+     {"q": "A researcher hears an alarm at 7:30 on Sunday. What should the researcher do?", "skill": "context", "answer": "Take no action", "wrong": ["Call extension 4410", "Leave by the elevator", "Unplug the freezers"], "why": "Alarms before 9:15 are part of the test.", "d": 3},
+     {"q": "Why is separate advice given about computers?", "skill": "inference", "answer": "A gap of a few seconds could harm them or their data.", "wrong": ["They use more electricity than the generators can supply.", "They are needed in order to control the backup generators.", "They have plugs that do not fit into the red sockets."], "why": "The notice says that computers \"dislike even a short interruption\", so they should be off whichever socket is used.", "d": 3}
+    ]}
+  ],
+  "academic": [
+   {"title": "When Failure Travels", "subject": "Engineering",
+    "text": "On an August afternoon in 2003, a power line in Ohio sagged in the heat, touched a tree and shut down. Such events are routine. Electricity simply takes other paths. That day, however, a software fault had silenced the alarms in a control room, and nobody noticed that the neighboring lines were now carrying more than they should. They too grew hot, sagged and disconnected. Within hours, some fifty million people in the United States and Canada had lost power.\n\nEngineers call this a cascading failure. Its essential feature is that the load carried by a failed part does not vanish; it is passed on to the survivors, which then become more likely to fail in turn. A chain breaks at its weakest link, but a cascade can destroy links that were perfectly sound. The pattern is not confined to electricity. When one bank sells its assets in a hurry, prices drop, and other banks that hold the same assets are weakened through no fault of their own.\n\nThe obvious remedy is to connect everything more thoroughly, so that no single loss matters. Up to a point this works, since a denser network offers more alternative routes. But each connection is also a road along which trouble can travel, and a disturbance that would once have remained local may reach a distant region. Designers have therefore come to value the ability to disconnect. If a grid can split quickly into islands, each balancing its own supply and demand, some areas may go dark while the rest carry on. A well-designed system, in this view, is not one that never fails, but one that fails in small pieces.",
+    "questions": [
+     {"q": "What is the passage mainly about?", "skill": "main_idea", "answer": "How failures spread through networks and how the damage can be contained", "wrong": ["How a software fault was discovered after a blackout in North America", "How banks and power companies cooperate to prevent a shared crisis", "How power lines can be redesigned so that they never touch any trees"], "why": "The passage uses the 2003 blackout to explain cascades, then discusses connection and controlled separation as responses.", "d": 3},
+     {"q": "How does the author organize the discussion of cascading failure?", "skill": "organisation", "answer": "An event is narrated, its general mechanism is explained, and remedies are weighed.", "wrong": ["A theory is stated, objections to it are listed, and a new theory takes its place.", "Two accidents are compared, their causes are ranked, and one is judged more serious.", "A technical term is defined, its history is traced, and its misuse is criticized."], "why": "The paragraphs move from the Ohio event, to the essential feature of cascades, to the merits and risks of connecting or disconnecting.", "d": 4},
+     {"q": "What distinguishes a cascade from the breaking of a chain?", "skill": "relationship", "answer": "A cascade can bring down parts that had no defect.", "wrong": ["A cascade begins at the strongest point in a system.", "A cascade happens only in electrical equipment.", "A cascade stops as soon as one part has failed."], "why": "The author says a chain breaks at its weakest link, but a cascade can destroy links that were perfectly sound.", "d": 4},
+     {"q": "Why does the author mention banks?", "skill": "purpose", "answer": "To show that the same process occurs in other systems", "wrong": ["To explain who paid for the damage caused by the blackout", "To suggest that power companies are financially weak", "To contrast careless institutions with careful engineers"], "why": "The example follows the statement that the pattern is not confined to electricity.", "d": 3},
+     {"q": "What does the author suggest about adding connections to a network?", "skill": "inference", "answer": "It protects against some failures while making others more far-reaching.", "wrong": ["It is a waste of money unless every part of the network is renewed.", "It is the surest way to keep a disturbance within a single region.", "It has been abandoned by engineers since the blackout of 2003."], "why": "A denser network offers alternative routes, but each connection is also a road along which trouble can travel.", "d": 4}
+    ]},
+   {"title": "Organizations Made Overnight", "subject": "Sociology",
+    "text": "Films about disasters love a crowd in panic. Researchers who have interviewed survivors since the middle of the twentieth century describe something else. Panic is uncommon; most people act sensibly, help those nearby and, within hours, begin to organize. [A] Kitchens appear in school halls, and strangers with trucks agree on who will carry what.\n\nSociologists have proposed a simple scheme to describe such activity. It asks two questions: are the group's tasks the ones it normally performs, and does it keep its usual structure? [B] A fire department has familiar tasks and a familiar structure. A construction company that clears roads keeps its structure but takes on an unfamiliar task. A relief charity whose small staff is joined by hundreds of volunteers does its usual work with a new structure. [C] It has no office, no history and often no name, and it exists because someone saw a need that nobody was meeting.\n\nOfficials are often uneasy about these improvised groups, which hold no license and answer to no one. The worry is not baseless, for well-meaning amateurs may enter unsafe buildings or duplicate one another's efforts. [D] Yet attempts to replace improvisation with strict command tend to disappoint, since no plan foresees every need, and local people often learn of a problem long before headquarters does. The more promising course is to treat such groups as partners: to give them information, a contact person and a few firm safety rules. Many will dissolve once ordinary services return. That, too, is a sign of success rather than failure, for an organization that was invented to fill a gap has no reason to outlive it.",
+    "questions": [
+     {"q": "Where would the following sentence best fit in the passage? \"The fourth type, in which both the tasks and the structure are new, is the most intriguing.\"", "skill": "insertion", "answer": "[C]", "wrong": ["[A]", "[B]", "[D]"], "why": "Three combinations have just been described, and the following \"It has no office\" needs the fourth, wholly new type as its reference.", "d": 4},
+     {"q": "Why does the author mention films?", "skill": "purpose", "answer": "To introduce a popular belief that research does not support", "wrong": ["To show how survivors remember the events they lived through", "To explain why officials have little trust in improvised groups", "To give an example of how volunteers are recruited in a crisis"], "why": "Films show panic, but researchers find that panic is uncommon.", "d": 3},
+     {"q": "According to the scheme described, what is true of a construction company that clears roads after a disaster?", "skill": "detail", "answer": "It does unfamiliar work with its normal organization.", "wrong": ["It does its normal work with many new members.", "It gives up its organization to join the authorities.", "It does familiar work in an unfamiliar location."], "why": "The company \"keeps its structure but takes on an unfamiliar task\".", "d": 3},
+     {"q": "The word \"baseless\" in the passage is closest in meaning to", "skill": "vocabulary", "answer": "unjustified", "wrong": ["unselfish", "unnoticed", "unlimited"], "why": "A worry that is not baseless has good reasons, which the sentence goes on to give.", "d": 3},
+     {"q": "What does the author think about improvised groups that disappear after a disaster?", "skill": "attitude", "answer": "Their disappearance shows that their purpose has been fulfilled.", "wrong": ["Their members should be given jobs by the regular services.", "Their knowledge is lost because officials failed to record it.", "Their short life proves that they were not properly organized."], "why": "The author calls it a sign of success, since a group invented to fill a gap has no reason to outlive it.", "d": 4}
+    ]}
+  ]
+ },
+ "lower": {
+  "completeWords": [
+   {"title": "How Ants Choose a Home", "subject": "Biology", "d": 3,
+    "text": "Some small ants live inside hollow nuts or narrow cracks in rock. When their nest breaks, they must find a new home quickly. A few ants leave to search the area. An ant that finds a good place returns and leads another ant there. If the place is poor, she waits longer before she tells anyone. As a result, more ants gather at the better site. Once enough of them have met there, the whole colony begins to move. No single ant makes the decision, but the group usually chooses well."}
+  ],
+  "dailyLife": [
+   {"kind": "Message", "title": "Flour delivery problem", "text": "To: Kitchen team\nFrom: Rosalind\nSent: Monday, 7:05 a.m.\n\nMorning, all. Our flour supplier called: their mill has flooded and there will be no delivery this week. Here is the plan.\n\n1. We have enough flour for bread until Wednesday night.\n2. Please don't make any cakes today or tomorrow. Bread comes first.\n3. Anton is driving to the wholesale market on Wednesday morning. Tell him by Tuesday noon if you need anything else from there.\n4. I've asked a second mill for prices. If they are fair, we'll buy from both mills in future, so that this doesn't happen again.\n\nIf customers ask about cakes, say they'll be back on Thursday. Thanks for staying calm!\n\nRosalind",
+    "questions": [
+     {"q": "Why will the bakery not make cakes on Monday?", "skill": "detail", "answer": "To save flour for bread", "wrong": ["To clean up after a flood", "To let the staff go home", "To try some new recipes"], "why": "There is no delivery this week, and Rosalind writes that bread comes first.", "d": 2},
+     {"q": "Why does Rosalind want to buy from two mills in future?", "skill": "inference", "answer": "One can still deliver if the other has a problem.", "wrong": ["Two mills together will charge a lower price.", "The second mill is closer to the wholesale market.", "The bakery is going to sell more cakes than before."], "why": "She wants to make sure that losing one supplier does not stop deliveries again.", "d": 2}
+    ]},
+   {"kind": "Course message", "title": "Briefing for Friday's simulation", "text": "MGT 240 - Managing in a Crisis\nPosted by Dr. Kaplan, Tuesday\n\nOn Friday you will run an airport for two hours. It isn't a real one, of course, but it will feel busy!\n\nBefore class\n- Read your role card (sent to you today). Please don't show it to other students, because some cards contain secrets.\n- Charge your phone. All messages will come by text.\n\nIn class\n- Teams of six, Room 118, 1:00 p.m. sharp. We cannot let anyone in after we start.\n- There will be a storm, a sick passenger and at least one surprise.\n\nAfter class\n- Write one page about a decision you would change. You will be graded on this page, not on how well your airport did.",
+    "questions": [
+     {"q": "Why should students keep their role cards private?", "skill": "detail", "answer": "Some of the information is secret.", "wrong": ["The cards are used for the grades.", "The cards contain phone numbers.", "Some students have no card yet."], "why": "Dr. Kaplan asks students not to show the cards because some contain secrets.", "d": 2},
+     {"q": "What will happen to a student who comes at 1:15?", "skill": "inference", "answer": "The student will not be able to take part.", "wrong": ["The student will be given a harder role.", "The student will join a team of five people.", "The student will have to write an extra page."], "why": "The class starts at 1:00 sharp, and nobody can be let in after the start.", "d": 2},
+     {"q": "What will be graded?", "skill": "detail", "answer": "A short text about a decision", "wrong": ["The success of each airport", "The speed of the text messages", "The work done as a team of six"], "why": "Students are graded on the page they write, not on how well the airport did.", "d": 2}
+    ]}
+  ]
+ },
+ "upper": {
+  "completeWords": [
+   {"title": "The Price of Efficiency", "subject": "Business", "d": 5,
+    "text": "An efficient company and a resilient one are not necessarily the same. Efficiency means removing whatever appears to be unused, from spare machines to extra staff. In stable conditions this strategy lowers costs and pleases investors. Resilience, by contrast, depends on precisely those reserves, because they allow a firm to absorb a shock while it adapts. The difficulty is that the benefits of spare capacity remain invisible until a crisis occurs, whereas its expense appears in every annual report. Managers are therefore tempted to treat good fortune as proof of good planning."}
+  ],
+  "academic": [
+   {"title": "Just in Time, Reconsidered", "subject": "Business",
+    "text": "In the decades after the Second World War, the Japanese carmaker Toyota lacked the space and the capital to imitate American mass production. It turned scarcity into method. Parts were to arrive at each station only when they were needed, and in the quantity needed. The savings on storage were welcome, but they were never the whole point. A large stock conceals trouble: if a machine makes faulty parts, a full warehouse allows the line to run on, and the cause goes unexamined. Remove the stock, and every defect announces itself at once.\n\nAs the approach spread around the world, this second purpose was frequently forgotten. Many firms adopted the low inventories without the patient relationships, nearby suppliers and habits of problem solving that had made them safe. Stretched across oceans, a system intended to expose small problems became vulnerable to large ones. The shortages that followed the outbreak of the pandemic in 2020 led commentators to announce the death of just in time.\n\nThe obituary was premature. After the earthquake and tsunami of 2011 had cut off supplies, Toyota itself examined its network and identified components that would be slow to replace, semiconductors among them. For these it asked suppliers to hold several months of stock; for the rest, it carried on as before. When chips became scarce a decade later, the company initially suffered less than many of its rivals. The lesson is less dramatic than a return to full warehouses. Inventory is a form of insurance, and nobody insures everything. What matters is knowing which absence would stop the line, and that knowledge must be renewed, because the critical part of today may be the commodity of tomorrow.",
+    "questions": [
+     {"q": "According to the passage, why can a large stock of parts be harmful?", "skill": "detail", "answer": "It allows the causes of defects to go unnoticed.", "wrong": ["It makes a firm depend on suppliers that are far away.", "It becomes worthless when the design of a car changes.", "It encourages workers to use more parts than are needed."], "why": "The first paragraph says a full warehouse lets the line run on while the cause of faulty parts goes unexamined.", "d": 4},
+     {"q": "What does the author suggest about firms that copied just-in-time production?", "skill": "inference", "answer": "Many took over the visible practice but not the conditions behind it.", "wrong": ["Many adopted it only after the shortages of 2020 had begun.", "Many abandoned it because their workers found it too demanding.", "Many improved it by finding suppliers in a wider range of countries."], "why": "They adopted low inventories without the relationships, nearby suppliers and habits that had made them safe.", "d": 4},
+     {"q": "What does the author mean by \"The obituary was premature\"?", "skill": "context", "answer": "It was wrong to claim that the method had come to an end.", "wrong": ["The pandemic had caused fewer shortages than people believed.", "The method had already been replaced before the year 2020.", "The founders of the method had been criticized unfairly."], "why": "\"Obituary\" picks up the announced \"death of just in time\", which the Toyota example goes on to contradict.", "d": 4},
+     {"q": "How did Toyota respond to the disaster of 2011?", "skill": "relationship", "answer": "It built up reserves of selected parts while keeping its general method.", "wrong": ["It moved the production of semiconductors into its own factories.", "It replaced its older suppliers with companies in other countries.", "It increased its stocks of every component by the same proportion."], "why": "It asked suppliers to hold months of stock for components slow to replace and carried on as before with the rest.", "d": 4},
+     {"q": "Why does the author compare inventory to insurance?", "skill": "purpose", "answer": "To argue that reserves should be chosen selectively", "wrong": ["To argue that storing parts is always too expensive", "To show that firms cannot predict natural disasters", "To suggest that insurers should cover supply problems"], "why": "The comparison is followed by \"nobody insures everything\" and the advice to know which absence would stop the line.", "d": 5}
+    ]}
+  ]
+ }
+},
+"listening": {
+ "router": {
+  "respond": [
+   {"say": "The bridge model held twice the weight we'd calculated.", "answer": "Then I'd check the calculation again.", "wrong": ["Yes, I've lost a little weight.", "We held it in the main hall.", "It's twice a week, on Mondays."], "why": "A result so far from the prediction suggests that the calculation may be wrong.", "d": 4},
+   {"say": "How come the radio station's off the air?", "answer": "They're replacing the transmitter today.", "wrong": ["It came with a set of batteries.", "I listen to it on my way to work.", "The air's much fresher up here."], "why": "\"How come\" asks for a reason, and the reply provides one.", "d": 3},
+   {"say": "Can I still get a refund if I cancel tonight?", "answer": "Only if it's before midnight.", "wrong": ["I got back late last night.", "Yes, it was great fun.", "The concert was excellent."], "why": "The reply states the condition for getting the money back.", "d": 2},
+   {"say": "I don't suppose you kept the instructions for this tent?", "answer": "They're printed inside the bag.", "wrong": ["Yes, I suppose it's rather intense.", "I kept the dog outside all night.", "She instructs beginners on Tuesdays."], "why": "The speaker is looking for the instructions, and the reply says where they are.", "d": 4},
+   {"say": "We could always postpone the interviews until after the storm.", "answer": "And lose the room we've booked? I'd rather not.", "wrong": ["No, the interview was in the local paper.", "I always bring an umbrella with me.", "It's in the post, so it'll come tomorrow."], "why": "The reply rejects the suggestion by naming its cost.", "d": 4},
+   {"say": "Whose turn is it to present the case study?", "answer": "Ours, I'm afraid.", "wrong": ["At the next corner.", "In about ten days.", "It's a leather case."], "why": "\"Whose turn\" asks for a person or group, and the reply admits that it is the speakers'.", "d": 2},
+   {"say": "That was the third fire alarm this week.", "answer": "No wonder nobody's hurrying anymore.", "wrong": ["The third one's the best of all.", "I set mine for half past six.", "They fired two of the managers."], "why": "The reply draws a consequence: repeated alarms make people stop reacting.", "d": 4},
+   {"say": "What made you switch from physics to sociology?", "answer": "A summer job in a refugee center.", "wrong": ["The switch is next to the window.", "It's made of recycled plastic.", "Two years ago, in September."], "why": "The question asks for the cause of the change, and the reply names an experience.", "d": 3},
+   {"say": "Hasn't the courier been yet?", "answer": "He rang to say he's stuck in traffic.", "wrong": ["No, I've never been to Korea.", "It's a very courageous decision.", "I bought the ring in an antique store."], "why": "The reply explains why the courier has not arrived.", "d": 3},
+   {"say": "You might want to save your work every few minutes.", "answer": "Why, is the system unstable?", "wrong": ["No, I work every other weekend.", "I've saved about half of the money.", "It takes a few minutes on foot."], "why": "The advice hints at a risk, and the reply asks whether there is one.", "d": 4},
+   {"say": "Did you end up getting a place on the first-aid course?", "answer": "I'm first on the waiting list.", "wrong": ["Yes, the course ends in a park.", "I finished in second place.", "It's a nice place for a picnic."], "why": "Being on the waiting list means that the speaker has not got a place yet.", "d": 3},
+   {"say": "Everybody's blaming the software for the missing orders.", "answer": "Well, somebody typed them in.", "wrong": ["I prefer a softer pillow, thanks.", "I'd like to order the soup, please.", "We missed you at the party, too."], "why": "The reply suggests indirectly that a person, not the software, may be at fault.", "d": 5}
+  ],
+  "conversations": [
+   {"title": "The load on the footbridge", "setting": "Listen to a conversation between a student and a professor.",
+    "speakers": [{"name": "Ayaan", "role": "student", "voice": "M"}, {"name": "Professor Duarte", "role": "civil engineering professor", "voice": "F"}],
+    "lines": [
+     ["Professor Duarte", "Your footbridge is elegant, Ayaan. I'd just like to know who's walking on it."],
+     ["Ayaan", "People? I used the standard figure from the code for a crowd standing still. Shoulder to shoulder, the worst case."],
+     ["Professor Duarte", "Standing still. And where's this bridge going to be?"],
+     ["Ayaan", "Between the stadium and the... oh. They won't be standing still, will they?"],
+     ["Professor Duarte", "Not after a match. And people who feel a bridge sway tend to fall into step with it, which makes it sway more."],
+     ["Ayaan", "So it might be strong enough and still be a bad bridge."],
+     ["Professor Duarte", "Strong enough not to fall, yes. But nobody would cross it twice."],
+     ["Ayaan", "Should I make the deck thicker, then?"],
+     ["Professor Duarte", "That's one way, and an expensive one. First find out how fast it naturally sways. If that's close to walking pace, look at dampers, a bit like the shock absorbers in a car."],
+     ["Ayaan", "All right. I'll run the numbers before I touch the drawing."]
+    ],
+    "questions": [
+     {"q": "What was the problem with the student's assumption?", "skill": "main_idea", "answer": "It ignored the effect of a moving crowd.", "wrong": ["It underestimated the size of the crowd.", "It used a figure that was out of date.", "It placed the bridge in the wrong location."], "why": "He assumed people standing still, although fans leaving a stadium would be walking and could make the bridge sway.", "d": 3},
+     {"q": "What will the student do first?", "skill": "prediction", "answer": "Calculate how the bridge moves", "wrong": ["Make the deck of the bridge thicker", "Add dampers to the current drawing", "Count the visitors at the stadium"], "why": "The professor tells him to find out how fast it naturally sways, and he says he will run the numbers first.", "d": 3}
+    ]},
+   {"title": "The airport game", "setting": "Listen to a conversation between two students after a class.",
+    "speakers": [{"name": "Greta", "role": "student", "voice": "F"}, {"name": "Tendai", "role": "student", "voice": "M"}],
+    "lines": [
+     ["Greta", "Well, that was a disaster. We had planes circling for forty minutes!"],
+     ["Tendai", "Pretend planes, Greta. But yeah, not our finest hour. Where did it go wrong, do you think?"],
+     ["Greta", "When the storm came in. Everybody was texting me at once, and I answered them in the order they arrived."],
+     ["Tendai", "So the lost suitcase got an answer before the runway did."],
+     ["Greta", "Exactly! And the funny thing is, I knew the runway message mattered. I just hadn't seen it. It was number fourteen."],
+     ["Tendai", "I should've walked over and told you. I sat there thinking, \"She must've read it by now.\""],
+     ["Greta", "Maybe that's what I'll write about. Not the storm, but the fact that every message looked the same."],
+     ["Tendai", "You could suggest a code word. Say \"red,\" and it goes to the top."],
+     ["Greta", "Ooh, I like that. Can I steal it?"],
+     ["Tendai", "Go on. I'm writing about sitting still."]
+    ],
+    "questions": [
+     {"q": "Why was the runway problem dealt with too late?", "skill": "detail", "answer": "The message was hidden among less important ones.", "wrong": ["The message was sent to the wrong member of the team.", "The woman did not think that the message was urgent.", "The storm interrupted the text messages for a while."], "why": "She answered messages in the order they came, and the runway message was number fourteen.", "d": 3},
+     {"q": "What does the man regret?", "skill": "inference", "answer": "He assumed that the woman already knew.", "wrong": ["He sent the woman too many messages.", "He forgot what the code word meant.", "He left his seat during the exercise."], "why": "He says he should have walked over, but he sat there thinking she must have read it.", "d": 4}
+    ]},
+   {"title": "A flooded flat", "setting": "Listen to a conversation between a student and an emergency funds officer.",
+    "speakers": [{"name": "Officer", "role": "emergency funds officer", "voice": "M"}, {"name": "Ximena", "role": "student", "voice": "F"}],
+    "lines": [
+     ["Officer", "Take a seat. I've got your application here. A burst pipe, was it?"],
+     ["Ximena", "Yes, on Saturday night. My bed's ruined, and so is my laptop. I've asked for seven hundred dollars."],
+     ["Officer", "I'm sorry, that's rotten luck. Now, anything over four hundred has to go to the panel, and they don't meet until Thursday week."],
+     ["Ximena", "That's twelve days! I'm sleeping on a friend's sofa, and I've got an essay due."],
+     ["Officer", "I know. So here's what I'd suggest. I can approve up to four hundred myself, today. What do you need most?"],
+     ["Ximena", "The laptop. Though I suppose the landlord ought to pay for the bed, if it was his pipe."],
+     ["Officer", "He may well have to. The legal advice center next door can tell you. It's free."],
+     ["Ximena", "So I'd change the form to four hundred, just for the laptop?"],
+     ["Officer", "That's right. And we lend out laptops as well, so you won't have to write that essay by hand while you're shopping."],
+     ["Ximena", "Oh, that's a huge relief."]
+    ],
+    "questions": [
+     {"q": "Why does the officer suggest a smaller request?", "skill": "function", "answer": "It can be approved without waiting for a meeting.", "wrong": ["It is all that the fund can afford this month.", "It is more likely to be accepted by the panel.", "It covers the full cost of both ruined items."], "why": "The officer can approve up to four hundred dollars the same day, while larger sums must wait for the panel.", "d": 3},
+     {"q": "Why might the student visit the legal advice center?", "skill": "inference", "answer": "To find out whether the landlord must replace the bed", "wrong": ["To ask for help with an essay that is due very soon", "To borrow a laptop until she is able to buy a new one", "To complain about the time the panel takes to decide"], "why": "The officer says that the landlord may have to pay for the bed and that the center can tell her.", "d": 3}
+    ]}
+  ],
+  "announcements": [
+   {"title": "Generator test reminder", "setting": "Listen to an announcement in a university building.", "voice": "M",
+    "text": "Attention, please, everyone in the Science Center. The generator test planned for this coming Sunday has been moved back by one week, to the fourteenth, because a replacement part hasn't arrived. The hours stay the same: six to nine in the morning. If you've already moved your samples to a red socket, there's no harm in leaving them there. But if you've canceled a Sunday booking on one of the microscopes, you can have it back; just call the front desk before five today. We know that some of you had arranged to come in and keep an eye on your freezers, and we're sorry to have spoiled two weekends instead of one. An updated notice is on every floor.",
+    "questions": [
+     {"q": "What is the main purpose of the announcement?", "skill": "purpose", "answer": "To inform people that a test has been delayed", "wrong": ["To ask people to move their samples to red sockets", "To warn people that a generator has been damaged", "To invite people to book time on the microscopes"], "why": "The generator test has been moved back by one week because a part has not arrived.", "d": 2},
+     {"q": "Why might someone call the front desk today?", "skill": "detail", "answer": "To recover a canceled reservation", "wrong": ["To report a problem with a freezer", "To offer help on the day of the test", "To ask for a copy of the new notice"], "why": "People who canceled a microscope booking for Sunday can have it back by calling before five.", "d": 3}
+    ]},
+   {"title": "Emergency text alerts", "setting": "Listen to an announcement from a campus safety office.", "voice": "F",
+    "text": "Good afternoon from Campus Safety. On Wednesday at noon we'll be testing our new text alert system. Every student and member of staff should receive one short message, and it'll begin with the word \"test,\" so please don't leave the building! What we'd like to know is who doesn't get it. If nothing's reached you by a quarter past twelve, the phone number we have for you is probably out of date, and you can correct it yourself on your student account. Please don't reply to the message, because nobody reads the replies. And one thing people often ask: no, we won't use this system for news, sports results or parking. You'll hear from us only when there's something you need to act on.",
+    "questions": [
+     {"q": "Who does the office want to take action after the test?", "skill": "detail", "answer": "People who do not receive a message", "wrong": ["People who receive the message twice", "People who are in a building at noon", "People who have questions about parking"], "why": "Anyone who has received nothing by a quarter past twelve should correct the phone number in their account.", "d": 3},
+     {"q": "Why does the speaker mention sports results?", "skill": "function", "answer": "To stress that the system is for urgent matters only", "wrong": ["To give an example of a message sent during the test", "To explain why many students ignored earlier alerts", "To tell listeners where they can find campus news"], "why": "People will hear from the office only when there is something they need to act on.", "d": 3}
+    ]}
+  ],
+  "talks": [
+   {"title": "Slime molds", "subject": "Biology", "voice": "F",
+    "text": "I'd like to introduce you to an organism that has no brain, no nerves, nothing but one giant cell, and that can find its way through a maze. It's a slime mold called Physarum, and it looks like a splash of yellow paint. In a well-known experiment, researchers in Japan let it grow until it filled a small maze, and then put food at the entrance and the exit. Over several hours, it pulled back from all the dead ends and the longer routes, until a single thick tube was left, running along the shortest path. How? The body is a network of tubes, with fluid pulsing back and forth inside. Where a lot of fluid flows, the tube gets wider. Where little flows, it shrinks. And a wider tube carries still more. So useful connections reinforce themselves and useless ones fade. It's rather like people crossing a field: the more feet use a path, the clearer it becomes. Later, a team arranged oat flakes in the pattern of the cities around Tokyo, and the slime mold connected them with a network remarkably like the real railway system. Now, please be careful with the word \"intelligent.\" It hasn't got a map, and it doesn't compare routes in its head, since it hasn't got a head. Every part responds only to what's happening right there. What I find so instructive is that good solutions can come out of simple local rules. Engineers have taken the hint, and some of them use mathematical versions of those rules to design networks of their own.",
+    "questions": [
+     {"q": "What is the talk mainly about?", "skill": "main_idea", "answer": "How a simple organism solves problems through local responses", "wrong": ["How a simple organism developed a primitive form of memory", "How scientists designed a railway with help from a computer", "How organisms without a brain compete with others for food"], "why": "The professor explains how flow in the tubes, a local rule, leads to a good overall solution.", "d": 3},
+     {"q": "What happens to a tube that carries a great deal of fluid?", "skill": "detail", "answer": "It becomes wider and carries even more.", "wrong": ["It divides into several smaller branches.", "It pulls back until the pressure falls.", "It turns yellow and gradually hardens."], "why": "Where a lot of fluid flows the tube widens, and a wider tube carries still more.", "d": 3},
+     {"q": "Why does the professor mention people crossing a field?", "skill": "function", "answer": "To make a process easier to picture", "wrong": ["To describe where the organism is found", "To show that humans choose better routes", "To introduce a different experiment"], "why": "The path that becomes clearer with use illustrates how busy tubes reinforce themselves.", "d": 3},
+     {"q": "What does the professor imply about calling the slime mold intelligent?", "skill": "attitude", "answer": "It could mislead people about how the organism works.", "wrong": ["It is justified by the results of the maze experiment.", "It is a mistake that only non-scientists would make.", "It will become accurate once more research is done."], "why": "She urges care with the word because the organism has no map and does not compare routes.", "d": 4}
+    ]},
+   {"title": "The Swiss cheese model", "subject": "Engineering", "voice": "M",
+    "text": "If one safeguard is good, two must be better, and three better still. That's the principle of redundancy, and airliners depend on it: they carry several hydraulic systems, so that losing one is an inconvenience, not a catastrophe. The psychologist James Reason gave us a memorable picture of this. Imagine slices of Swiss cheese standing in a row. Each slice is a layer of defense, such as an alarm, a checklist or a trained operator. And each has holes, because nothing's perfect. An accident happens only when the holes line up and a hazard passes straight through all of them. Notice what this does to the question of blame. The person who made the last mistake is merely the last slice. There may have been a badly written manual, a missed inspection, a tired night shift, all of them sitting there quietly for months. Now for the difficulty. The arithmetic of redundancy looks wonderful. If each of two pumps fails once in a thousand days, both should fail together only once in a million. But that's true only if they're independent. Put both pumps in the same basement, and a single flood will take out the pair. We call that a common cause failure, and it's a great deal more frequent than the simple arithmetic promises. There's a human version, too. When two inspectors know that the other one's going to check the same bolt, each may look a little less carefully. So don't just count the slices. Ask whether they're really different: different designs, different places, different people.",
+    "questions": [
+     {"q": "In the model described, what do the holes represent?", "skill": "detail", "answer": "Weaknesses found in every layer of protection", "wrong": ["Accidents that have happened in the past", "Safeguards that have been removed to save money", "Mistakes made by the last person in a chain"], "why": "Each slice is a layer of defense, and each has holes because nothing is perfect.", "d": 3},
+     {"q": "What does the speaker suggest about blaming the last person who made a mistake?", "skill": "inference", "answer": "It overlooks problems that existed long before.", "wrong": ["It encourages other workers to be more careful.", "It is reasonable when a checklist was available.", "It is common only in the airline industry."], "why": "He calls that person \"merely the last slice\" and lists hidden problems that had been present for months.", "d": 4},
+     {"q": "Why does the speaker mention two pumps in the same basement?", "skill": "purpose", "answer": "To show how backups can fail for the same reason", "wrong": ["To show that pumps are less reliable than alarms", "To show how the risk of a flood can be calculated", "To show that a third pump would solve the problem"], "why": "A single flood would take out both pumps, which makes it a common cause failure.", "d": 3},
+     {"q": "What happens when two inspectors rely on each other?", "skill": "relationship", "answer": "Both may do their work less thoroughly.", "wrong": ["They may disagree about who is responsible.", "They may find twice as many loose bolts.", "They may refuse to check the same bolt."], "why": "Knowing that someone else will check, each may look a little less carefully.", "d": 3}
+    ]}
+  ]
+ },
+ "lower": {
+  "respond": [
+   {"say": "The lights in the kitchen have gone out again.", "answer": "I'll get a flashlight.", "wrong": ["It's a very light meal.", "We go out on Fridays.", "The kitchen's painted green."], "why": "The reply is a practical response to the lack of light.", "d": 1},
+   {"say": "Which bus goes to the hospital?", "answer": "The number twelve, I think.", "wrong": ["Every fifteen minutes.", "She's a doctor there.", "It's two dollars fifty."], "why": "\"Which bus\" asks for the bus number.", "d": 1},
+   {"say": "I'm really nervous about tomorrow's interview.", "answer": "You'll do fine, you're well prepared.", "wrong": ["The view from there is wonderful.", "No, it was the day before yesterday.", "I'll introduce you to him tomorrow."], "why": "The reply encourages a person who is nervous.", "d": 1},
+   {"say": "Have you eaten yet, or shall I cook something?", "answer": "I had a sandwich on the train.", "wrong": ["She's a very good cook.", "It's in the oven at home.", "Yes, you should eat more fruit."], "why": "Saying that a sandwich was eaten answers the question and implies that cooking is not necessary.", "d": 2},
+   {"say": "How do I turn off this alarm?", "answer": "Press the gray button twice.", "wrong": ["At seven every morning.", "Turn left after the bank.", "It's louder than mine."], "why": "\"How\" asks for a method, and the reply explains it.", "d": 1},
+   {"say": "Can your brother drive us to the airport on Friday?", "answer": "He's working, but I can.", "wrong": ["Yes, he flew there last year.", "It's a long flight, isn't it?", "The airport has two terminals."], "why": "The brother is not free, so the speaker offers to drive instead.", "d": 2},
+   {"say": "This room is too small for thirty people.", "answer": "Is the hall free this afternoon?", "wrong": ["He's quite tall for his age.", "Thirty is a lot of money.", "I've known them since school."], "why": "The reply looks for a larger room, which would solve the problem.", "d": 2},
+   {"say": "When did you hear about the storm?", "answer": "This morning, on the radio.", "wrong": ["It's coming from the west.", "I can hear you very well.", "Close all of the windows."], "why": "\"When\" asks for a time, and the reply gives it.", "d": 1},
+   {"say": "Thanks for looking after my plants last week.", "answer": "No problem, it was easy.", "wrong": ["I'm looking for the post office.", "They look like tomatoes to me.", "After lunch, if that's all right."], "why": "The reply politely accepts the thanks.", "d": 1}
+  ],
+  "conversations": [
+   {"title": "A voice for the radio", "setting": "Listen to a conversation between a student and the manager of a campus radio station.",
+    "speakers": [{"name": "Manager", "role": "radio station manager", "voice": "F"}, {"name": "Lars", "role": "student", "voice": "M"}],
+    "lines": [
+     ["Lars", "Hi, I sent you an idea for a music show last month. I'm Lars."],
+     ["Manager", "Ah, yes, the jazz show! I liked it, but all our evening hours are full until spring."],
+     ["Lars", "Oh, that's a pity."],
+     ["Manager", "But we do need someone for the news at eight in the morning. It's only five minutes. Would you try it?"],
+     ["Lars", "I'm not really a morning person. And I've never read the news."],
+     ["Manager", "Everybody learns. You'd have a week of practice with Ines first. And people who read the news usually get the first free hour in the evening."],
+     ["Lars", "So I could still do my jazz show later?"],
+     ["Manager", "In April, probably."],
+     ["Lars", "Okay, then I'll buy a louder alarm clock. When do I start?"],
+     ["Manager", "Come on Monday at seven thirty. Bring some water, and wear quiet shoes. The microphone hears everything!"]
+    ],
+    "questions": [
+     {"q": "What does the manager want the student to do?", "skill": "main_idea", "answer": "Read the news in the morning", "wrong": ["Play jazz music in the evening", "Teach Ines how to read the news", "Send in another idea for a show"], "why": "The station needs someone for the five-minute news at eight in the morning.", "d": 2},
+     {"q": "Why does the student agree?", "skill": "inference", "answer": "It may help him get his own show.", "wrong": ["He likes to get up very early.", "He has read the news before.", "He needs money for a new clock."], "why": "News readers usually get the first free evening hour, so he could do the jazz show later.", "d": 2}
+    ]},
+   {"title": "Dinner in the dark", "setting": "Listen to a telephone conversation between two friends.",
+    "speakers": [{"name": "Wei", "role": "student", "voice": "M"}, {"name": "Sofia", "role": "student", "voice": "F"}],
+    "lines": [
+     ["Wei", "Sofia, it's Wei. I've got a problem with tonight. The power's gone off in our street!"],
+     ["Sofia", "Oh no! Have you started cooking?"],
+     ["Wei", "The rice is done, but the fish is still raw. And eight people are coming at seven."],
+     ["Sofia", "Do you know when it'll be back?"],
+     ["Wei", "The company says ten o'clock, maybe later."],
+     ["Sofia", "Well, we've got power here. Bring everything over, and we'll eat at my place."],
+     ["Wei", "Are you sure? You've only got four chairs."],
+     ["Sofia", "So people can sit on the floor. It'll be fun! Can you carry it all on your bike?"],
+     ["Wei", "No, but my neighbor has a car. I'll ask her. She was going to come anyway."],
+     ["Sofia", "Great. I'll write to the others and give them my address."]
+    ],
+    "questions": [
+     {"q": "What do the friends decide to do?", "skill": "main_idea", "answer": "Have the dinner in the woman's home", "wrong": ["Wait until the power comes back", "Eat cold food in the man's home", "Move the dinner to another day"], "why": "The woman has power and tells him to bring everything over so that they can eat at her place.", "d": 1},
+     {"q": "What will the man do next?", "skill": "prediction", "answer": "Speak to his neighbor", "wrong": ["Buy four more chairs", "Write to the guests", "Call the power company"], "why": "He cannot carry everything on his bike, so he will ask his neighbor, who has a car.", "d": 2}
+    ]}
+  ],
+  "announcements": [
+   {"title": "First-aid certificate", "setting": "Listen to an announcement at a sports center.", "voice": "F",
+    "text": "Hi there, everybody. Would you know what to do if a friend stopped breathing? Next Saturday you can learn. We're offering a one-day first-aid class here at the sports center, from nine until four, with an hour for lunch. The teacher, Mr. Banerjee, has worked on an ambulance for twenty years. You'll practice on plastic models, not on each other, so there's no need to be shy. At the end there's a short test, and if you pass, you'll get a certificate that's good for three years. The class costs fifteen dollars, but it's free for anyone who coaches one of our teams. Please sign up at the front desk by Thursday, and wear comfortable clothes.",
+    "questions": [
+     {"q": "Who can take the class without paying?", "skill": "detail", "answer": "People who coach a team at the center", "wrong": ["People who work on an ambulance", "People who sign up before Thursday", "People who already have a certificate"], "why": "The class costs fifteen dollars, but it is free for anyone who coaches one of the teams.", "d": 2},
+     {"q": "What will people do in the class?", "skill": "detail", "answer": "Practice on plastic models", "wrong": ["Visit a hospital", "Practice on their friends", "Ride in an ambulance"], "why": "The speaker says participants will practice on plastic models, not on each other.", "d": 1}
+    ]},
+   {"title": "Radio drama auditions", "setting": "Listen to an announcement on a campus radio station.", "voice": "M",
+    "text": "You're listening to Campus Radio, and we need your voice! This spring we're making a drama in six parts about a lighthouse, a storm and a very strange telephone call. We're looking for five actors, and also for two people to make the sounds: rain, footsteps, breaking glass, that kind of thing. You don't have to learn any lines, because on the radio you can read them. Auditions are on Tuesday and Wednesday evening, from six to eight, in Studio Two. Just come along, and we'll give you a page to read. If you want to make sounds instead, bring something from your kitchen that makes an interesting noise. We'll call everyone by the weekend.",
+    "questions": [
+     {"q": "Why do the actors not need to learn their lines?", "skill": "detail", "answer": "They can read them during the show.", "wrong": ["They will speak only a few words.", "They can make up their own words.", "They will learn them in the studio."], "why": "The speaker says that on the radio you can read the lines.", "d": 1},
+     {"q": "What should people who want to make sounds bring?", "skill": "detail", "answer": "An object that makes a noise", "wrong": ["A recording of a storm", "A page they have written", "A list of kitchen tools"], "why": "They should bring something from the kitchen that makes an interesting noise.", "d": 2}
+    ]}
+  ]
+ },
+ "upper": {
+  "respond": [
+   {"say": "I gather the backup server was in the same room as the main one.", "answer": "Yes, and so was the water.", "wrong": ["No, they gather in the lobby.", "He's been serving since noon.", "There's room for two more."], "why": "The reply implies that one flood destroyed both servers, so the backup was useless.", "d": 5},
+   {"say": "Surely someone tested the plan before it was put into practice?", "answer": "You'd think so, wouldn't you?", "wrong": ["Yes, practice makes perfect.", "I'm sure I'll pass the test.", "Put it on the shelf, please."], "why": "The reply implies that, surprisingly, nobody had tested the plan.", "d": 5},
+   {"say": "If they cut our budget any further, we'll be running this lab on goodwill.", "answer": "I thought we already were.", "wrong": ["It's not much further from here.", "I'll run down and get you some.", "We could cut it in half, then."], "why": "The reply agrees humorously that money is already so short that the lab depends on goodwill.", "d": 5}
+  ],
+  "conversations": [
+   {"title": "Getting inside", "setting": "Listen to a conversation between a student and a professor.",
+    "speakers": [{"name": "Ruth", "role": "student", "voice": "F"}, {"name": "Professor Mbeki", "role": "sociology professor", "voice": "M"}],
+    "lines": [
+     ["Ruth", "I've got wonderful access for my study of the volunteer fire brigade, Professor Mbeki. My uncle's the captain."],
+     ["Professor Mbeki", "That'll open the door. I wonder what it'll close."],
+     ["Ruth", "You mean people won't talk to me?"],
+     ["Professor Mbeki", "Oh, they'll talk. They'll tell the captain's niece how well everything's run."],
+     ["Ruth", "Hmm. My first three interviews were rather cheerful, now you mention it."],
+     ["Professor Mbeki", "On the other hand, a stranger wouldn't know what to ask. You've been around that station since you were little."],
+     ["Ruth", "So should I find another brigade and start again?"],
+     ["Professor Mbeki", "I wouldn't throw it away. Do a second station where nobody knows you, and see whether the stories differ. Whatever you find, the difference is data."],
+     ["Ruth", "And I'd have to say in the thesis who my uncle is."],
+     ["Professor Mbeki", "On the first page of the methods chapter. Readers forgive a connection. What they don't forgive is finding out about it later."]
+    ],
+    "questions": [
+     {"q": "What concern does the professor raise?", "skill": "main_idea", "answer": "People may hide criticism because of the student's family tie.", "wrong": ["People may refuse to be interviewed by a relative of the captain.", "The student may know too little about how the brigade works.", "The student may be asked to share her results with her uncle."], "why": "He says that volunteers will tell the captain's niece how well everything is run.", "d": 4},
+     {"q": "What does the professor mean by \"the difference is data\"?", "skill": "function", "answer": "A contrast between the stations would itself be informative.", "wrong": ["The second station will give more accurate answers.", "Numbers are more convincing than personal stories.", "The first three interviews will have to be left out."], "why": "Comparing a station where she is known with one where she is not would show the effect of her position.", "d": 5}
+    ]},
+   {"title": "Does the model hold?", "setting": "Listen to a conversation between a student and a professor.",
+    "speakers": [{"name": "Ilya", "role": "student", "voice": "M"}, {"name": "Professor Castellano", "role": "operations professor", "voice": "F"}],
+    "lines": [
+     ["Professor Castellano", "So, your model of the clinic matches last year's waiting times almost perfectly."],
+     ["Ilya", "Within two minutes, on every single day. I was really pleased."],
+     ["Professor Castellano", "How did you choose the settings?"],
+     ["Ilya", "I adjusted them until the output agreed with the records from... last year. Hmm. That's a bit circular, isn't it?"],
+     ["Professor Castellano", "A bit. You've shown that it can be made to fit. You haven't shown that it can predict."],
+     ["Ilya", "Could I set it up using January to June, and then test it on July to December?"],
+     ["Professor Castellano", "Much better. Expect the match to get worse, and don't touch the settings when it does."],
+     ["Ilya", "There's one snag. In September they hired a third nurse."],
+     ["Professor Castellano", "That's not a snag, that's a gift. Add the nurse to the model, change nothing else, and see whether it gets the autumn right. If it does, the clinic might actually trust it when they're planning a fourth."],
+     ["Ilya", "I'd been thinking of leaving those months out!"]
+    ],
+    "questions": [
+     {"q": "What was the weakness of the student's original test?", "skill": "relationship", "answer": "The model was checked against the data used to adjust it.", "wrong": ["The records of the waiting times contained several errors.", "The model covered only the first six months of the year.", "The difference of two minutes was too large to be useful."], "why": "He adjusted the settings until they fit last year's records and then compared the model with the same records.", "d": 4},
+     {"q": "Why does the professor call the third nurse \"a gift\"?", "skill": "inference", "answer": "The change makes it possible to test the model's predictions.", "wrong": ["The clinic can now afford to pay for the student's research.", "The waiting times became shorter than they had been before.", "The new nurse can help the student to collect more records."], "why": "If the model gets the autumn right after adding only the nurse, it shows that it can predict the effect of a change.", "d": 5}
+    ]}
+  ],
+  "announcements": [
+   {"title": "Simulation lab assessment", "setting": "Listen to an announcement in a university class.", "voice": "F",
+    "text": "Before we go on, there's been a change to how the simulation lab is graded, and it's in response to your comments. Until now, sixty percent of the mark has depended on your team's result, and the rest on your individual report. Many of you felt that one unlucky storm could ruin a semester's work, and, looking at the figures, we agree. So, starting with the next exercise, those proportions will be reversed. The report becomes the larger part, and we'll be asking for more in return: not just what happened, but which signals you missed and what you'd do about them. The two exercises you've already completed won't be graded again, but whichever of them went worse for you will simply be dropped. The new marking guide goes online tonight.",
+    "questions": [
+     {"q": "What led to the change?", "skill": "relationship", "answer": "Students felt that luck had too much influence on their grades.", "wrong": ["Teachers noticed that some students did not help their teams.", "Teams were finishing the exercises much faster than expected.", "Reports had become too long for the teachers to grade carefully."], "why": "Students said one unlucky storm could ruin a semester's work, and the figures supported them.", "d": 4},
+     {"q": "What will happen to the two exercises already completed?", "skill": "detail", "answer": "Only the better of the two results will count.", "wrong": ["Both will be graded again with the new guide.", "Neither of them will affect the final grade.", "Each student will choose which one to repeat."], "why": "They will not be graded again, but the one that went worse will be dropped.", "d": 4}
+    ]}
+  ],
+  "talks": [
+   {"title": "Normal accidents", "subject": "Sociology", "voice": "M",
+    "text": "In nineteen eighty-four, the sociologist Charles Perrow published a book with a disturbing title: \"Normal Accidents.\" He didn't mean that accidents are frequent. He meant that in certain systems, they're built in. No amount of care will remove them. Perrow had studied the nuclear accident at Three Mile Island, and he asked what sort of system makes such an event possible. He came up with two properties. The first is interactive complexity: parts affect one another in ways that nobody planned and that operators can't see. The second is tight coupling: one thing follows another so quickly that there's no time to step in. Take a university. It's certainly complex, and odd things happen all the time, but it's loosely coupled. If a professor falls ill, the class is moved and life goes on. An assembly line is the opposite: tightly coupled, but simple enough that you can see at once what's gone wrong. It's when you have both that you should worry. And here's the uncomfortable part. The usual response to an accident is to add a safety device. But every device is another part, with interactions of its own, so you may be adding complexity in the name of safety. Now, not everybody accepts this. Another group of researchers looked at aircraft carriers and air traffic control, and found organizations that run dangerous operations for years with remarkably few accidents, thanks to constant training and a culture in which anybody can raise the alarm. Perrow's supporters answer that a good record so far isn't a guarantee. Personally, I think the two sides are asking different questions: one, whether failure can be ruled out; the other, how long it can be put off.",
+    "questions": [
+     {"q": "What does \"normal\" mean in the title of Perrow's book?", "skill": "detail", "answer": "Accidents are an unavoidable feature of some systems.", "wrong": ["Accidents happen more often than the public realizes.", "Accidents are usually caused by ordinary human errors.", "Accidents are quickly forgotten by most organizations."], "why": "The professor says Perrow did not mean frequent; he meant that accidents are built in to certain systems.", "d": 4},
+     {"q": "Why does the professor discuss a university?", "skill": "purpose", "answer": "To show that complexity alone does not make a system dangerous", "wrong": ["To show that tight coupling can be found in everyday institutions", "To show how a safety device may lead to unexpected interactions", "To show that professors are trained to respond to emergencies"], "why": "A university is complex but loosely coupled, so there is time to deal with problems.", "d": 5},
+     {"q": "According to the talk, why might a new safety device fail to make a system safer?", "skill": "relationship", "answer": "It introduces further interactions that may be hard to foresee.", "wrong": ["It makes the system so slow that operators stop using it.", "It costs money that should have been spent on training.", "It persuades the operators that they no longer need to be careful."], "why": "Every device is another part with interactions of its own, so it can add complexity.", "d": 4},
+     {"q": "What is the professor's view of the debate between the two groups?", "skill": "attitude", "answer": "They are not really addressing the same issue.", "wrong": ["Perrow's critics have proved that he was wrong.", "Neither group has studied enough organizations.", "Their disagreement will be settled by new data."], "why": "He says one side asks whether failure can be ruled out and the other how long it can be put off.", "d": 4}
+    ]},
+   {"title": "Queues and slack", "subject": "Business", "voice": "F",
+    "text": "A clinic manager once told me proudly that her doctors were busy a hundred percent of the time. I asked her how long the patients waited. She stopped smiling. You see, there's a relationship here that surprises nearly everyone. Suppose patients turn up at random, and some need five minutes and others need thirty. If the doctor's busy half the time, hardly anybody waits. Raise that to eighty percent, and there's a noticeable line. Now go from eighty to ninety. You'd expect it to get slightly worse. In the simplest textbook model, the line more than doubles. From ninety to ninety-five, it doubles again. And as you get close to a hundred, it grows without limit. Why? Because of variation. When three patients arrive together, the line can shrink again only during a quiet spell. If you've removed all the quiet spells, then every delay stays in the system and is handed on to the next person. Compare that with a factory where identical parts arrive exactly every six minutes. There, you really can run close to full capacity, because there are no surprises to absorb. So there are two cures for a long line. You can add slack, meaning time when somebody appears to be doing nothing. Or you can reduce the variation, for example by giving appointments, or by sending the quick cases to a separate desk. What you can't do is demand full use of every hour, promise short waits and leave the variation where it is. When I see an idle doctor, in other words, I don't see waste. I see the reason the next patient won't have to wait.",
+    "questions": [
+     {"q": "What is the main point of the talk?", "skill": "main_idea", "answer": "Some unused capacity is needed when demand is irregular.", "wrong": ["Clinics should be run in the same way as modern factories.", "Long lines are caused mainly by doctors who work too slowly.", "Appointments are the only effective way to shorten waiting times."], "why": "The professor shows that lines grow steeply near full use and that slack or less variation is required.", "d": 4},
+     {"q": "What happens to the line as the doctor's workload approaches one hundred percent?", "skill": "detail", "answer": "It grows more and more steeply.", "wrong": ["It grows by the same amount each time.", "It becomes stable at a high level.", "It shrinks because less time is lost."], "why": "The line more than doubles from eighty to ninety percent, doubles again by ninety-five and then grows without limit.", "d": 4},
+     {"q": "Why can the factory described run close to full capacity?", "skill": "relationship", "answer": "Its work arrives at regular times and in equal amounts.", "wrong": ["Its machines can work for longer than a human doctor.", "Its managers keep a large stock of finished parts ready.", "Its workers can be moved quickly from one task to another."], "why": "Identical parts arrive exactly every six minutes, so there are no surprises to absorb.", "d": 4},
+     {"q": "Why does the professor mention that the manager \"stopped smiling\"?", "skill": "function", "answer": "To suggest that the manager's success had a hidden cost", "wrong": ["To suggest that the manager was offended by a personal question", "To suggest that the manager had not told the truth about the doctors", "To suggest that the manager was planning to reduce the clinic's staff"], "why": "The question about waiting revealed that fully busy doctors meant long waits for patients.", "d": 4}
+    ]}
+  ]
+ }
+},
+"writing": {
+ "build": [
+  {"context": "Why are you still in the control room?", "chunks": ["I need to", "find out", "why the", "alarm", "did not", "sound"], "answer": "I need to find out why the alarm did not sound.", "alternatives": [], "why": "The embedded question keeps the order subject, auxiliary, verb: \"why the alarm did not sound\".", "d": 3},
+  {"context": "The power went off before we had finished.", "chunks": ["we would", "have lost", "everything", "if you", "had not", "saved", "the file"], "answer": "We would have lost everything if you had not saved the file.", "alternatives": ["If you had not saved the file, we would have lost everything."], "why": "An unreal past condition combines \"would have lost\" with \"had not saved\".", "d": 4},
+  {"context": "Did the officer say anything about my application?", "chunks": ["he said", "that", "it would", "be reviewed", "by", "the panel"], "extra": "review", "answer": "He said that it would be reviewed by the panel.", "alternatives": [], "why": "The application receives the action, so the reported clause needs the passive \"would be reviewed\".", "d": 3},
+  {"context": "How did the second team do in the simulation?", "chunks": ["they reacted", "much more", "calmly", "than", "we", "did"], "extra": "calm", "answer": "They reacted much more calmly than we did.", "alternatives": [], "why": "The adverb \"calmly\" describes \"reacted\", and \"than we did\" completes the comparison.", "d": 3},
+  {"context": "Is the shelter still open tonight?", "chunks": ["could you", "check", "whether", "they", "need any", "more blankets"], "answer": "Could you check whether they need any more blankets?", "alternatives": [], "why": "\"Whether\" introduces an embedded yes/no question with statement word order.", "d": 2},
+  {"context": "Who organized the kitchen in the school hall?", "chunks": ["it was", "started by", "two students", "whose", "own homes", "had been", "flooded"], "answer": "It was started by two students whose own homes had been flooded.", "alternatives": [], "why": "\"Whose own homes had been flooded\" is a relative clause describing \"two students\".", "d": 5},
+  {"context": "Our supplier has let us down again.", "chunks": ["I wonder", "how long", "it will", "take them", "to", "recover"], "extra": "does", "answer": "I wonder how long it will take them to recover.", "alternatives": [], "why": "After \"I wonder\", the question part has the subject before the verb: \"how long it will take\".", "d": 3},
+  {"context": "Have you seen the notice about the elevators?", "chunks": ["they will", "not be", "used", "while", "the generator", "is being", "tested"], "answer": "They will not be used while the generator is being tested.", "alternatives": ["While the generator is being tested, they will not be used."], "why": "Both clauses are passive, and \"is being tested\" shows an action in progress.", "d": 4},
+  {"context": "The interviews with the volunteers went very well.", "chunks": ["did anyone", "explain", "what the", "group", "had learned", "from the flood"], "answer": "Did anyone explain what the group had learned from the flood?", "alternatives": [], "why": "The embedded question begins with \"what\" and continues with subject and verb.", "d": 4},
+  {"context": "Why did the company keep such a large stock?", "chunks": ["it was", "the only part", "that", "could not", "be replaced", "quickly"], "answer": "It was the only part that could not be replaced quickly.", "alternatives": ["It was the only part that could not quickly be replaced."], "why": "The relative clause \"that could not be replaced quickly\" identifies the part.", "d": 4}
+ ],
+ "email": {
+  "situation": "Last week a storm damaged the roof of the house where you rent a room, and you had to move out for several days. The university has an emergency aid fund, but the deadline for this month's applications passed two days ago. You have nearly all the documents, although your landlord has not sent you one of them yet. You decide to write to the emergency aid office.",
+  "to": "Emergency Aid Office",
+  "requirements": ["Describe what happened and how it affected you", "Explain why you missed the deadline", "Ask the office to accept a late application", "Say which document is missing and when you will send it"],
+  "sample": "Subject: Request to submit a late application\n\nDear Emergency Aid Office,\n\nMy name is Thandiwe Nkosi, and I am a third-year biology student. On the night of November 3, a storm tore away part of the roof above my room. Rain destroyed my mattress and most of my clothes, and I have been staying in a hostel since then.\n\nI know that applications closed on November 8. Unfortunately, I had no internet access until yesterday, and I spent the first days moving my belongings and finding somewhere to sleep.\n\nWould you be willing to consider my application this month rather than next? The hostel costs forty dollars a night, and I cannot pay for it much longer. My completed form, photographs and receipts are attached. The only item missing is my landlord's written statement about the damage, which I have been promised by Friday. I will forward it the same day.\n\nThank you for considering my request.\n\nYours faithfully,\nThandiwe Nkosi"
+ },
+ "discussion": {
+  "course": "Business Strategy",
+  "professor": {"name": "Professor Iyer", "text": "We have seen that spare machines, extra stock and backup suppliers help a company to survive a crisis. We have also seen that they cost money every year, while the crisis may never come. Investors often complain about such spending, and customers rarely notice it. So here is my question for you: should companies sacrifice some of their profit to be prepared for rare crises? Why or why not?"},
+  "students": [
+   {"name": "Magnus", "text": "Yes, definitely. A company that cannot deliver during a crisis loses customers who may never return. Employees also suffer when a firm collapses. Earning slightly less in good years is a fair price for still being there after a bad one. Short-term profit means nothing if the business disappears."},
+   {"name": "Keiko", "text": "I'm skeptical. You can't prepare for everything, and the next crisis is never the one you planned for. If a firm spends heavily on backups while its rivals don't, its prices go up and it may fail long before any disaster. It's wiser to stay lean and react quickly."}
+  ],
+  "sample": "I agree with Magnus that preparation is worthwhile, but I think the discussion so far has treated it as something that has to be bought and stored. Some of the most useful forms cost very little. A company can train employees to do two jobs, design products so that parts from different suppliers fit, and practice its emergency plan once a year. These measures do not depend on guessing which crisis will come, so they also answer Keiko's objection. In fact, they are exactly what allows a firm to react quickly, because nobody improvises well without skills and options. Expensive reserves should be limited to the few items without which the business would stop. In short, companies should give up a small part of their profit, but they should invest it in flexibility first and in full warehouses last."
+ }
+},
+"speaking": {
+ "repeat": {
+  "scenario": "You have joined a group of volunteers after a storm. Listen to the coordinator and repeat what they say.",
+  "voice": "F",
+  "sentences": [
+   "The storm is finally over.",
+   "Please work in pairs today.",
+   "Don't touch any wires lying on the ground.",
+   "Gloves and strong bags are in the blue van.",
+   "Knock on every door, and ask whether anyone needs drinking water.",
+   "If a building looks unsafe, stay outside and mark the address on your map.",
+   "When you've finished your street, come back to the school so that we can check everybody's name."
+  ]
+ },
+ "interview": {
+  "topic": "Handling pressure and unexpected problems",
+  "intro": "Thanks for agreeing to speak with me. We're interested in how people deal with pressure and unexpected problems.",
+  "voice": "F",
+  "questions": [
+   "Let's start with your own experience. Can you describe a time when something went wrong at the last minute? What happened?",
+   "When you're under a lot of pressure, what helps you to stay calm and think clearly?",
+   "Some teachers believe that stressful exams prepare young people for real life. Others think that they do more harm than good. Which view is closer to yours, and why?",
+   "Finally, think about a city facing a major emergency, such as a flood or a long power cut. How much should people be expected to prepare for themselves, and how much is the government's responsibility?"
+  ]
+ }
+}
+}

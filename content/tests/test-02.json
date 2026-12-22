@@ -1,0 +1,1180 @@
+{
+  "number": 2,
+  "title": "Bridges, Bees and Budgets",
+  "topics": ["Engineering", "Environmental Science", "Economics", "Biology", "History", "Business", "Astronomy"],
+  "reading": {
+    "router": {
+      "completeWords": [
+        {
+          "title": "Suspension Bridges",
+          "subject": "Engineering",
+          "text": "A suspension bridge can cross a gap that no other design could manage. The road does not rest on columns standing in the water. Instead, it hangs from strong steel cables that pass over the tops of high towers. The weight of the traffic pulls on the cables, and the cables press down on the towers. At each end, the cables are fixed to huge blocks of concrete or solid rock. Because so little of the structure stands in the water, large ships can pass safely underneath.",
+          "d": 2
+        },
+        {
+          "title": "Wetlands as Water Filters",
+          "subject": "Environmental Science",
+          "text": "Wetlands are sometimes described as the kidneys of the landscape. When dirty water flows into a marsh, thick plants slow it down. Small pieces of soil then sink to the bottom, and many harmful substances sink with them. Roots take in some of the chemicals that wash off farms, while tiny organisms in the mud break down others. By the time the water leaves, it is often much cleaner than before. For this reason, some towns have built artificial wetlands to treat their waste water at low cost.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "message",
+          "title": "New Badge System",
+          "text": "To: All staff, Marlowe Building\nFrom: Facilities Team\nSubject: New entry badges\n\nOn Monday, May 12, the number codes on our doors will stop working. From that date, you will need a photo badge to enter the building.\n\nHow to get your badge:\n1. Upload a recent photo to the staff site by Wednesday, May 7.\n2. Collect the badge from the reception desk on May 8 or 9.\n3. Test it on the side door before you go home.\n\nVisitors will no longer be able to walk in with you. They must sign in at reception and wear a paper badge.\n\nLost badges can be replaced for $15.",
+          "questions": [
+            {
+              "q": "What is the message mainly about?",
+              "skill": "main_idea",
+              "answer": "A different way of getting into a building",
+              "wrong": ["A change in the hours when an office is open", "A plan to move the reception desk elsewhere", "A request for staff to look after visitors"],
+              "why": "The message explains that door codes will be replaced by photo badges and how to get one.",
+              "d": 1
+            },
+            {
+              "q": "What will happen to an employee who arrives on May 12 without a badge?",
+              "skill": "inference",
+              "answer": "The employee's usual door code will not work.",
+              "wrong": ["The employee will be asked to pay a $15 fine.", "The employee can walk in behind a colleague.", "The employee can upload a photo at the door."],
+              "why": "The number codes stop working on May 12, so an old code will not open the door.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "email",
+          "title": "Textbooks for sale",
+          "text": "From: Oluwaseun Bello\nTo: First-Year Economics mailing list\nDate: January 8\nSubject: Economics books, cheap!\n\nHello all,\n\nI've finished the first-year courses and need to clear some space on my shelf. I'm selling:\n\n- Principles of Economics, 4th edition: $30. Some pages have pencil notes, but nothing is torn.\n- Statistics for Beginners: $20. Like new. (I should have opened it more often!)\n- Workbook for Principles: free with the textbook, as I've filled in the first three chapters.\n\nBefore you buy, please check which edition your instructor wants. Professor Ruiz still accepts the 4th, but I've heard that the other sections have moved to the 5th.\n\nI can meet you outside the economics office any weekday after 3. Cash or bank transfer, please. I'll hold a book for one day only, as I've already had several messages.\n\nOluwaseun",
+          "questions": [
+            {
+              "q": "What does Oluwaseun suggest about the statistics book?",
+              "skill": "inference",
+              "answer": "It was hardly ever used.",
+              "wrong": ["It is missing several pages.", "It has some answers written in it.", "It cost more than the others."],
+              "why": "The email describes the book as like new and jokes that Oluwaseun should have opened it more often.",
+              "d": 2
+            },
+            {
+              "q": "Who would most likely be able to use the 4th edition of the textbook?",
+              "skill": "detail",
+              "answer": "A student taught by Professor Ruiz",
+              "wrong": ["A student in one of the other sections", "A student taking an advanced course", "A student who already has the workbook"],
+              "why": "The email says that Professor Ruiz still accepts the 4th edition while other sections have moved to the 5th.",
+              "d": 2
+            },
+            {
+              "q": "The word \"hold\" in the email is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "keep",
+              "wrong": ["carry", "contain", "lend"],
+              "why": "Oluwaseun will keep a book for an interested buyer for one day before selling it to someone else.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "title": "City Hives and Wild Bees",
+          "subject": "Environmental Science",
+          "text": "In recent years, beehives have appeared on the roofs of hotels, offices and museums in many large cities. Their owners often say that they are helping to save the bees. The motive is a good one, but the claim rests on a misunderstanding about which bees are in trouble.\n\nThe insects kept in these hives are honeybees, a single species that people have managed for thousands of years. Although beekeepers may lose many colonies in a bad year, they can usually replace them, and the honeybee is not in danger of dying out. There are, however, about 20,000 known species of bees in the world. Most of them make no honey and live alone, nesting in the ground or in hollow stems. It is among these little-known insects that scientists have found some of the most worrying declines.\n\nAdding hives may even make matters worse. One honeybee colony can contain tens of thousands of workers, all of them collecting nectar and pollen. Where flowers are limited, as they often are in city centres, wild bees may be left with too little food. A study in Paris found that wild pollinators visited flowers less often in places with many hives nearby. Diseases can also pass from one kind of bee to another when they use the same flowers.\n\nNone of this means that city beekeeping should be banned. It can produce good honey and teach people about nature. Those who want to help wild bees, though, might achieve more by growing a variety of local flowers, leaving patches of bare soil undisturbed and avoiding chemicals that kill insects.",
+          "questions": [
+            {
+              "q": "What is the main idea of the passage?",
+              "skill": "main_idea",
+              "answer": "City beehives do little for the bees that most need protection.",
+              "wrong": ["City beekeeping is becoming too expensive for most hotels.", "Honeybees are dying out more quickly than any wild species.", "Wild bees produce better honey than bees kept in city hives."],
+              "why": "The passage says the claim of saving bees rests on a misunderstanding, because wild bees, not honeybees, are in trouble and hives may harm them.",
+              "d": 2
+            },
+            {
+              "q": "According to paragraph 2, what is true of most species of bees?",
+              "skill": "detail",
+              "answer": "They do not live in large groups.",
+              "wrong": ["They nest on the roofs of buildings.", "They are managed by beekeepers.", "They can be replaced after a bad year."],
+              "why": "Paragraph 2 says that most species live alone and nest in the ground or in hollow stems.",
+              "d": 2
+            },
+            {
+              "q": "Why does the author mention the number of workers in a honeybee colony?",
+              "skill": "purpose",
+              "answer": "To show how much food one hive may take from an area",
+              "wrong": ["To explain why honeybees seldom suffer from diseases", "To show that city hives are larger than those on farms", "To suggest that wild bees should live in larger groups"],
+              "why": "The detail supports the point that so many workers collecting nectar and pollen may leave wild bees with too little food.",
+              "d": 3
+            },
+            {
+              "q": "The word \"declines\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "falls in number",
+              "wrong": ["changes of home", "kinds of illness", "refusals to breed"],
+              "why": "The passage discusses species that are in trouble, so worrying declines are decreases in their numbers.",
+              "d": 2
+            },
+            {
+              "q": "Which action would the author most likely recommend to a company that wants to help wild bees?",
+              "skill": "inference",
+              "answer": "Planting different local flowers around its offices",
+              "wrong": ["Placing several more beehives on its office roof", "Covering bare ground near its offices with stones", "Buying honey only from beekeepers in the same city"],
+              "why": "The final paragraph recommends growing a variety of local flowers and leaving bare soil undisturbed.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "The Power of the First Number",
+          "subject": "Economics",
+          "text": "A shop displays a coat with a label that reads \"Was $200, now $120.\" Beside it hangs a similar coat that has always cost $120. Many shoppers feel that the first is the better bargain, although both cost exactly the same. The higher figure acts as an anchor, a starting point against which the actual price is judged.\n\nAnchors can influence people even when they have nothing to do with value. In a well-known experiment, students were asked to write down the last two digits of an identity number. They were then asked how much they would pay for items such as wine and chocolates. [A] Those whose numbers were high generally offered considerably more than those whose numbers were low. [B] The digits contained no useful information, yet they shaped the students' judgement.\n\nWhy does this happen? People rarely know precisely what a product is worth. When they are uncertain, they tend to begin with whatever number is available and then move away from it. [C] The final estimate therefore remains too close to the starting point.\n\nBusinesses make use of this habit in several ways. A restaurant may place one very expensive dish at the top of its menu, not because it expects to sell many, but because the other dishes then look reasonable. Sellers of houses and cars often name a high price first, knowing that the discussion will begin there. [D] Buyers can protect themselves by deciding what they are willing to pay before they look at the label, or by comparing prices in several shops.",
+          "questions": [
+            {
+              "q": "What does the example of the two coats show?",
+              "skill": "purpose",
+              "answer": "A previous price can change how people see the present one.",
+              "wrong": ["Shoppers usually choose the cheaper of two similar products.", "Shops often sell coats of poor quality at reduced prices.", "People remember low prices more clearly than high prices."],
+              "why": "The $200 figure makes the $120 coat seem a better bargain than an identical price without an anchor.",
+              "d": 2
+            },
+            {
+              "q": "Why was it important that the students in the experiment used digits from an identity number?",
+              "skill": "inference",
+              "answer": "The digits were unrelated to what the items were worth.",
+              "wrong": ["The digits were easier to remember than ordinary prices.", "The digits allowed researchers to contact the students later.", "The digits were similar to the real prices of the items."],
+              "why": "Paragraph 2 uses the experiment to show that anchors work even when they have nothing to do with value.",
+              "d": 3
+            },
+            {
+              "q": "Where would the following sentence best fit in the passage? \"This movement, however, is usually too small.\"",
+              "skill": "insertion",
+              "answer": "[C]",
+              "wrong": ["[A]", "[B]", "[D]"],
+              "why": "\"This movement\" refers to moving away from the first number, and its small size explains why the estimate stays close to the starting point.",
+              "d": 3
+            },
+            {
+              "q": "According to the passage, why might a restaurant list a very expensive dish first?",
+              "skill": "detail",
+              "answer": "To make its other prices seem acceptable",
+              "wrong": ["To attract customers who have more money", "To sell as many of that dish as possible", "To show that its ingredients are special"],
+              "why": "Paragraph 4 says that the other dishes then look reasonable.",
+              "d": 2
+            },
+            {
+              "q": "How is the passage organised?",
+              "skill": "organisation",
+              "answer": "It introduces an effect, offers evidence and a cause, and then describes its uses.",
+              "wrong": ["It describes a problem, lists several solutions, and then chooses the best of them.", "It presents two opposing theories, compares them, and then argues for the second one.", "It follows the history of a business method from its beginnings to the present day."],
+              "why": "The coats introduce anchoring, the experiment supports it, paragraph 3 explains it, and paragraph 4 shows how it is used and resisted.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "completeWords": [
+        {
+          "title": "Why Shops Offer Loyalty Cards",
+          "subject": "Business",
+          "text": "Many shops give their regular customers a loyalty card. Each time people buy something, they collect points that they can later exchange for a discount. This system gives customers a good reason to come back instead of visiting another shop. However, the card is also useful to the company in a less obvious way. It records what each person buys and how often. Managers can study this information to decide which products to order and which special offers to send. In return for small savings, customers share details of their habits.",
+          "d": 1
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "announcement",
+          "title": "Books from Other Libraries",
+          "text": "CAN'T FIND IT HERE? WE CAN BORROW IT FOR YOU.\n\nFrom this month, students can use our inter-library loan service. If we do not own a book, we will ask one of 40 partner libraries to send it.\n\nHow it works\n- Fill in the short form on the library website.\n- Wait for an email. Most books arrive in 5 to 8 days.\n- Pick up your book at the front desk.\n\nYou may keep the book for three weeks. These loans cannot be renewed, because the book belongs to another library.\n\nThe service is free, but late books cost $1 a day.",
+          "questions": [
+            {
+              "q": "What should a student do first to use the service?",
+              "skill": "detail",
+              "answer": "Complete a form online",
+              "wrong": ["Visit a partner library", "Send an email to the desk", "Pay a small service fee"],
+              "why": "The first step listed is to fill in the short form on the library website.",
+              "d": 1
+            },
+            {
+              "q": "What is true about books borrowed through this service?",
+              "skill": "detail",
+              "answer": "They cannot be kept for more than three weeks without a charge.",
+              "wrong": ["They must be sent back by the student to the partner library.", "They always arrive less than five days after they are requested.", "They can be renewed once if no other student has asked for them."],
+              "why": "The loan lasts three weeks, cannot be renewed, and late books cost $1 a day.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "event information",
+          "title": "Campus Film Night",
+          "text": "FILM NIGHT ON THE GREEN\nFriday, September 19\n\nThis month's film: The Long Way Down River, a comedy about two brothers and a very old boat (98 minutes, English subtitles)\n\n7:00 p.m. Food trucks open\n7:30 p.m. Live music by the Campus Jazz Trio\n8:15 p.m. Film begins\n\nBring a blanket or a low chair. High chairs are not allowed, as they block the view of people sitting behind.\n\nTickets: free for students with ID, $5 for guests. No booking is needed.\n\nIf it rains, we will show the film in Baxter Hall instead. The hall has only 200 seats, so come early! Check our web page after 4 p.m. on Friday to find out where to go.",
+          "questions": [
+            {
+              "q": "What can people do between 7:30 and 8:15?",
+              "skill": "detail",
+              "answer": "Listen to a band",
+              "wrong": ["Watch a short comedy", "Reserve their tickets", "Take a boat trip"],
+              "why": "The timetable lists live music by the Campus Jazz Trio at 7:30, before the film at 8:15.",
+              "d": 1
+            },
+            {
+              "q": "Why are people asked not to bring high chairs?",
+              "skill": "detail",
+              "answer": "Others would not be able to see.",
+              "wrong": ["There is not enough room for them.", "They could damage the grass.", "The hall already has seats."],
+              "why": "The notice says that high chairs block the view of people sitting behind.",
+              "d": 1
+            },
+            {
+              "q": "What is suggested about the event if it rains?",
+              "skill": "inference",
+              "answer": "Some people may not find a seat.",
+              "wrong": ["The film will be shown a week later.", "Guests will be able to enter free.", "The film will start before 8:15."],
+              "why": "The film moves to a hall with only 200 seats and people are told to come early, so it may fill up.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "completeWords": [
+        {
+          "title": "The Colour of Stars",
+          "subject": "Astronomy",
+          "text": "At first glance, all stars appear to be white points of light. Through a telescope, however, some look distinctly red while others seem almost blue. These differences are caused mainly by temperature at the surface of the star. Contrary to what our everyday experience might suggest, red stars are relatively cool, whereas blue stars are extremely hot. Astronomers can therefore estimate the temperature of a distant star simply by measuring its light. Colour also offers clues about the future, since the hottest stars usually consume their fuel rapidly and have comparatively short lives.",
+          "d": 4
+        }
+      ],
+      "academic": [
+        {
+          "title": "Lessons from a Falling Bridge",
+          "subject": "Engineering",
+          "text": "When the Tacoma Narrows Bridge opened in the American state of Washington in July 1940, it was admired for its slender appearance. It was also known for moving. Even in light winds the roadway rose and fell, and drivers nicknamed it \"Galloping Gertie.\" Engineers were studying ways to reduce the motion when, on November 7 of the same year, the deck began to twist violently in a wind of about 64 kilometres per hour. Within hours, the central section had fallen into the water below.\n\nThe wind was not exceptionally strong, and the bridge had been designed to resist the steady sideways pressure of far more powerful storms. What its designers had not considered was how the moving air and the moving deck would affect each other. The sides of the deck were solid steel plates, which disturbed the flow of air. Once the deck started to twist, each movement altered the forces of the wind in a way that fed the next movement. This process, now called flutter, differs from the simple explanation still found in some textbooks, according to which gusts happened to arrive in time with the natural rhythm of the bridge.\n\nThe failure was not the result of careless work. For several decades, engineers had been building decks that were lighter and shallower, and each success had encouraged the next step. Few recalled that a number of light suspension bridges had been wrecked by wind in the nineteenth century.\n\nThe replacement, completed in 1950, had a much deeper and stiffer deck with openings through which air could pass, and models of it were tested in a wind tunnel. Such tests have since become a routine part of designing long bridges.",
+          "questions": [
+            {
+              "q": "What does the passage mainly discuss?",
+              "skill": "main_idea",
+              "answer": "Why a bridge collapsed and what engineers learned from it",
+              "wrong": ["How a dangerous bridge remained in use for several decades", "Why heavy traffic is a greater danger to bridges than wind is", "How engineers saved a damaged bridge by strengthening its deck"],
+              "why": "The passage describes the collapse, explains its cause and background, and ends with the changes in design and testing that followed.",
+              "d": 2
+            },
+            {
+              "q": "According to paragraph 2, what had the designers failed to take into account?",
+              "skill": "detail",
+              "answer": "The way the motion of the deck changed the forces acting on it",
+              "wrong": ["The sideways pressure produced by a storm with powerful winds", "The additional weight of the solid steel plates along the deck", "The possibility that gusts would arrive at irregular intervals"],
+              "why": "The paragraph says they had not considered how the moving air and the moving deck would affect each other.",
+              "d": 3
+            },
+            {
+              "q": "Why does the author mention the explanation found in some textbooks?",
+              "skill": "purpose",
+              "answer": "To distinguish the actual cause of the collapse from a common oversimplification",
+              "wrong": ["To show that engineers in 1940 already understood why light bridges move", "To support the claim that the wind on that day was exceptionally powerful", "To suggest that the true cause of the collapse will probably never be known"],
+              "why": "The author says that flutter differs from the simple explanation, in which gusts matched the bridge's natural rhythm.",
+              "d": 4
+            },
+            {
+              "q": "What does the author imply in paragraph 3 about the engineers of the period?",
+              "skill": "inference",
+              "answer": "A run of successful projects had made them less aware of an old danger.",
+              "wrong": ["They had been ordered to reduce the cost of materials whatever the risk.", "They had ignored warnings from drivers who disliked crossing light bridges.", "They had studied the failures of earlier bridges in considerable detail."],
+              "why": "Each success encouraged lighter decks, and few remembered the bridges that wind had wrecked in the previous century.",
+              "d": 4
+            },
+            {
+              "q": "How did the openings in the new deck address the weakness of the original one?",
+              "skill": "relationship",
+              "answer": "They let the wind through instead of blocking its path.",
+              "wrong": ["They made the deck light enough to move with the wind.", "They allowed engineers to observe the towers in storms.", "They reduced the amount of traffic the deck could carry."],
+              "why": "The original deck had solid plates that disturbed the airflow, whereas air could pass through the openings of the replacement.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "listening": {
+    "router": {
+      "respond": [
+        {
+          "say": "Which platform does the train to the coast leave from?",
+          "answer": "Number six, but it's running late.",
+          "wrong": ["I left it on the kitchen table.", "The beach was nearly empty.", "It takes a little over an hour."],
+          "why": "The question asks which platform, and this reply gives the number.",
+          "d": 1
+        },
+        {
+          "say": "I've been on hold with the bank for forty minutes.",
+          "answer": "Why don't you just go there in person?",
+          "wrong": ["You can hold my bag if you like.", "I put forty dollars in my account.", "The river bank is covered in flowers."],
+          "why": "The speaker is complaining about a long wait, and this reply suggests another way to solve the problem.",
+          "d": 2
+        },
+        {
+          "say": "Did the committee like your design for the poster?",
+          "answer": "They asked for a few small changes.",
+          "wrong": ["Yes, I like this one too.", "I'll post it tomorrow morning.", "The committee has eight members."],
+          "why": "The reply reports the committee's reaction, which is what the question asks about.",
+          "d": 2
+        },
+        {
+          "say": "How come you're not wearing your glasses today?",
+          "answer": "I'm trying out contact lenses.",
+          "wrong": ["Two glasses of water, please.", "I'm wearing size nine.", "They come in several colours."],
+          "why": "\"How come\" asks for a reason, and the contact lenses explain the missing glasses.",
+          "d": 2
+        },
+        {
+          "say": "Let me know if the music is bothering you.",
+          "answer": "Not at all, I'm enjoying it.",
+          "wrong": ["Yes, I know the singer's name.", "He plays the piano every day.", "My brother lives upstairs."],
+          "why": "The reply tells the speaker that the music is not a problem.",
+          "d": 1
+        },
+        {
+          "say": "Is there anywhere around here that sells stamps?",
+          "answer": "Try the little shop on the corner.",
+          "wrong": ["The letter came from abroad.", "I collected them as a child.", "It's sold out until next week."],
+          "why": "The speaker wants to find a place that sells stamps, and this reply directs them to one.",
+          "d": 1
+        },
+        {
+          "say": "I was hoping to catch Dr. Farouk before she went home.",
+          "answer": "You've just missed her, I'm afraid.",
+          "wrong": ["She caught a cold last weekend.", "Her home is quite near the campus.", "I hope you feel better soon."],
+          "why": "The reply tells the speaker that Dr. Farouk has already left.",
+          "d": 2
+        },
+        {
+          "say": "Should I print the handouts in colour or in black and white?",
+          "answer": "Colour, if the budget allows it.",
+          "wrong": ["Yes, please hand it to me.", "I painted the walls white.", "About thirty people came."],
+          "why": "The question offers two options, and this reply picks one with a condition.",
+          "d": 1
+        },
+        {
+          "say": "Your brother's starting at this university in the fall, isn't he?",
+          "answer": "He's decided to work for a year first.",
+          "wrong": ["He fell while he was playing football.", "I've got two brothers and a sister.", "No, the course starts with an easy unit."],
+          "why": "The reply corrects the speaker's assumption by explaining that he will not begin studying yet.",
+          "d": 3
+        },
+        {
+          "say": "Have you driven over the new harbour bridge yet?",
+          "answer": "Once, and the toll was shockingly high.",
+          "wrong": ["I think the harbour is over there.", "They're playing cards after dinner tonight.", "It was built by a company from Denmark."],
+          "why": "\"Once\" shows that the person has used the bridge, and the comment about the toll adds an opinion.",
+          "d": 2
+        },
+        {
+          "say": "Would it be possible to move our meeting to Wednesday?",
+          "answer": "Wednesday's fine, as long as it's before noon.",
+          "wrong": ["We met at a conference two years ago.", "The movers are bringing the desk today.", "Yes, the meeting room is on this floor."],
+          "why": "The reply accepts the new day and adds a condition.",
+          "d": 2
+        },
+        {
+          "say": "I can't believe we have to carry all these boxes up four flights of stairs.",
+          "answer": "I'll see if there's a service lift.",
+          "wrong": ["My flight leaves at four.", "The boxes were very cheap.", "I don't believe that story either."],
+          "why": "The speaker is unhappy about the stairs, and looking for a lift offers a solution.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "A Room Change",
+          "setting": "Listen to a conversation between a student and a housing office employee.",
+          "speakers": [
+            { "name": "Student", "role": "student", "voice": "F" },
+            { "name": "Clerk", "role": "housing office employee", "voice": "M" }
+          ],
+          "lines": [
+            ["Student", "Good morning. I live in Whitmore House, and I'd like to ask about changing rooms."],
+            ["Clerk", "Okay. Is there a problem with the room, or with your roommate?"],
+            ["Student", "Oh, my roommate's lovely. It's the room. We're directly above the loading area, and the trucks start arriving at five in the morning."],
+            ["Clerk", "Ouch. You're not the first person to mention that. Let me check what's free. There's a double on the third floor of Garrison House, on the garden side."],
+            ["Student", "A double? So we could both move?"],
+            ["Clerk", "If you both want to, yes. Each of you would have to fill in a request, though. I can't move somebody on another person's word."],
+            ["Student", "Of course. Is there a charge?"],
+            ["Clerk", "Usually it's fifty dollars, but we drop the fee when the reason is noise. Just write that on the form."],
+            ["Student", "Great. She's in class until noon, so can we come back together this afternoon?"],
+            ["Clerk", "Sure, but don't leave it any later than that. Rooms on the garden side go quickly."]
+          ],
+          "questions": [
+            {
+              "q": "Why does the student want to change rooms?",
+              "skill": "detail",
+              "answer": "Deliveries wake her early in the morning.",
+              "wrong": ["She does not get along with her roommate.", "Her room is too small for two people.", "She would prefer to live near a garden."],
+              "why": "She explains that her room is above the loading area and trucks arrive at five in the morning.",
+              "d": 1
+            },
+            {
+              "q": "What does the employee say about the fifty-dollar fee?",
+              "skill": "detail",
+              "answer": "The student will not have to pay it.",
+              "wrong": ["The two roommates can share the cost.", "It must be paid before this afternoon.", "It has recently been increased."],
+              "why": "He says that the fee is dropped when the reason for the move is noise.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Planning a Charity Run",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [
+            { "name": "Diego", "role": "student", "voice": "M" },
+            { "name": "Hana", "role": "student", "voice": "F" }
+          ],
+          "lines": [
+            ["Diego", "So, Hana, I've got the permit for our charity run. The city says we can use the river path on April ninth."],
+            ["Hana", "Fantastic! And the children's hospital has agreed to send someone to give a short speech."],
+            ["Diego", "Nice. Now the bad news. The company that was going to print the T-shirts wants twelve dollars each."],
+            ["Hana", "Twelve? If we charge fifteen to enter, there'll be hardly anything left for the hospital."],
+            ["Diego", "That's what I thought. We could raise the entry price to twenty."],
+            ["Hana", "Students won't pay that. What if we forget the shirts and give everyone a paper number they can colour in themselves?"],
+            ["Diego", "Huh. That's kind of fun, actually. And it costs almost nothing."],
+            ["Hana", "Right. My roommate studies art. I bet she'd draw a design for us."],
+            ["Diego", "Perfect. Then I'll call the printer and tell him we don't need the shirts after all."]
+          ],
+          "questions": [
+            {
+              "q": "What problem do the students discuss?",
+              "skill": "main_idea",
+              "answer": "The high cost of an item for their event",
+              "wrong": ["The lack of a suitable path for a race", "The hospital's refusal to send a speaker", "The small number of people who signed up"],
+              "why": "They discuss the price of T-shirts, which would leave little money for the hospital.",
+              "d": 2
+            },
+            {
+              "q": "Why does the woman mention her roommate?",
+              "skill": "function",
+              "answer": "To suggest someone who could help with a design",
+              "wrong": ["To explain why she cannot take part in the run", "To give an example of a student with little money", "To recommend a cheaper company for the T-shirts"],
+              "why": "The roommate studies art, and the woman thinks she would draw a design for the paper numbers.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "A Missed Quiz",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [
+            { "name": "Student", "role": "student", "voice": "M" },
+            { "name": "Professor", "role": "professor", "voice": "F" }
+          ],
+          "lines": [
+            ["Student", "Professor Banerjee, could I talk to you about this morning's quiz? I missed it. My bus broke down, and by the time I got here everyone was handing in their papers."],
+            ["Professor", "I'm sorry to hear that. I did notice you come in."],
+            ["Student", "Is there any way I could take it now?"],
+            ["Professor", "I'm afraid not. I've already gone over the answers with the class. But have you looked at the grading section of the syllabus?"],
+            ["Student", "Um, not since the first week."],
+            ["Professor", "There are ten quizzes, and I only count the best eight."],
+            ["Student", "Oh! So this one just wouldn't count?"],
+            ["Professor", "Exactly. You've taken all the others, so it won't affect your grade. What does worry me is that the material on this quiz comes back in the midterm."],
+            ["Student", "Could I at least have a copy of the questions, then?"],
+            ["Professor", "Yes, good. Try them at home tonight, and bring anything you can't solve to my office hour tomorrow."]
+          ],
+          "questions": [
+            {
+              "q": "Why will the missed quiz not lower the student's grade?",
+              "skill": "detail",
+              "answer": "Two of the quiz scores are not counted.",
+              "wrong": ["The professor will let him take it later.", "The bus company can confirm his reason.", "The midterm will be graded instead of it."],
+              "why": "There are ten quizzes and only the best eight count, and he has taken all the others.",
+              "d": 2
+            },
+            {
+              "q": "What does the professor want the student to do tonight?",
+              "skill": "detail",
+              "answer": "Work through the quiz questions by himself",
+              "wrong": ["Read the first section of the syllabus again", "Compare his answers with those of a classmate", "Write a message explaining why he was late"],
+              "why": "She tells him to try the questions at home and bring any difficulties to her office hour.",
+              "d": 1
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Gym Hours in Exam Week",
+          "setting": "Listen to an announcement at a university gym.",
+          "voice": "M",
+          "text": "Hi there, everybody. Exam week starts on Monday, and we know many of you like to exercise to deal with stress, so we're staying open longer. From Monday to Friday, the gym will open at five thirty in the morning, an hour earlier than normal, and it won't close until midnight. There is one exception. On Wednesday the basketball court will be set up as an examination room, so there'll be no court games that day, and we'd ask you to keep your voices down in the hallway. The weight room and the running machines are not affected. Also, all group classes are cancelled for the week, apart from yoga, which has been moved to eight every evening because so many people asked for it.",
+          "questions": [
+            {
+              "q": "What will be different about the gym on Wednesday?",
+              "skill": "detail",
+              "answer": "One area will be used for an exam.",
+              "wrong": ["It will close earlier than usual.", "The running machines will be moved.", "Extra yoga classes will be offered."],
+              "why": "The speaker says that the basketball court will be set up as an examination room on Wednesday.",
+              "d": 1
+            },
+            {
+              "q": "What can be inferred about the yoga class?",
+              "skill": "inference",
+              "answer": "It is popular with students.",
+              "wrong": ["It is new to the program.", "It is held on the court.", "It is mainly for beginners."],
+              "why": "It is the only class to continue, and it was moved because so many people asked for it.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Guest Lecture on Bridge Design",
+          "setting": "Listen to an announcement in an engineering class.",
+          "voice": "F",
+          "text": "One last item before we finish. Next Tuesday, instead of our normal class, we'll be joining the architecture students in Franklin Auditorium for a guest lecture. Our speaker, Ingrid Solberg, has spent twenty years designing footbridges, and she's going to talk about a project that went wrong before it went right. It should be fascinating. The lecture begins at our usual time, ten o'clock, but Franklin is on the other side of campus, so give yourselves fifteen minutes to get there. I'd like each of you to come with one written question. I'll collect them at the end, and yes, they'll count toward your participation grade. Ms. Solberg also has to catch a train at noon, so there won't be time to chat afterwards.",
+          "questions": [
+            {
+              "q": "What are students asked to bring to the lecture?",
+              "skill": "detail",
+              "answer": "A question they have prepared",
+              "wrong": ["A summary of a bridge project", "A sketch of a small footbridge", "A ticket for the auditorium"],
+              "why": "The speaker wants each student to come with one written question, which will count toward the participation grade.",
+              "d": 1
+            },
+            {
+              "q": "Why does the speaker mention a train?",
+              "skill": "purpose",
+              "answer": "To explain why the guest must leave promptly",
+              "wrong": ["To tell students how to get to the auditorium", "To describe one of the guest's past projects", "To explain why the lecture will begin late"],
+              "why": "Ms. Solberg has to catch a train at noon, so she cannot stay to chat after the lecture.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "The Waggle Dance",
+          "subject": "Biology",
+          "voice": "M",
+          "text": "Imagine that you've found a wonderful restaurant, and you want to tell your friends how to get there, but you can't speak, you can't draw a map, and it's completely dark. That's more or less the situation of a honeybee that returns to the hive after finding a field of flowers. Her solution is to dance.\n\nThe dance takes place on the wall of the honeycomb, inside the hive. The bee runs forward in a straight line, shaking her body from side to side. Then she circles back and does it again, and again. That straight run is the important part, because it carries two pieces of information. First, direction. If she runs straight up, it means \"fly toward the sun.\" If she runs at an angle, say, forty degrees to the right of straight up, then the flowers are forty degrees to the right of the sun. So she turns an angle in the open air into an angle on a wall. Second, distance. The longer she shakes on each run, the farther away the food is.\n\nHow do the others follow this in the dark? They crowd in close, touch her with their antennae, and sense the vibrations. They also pick up the smell of the flowers on her body, and that helps them in the final stage, because the dance only brings them to the right area. It's not an exact address.\n\nThe Austrian scientist Karl von Frisch worked this code out in the twentieth century. At the time, many people doubted that an insect could do something so complex. I must say, I still find it astonishing.",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "How honeybees tell one another where to find food",
+              "wrong": ["How honeybees build the walls of their honeycomb", "How honeybees choose which flowers are the best", "How honeybees find their way home in the dark"],
+              "why": "The professor explains how a returning bee uses a dance to communicate the direction and distance of flowers.",
+              "d": 1
+            },
+            {
+              "q": "Why does the professor talk about a restaurant?",
+              "skill": "function",
+              "answer": "To help students imagine the problem the bee has to solve",
+              "wrong": ["To explain how much food a hive needs every day", "To show that bees and people prefer similar places", "To give an example of directions that are easy to follow"],
+              "why": "Telling friends about a place without speech, a map or light is compared with the situation of the returning bee.",
+              "d": 2
+            },
+            {
+              "q": "What does a longer period of shaking indicate?",
+              "skill": "detail",
+              "answer": "The flowers are farther from the hive.",
+              "wrong": ["The flowers contain more nectar.", "The flowers are closer to the sun.", "The flowers have a stronger smell."],
+              "why": "He says that the longer the bee shakes on each run, the farther away the food is.",
+              "d": 2
+            },
+            {
+              "q": "According to the professor, why is the smell of the flowers useful?",
+              "skill": "relationship",
+              "answer": "It guides the bees once they are near the food.",
+              "wrong": ["It allows the bees to find the dancer in the dark.", "It shows the bees which way to fly from the hive.", "It tells the bees how long the journey will take."],
+              "why": "The dance brings the bees only to the right area, and the smell helps them in the final stage.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "The Creation of Time Zones",
+          "subject": "History",
+          "voice": "F",
+          "text": "If you'd asked for the time in an American town in 1850, the answer would've depended on the town. People set their clocks by the sun. When it was highest in the sky, it was noon. But the sun reaches its highest point a little later as you go west, so noon in one city could be ten or twenty minutes different from noon in the next. Nobody minded, because nobody could travel fast enough to notice.\n\nThen came the railways. Suddenly a passenger could pass through a dozen local times in a day. Each railway company used the time of its own main city, so a large station might have several clocks on the wall, all showing something different. It was confusing for travelers, and it could be dangerous, too. If two trains share a single track, you really want both drivers to agree on what time it is.\n\nBritain dealt with this first. It's a fairly small country, and by the middle of the century most of its railways simply used London time. That wouldn't work in North America, which is far too wide. If everyone there followed the clocks in New York, the sun would rise in California in the middle of the morning, by the clock. So in 1883 the railway companies divided the continent into a few broad zones, each one hour apart.\n\nWhat I find interesting is that this wasn't a law. The American government didn't make the zones official until 1918. For thirty-five years, people mostly followed railway time because it was useful. It's a nice reminder that standards often begin with business, and the law catches up later.",
+          "questions": [
+            {
+              "q": "What is the main topic of the talk?",
+              "skill": "main_idea",
+              "answer": "How the needs of railways led to a common system of time",
+              "wrong": ["How the design of clocks improved during the nineteenth century", "Why travelers preferred British railways to American railways", "How the American government managed the growth of the railways"],
+              "why": "The professor explains how railways made local times impractical and then created shared zones.",
+              "d": 2
+            },
+            {
+              "q": "Why did different local times cause few problems before the railways?",
+              "skill": "detail",
+              "answer": "People travelled too slowly for the differences to matter.",
+              "wrong": ["Most towns had already agreed to use the same clock time.", "Few people outside the large cities were able to tell the time.", "The sun reached its highest point everywhere at the same moment."],
+              "why": "She says nobody minded because nobody could travel fast enough to notice.",
+              "d": 2
+            },
+            {
+              "q": "Why was the British solution unsuitable for North America?",
+              "skill": "relationship",
+              "answer": "The continent stretches too far from east to west.",
+              "wrong": ["The railway companies there refused to cooperate.", "The population there was growing far too quickly.", "The clocks there were less accurate than in London."],
+              "why": "One time for such a wide area would make the clock disagree badly with the sun, as in her example of California.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor find interesting about the zones?",
+              "skill": "attitude",
+              "answer": "They were widely used before any law required them.",
+              "wrong": ["They were designed by scientists, not by companies.", "They have hardly changed since they were created.", "They were strongly opposed by most of the public."],
+              "why": "She points out that the zones were not a law until 1918, although people had followed them since 1883.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "respond": [
+        {
+          "say": "What size coffee would you like?",
+          "answer": "Just a small one, please.",
+          "wrong": ["With my cousin Amir.", "I drank it already.", "At the shop next door."],
+          "why": "The question asks about size, and this reply gives one.",
+          "d": 1
+        },
+        {
+          "say": "It looks like it's going to rain any minute.",
+          "answer": "Good thing I brought an umbrella.",
+          "wrong": ["The train was very full.", "It'll only take a minute.", "I looked for it yesterday."],
+          "why": "The speaker warns of rain, and having an umbrella is a natural response.",
+          "d": 1
+        },
+        {
+          "say": "Who should I speak to about a broken window?",
+          "answer": "Mr. Castellano in the maintenance office.",
+          "wrong": ["I spoke to them for an hour.", "No, the window faces the street.", "On the second floor, by the stairs."],
+          "why": "The question asks who, and this reply names the right person.",
+          "d": 1
+        },
+        {
+          "say": "We're getting to the concert early. Shall we keep a place for you?",
+          "answer": "That'd be great, near the front if possible.",
+          "wrong": ["I keep my work on the computer.", "The band played for almost two hours.", "Yes, the seats were comfortable."],
+          "why": "The reply accepts the offer and says where the person would like to sit.",
+          "d": 1
+        },
+        {
+          "say": "Why did you choose to study accounting?",
+          "answer": "I've always been good with numbers.",
+          "wrong": ["At a college in the north.", "For about two and a half years.", "Yes, I count them every day."],
+          "why": "The question asks for a reason, and being good with numbers is one.",
+          "d": 1
+        },
+        {
+          "say": "Did I leave a striped scarf at your place on Sunday?",
+          "answer": "I'll check when I get home.",
+          "wrong": ["Turn left at the traffic light.", "It's a very warm day today.", "Sunday is my only day off."],
+          "why": "The speaker has lost something, and the reply promises to look for it.",
+          "d": 1
+        },
+        {
+          "say": "Have you had a chance to read my report yet?",
+          "answer": "I'm about halfway through it.",
+          "wrong": ["The weather report was wrong.", "I'll give him another chance.", "It's on the red shelf."],
+          "why": "The reply says how much of the report the person has read so far.",
+          "d": 2
+        },
+        {
+          "say": "Can we get in without a ticket?",
+          "answer": "Only if you're a member.",
+          "wrong": ["He got a parking ticket.", "We came in a taxi.", "I put it in my pocket."],
+          "why": "The reply explains the condition for entering without a ticket.",
+          "d": 2
+        },
+        {
+          "say": "The lift is broken, and my room is on the ninth floor!",
+          "answer": "Oh no, let me help you with those bags.",
+          "wrong": ["I'll be there on the ninth of May.", "The floor was cleaned this morning.", "Yes, there's plenty of room for you."],
+          "why": "The speaker has a long climb ahead, and offering to help with the bags is a sympathetic response.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "The Wrong Edition",
+          "setting": "Listen to a conversation between a student and a bookstore clerk.",
+          "speakers": [
+            { "name": "Student", "role": "student", "voice": "F" },
+            { "name": "Clerk", "role": "bookstore clerk", "voice": "M" }
+          ],
+          "lines": [
+            ["Student", "Hi, I bought this chemistry book here on Monday, but it's the wrong edition. My class uses the sixth, and this is the fifth."],
+            ["Clerk", "I see. Do you have your receipt?"],
+            ["Student", "Yes, here you are."],
+            ["Clerk", "Thanks. Is the book still in its plastic wrap?"],
+            ["Student", "No, I opened it. That's how I noticed. But I haven't written in it."],
+            ["Clerk", "That's all right, then. You have two weeks to return it if it's clean. Unfortunately, the sixth edition is sold out."],
+            ["Student", "Oh no. We have homework from chapter two this week."],
+            ["Clerk", "We're getting more on Thursday. I can give you your money back now, or I can put a copy aside for you."],
+            ["Student", "Please put one aside. I'll ask a classmate to let me see the first chapters until then."],
+            ["Clerk", "Good plan. What name should I write on it?"]
+          ],
+          "questions": [
+            {
+              "q": "What is wrong with the student's book?",
+              "skill": "detail",
+              "answer": "It is not the version her class uses.",
+              "wrong": ["Some of its pages have writing on them.", "It is missing the first two chapters.", "It was more expensive than she expected."],
+              "why": "She says her class uses the sixth edition, but she bought the fifth.",
+              "d": 1
+            },
+            {
+              "q": "What will the student do until Thursday?",
+              "skill": "detail",
+              "answer": "Look at another student's book",
+              "wrong": ["Keep using the fifth edition", "Try a different bookstore", "Read the chapters on a screen"],
+              "why": "She plans to ask a classmate to let her see the first chapters until the new copies arrive.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Sharing a Ride",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [
+            { "name": "Kofi", "role": "student", "voice": "M" },
+            { "name": "Elena", "role": "student", "voice": "F" }
+          ],
+          "lines": [
+            ["Kofi", "Elena, you're from Ridgeport, right? How are you getting home for the holiday?"],
+            ["Elena", "By bus, I guess. It takes five hours, and it stops everywhere."],
+            ["Kofi", "Well, I'm driving to Ashby on Friday, and Ridgeport's on the way. Do you want to come?"],
+            ["Elena", "Really? That would be wonderful! What time are you leaving?"],
+            ["Kofi", "Right after lunch. I want to get there before dark. My lights aren't very good."],
+            ["Elena", "Hmm, my last class ends at two."],
+            ["Kofi", "Two is okay. I can pick you up outside your building."],
+            ["Elena", "Thanks! Let me pay for the gas."],
+            ["Kofi", "Half would be plenty. Oh, but I should warn you, the car is small, and I'm taking my guitar."],
+            ["Elena", "No problem. I'll only bring a backpack."]
+          ],
+          "questions": [
+            {
+              "q": "What does the man offer to do?",
+              "skill": "main_idea",
+              "answer": "Take the woman home in his car",
+              "wrong": ["Buy the woman a ticket for the bus", "Carry the woman's bags to the station", "Teach the woman to play the guitar"],
+              "why": "He is driving to Ashby and asks whether she wants to come, since her town is on the way.",
+              "d": 1
+            },
+            {
+              "q": "Why does the man want to leave early in the afternoon?",
+              "skill": "detail",
+              "answer": "He would like to finish the drive in daylight.",
+              "wrong": ["He has to be back for a class on Friday.", "He is meeting some friends for dinner.", "He wants to avoid the traffic near Ashby."],
+              "why": "He wants to arrive before dark because his car's lights are not very good.",
+              "d": 1
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Lost Property",
+          "setting": "Listen to an announcement in a student center.",
+          "voice": "F",
+          "text": "Have you lost something this semester? If so, please listen. Our lost property room is completely full, and we need to empty it before the summer. We have more than thirty umbrellas, lots of water bottles, and even a violin. You can come and look for your things from Monday to Thursday next week, between noon and four, in Room Twelve. Please bring your student card. If you've lost a phone, a key or a wallet, don't come to Room Twelve. The security office keeps those, so ask there. After Thursday, we'll give all the clothes and bags to a charity shop in town. We'd much rather give them back to you, so please stop by.",
+          "questions": [
+            {
+              "q": "Where should students go if they have lost a wallet?",
+              "skill": "detail",
+              "answer": "The security office",
+              "wrong": ["Room Twelve", "The student center", "A shop in town"],
+              "why": "The speaker says that phones, keys and wallets are kept by the security office.",
+              "d": 1
+            },
+            {
+              "q": "What will happen to coats that nobody collects?",
+              "skill": "inference",
+              "answer": "They will be given to charity.",
+              "wrong": ["They will be sold to students.", "They will be kept until summer ends.", "They will be moved to another room."],
+              "why": "After Thursday, all clothes and bags will go to a charity shop, and coats are clothes.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Garden Volunteers",
+          "setting": "Listen to an announcement on a campus radio station.",
+          "voice": "M",
+          "text": "Do you like being outside? The campus garden needs your help this spring! We're looking for twenty volunteers to plant vegetables and flowers behind the science building. You don't need any experience, and we'll give you gloves and tools. Just wear old shoes, because the ground is quite wet at the moment. We meet every Saturday from nine until eleven, and you can come as often as you like. What do you get in return? Well, in June, when the vegetables are ready, every volunteer can take some home, and the rest goes to the campus kitchen. To join us, simply turn up this Saturday. If the weather is bad, we'll meet in the greenhouse and plant seeds in pots instead.",
+          "questions": [
+            {
+              "q": "What should volunteers bring or wear?",
+              "skill": "detail",
+              "answer": "Old shoes",
+              "wrong": ["Garden tools", "Thick gloves", "Flower pots"],
+              "why": "Gloves and tools are provided, but volunteers should wear old shoes because the ground is wet.",
+              "d": 1
+            },
+            {
+              "q": "What will volunteers do if it rains on Saturday?",
+              "skill": "detail",
+              "answer": "Work indoors with seeds",
+              "wrong": ["Come on another day", "Help in the campus kitchen", "Clean the science building"],
+              "why": "In bad weather, the group will meet in the greenhouse and plant seeds in pots.",
+              "d": 1
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "respond": [
+        {
+          "say": "I don't suppose the bookstore would take this back without a receipt.",
+          "answer": "They might if you still have the card you paid with.",
+          "wrong": ["I've taken it back upstairs to my room already.", "Yes, I received your message late last night.", "No, they've moved the novels to the back."],
+          "why": "The speaker doubts that a return is possible, and this reply suggests how it could work.",
+          "d": 3
+        },
+        {
+          "say": "Whoever booked this room clearly didn't count the number of chairs.",
+          "answer": "There are some extra ones in the corridor.",
+          "wrong": ["She's been the chair since last autumn.", "I can count on him to return the book.", "No, the number was written very clearly."],
+          "why": "The speaker is implying that there are too few chairs, and this reply tells them where to find more.",
+          "d": 4
+        },
+        {
+          "say": "You're not seriously thinking of cycling in this wind, are you?",
+          "answer": "I've done it in worse.",
+          "wrong": ["Yes, it was a serious accident.", "I'll wind the clock later.", "She's thinking of selling hers."],
+          "why": "The speaker is surprised by the plan, and this reply shows that the person is not worried by the wind.",
+          "d": 4
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Preparing for an Interview",
+          "setting": "Listen to a conversation between a student and a career counsellor.",
+          "speakers": [
+            { "name": "Student", "role": "student", "voice": "M" },
+            { "name": "Counsellor", "role": "career counsellor", "voice": "F" }
+          ],
+          "lines": [
+            ["Student", "I've got an interview with an engineering firm next week, and I'm, well, a bit terrified. They want me to talk about a project that failed."],
+            ["Counsellor", "That's a common request. What have you got in mind?"],
+            ["Student", "I was going to use our solar oven. We lost points because the report was a day late, but the oven itself worked perfectly."],
+            ["Counsellor", "Hmm. So what you'd be telling them is that nothing really went wrong."],
+            ["Student", "I suppose so. I just don't want to look incompetent."],
+            ["Counsellor", "Everyone who sits across from them has made mistakes. They're trying to find out who noticed. Haven't you ever built something that broke?"],
+            ["Student", "Oh, plenty. In second year our model crane collapsed in front of the whole class. I'd worked out the load on the arm but never checked the base."],
+            ["Counsellor", "And what did you do about it?"],
+            ["Student", "I made a checklist for every joint and support. I still use it, actually."],
+            ["Counsellor", "And you were going to talk about an oven!"]
+          ],
+          "questions": [
+            {
+              "q": "What does the counsellor imply about the solar oven project?",
+              "skill": "inference",
+              "answer": "It would not really answer the interviewers' question.",
+              "wrong": ["It would be too difficult to describe in an interview.", "It would show that the student manages his time poorly.", "It would interest a firm that works with solar energy."],
+              "why": "She points out that by choosing it, he would be telling the firm that nothing really went wrong.",
+              "d": 4
+            },
+            {
+              "q": "What does the counsellor mean when she says, \"And you were going to talk about an oven!\"?",
+              "skill": "function",
+              "answer": "The story of the crane is a far better example.",
+              "wrong": ["The student should describe both of his projects.", "The student has forgotten what the firm asked for.", "The story of the oven would be more surprising."],
+              "why": "The crane story contains a real mistake and a lasting lesson, so she is teasing him for nearly choosing the oven.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Disagreement over a Rubric",
+          "setting": "Listen to a conversation between a professor and a teaching assistant.",
+          "speakers": [
+            { "name": "Assistant", "role": "teaching assistant", "voice": "F" },
+            { "name": "Professor", "role": "professor", "voice": "M" }
+          ],
+          "lines": [
+            ["Assistant", "Professor Marchetti, I've graded the first twenty essays, and I'm not comfortable with what the rubric is doing."],
+            ["Professor", "Go on."],
+            ["Assistant", "Well, grammar is worth thirty percent. There's one essay here with the most original argument in the pile, and it's ended up below a paper that says nothing at all, very neatly."],
+            ["Professor", "I see the problem. But I did tell the students in September how they'd be graded. I can't very well change the weights now."],
+            ["Assistant", "No, I agree, that wouldn't be fair to the ones who planned around it. But the rubric only says \"clear and accurate language.\" It doesn't say how many errors cost how many points."],
+            ["Professor", "So you've been taking off a point for each one."],
+            ["Assistant", "Because that's what we did last year. What if we only took off points where a mistake actually makes the meaning unclear?"],
+            ["Professor", "Hmm. That stays within the wording. You'd have to go back over the twenty, though."],
+            ["Assistant", "I'd rather do that than defend these grades."],
+            ["Professor", "All right. Do five first and send them to me, and let's see whether we'd give the same marks."]
+          ],
+          "questions": [
+            {
+              "q": "What do the speakers agree about?",
+              "skill": "detail",
+              "answer": "The weights in the rubric should stay as they are.",
+              "wrong": ["The original essay should receive the highest grade.", "The students were not told how they would be graded.", "The grammar score should be removed from the rubric."],
+              "why": "The professor says he cannot change the weights now, and the assistant agrees that doing so would be unfair.",
+              "d": 4
+            },
+            {
+              "q": "Why does the professor ask to see five essays?",
+              "skill": "inference",
+              "answer": "To check that they both apply the new approach in the same way",
+              "wrong": ["To decide whether the assistant is qualified to grade the essays", "To choose good examples that he can show to the rest of the class", "To reduce the number of essays the assistant has to grade again"],
+              "why": "He wants to see whether the two of them would give the same marks before the rest are regraded.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Capstone Presentation Order",
+          "setting": "Listen to an announcement in a final-year engineering course.",
+          "voice": "M",
+          "text": "I need to change the order of the capstone presentations. As you know, teams one to four were due to present on Thursday and five to eight the following Tuesday. The outside judge from the city's transport department can't be here on Thursday, and three of the first four projects are about transport. It'd be a waste for them to present without her. So teams five to eight, you're now first. I realise that costs you five days, so you may hand in your written report on the original date, that is, the Tuesday. For teams one to four, nothing changes about your report; it's still due this Thursday. If moving up is impossible for your team, see me today, not tomorrow, because the programs go to the printer tonight.",
+          "questions": [
+            {
+              "q": "Why is the order of the presentations being changed?",
+              "skill": "detail",
+              "answer": "So that a particular judge can see certain projects",
+              "wrong": ["So that some teams have longer to write their reports", "Because three of the teams have not finished their work", "Because the programs were printed with several mistakes"],
+              "why": "The judge from the transport department is absent on Thursday, and three of the first four projects are about transport.",
+              "d": 3
+            },
+            {
+              "q": "What is true of teams five to eight?",
+              "skill": "relationship",
+              "answer": "They will present before their report is due.",
+              "wrong": ["They will present to a judge from the city.", "They will have more time to prepare their talk.", "They will hand in their report this Thursday."],
+              "why": "They now present on Thursday, but their written report is still due on the following Tuesday.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "The Sunk Cost Fallacy",
+          "subject": "Economics",
+          "voice": "F",
+          "text": "You've paid for a film online, you're forty minutes in, and it's dreadful. Do you turn it off? If you're like most of us, you keep watching, because otherwise you'd have \"wasted\" the money. But look at that more closely. The money's gone either way. The only thing you still control is the next hour of your life, and you've just decided to spend it on something you don't enjoy. Economists call money or effort that can't be recovered a sunk cost, and letting it steer a decision about the future is the sunk cost fallacy.\n\nWith a film, the damage is small. With governments, it isn't. The supersonic passenger aircraft Concorde is the standard example. Long before it entered service, there were strong signs that it would never earn back what it had cost to develop, yet Britain and France carried on, partly because so much had already been spent. In fact, some writers simply call this the Concorde effect.\n\nNow, I want to be careful here. Continuing isn't always a mistake. Suppose you've built nine-tenths of a bridge. It may well be sensible to finish, but the reason is that the last tenth is cheap compared with the benefit of having a bridge. It isn't that the first nine-tenths were expensive. Same decision, different logic.\n\nSo why do intelligent people fall for this? Partly, we hate to feel wasteful. And partly, stopping means admitting that the original decision was poor, which is why it often takes a new manager to end a failing project. A useful test is to ask yourself, \"If I were starting today, with nothing invested, would I choose this?\"",
+          "questions": [
+            {
+              "q": "What is the main point of the talk?",
+              "skill": "main_idea",
+              "answer": "Past spending should not determine what we decide to do next.",
+              "wrong": ["Large public projects are more wasteful than private ones.", "People should finish projects that they have already begun.", "The full cost of a decision can never be known in advance."],
+              "why": "The professor defines the sunk cost fallacy as letting costs that cannot be recovered steer a decision about the future.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor discuss a bridge that is nearly complete?",
+              "skill": "function",
+              "answer": "To show that continuing can be right if the reasoning is right",
+              "wrong": ["To give another example of a project that should be stopped", "To explain why governments often run out of money for projects", "To compare the cost of building bridges with that of aircraft"],
+              "why": "She says that finishing may be sensible because the remaining cost is low compared with the benefit, not because of money already spent.",
+              "d": 4
+            },
+            {
+              "q": "According to the professor, why might a new manager be more willing to stop a failing project?",
+              "skill": "relationship",
+              "answer": "The new manager does not have to admit a personal mistake.",
+              "wrong": ["The new manager has more recent training in economics.", "The new manager wants to spend the money on other plans.", "The new manager does not know how much has been spent."],
+              "why": "Stopping means admitting that the original decision was poor, and a new manager did not make that decision.",
+              "d": 4
+            },
+            {
+              "q": "Which person is showing the fallacy that the professor describes?",
+              "skill": "inference",
+              "answer": "A man who eats food he dislikes because he paid for it",
+              "wrong": ["A woman who sells a car because repairs would cost too much", "A student who leaves a dull course after the first week", "A worker who saves part of her salary for a long journey"],
+              "why": "The money for the food cannot be recovered, so letting it decide whether to eat is the same error as watching the dreadful film.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Metal Fatigue",
+          "subject": "Engineering",
+          "voice": "M",
+          "text": "Take a paper clip and bend it once. Nothing much happens. Bend it back and forth twenty times, and it snaps. You never pulled any harder on the last bend than on the first, so why did it break? The answer is fatigue: damage that builds up under a load that's repeated, even if each single load is well within what the metal can carry.\n\nIt usually starts at a tiny flaw, perhaps a scratch or the edge of a hole. Every time the load is applied, stress concentrates at that point, and a crack forms and grows by a minute amount. For a long time you'd see almost nothing. Then the remaining metal becomes too small to hold, and the part fails all at once. That's what makes fatigue so treacherous. The metal gives very little warning.\n\nThe case that changed aviation was the Comet, the first jet airliner. It entered service in 1952, and in 1954 two of them broke apart in the air. A cabin is pumped up with air on every flight and let down again at landing, so each trip is one bend of the paper clip. To test the idea, investigators placed the whole body of an aircraft in a tank of water and raised and lowered the pressure inside, thousands of times, until the cabin burst. The crack had begun near the corner of an opening, where stress was much higher than the designers had calculated.\n\nSo what do we do now? We can't get rid of every flaw. Instead, engineers assume that cracks exist, estimate how quickly they'll grow, and schedule inspections so that a crack is found while it's still harmless.",
+          "questions": [
+            {
+              "q": "What does the professor mainly explain?",
+              "skill": "main_idea",
+              "answer": "How repeated loads damage metal and how engineers manage the risk",
+              "wrong": ["How the first jet airliners were made faster than earlier aircraft", "Why modern metals no longer contain the flaws that lead to cracks", "How investigators determine who is responsible for an accident"],
+              "why": "He defines fatigue, describes how cracks grow, gives the Comet as a case, and ends with inspection as the modern response.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor call fatigue \"treacherous\"?",
+              "skill": "attitude",
+              "answer": "It can remain hidden until a sudden failure.",
+              "wrong": ["It affects only the most expensive metals.", "It cannot be reproduced in a laboratory.", "It makes metal bend out of its shape."],
+              "why": "He says the metal gives very little warning before the part fails all at once.",
+              "d": 3
+            },
+            {
+              "q": "In the professor's comparison, what does a single bend of the paper clip correspond to?",
+              "skill": "relationship",
+              "answer": "One flight by an aircraft",
+              "wrong": ["One hole in a metal cabin", "One inspection by an engineer", "One crack near an opening"],
+              "why": "The cabin is pressurised and released on every flight, so each trip is one bend of the paper clip.",
+              "d": 3
+            },
+            {
+              "q": "What can be inferred about how engineers today treat a small crack in an aircraft?",
+              "skill": "inference",
+              "answer": "They expect such cracks and aim to find them in time.",
+              "wrong": ["They regard any such crack as proof of a careless design.", "They believe such cracks stop growing once they are small.", "They test every aircraft in a water tank to prevent cracks."],
+              "why": "Engineers assume that cracks exist and schedule inspections to find them while they are still harmless.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "writing": {
+    "build": [
+      {
+        "context": "Where did you park the car?",
+        "chunks": ["I cannot", "remember", "which street", "I left", "it", "on"],
+        "answer": "I cannot remember which street I left it on.",
+        "alternatives": [],
+        "why": "The embedded question begins with \"which street\" and keeps statement order, with the preposition \"on\" at the end.",
+        "d": 2
+      },
+      {
+        "context": "The gym looks really crowded today.",
+        "chunks": ["I wonder", "whether", "it is", "less busy", "in the mornings"],
+        "extra": "is it",
+        "answer": "I wonder whether it is less busy in the mornings.",
+        "alternatives": ["I wonder whether in the mornings it is less busy."],
+        "why": "After \"I wonder whether\", the subject comes before the verb: \"it is\", not \"is it\".",
+        "d": 2
+      },
+      {
+        "context": "Why are you still using the old computer lab?",
+        "chunks": ["the new one", "is still", "being", "painted", "and cleaned"],
+        "answer": "The new one is still being painted and cleaned.",
+        "alternatives": [],
+        "why": "The present continuous passive is formed with \"is being\" and a past participle, and \"still\" follows \"is\".",
+        "d": 2
+      },
+      {
+        "context": "I forgot to bring my charger.",
+        "chunks": ["you can", "borrow mine", "as long as", "you return it", "on time"],
+        "answer": "You can borrow mine as long as you return it on time.",
+        "alternatives": ["As long as you return it on time, you can borrow mine."],
+        "why": "\"As long as\" introduces a condition and is followed by a clause in the present tense.",
+        "d": 2
+      },
+      {
+        "context": "Who is that woman standing by the door?",
+        "chunks": ["she is", "the artist", "whose paintings", "are", "in the lobby"],
+        "answer": "She is the artist whose paintings are in the lobby.",
+        "alternatives": [],
+        "why": "The relative clause \"whose paintings are in the lobby\" describes \"the artist\".",
+        "d": 1
+      },
+      {
+        "context": "What did the clerk want to know?",
+        "chunks": ["he asked me", "if", "I had", "kept", "the receipt"],
+        "extra": "did I",
+        "answer": "He asked me if I had kept the receipt.",
+        "alternatives": [],
+        "why": "A reported yes/no question uses \"if\" with statement order and moves back in tense: \"I had kept\".",
+        "d": 2
+      },
+      {
+        "context": "Should we take the bus or the train?",
+        "chunks": ["the train", "is not", "as expensive", "as", "it used", "to be"],
+        "answer": "The train is not as expensive as it used to be.",
+        "alternatives": [],
+        "why": "The comparison pattern is \"not as\" plus an adjective plus \"as\", followed here by a clause about the past.",
+        "d": 2
+      },
+      {
+        "context": "Someone left a blue jacket on this chair.",
+        "chunks": ["do you have", "any idea", "whose", "it", "might be"],
+        "extra": "is it",
+        "answer": "Do you have any idea whose it might be?",
+        "alternatives": [],
+        "why": "The embedded question \"whose it might be\" keeps the subject before the verb.",
+        "d": 3
+      },
+      {
+        "context": "I heard that tonight's lecture was cancelled.",
+        "chunks": ["nobody", "has explained", "why", "it was", "called off"],
+        "answer": "Nobody has explained why it was called off.",
+        "alternatives": [],
+        "why": "The embedded question \"why it was called off\" is the object of \"has explained\" and uses a passive phrasal verb.",
+        "d": 3
+      },
+      {
+        "context": "Did you enjoy the film last night?",
+        "chunks": ["it would", "have been", "better", "if", "it had", "been shorter"],
+        "answer": "It would have been better if it had been shorter.",
+        "alternatives": ["If it had been shorter, it would have been better."],
+        "why": "An unreal past condition uses \"would have\" in the main clause and the past perfect after \"if\".",
+        "d": 3
+      }
+    ],
+    "email": {
+      "situation": "You live in a university residence hall. For the past three weeks, workers have been building a new parking area next to your window. The noise starts at six in the morning, even at weekends, and it has affected your sleep and your studies. Final exams begin soon. Write an email to the manager of the housing department, Ms. Caroline Voss.",
+      "to": "Ms. Caroline Voss",
+      "requirements": ["Describe the problem and when it happens", "Explain how it has affected you", "Request a specific solution"],
+      "sample": "Dear Ms. Voss,\n\nMy name is Farid Rahimi, and I live in Room 118 of Eastgate Hall. I am writing about the noise from the parking area that is being built directly outside my window.\n\nFor three weeks, drilling has started at six every morning, including Saturdays and Sundays. As a result, I rarely sleep for more than five hours. I have twice fallen asleep in class, and I can no longer study in my room during the day. With final exams beginning on the tenth, I am seriously concerned about my grades.\n\nI understand that the work has to be completed. However, could the workers begin at nine o'clock and stop at weekends until exams are over? If that is not possible, I would be grateful for a temporary room on the other side of the building.\n\nThank you for your attention. I look forward to hearing from you.\n\nSincerely,\nFarid Rahimi"
+    },
+    "discussion": {
+      "course": "Business and Society",
+      "professor": {
+        "name": "Professor Tanaka",
+        "text": "Some shops now send every receipt by email, and many banks and employers have replaced printed forms with websites. Companies say that this saves money and trees. Others worry about privacy, or about customers who are not comfortable with computers. For our discussion, I would like you to take a position: should companies stop issuing paper receipts and forms entirely? Explain your reasons."
+      },
+      "students": [
+        {
+          "name": "Gabriel",
+          "text": "Yes, I think they should. Most receipts go straight into the bin, so printing them is a complete waste. Digital records are also easier to find. When my headphones broke last year, I found the receipt in my email in ten seconds. I would never have kept a small piece of paper for eleven months."
+        },
+        {
+          "name": "Mei-Ling",
+          "text": "I don't agree with removing paper entirely. My grandparents don't use email, and they check every item on a receipt before leaving the shop. If there is no paper, they lose that protection. A company should serve all of its customers, not only the ones who own a smartphone."
+        }
+      ],
+      "sample": "Although Gabriel is right that most printed receipts are thrown away, I do not think companies should eliminate paper completely. Mei-Ling has mentioned older customers, but there is another concern: personal data. To receive a digital receipt, I usually have to give a shop my email address, and after that I receive advertisements for months. A paper receipt lets me prove what I bought without telling the company who I am. For this reason, I believe that customers should be asked each time, with no receipt printed unless they want one. This simple change would remove most of the waste that Gabriel describes, while people who value privacy would still have a choice. Forms are slightly different, since they contain personal details anyway, but a printed version should remain available on request in case a website fails."
+    }
+  },
+  "speaking": {
+    "repeat": {
+      "scenario": "You are a new assistant in a science laboratory. Listen to the instructor and repeat what is said about the laboratory rules.",
+      "voice": "M",
+      "sentences": [
+        "Please wear your safety glasses.",
+        "Long hair must be tied back.",
+        "Never eat or drink at the lab benches.",
+        "Put broken glass in the yellow box, not the bin.",
+        "Check the label on every bottle before you open it.",
+        "If a chemical touches your skin, wash it with water and tell me immediately.",
+        "At the end of each session, turn off the gas, clean your bench, and return all equipment to the shelves."
+      ]
+    },
+    "interview": {
+      "topic": "Shopping and spending habits",
+      "intro": "Hello, and thanks for taking part in our survey. Today I'd like to hear about how you shop and how you spend your money.",
+      "voice": "F",
+      "questions": [
+        "First, tell me about the last thing you bought for yourself. Where did you buy it, and why did you choose it?",
+        "Do you usually plan your purchases, or do you often buy things suddenly? Please give an example.",
+        "Some people are happy to pay more for a well-known brand. How important are brands to you, and why?",
+        "Many schools now teach young people how to manage money. Do you think this should be a school's job or a family's job? Explain your opinion."
+      ]
+    }
+  }
+}

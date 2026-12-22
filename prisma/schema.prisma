@@ -1,0 +1,235 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ---------- Content bank ----------
+
+model MockTest {
+  id         String        @id // "test-01"
+  number     Int           @unique
+  title      String
+  difficulty String
+  topics     String // JSON string[]
+  hash       String
+  modules    Module[]
+  attempts   TestAttempt[]
+}
+
+model Module {
+  id          String      @id // "test-01.reading.router"
+  testId      String
+  test        MockTest    @relation(fields: [testId], references: [id])
+  section     String // READING | LISTENING | WRITING | SPEAKING
+  kind        String // ROUTER | LOWER | UPPER | SINGLE
+  position    Int
+  stimuli     Stimulus[]
+  questions   Question[]
+
+  @@index([testId, section])
+}
+
+/// A passage, notice, recording or prompt shared by one or more questions.
+model Stimulus {
+  id         String     @id
+  moduleId   String
+  module     Module     @relation(fields: [moduleId], references: [id])
+  position   Int
+  taskType   String
+  publicData String // JSON sent to the exam client
+  secretData String // JSON with transcripts and samples; never sent during a strict exam
+  ttsHash    String? // set when the stimulus has audio; identifies the script the file must match
+  questions  Question[]
+
+  @@index([moduleId])
+}
+
+model Question {
+  id          String          @id
+  moduleId    String
+  module      Module          @relation(fields: [moduleId], references: [id])
+  stimulusId  String
+  stimulus    Stimulus        @relation(fields: [stimulusId], references: [id])
+  position    Int
+  taskType    String
+  skill       String
+  difficulty  Int
+  publicData  String // JSON sent to the exam client
+  answerKey   String // JSON, server only
+  explanation String
+  answers     StudentAnswer[]
+
+  @@index([moduleId])
+}
+
+// ---------- Attempts ----------
+
+model TestAttempt {
+  id             String              @id @default(cuid())
+  testId         String
+  test           MockTest            @relation(fields: [testId], references: [id])
+  number         Int // 1, 2, 3 ... within the test
+  mode           String // STRICT | PRACTICE
+  sections       String // JSON string[]
+  status         String              @default("IN_PROGRESS") // IN_PROGRESS | COMPLETED
+  routeOverride  String? // practice only
+  readingRoute   String?
+  listeningRoute String?
+  config         String // JSON snapshot of timing, routing and scoring configuration
+  focusLosses    Int                 @default(0)
+  startedAt      DateTime            @default(now())
+  completedAt    DateTime?
+  stages         AttemptStage[]
+  answers        StudentAnswer[]
+  writing        WritingSubmission[]
+  recordings     SpeakingRecording[]
+  evaluations    EvaluationResult[]
+  scores         SectionScore[]
+  playbacks      AudioPlayback[]
+  progress       ProgressHistory?
+
+  @@unique([testId, number])
+}
+
+/// One timed step of an attempt. The deadline is fixed when the stage starts.
+model AttemptStage {
+  id            String      @id @default(cuid())
+  attemptId     String
+  attempt       TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  key           String // READING_1, READING_2, LISTENING_1, ...
+  position      Int
+  section       String
+  moduleId      String? // empty for adaptive modules until routed
+  durationSec   Int
+  startedAt     DateTime?
+  deadlineAt    DateTime?
+  submittedAt   DateTime?
+  autoSubmitted Boolean     @default(false)
+  cursor        Int         @default(0)
+
+  @@unique([attemptId, key])
+}
+
+model StudentAnswer {
+  id            String      @id @default(cuid())
+  attemptId     String
+  attempt       TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  testId        String
+  section       String
+  moduleId      String
+  questionId    String
+  question      Question    @relation(fields: [questionId], references: [id])
+  answer        String // JSON
+  correctAnswer String? // filled in when the module is submitted
+  isCorrect     Boolean?
+  score         Float?
+  evaluation    String?
+  timeSpentMs   Int         @default(0)
+  submittedAt   DateTime    @default(now())
+
+  @@unique([attemptId, questionId])
+}
+
+model WritingSubmission {
+  id             String      @id @default(cuid())
+  attemptId      String
+  attempt        TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  testId         String
+  questionId     String
+  taskType       String
+  subject        String      @default("")
+  originalText   String // exactly what the student wrote; never changed by evaluation
+  wordCount      Int
+  correctedText  String?
+  improvedSample String?
+  submittedAt    DateTime    @default(now())
+
+  @@unique([attemptId, questionId])
+}
+
+model SpeakingRecording {
+  id             String      @id @default(cuid())
+  attemptId      String
+  attempt        TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  testId         String
+  questionId     String
+  taskType       String
+  originalFile   String // browser recording, relative to data/recordings
+  wavFile        String? // 16 kHz mono copy used for analysis
+  durationMs     Int
+  transcript     String?
+  transcriptBy   String?
+  acoustics      String? // JSON measured from the waveform
+  submittedAt    DateTime    @default(now())
+
+  @@unique([attemptId, questionId])
+}
+
+model AudioPlayback {
+  id          String      @id @default(cuid())
+  attemptId   String
+  attempt     TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  stimulusId  String
+  positionMs  Int         @default(0)
+  plays       Int         @default(1)
+  completedAt DateTime?
+  startedAt   DateTime    @default(now())
+
+  @@unique([attemptId, stimulusId])
+}
+
+model EvaluationResult {
+  id         String      @id @default(cuid())
+  attemptId  String
+  attempt    TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  section    String
+  questionId String
+  provider   String
+  model      String
+  basis      String // TEXT | TRANSCRIPT_ONLY | AUDIO_AND_TRANSCRIPT | WORD_MATCH
+  band       Float?
+  result     String // validated JSON
+  createdAt  DateTime    @default(now())
+
+  @@index([attemptId, questionId])
+}
+
+model SectionScore {
+  id         String      @id @default(cuid())
+  attemptId  String
+  attempt    TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  section    String
+  rawCorrect Float?
+  rawTotal   Float?
+  accuracy   Float?
+  adjusted   Float?
+  band       Float? // null while part of the section is not evaluated
+  status     String // FINAL | INCOMPLETE
+  detail     String // JSON
+  updatedAt  DateTime    @updatedAt
+
+  @@unique([attemptId, section])
+}
+
+model ProgressHistory {
+  id        String      @id @default(cuid())
+  attemptId String      @unique
+  attempt   TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  testId    String
+  mode      String
+  reading   Float?
+  listening Float?
+  writing   Float?
+  speaking  Float?
+  overall   Float?
+  createdAt DateTime    @default(now())
+}
+
+model Setting {
+  key   String @id
+  value String
+}

@@ -1,0 +1,1166 @@
+{
+  "number": 14,
+  "title": "Light, Labour and Lullabies",
+  "topics": ["Astronomy", "Economics", "Linguistics", "Engineering"],
+  "reading": {
+    "router": {
+      "completeWords": [
+        {
+          "title": "A Sky Without Stars",
+          "subject": "Astronomy",
+          "text": "In most large cities, only the brightest stars can still be seen. The cause is not smoke but wasted light. Street lamps and shop signs send part of their light upwards, where it is scattered by dust and tiny drops of water. The whole sky then begins to glow, and faint objects disappear from view. Astronomers were the first people to complain, yet the problem also affects animals: birds that travel at night may lose their way, and young turtles crawl towards hotels instead of the sea.",
+          "d": 3
+        },
+        {
+          "title": "Arguing about the Minimum Wage",
+          "subject": "Economics",
+          "text": "Few economic policies are debated as often as the minimum wage. The simplest theory predicts that when workers become more costly, employers will hire fewer of them. Many studies, however, have found that moderate increases cause little or no loss of jobs. One possible explanation is that some employers have enough power to pay less than their workers are really worth. Another is that better pay persuades people to stay longer, which reduces the cost of training. Even so, most economists agree that a very large increase would eventually do harm.",
+          "d": 4
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Notice",
+          "title": "Stadium Lighting Curfew",
+          "text": "RIDGEWAY STADIUM\nChange to evening lighting\n\nFollowing talks with our neighbours and the university observatory, the main floodlights will go off at 9:30 p.m. from Sunday to Thursday, starting on March 3. The previous time was 11:00 p.m.\n\n- Friday and Saturday hours are unchanged.\n- Low-level path lights will stay on all night for safety.\n- Clubs with a weekday booking after 9:30 may transfer it to the indoor hall at no cost. Requests go to the bookings desk, not to your coach.\n\nThe arrangement is a trial. In June we will compare energy bills and complaints with last year's before making it permanent.",
+          "questions": [
+            {
+              "q": "What will be different on a Tuesday evening after March 3?",
+              "skill": "detail",
+              "answer": "The floodlights will be switched off earlier.",
+              "wrong": ["The paths around the stadium will be unlit.", "The indoor hall will be closed to clubs.", "The coaches will take requests for bookings."],
+              "why": "From Sunday to Thursday the floodlights now go off at 9:30 rather than 11:00.",
+              "d": 2
+            },
+            {
+              "q": "What does the notice suggest about the new curfew?",
+              "skill": "inference",
+              "answer": "It could be reversed after the results are examined.",
+              "wrong": ["It was introduced because of accidents at the stadium.", "It will be extended to weekends when summer begins.", "It was opposed by the university observatory."],
+              "why": "It is a trial, and bills and complaints will be compared in June before it is made permanent.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "kind": "Email",
+          "title": "HIST 330: next week's seminar",
+          "text": "From: Dr. Siobhan Kearney\nTo: HIST 330 Labour History\nSubject: Next week's seminar\n\nDear all,\n\nOur guest speaker, a retired dock worker who helped to organise the 1989 strike, can only join us in the morning. Next week's seminar will therefore run from 10:00 to 11:30 on Wednesday, in place of the usual Thursday slot. The room is the same.\n\nI realise that this clashes with other classes for a few of you. If so, there is no need to apologise or ask permission; the session will be recorded, and you can post a question for our guest on the course page by Tuesday evening. I will put as many of them to him as time allows.\n\nPlease leave the Harlan chapter for the following week. Instead, read the two short newspaper reports I have uploaded. They describe the same march, and you would hardly know it.\n\nBest,\nSiobhan Kearney",
+          "questions": [
+            {
+              "q": "Why has the seminar been moved?",
+              "skill": "detail",
+              "answer": "The visitor is not free at the normal time.",
+              "wrong": ["The usual room is needed for another class.", "Several students complained about a clash.", "Dr. Kearney has to attend a strike meeting."],
+              "why": "The guest speaker can only come in the morning, so the seminar has moved to Wednesday.",
+              "d": 2
+            },
+            {
+              "q": "What should students who cannot attend do if they want to ask the guest something?",
+              "skill": "detail",
+              "answer": "Write the question online before the seminar",
+              "wrong": ["Email the question to the guest directly", "Request permission to arrive late", "Send Dr. Kearney a recording of the question"],
+              "why": "They can post a question on the course page by Tuesday evening, and Dr. Kearney will put it to him.",
+              "d": 3
+            },
+            {
+              "q": "What does Dr. Kearney imply about the two newspaper reports?",
+              "skill": "inference",
+              "answer": "They give very different accounts of one event.",
+              "wrong": ["They are harder to follow than the Harlan chapter.", "They were written long after the march took place.", "They describe a march that the guest organised."],
+              "why": "They describe the same march, but \"you would hardly know it\", so their accounts must differ greatly.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "title": "Darkness as a Resource",
+          "subject": "Astronomy",
+          "text": "Resources are usually things we take out of the ground. A dark night sky is different: nobody can store it, sell it by the kilogram or use it up by looking at it. Yet it can certainly be lost. Artificial light now hides the Milky Way from roughly a third of humanity, and professional observatories have retreated to remote mountains and deserts, where even there the glow of distant towns can creep above the horizon.\n\nCommunities have begun to treat what remains as something of value. [A] Certified dark-sky reserves limit outdoor lighting, and some have discovered an unexpected benefit. [B] Visitors who come to see the stars must, by definition, stay the night. [C] For a rural district with few other attractions, that difference can matter a great deal. [D]\n\nProtecting darkness has an unusual advantage over most environmental repairs. Polluted rivers and soils may take decades to recover, but skyglow vanishes the instant that lamps are switched off or properly shielded. Nor does protection require people to live in the dark. A covered lamp that points downwards can light a pavement better than a bare bulb, while using less electricity.\n\nWhy, then, does the problem continue to grow? Part of the answer lies in efficiency itself. As lighting became cheaper to run, many towns spent the savings on more of it. Another part is that the loss is gradual. Each generation takes the sky of its childhood as normal, and people who have never seen the Milky Way are unlikely to campaign for its return.",
+          "questions": [
+            {
+              "q": "According to the passage, how does skyglow differ from many other kinds of pollution?",
+              "skill": "detail",
+              "answer": "Its effects end as soon as its source is removed.",
+              "wrong": ["Its effects are limited to areas close to large towns.", "It is caused by individuals and not by companies.", "It can be reduced only by leaving streets unlit."],
+              "why": "Rivers and soils may need decades to recover, but skyglow vanishes the instant lamps are switched off or shielded.",
+              "d": 3
+            },
+            {
+              "q": "Where would the following sentence best fit in the passage? \"Unlike day trippers, they therefore pay for rooms and evening meals.\"",
+              "skill": "insertion",
+              "answer": "[C]",
+              "wrong": ["[A]", "[B]", "[D]"],
+              "why": "\"They\" and \"therefore\" depend on the visitors who must stay the night, and \"that difference\" in the next sentence refers to this contrast.",
+              "d": 4
+            },
+            {
+              "q": "What does the passage say has happened as lighting has become more efficient?",
+              "skill": "relationship",
+              "answer": "Many towns have installed additional lights.",
+              "wrong": ["Many towns have shielded their older lamps.", "Observatories have been able to move closer to cities.", "Rural districts have saved money for tourism."],
+              "why": "Many towns spent the savings from cheaper lighting on more of it.",
+              "d": 3
+            },
+            {
+              "q": "Why does the author mention the sky that people knew in childhood?",
+              "skill": "purpose",
+              "answer": "To explain why the loss of darkness causes little public concern",
+              "wrong": ["To argue that children should be taught more about astronomy", "To show that older people remember the past inaccurately", "To suggest that skies were darker in the author's own youth"],
+              "why": "Because each generation takes its own sky as normal, few people notice the loss or campaign against it.",
+              "d": 4
+            },
+            {
+              "q": "The word \"creep\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "spread slowly",
+              "wrong": ["shine warmly", "fade away", "break suddenly"],
+              "why": "The glow of distant towns gradually extends above the horizon even at remote sites.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Same Job, Different Address",
+          "subject": "Economics",
+          "text": "For most of modern history, a worker's wage was tied to a place. Employers in expensive cities paid more, partly because staff could not otherwise afford to live within reach of the office. Remote work loosens that tie. If a programmer can do the same job from a mountain village, what should she be paid?\n\nFirms have answered in different ways. Some set one rate for each job, wherever it is done. The rule is easy to explain and attracts applicants from cheaper regions, but it may leave the company paying far more than local competitors would. Others adjust salaries to the employee's location. This saves money, yet it can seem unjust to people who produce identical work, and it invites them to be less than honest about where they live.\n\nThe wider effects are harder to foresee. One might expect pay to become more equal across regions, since employers everywhere can now compete for the same talented person. Workers in small towns would gain, and those in large cities would face new rivals. A second force complicates the picture. Many people value working from home so highly that they will accept lower pay for it; in one experiment with applicants to an American call centre, the average candidate was willing to give up about eight percent of the wage. Remote jobs may therefore pay less than their productivity alone would suggest.\n\nMost jobs, of course, cannot be done from a distance at all. Nurses, builders and cooks remain bound to a place. For them, the arrival of well-paid remote workers may bring new customers, but also higher rents.",
+          "questions": [
+            {
+              "q": "What is the passage mainly about?",
+              "skill": "main_idea",
+              "answer": "How working at a distance may alter the link between pay and place",
+              "wrong": ["Why most technology companies have stopped paying by location", "How workers in large cities can keep their salaries at a high level", "Why remote employees are more productive than those in offices"],
+              "why": "The passage begins with wages tied to place and examines how remote work loosens that tie for firms, regions and other workers.",
+              "d": 3
+            },
+            {
+              "q": "What disadvantage of location-based pay does the passage mention?",
+              "skill": "detail",
+              "answer": "Staff may be tempted to hide their true address.",
+              "wrong": ["Firms may end up paying more than local rivals.", "Applicants from cheaper regions may stay away.", "Employees may refuse to move to the main office."],
+              "why": "It \"invites them to be less than honest about where they live\". Paying more than local competitors is a drawback of the single rate.",
+              "d": 4
+            },
+            {
+              "q": "Why does the author refer to an experiment with call-centre applicants?",
+              "skill": "purpose",
+              "answer": "To support the claim that people will trade income for remote work",
+              "wrong": ["To show that remote workers complete about eight percent less work", "To give an example of a job that cannot be done well from home", "To prove that wages in small towns are lower than those in cities"],
+              "why": "The finding illustrates that many people value working from home enough to accept lower pay.",
+              "d": 3
+            },
+            {
+              "q": "What can be inferred about cooks in a town that becomes popular with remote workers?",
+              "skill": "inference",
+              "answer": "They could have more business but also pay more for housing.",
+              "wrong": ["They would be likely to move into remote work themselves.", "They would earn the same salaries as the new residents.", "They could face competition from cooks in other regions."],
+              "why": "The final paragraph says that new remote workers may bring customers but also higher rents for people bound to a place.",
+              "d": 4
+            },
+            {
+              "q": "How is the second paragraph organised?",
+              "skill": "organisation",
+              "answer": "Two policies are described, each with its strengths and weaknesses.",
+              "wrong": ["One policy is described as a problem, and another as its solution.", "Several policies are listed in the order in which they appeared.", "A policy is defined, and then two companies that use it are compared."],
+              "why": "It presents a single rate and location-based pay, giving a benefit and drawbacks for each.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "completeWords": [
+        {
+          "title": "Listening from Birth",
+          "subject": "Linguistics",
+          "text": "From birth, babies are able to notice small differences between sounds. During their first months, they can hear contrasts that adults who speak their language no longer notice. This early skill does not last. By the end of the first year, babies pay more attention to the sounds they hear every day and begin to ignore the others. The change may look like a loss, but it is really a kind of progress, because it helps children to recognise words in the language that is spoken around them.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Campus advertisement",
+          "title": "Little Oaks Childcare Centre",
+          "text": "LITTLE OAKS CHILDCARE CENTRE\nPlaces now open for September\n\nAre you a student or staff member with a child between 6 months and 4 years old? We have twelve new places.\n\n- Open Monday to Friday, 7:45 a.m. to 6:00 p.m.\n- Student parents pay half price\n- Hot lunch included; please bring your own nappies\n- Large garden and a quiet sleeping room\n\nVisit us on Open Morning, Saturday, May 18, from 9 to 12. Children are welcome!\n\nTo apply, fill in the form at our front desk. We cannot take applications by phone. Places are offered on June 1, with student parents first.",
+          "questions": [
+            {
+              "q": "What do parents have to provide?",
+              "skill": "detail",
+              "answer": "Nappies",
+              "wrong": ["Lunch", "Toys", "Bedding"],
+              "why": "Lunch is included, but the advertisement asks parents to bring their own nappies.",
+              "d": 1
+            },
+            {
+              "q": "What advantage do student parents have?",
+              "skill": "detail",
+              "answer": "They pay less and are offered places before others.",
+              "wrong": ["They can leave their children until later in the evening.", "They can apply by phone and do not need a form.", "They can use the centre before the month of September."],
+              "why": "Student parents pay half price, and places are offered to them first.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "Administrative message",
+          "title": "Work-study hours",
+          "text": "From: Student Employment Office\nTo: All work-study students\nSubject: Weekly hours limit\n\nDear students,\n\nThis is a reminder that work-study students may work no more than 15 hours a week during term. In the holidays the limit is 30 hours.\n\nThe limit covers all your campus jobs together. If you work 10 hours in the library, you can work only 5 more in the cafeteria.\n\nFrom October 1, our online system will warn you when you reach 13 hours. If you go over 15, the extra hours will be paid, but your supervisor will have to explain them to us in writing.\n\nIf your two supervisors do not know about each other, please tell them now.\n\nStudent Employment Office",
+          "questions": [
+            {
+              "q": "What is the main purpose of the message?",
+              "skill": "purpose",
+              "answer": "To remind students of a rule about working time",
+              "wrong": ["To advertise new jobs in the library and cafeteria", "To explain why some students were paid late", "To ask students to work more during the holidays"],
+              "why": "The message reminds work-study students of the weekly limit and explains how it is applied.",
+              "d": 2
+            },
+            {
+              "q": "A student works 9 hours a week in the gym during term. How many more hours may the student work on campus?",
+              "skill": "inference",
+              "answer": "6",
+              "wrong": ["4", "13", "21"],
+              "why": "The term limit is 15 hours for all campus jobs together, and 15 minus 9 is 6.",
+              "d": 2
+            },
+            {
+              "q": "What happens if a student works 17 hours in one week of term?",
+              "skill": "detail",
+              "answer": "The supervisor must write an explanation.",
+              "wrong": ["The student receives no pay for the extra time.", "The student loses one of the two jobs.", "The system stops the student from signing in."],
+              "why": "Extra hours are paid, but the supervisor has to explain them in writing.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "completeWords": [
+        {
+          "title": "The Difficult Colour",
+          "subject": "Engineering",
+          "text": "White light from an LED depends on a colour that was hard to produce. Red and green versions had existed for decades, but engineers struggled to make a crystal that gave off bright blue light. Once that obstacle was finally removed, the rest was fairly simple: blue light strikes a yellow coating, and the mixture appears white to our eyes. Such lamps waste far less energy as heat than older bulbs did. Their efficiency, however, has a hidden cost, since cheap light encourages us to leave more of it burning.",
+          "d": 4
+        }
+      ],
+      "academic": [
+        {
+          "title": "Is Baby Talk Universal?",
+          "subject": "Linguistics",
+          "text": "Speak to a six-month-old and your voice will probably betray you: it climbs in pitch, slows down and swings between extremes. Linguists call this style infant-directed speech, and because it has been recorded in societies on every inhabited continent, it was long tempting to regard it as a biological given, a teaching device that nature supplies to parents along with the baby.\n\nThe acoustic evidence is genuinely striking. Listeners can often tell from the sound alone, and in a language they do not know, whether a recorded voice is addressing an infant. Infants themselves prefer to listen to it. Yet the features are less uniform than the label implies. Mothers speaking English, Russian and Swedish have been found to exaggerate their vowels, which might help a learner to tell them apart; in Danish and Norwegian, researchers have reported no such effect, or even the reverse. If exaggerated vowels were an indispensable lesson, Danish children ought to be in difficulty.\n\nThe quantity of such speech varies still more. Among the Kaluli of Papua New Guinea, fieldworkers in the 1970s observed that adults seldom addressed babies as partners in conversation, holding that they did not yet understand. Mothers would instead turn an infant towards others and speak on its behalf. Kaluli children nevertheless became fluent speakers, surrounded as they were by the talk of others.\n\nNone of this shows that infant-directed speech is useless. In several studies, children who are addressed more often build vocabulary sooner. What the comparison undermines is a particular inference: that whatever is widespread and helpful must also be necessary. Language acquisition appears to be sturdier than that, able to reach the same destination by more than one road.",
+          "questions": [
+            {
+              "q": "What is the author's main point?",
+              "skill": "main_idea",
+              "answer": "Infant-directed speech is common and useful, but not essential for learning to talk.",
+              "wrong": ["Infant-directed speech is a biological instinct that takes the same form in all societies.", "Infant-directed speech was wrongly believed to exist outside Europe and North America.", "Infant-directed speech slows down language learning in places where it is rarely used."],
+              "why": "The conclusion accepts that the style helps but rejects the inference that something widespread and helpful must be necessary.",
+              "d": 4
+            },
+            {
+              "q": "What does the author imply by saying that \"Danish children ought to be in difficulty\"?",
+              "skill": "inference",
+              "answer": "Since they learn normally, exaggerated vowels cannot be vital.",
+              "wrong": ["Since their language has few vowels, they need less help than others.", "Since they learn to speak late, parents should change their habits.", "Since researchers disagree, the Danish findings should be ignored."],
+              "why": "The conditional points to a consequence that does not occur, which counts against exaggerated vowels being an indispensable lesson.",
+              "d": 5
+            },
+            {
+              "q": "According to the passage, why did Kaluli adults rarely speak directly to babies?",
+              "skill": "detail",
+              "answer": "They thought that babies could not yet understand.",
+              "wrong": ["They wanted babies to listen to other children.", "They feared that it would make babies less calm.", "They believed that it would confuse babies' vowels."],
+              "why": "Adults seldom addressed babies as partners, \"holding that they did not yet understand\".",
+              "d": 3
+            },
+            {
+              "q": "The word \"betray\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "give away",
+              "wrong": ["disappoint", "deceive", "calm down"],
+              "why": "The change in the voice reveals that the listener is a baby, just as an unintended sign gives a secret away.",
+              "d": 4
+            },
+            {
+              "q": "What role does the last paragraph play in the passage?",
+              "skill": "organisation",
+              "answer": "It limits the conclusion that readers should draw from the evidence.",
+              "wrong": ["It offers a new explanation for differences between languages.", "It withdraws the claims made about the Kaluli in the third paragraph.", "It recommends methods for future research on young children."],
+              "why": "It warns that the evidence does not show the style to be useless, only that one inference about necessity is unsafe.",
+              "d": 5
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "listening": {
+    "router": {
+      "respond": [
+        {
+          "say": "Aren't you cold, sitting out here without a coat?",
+          "answer": "I'm used to it. I grew up in Norway.",
+          "wrong": ["No, I haven't caught a cold this year.", "It's my brother's coat, actually.", "I sat there for the whole concert."],
+          "why": "Being used to cold weather explains why the speaker is comfortable without a coat.",
+          "d": 3
+        },
+        {
+          "say": "How long has the observatory been closed for repairs?",
+          "answer": "Since the storm in October.",
+          "wrong": ["It takes an hour to get there.", "They'll repair the roof first.", "It's close to the hilltop."],
+          "why": "\"How long has it been\" can be answered with the starting point, here the storm in October.",
+          "d": 3
+        },
+        {
+          "say": "I was hoping to swap my Friday shift with someone.",
+          "answer": "Ask Dimitri. He's after extra hours.",
+          "wrong": ["Yes, Friday comes after Thursday.", "I hope you enjoyed your shift.", "Someone swept the floor on Friday."],
+          "why": "The speaker needs a replacement, and the reply names a person who may want the shift.",
+          "d": 3
+        },
+        {
+          "say": "Did the electrician say what the problem was?",
+          "answer": "A loose wire behind the panel.",
+          "wrong": ["Yes, he's a very good electrician.", "He's coming at half past eight.", "It's no problem at all, thanks."],
+          "why": "The reply reports the cause that the electrician found.",
+          "d": 2
+        },
+        {
+          "say": "Shall we grab a coffee before the lecture starts?",
+          "answer": "It started five minutes ago!",
+          "wrong": ["The coffee there is terrible.", "Yes, I grabbed the last seat.", "It was a lecture about trade."],
+          "why": "If the lecture has already begun, there is no time for coffee, so the invitation is refused indirectly.",
+          "d": 3
+        },
+        {
+          "say": "I still haven't been paid for last month.",
+          "answer": "You should have a word with payroll.",
+          "wrong": ["That's a fair price for a month.", "I paid for it with my card.", "Last month was busier than this."],
+          "why": "The complaint about missing pay is answered with advice on whom to contact.",
+          "d": 2
+        },
+        {
+          "say": "Whose turn is it to present next week?",
+          "answer": "Mine, unless Soo-jin wants to go first.",
+          "wrong": ["Turn left at the end of the corridor.", "It's a present for my grandmother.", "The week after the holiday."],
+          "why": "\"Whose turn\" asks for a person, and the speaker says that it is their own.",
+          "d": 2
+        },
+        {
+          "say": "You told me the workshop was free.",
+          "answer": "It was. They must have changed it.",
+          "wrong": ["I'm free on Tuesday and Friday.", "Yes, I told her about the shop.", "Thanks, but I already work there."],
+          "why": "The speaker complains that the information was wrong, and the reply explains that the policy has apparently changed.",
+          "d": 4
+        },
+        {
+          "say": "Do you know if the late bus runs during the holidays?",
+          "answer": "Only on weekdays, as far as I know.",
+          "wrong": ["I usually run in the park instead.", "Sorry, I didn't mean to be late.", "My holiday was over too quickly."],
+          "why": "The reply gives the information requested, with a note that the speaker is not certain.",
+          "d": 2
+        },
+        {
+          "say": "That was by far the hardest exam we've had.",
+          "answer": "I left the last question blank.",
+          "wrong": ["It isn't very far from here.", "Yes, the chairs are quite hard.", "We've had it for three years."],
+          "why": "Leaving a question blank shows that the listener also found the exam hard.",
+          "d": 3
+        },
+        {
+          "say": "Why don't you put your name down for the choir?",
+          "answer": "You've clearly never heard me sing.",
+          "wrong": ["I put the music down over there.", "My name is spelt with a K.", "Because the choir sounded lovely."],
+          "why": "The suggestion is rejected with a joke: the listener implies that their singing is bad.",
+          "d": 4
+        },
+        {
+          "say": "Can I take this chair, or is somebody using it?",
+          "answer": "My friend's just gone to get a drink.",
+          "wrong": ["You can take the bus or the train.", "Yes, it's a very useful chair.", "I'd rather stand, thank you."],
+          "why": "The reply implies that the chair is taken because the friend will be back.",
+          "d": 3
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Telescope booking",
+          "setting": "Listen to a conversation between a student and an observatory assistant.",
+          "speakers": [{"name": "Yusuf", "role": "student", "voice": "M"}, {"name": "Katarina", "role": "observatory assistant", "voice": "F"}],
+          "lines": [
+            ["Yusuf", "Hi, I've got the small telescope from nine tonight. The name's Yusuf Demir."],
+            ["Katarina", "Let me look. Hmm, I do have you for nine, but nine in the morning."],
+            ["Yusuf", "In the morning? What would I look at in the morning?"],
+            ["Katarina", "Well, the sun, in theory. It's the form, I'm afraid. It uses the twenty-four hour clock, so nine means nine a.m. You're the third this month."],
+            ["Yusuf", "Oh no. I need Jupiter for my lab report, and it's due on Monday."],
+            ["Katarina", "The small one's taken tonight, but the group on the large telescope finishes at ten. I could give you half an hour after that."],
+            ["Yusuf", "The large one? I've never been trained on it."],
+            ["Katarina", "You wouldn't have to touch it. I'd point it, and you'd just attach your camera."],
+            ["Yusuf", "That'd be amazing. Thank you. And, um, maybe someone should put a note on that form?"],
+            ["Katarina", "I've asked twice. If you emailed them as well, it might actually happen."]
+          ],
+          "questions": [
+            {
+              "q": "What caused the booking error?",
+              "skill": "relationship",
+              "answer": "The student misread how the form shows time.",
+              "wrong": ["The assistant typed the wrong date on the form.", "Two people had asked for the same telescope.", "The student forgot to confirm his booking."],
+              "why": "The form uses the twenty-four hour clock, so entering nine booked nine in the morning.",
+              "d": 3
+            },
+            {
+              "q": "Why does the assistant suggest that the student send an email?",
+              "skill": "inference",
+              "answer": "Another complaint could lead to a clearer form.",
+              "wrong": ["He needs written permission to use the large telescope.", "His professor may agree to extend the Monday deadline.", "She wants a record of the time when he will arrive."],
+              "why": "She has asked twice for a note on the form, and his email might make it happen.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Reading a wage graph",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [{"name": "Mei", "role": "student", "voice": "F"}, {"name": "Patrick", "role": "student", "voice": "M"}],
+          "lines": [
+            ["Mei", "Patrick, does this graph look right to you? It says wages have doubled since nineteen ninety."],
+            ["Patrick", "Doubled? My parents would laugh at that. What's on the side there?"],
+            ["Mei", "Average hourly pay, in dollars."],
+            ["Patrick", "Just dollars? Not, like, adjusted for prices?"],
+            ["Mei", "Oh. It doesn't say. So it's probably the plain number."],
+            ["Patrick", "Then a chunk of that rise is only inflation. A sandwich has doubled too."],
+            ["Mei", "Right. So we need the real wage. Do we have to work it out ourselves?"],
+            ["Patrick", "I don't think so. The table at the back of chapter six has both columns. We could just redraw it."],
+            ["Mei", "Hmm, and what if the new line comes out almost flat? Our whole presentation's called \"The Great Wage Boom\"."],
+            ["Patrick", "Then we've got a better story. We show both lines and ask people which one they believe."],
+            ["Mei", "I like that. But I'm changing the title."]
+          ],
+          "questions": [
+            {
+              "q": "What problem do the students find in the graph?",
+              "skill": "main_idea",
+              "answer": "It does not take rising prices into account.",
+              "wrong": ["It leaves out several of the years since 1990.", "It shows the pay of only one group of workers.", "It uses figures that do not match the textbook."],
+              "why": "The graph shows plain dollars, so part of the rise is only inflation.",
+              "d": 3
+            },
+            {
+              "q": "What will the students probably show in their presentation?",
+              "skill": "prediction",
+              "answer": "Two versions of how wages have changed",
+              "wrong": ["A comparison of wages and sandwich sales", "A new graph in place of the original one", "The results of a survey of their parents"],
+              "why": "Patrick suggests showing both lines and asking the audience which one they believe, and Mei likes the idea.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Volunteer hours at the childcare centre",
+          "setting": "Listen to a conversation between a student and a childcare centre director.",
+          "speakers": [{"name": "Zainab", "role": "student", "voice": "F"}, {"name": "Mr. Aguilar", "role": "childcare centre director", "voice": "M"}],
+          "lines": [
+            ["Zainab", "Mr. Aguilar, my psychology course asks for twenty volunteer hours. Would you have anything for me here?"],
+            ["Mr. Aguilar", "Quite possibly. When are you free?"],
+            ["Zainab", "I was thinking of doing five hours on four Fridays. Get it done in a month."],
+            ["Mr. Aguilar", "Ah. I'd prefer two hours, twice a week, for five weeks."],
+            ["Zainab", "Oh. That's a lot more travelling for me."],
+            ["Mr. Aguilar", "I know. But the little ones need to see the same face often. If you come once a week, they've forgotten you by the next visit, and we start again with the tears."],
+            ["Zainab", "I hadn't thought about it from their side."],
+            ["Mr. Aguilar", "Most people don't. Would mornings be any easier? The number six bus stops right outside until ten."],
+            ["Zainab", "Actually, yes. Tuesday and Thursday mornings would work."],
+            ["Mr. Aguilar", "Lovely. I'll need a background check first, which takes about ten days. So don't promise your professor anything before the middle of the month."]
+          ],
+          "questions": [
+            {
+              "q": "Why does the director object to the student's first plan?",
+              "skill": "detail",
+              "answer": "The children would not get to know her.",
+              "wrong": ["The centre has enough helpers on Fridays.", "Five hours a day would be too tiring for her.", "The course requires her to come every week."],
+              "why": "He says that the children need to see the same face often and would forget her between weekly visits.",
+              "d": 3
+            },
+            {
+              "q": "What must happen before the student can begin?",
+              "skill": "detail",
+              "answer": "A check on her background must be completed.",
+              "wrong": ["Her professor must approve the new timetable.", "She must observe a class for ten days.", "She must buy a pass for the number six bus."],
+              "why": "The director needs a background check first, and it takes about ten days.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Lights-out evening",
+          "setting": "Listen to an announcement from a student group.",
+          "voice": "M",
+          "text": "This Saturday the astronomy society is asking the whole campus to do something very easy: nothing. Between eight and ten in the evening, just switch off any light you don't need. The university has agreed to darken the sports fields and the clock tower, though stairways and paths will stay lit so that nobody gets hurt. If the sky is clear, come and join us on the north lawn, where we'll have six telescopes and, more importantly, hot chocolate. If it's cloudy, we'll still turn the lights off, because we're measuring how much electricity is saved, but we'll move the talks into the physics building. Either way, please leave your torch at home. Your eyes need about twenty minutes to adjust, and one bright beam ruins it for everybody.",
+          "questions": [
+            {
+              "q": "What will happen if the weather is cloudy?",
+              "skill": "detail",
+              "answer": "The lights will go off, but the talks will be indoors.",
+              "wrong": ["The whole evening will be moved to another Saturday.", "The telescopes will be set up in the clock tower.", "The society will measure how bright the sky is."],
+              "why": "In cloudy weather the lights are still turned off to measure electricity savings, and the talks move into the physics building.",
+              "d": 3
+            },
+            {
+              "q": "Why are people asked not to bring torches?",
+              "skill": "relationship",
+              "answer": "They would stop people from seeing well in the dark.",
+              "wrong": ["They would affect the measurement of electricity use.", "They are not needed because the lawn will be lit.", "They could damage the lenses of the telescopes."],
+              "why": "Eyes take about twenty minutes to adjust, and a bright beam spoils it for everybody.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Work-study payroll change",
+          "setting": "Listen to an announcement at a staff meeting for student workers.",
+          "voice": "F",
+          "text": "Quick word about pay before you go. At the moment you're paid once a month, on the last day. From April you'll be paid every two weeks instead. Now, I've already had a few worried faces at my desk, so let me be clear: your hourly rate stays the same, and over a year you'll earn exactly what you'd have earned before. The payments are simply smaller and more frequent. What does change is the timesheet. It'll be due every second Thursday by noon, and if yours is late, that money waits for the next payment, so please set a reminder. In April only, there'll be a short gap while we switch systems. If that leaves you short for rent, come and see me privately, and we'll arrange something.",
+          "questions": [
+            {
+              "q": "What does the speaker want to make clear to the student workers?",
+              "skill": "purpose",
+              "answer": "The new system will not reduce their income.",
+              "wrong": ["The new system will raise their hourly rate.", "They must choose how often they want to be paid.", "They should work the same number of hours each week."],
+              "why": "She answers their worries by saying that the rate stays the same and the yearly total will not change.",
+              "d": 3
+            },
+            {
+              "q": "What will happen to a worker who sends in a timesheet late?",
+              "skill": "detail",
+              "answer": "The pay will arrive about two weeks later.",
+              "wrong": ["The worker will lose the pay for those hours.", "The worker will be paid by the month again.", "The worker will have to see the speaker privately."],
+              "why": "A late timesheet means that the money waits for the next payment, and payments are made every two weeks.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "What stars are made of",
+          "subject": "Astronomy",
+          "voice": "F",
+          "text": "In eighteen thirty-five, the French philosopher Auguste Comte gave an example of something that human beings would never know: what the stars are made of. It seemed a safe bet. You can't visit one, and you can't bring back a sample. And within about thirty years he was wrong.\n\nHere's the trick. Pass sunlight through a prism and you get a rainbow. Spread that rainbow out far enough, though, and you'll see that it's crossed by hundreds of thin dark lines, as if somebody had taken a pen to it. Each line is a colour that's missing. It's missing because atoms in the star's outer layers have absorbed it, and every element absorbs its own particular set. So the pattern works rather like a bar code in a shop. Sodium has one, iron has another, and they're the same in a laboratory as they are in a star.\n\nSometimes a pattern matched nothing on Earth. A line in the sun's light, noticed in eighteen sixty-eight, was eventually put down to a new element, named helium after the Greek word for the sun. It wasn't found here until almost thirty years later.\n\nNow, a warning. Strong lines don't simply mean a lot of an element. How strongly atoms absorb depends on temperature as well. The sun shows powerful lines from iron and calcium, and so astronomers assumed that it was made of much the same stuff as the Earth. In nineteen twenty-five a young researcher called Cecilia Payne did the calculation properly and found that stars are overwhelmingly hydrogen and helium. Senior astronomers told her that it couldn't be right. A few years later, they were agreeing with her.",
+          "questions": [
+            {
+              "q": "Why does the professor begin by mentioning Auguste Comte?",
+              "skill": "function",
+              "answer": "To show how surprising the later discovery was",
+              "wrong": ["To introduce the inventor of an important method", "To explain why philosophers disliked astronomy", "To compare two early theories about the sun"],
+              "why": "Comte thought that the composition of stars could never be known, and he was proved wrong within about thirty years.",
+              "d": 3
+            },
+            {
+              "q": "What causes the dark lines in a star's light?",
+              "skill": "detail",
+              "answer": "Atoms in the star absorb certain colours.",
+              "wrong": ["Parts of the star's surface give off no light.", "The prism fails to separate certain colours.", "Dust between the stars blocks some light."],
+              "why": "Each line is a missing colour that has been absorbed by atoms in the outer layers of the star.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor compare the lines to a bar code?",
+              "skill": "relationship",
+              "answer": "Each element can be identified by its own pattern.",
+              "wrong": ["The lines are printed at equal distances from each other.", "Machines are needed to detect the lines in sunlight.", "The number of lines shows how old a star is."],
+              "why": "Every element absorbs its own set of colours, so its pattern identifies it as a bar code identifies a product.",
+              "d": 3
+            },
+            {
+              "q": "What mistake did astronomers make before 1925?",
+              "skill": "inference",
+              "answer": "They ignored how temperature affects the lines.",
+              "wrong": ["They confused the lines of helium with those of iron.", "They believed that the sun was cooler than the Earth.", "They studied too few stars to be able to compare them."],
+              "why": "They took strong iron and calcium lines to mean large amounts, although absorption also depends on temperature.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "The eight-hour day",
+          "subject": "History",
+          "voice": "M",
+          "text": "Eight hours' work, eight hours' recreation, eight hours' rest. That neat division of the day is often credited to Robert Owen, a British factory owner, and it dates from around eighteen seventeen. Notice how fair it sounds. Three equal parts. But for a cotton worker doing thirteen or fourteen hours, it was close to a fantasy.\n\nSo how did it become normal? There isn't one answer, and that's really my point today. In some places skilled workers simply had the power to demand it. In Melbourne, in eighteen fifty-six, stonemasons put down their tools and marched, and they won an eight-hour day without losing pay. Why them? The city was booming after the gold rush, everyone wanted buildings, and masons were scarce. Compare Chicago, thirty years later. Workers there struck for the same thing, but employers could find replacements more easily, the police were called in, and a rally at Haymarket Square ended in a bombing and deaths. The movement was set back for years.\n\nThen some employers changed their minds, and not entirely out of kindness. When Henry Ford cut the shift from nine hours to eight in nineteen fourteen, his factory could run three shifts in a day instead of two. Tired workers also made more mistakes, and they left more often.\n\nThe last step was law. After the First World War, governments were nervous about unrest, and in nineteen nineteen a new international labour body adopted the eight-hour day for industry as its very first agreement. Not every country signed. But look at the sequence: pressure from below, then calculation, then law. When you hear today's debate about the four-day week, ask yourselves which of those three stages we've reached.",
+          "questions": [
+            {
+              "q": "What is the professor's main point about the eight-hour day?",
+              "skill": "main_idea",
+              "answer": "It became normal through several different forces.",
+              "wrong": ["It was won by strikes that were mostly peaceful.", "It was the achievement of one factory owner's campaign.", "It was accepted first by law and later by employers."],
+              "why": "He says that there is no single answer and describes workers' pressure, employers' calculation and law.",
+              "d": 3
+            },
+            {
+              "q": "According to the professor, why did the Melbourne stonemasons succeed?",
+              "skill": "relationship",
+              "answer": "Their skills were in short supply.",
+              "wrong": ["They accepted a reduction in pay.", "They had support from the police.", "They followed the example of Chicago."],
+              "why": "The city was booming, everyone wanted buildings and masons were scarce, so they had bargaining power.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor imply about Henry Ford?",
+              "skill": "inference",
+              "answer": "His decision benefited his own business.",
+              "wrong": ["His decision was forced on him by the law.", "He later regretted introducing a third shift.", "He was mainly concerned with workers' health."],
+              "why": "The change was \"not entirely out of kindness\": the factory could run three shifts, and tired workers made mistakes and left.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor mention the four-day week?",
+              "skill": "function",
+              "answer": "To encourage students to apply the pattern to a present-day issue",
+              "wrong": ["To predict that it will be adopted sooner than the eight-hour day", "To argue that modern workers have already gained enough free time", "To show that the three stages he described no longer take place"],
+              "why": "He asks students to decide which of the three stages the current debate has reached.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "respond": [
+        {
+          "say": "When does your new job start?",
+          "answer": "Next Monday, if all goes well.",
+          "wrong": ["At a bank in the city centre.", "Because I needed the money.", "I started the car for you."],
+          "why": "\"When\" asks for a time, and \"next Monday\" answers it.",
+          "d": 1
+        },
+        {
+          "say": "The baby finally fell asleep.",
+          "answer": "Then let's keep our voices down.",
+          "wrong": ["Did he hurt himself?", "I slept well, thank you.", "She's going to be two in May."],
+          "why": "If the baby has just fallen asleep, being quiet is the sensible reaction.",
+          "d": 2
+        },
+        {
+          "say": "Do you want me to turn the lamp on?",
+          "answer": "Please, I can hardly see the page.",
+          "wrong": ["Yes, it's your turn now.", "It was a birthday present.", "I want a lamb sandwich."],
+          "why": "The reply accepts the offer and gives the reason that it is too dark to read.",
+          "d": 2
+        },
+        {
+          "say": "How did your interview go?",
+          "answer": "I think they liked me.",
+          "wrong": ["I went there by train.", "It's a lovely view.", "At ten in the morning."],
+          "why": "The question asks how successful the interview was, and the reply gives an impression.",
+          "d": 1
+        },
+        {
+          "say": "I can't find my staff card anywhere.",
+          "answer": "Did you check your coat pocket?",
+          "wrong": ["The staff are very friendly.", "I'll send her a card, too.", "You can go anywhere you like."],
+          "why": "The reply helps by suggesting a place to look.",
+          "d": 2
+        },
+        {
+          "say": "Is there a cheaper way to get to the airport?",
+          "answer": "The bus costs half as much.",
+          "wrong": ["My flight leaves at noon.", "Yes, the airport is new.", "It was a cheap hotel."],
+          "why": "The reply names a cheaper form of transport.",
+          "d": 2
+        },
+        {
+          "say": "Which floor is the economics department on?",
+          "answer": "The third, next to the lifts.",
+          "wrong": ["It's a wooden floor.", "I'm studying economics.", "There are nine professors."],
+          "why": "The question asks for a floor, and the reply gives it.",
+          "d": 1
+        },
+        {
+          "say": "I'm sorry, I spilled some tea on your notes.",
+          "answer": "Don't worry, I have a copy.",
+          "wrong": ["No sugar for me, thanks.", "I noticed the tea shop, too.", "You're welcome to join us."],
+          "why": "The reply accepts the apology and explains why no harm was done.",
+          "d": 2
+        },
+        {
+          "say": "Would you like to come to the concert with us?",
+          "answer": "I'd love to, but I'm working.",
+          "wrong": ["Yes, they play very well.", "I came home before midnight.", "The concert hall is large."],
+          "why": "The reply politely refuses the invitation and gives a reason.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Too many hours",
+          "setting": "Listen to a conversation between a student and a supervisor.",
+          "speakers": [{"name": "Lars", "role": "student", "voice": "M"}, {"name": "Mrs. Banerjee", "role": "work-study supervisor", "voice": "F"}],
+          "lines": [
+            ["Mrs. Banerjee", "Lars, have you got a minute? I've just seen your timesheet."],
+            ["Lars", "Is something wrong with it?"],
+            ["Mrs. Banerjee", "It says nineteen hours last week. You're only allowed fifteen in term time."],
+            ["Lars", "I know, but Chloe was ill, so I covered her Sunday shift."],
+            ["Mrs. Banerjee", "That was kind of you. You'll be paid for it, of course. But next time, call me first. I can ask somebody who has fewer hours."],
+            ["Lars", "Okay. Am I in trouble?"],
+            ["Mrs. Banerjee", "No, not at all. I just have to write a short note to the employment office."],
+            ["Lars", "Should I work less this week, then?"],
+            ["Mrs. Banerjee", "No, your normal hours are fine. But how's the studying going? You look tired."],
+            ["Lars", "I've got a test tomorrow, to be honest."],
+            ["Mrs. Banerjee", "Then go home at four today. I can close the desk myself."]
+          ],
+          "questions": [
+            {
+              "q": "Why did the student work more than fifteen hours?",
+              "skill": "detail",
+              "answer": "A colleague could not come to work.",
+              "wrong": ["He needed some extra money.", "His supervisor asked him to stay.", "He did not know about the limit."],
+              "why": "Chloe was ill, so Lars covered her Sunday shift.",
+              "d": 2
+            },
+            {
+              "q": "What will the student probably do today?",
+              "skill": "prediction",
+              "answer": "Leave work early to study",
+              "wrong": ["Close the desk by himself", "Write to the employment office", "Take a test in the afternoon"],
+              "why": "He has a test tomorrow, and the supervisor tells him to go home at four.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Rehearsing a wedding song",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [{"name": "Noemi", "role": "student", "voice": "F"}, {"name": "Kofi", "role": "student", "voice": "M"}],
+          "lines": [
+            ["Kofi", "Let's stop there. The high part sounds a bit, um, painful."],
+            ["Noemi", "That's me. I just can't reach that note. My sister's getting married in nine days, and I'm going to ruin it!"],
+            ["Kofi", "You won't. Why don't we start the whole song lower?"],
+            ["Noemi", "Can you do that on the guitar? Don't you have to learn it all again?"],
+            ["Kofi", "Not really. I just move this little clip down, and my fingers do the same thing."],
+            ["Noemi", "Oh, that's clever. Okay, let's try it. And can we play it slower, too?"],
+            ["Kofi", "I wouldn't. It's already four minutes long. People will want their cake."],
+            ["Noemi", "Ha! All right, same speed. Could we practise again on Thursday?"],
+            ["Kofi", "I've got football on Thursday. Friday after lunch?"],
+            ["Noemi", "Perfect. I'll book the music room."]
+          ],
+          "questions": [
+            {
+              "q": "How will the students solve the problem with the song?",
+              "skill": "detail",
+              "answer": "They will play it at a lower pitch.",
+              "wrong": ["They will play it more slowly.", "They will leave out the high part.", "They will ask someone else to sing."],
+              "why": "Kofi suggests starting the whole song lower, and Noemi agrees to try it.",
+              "d": 2
+            },
+            {
+              "q": "When will they practise again?",
+              "skill": "detail",
+              "answer": "On Friday afternoon",
+              "wrong": ["On Thursday evening", "In nine days", "After a football match"],
+              "why": "Kofi has football on Thursday, so they agree on Friday after lunch.",
+              "d": 1
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Family weekend",
+          "setting": "Listen to an announcement on campus radio.",
+          "voice": "F",
+          "text": "Hello, everyone. Family weekend is only three weeks away, on the twelfth and thirteenth of October. Your parents, brothers, sisters and grandparents are all welcome. On Saturday there are campus tours every hour, and the science labs will be open for children to try simple experiments. On Sunday we finish with a big lunch on the main lawn. The tours are free and you don't have to book. For the lunch, you do need tickets. They cost eight dollars each, and children under ten eat free. Last year the tickets sold out in four days, so don't wait too long. You can buy them at the student centre or on our website.",
+          "questions": [
+            {
+              "q": "Which activity requires a ticket?",
+              "skill": "detail",
+              "answer": "The Sunday lunch",
+              "wrong": ["The campus tour", "The science experiments", "The Saturday concert"],
+              "why": "The speaker says that people need tickets for the lunch, while the tours are free without booking.",
+              "d": 1
+            },
+            {
+              "q": "Why does the speaker mention last year?",
+              "skill": "function",
+              "answer": "To persuade people to buy tickets soon",
+              "wrong": ["To explain why the price has gone up", "To thank families who came before", "To say that the lunch was too crowded"],
+              "why": "Tickets sold out in four days last year, so listeners should not wait too long.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "New lactation and quiet rooms",
+          "setting": "Listen to an announcement in a university library.",
+          "voice": "M",
+          "text": "Good afternoon. The library has two new rooms on the second floor. The first, room two oh four, is for mothers who need a private place to feed a baby or use a breast pump. It has a comfortable chair, a sink and a small refrigerator. Ask for the key at the front desk; you don't need to give a reason. The second, room two oh six, is a quiet room. It's for anyone who feels stressed or needs a few minutes of rest or prayer. The door is always open, but please don't study, eat or use your phone in there. We have plenty of other places for that. Thank you.",
+          "questions": [
+            {
+              "q": "How can someone get into room 204?",
+              "skill": "detail",
+              "answer": "By asking for a key at the desk",
+              "wrong": ["By booking it on the website", "By explaining the reason to a librarian", "By walking in, as it is never locked"],
+              "why": "The key is at the front desk, and no reason has to be given.",
+              "d": 2
+            },
+            {
+              "q": "Which activity is allowed in the quiet room?",
+              "skill": "detail",
+              "answer": "Resting for a few minutes",
+              "wrong": ["Preparing for a test", "Having a small snack", "Making a short phone call"],
+              "why": "The room is for rest or prayer; studying, eating and phone use are not allowed there.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "respond": [
+        {
+          "say": "I'd hardly call that a pay rise, would you?",
+          "answer": "Well, it won't even cover my bus fare.",
+          "wrong": ["I'll call you when it's finished.", "Yes, the prices are rising quickly.", "It was hard, but I got through it."],
+          "why": "The speaker thinks that the increase is tiny, and the reply agrees by saying how little it will buy.",
+          "d": 4
+        },
+        {
+          "say": "Would you be up for proofreading my translation tonight?",
+          "answer": "Tonight's tricky, but send it anyway.",
+          "wrong": ["It's up on the top shelf, I believe.", "Yes, the proof was in the letter.", "It was translated into six languages."],
+          "why": "The reply accepts the request with a warning that it may be difficult to do it tonight.",
+          "d": 4
+        },
+        {
+          "say": "And there I was thinking the committee had already made up its mind.",
+          "answer": "So did we all, until this morning.",
+          "wrong": ["They've got excellent minds, I agree.", "I was there from beginning to end.", "It's made up of nine members."],
+          "why": "The speaker is surprised that the matter is still open, and the reply shares that mistaken belief.",
+          "d": 5
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Recording quality",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [{"name": "Farrukh", "role": "student", "voice": "M"}, {"name": "Professor Eriksen", "role": "linguistics professor", "voice": "F"}],
+          "lines": [
+            ["Farrukh", "Professor Eriksen, could you listen to ten seconds of this? It's my third speaker, from the market."],
+            ["Professor Eriksen", "Lovely voice. And a lovely motorbike."],
+            ["Farrukh", "I know. I've tried a noise filter, and she's much clearer now. Listen."],
+            ["Professor Eriksen", "Clearer to you, yes. What are you measuring, again?"],
+            ["Farrukh", "The length and quality of her vowels."],
+            ["Professor Eriksen", "Then the filter worries me more than the motorbike. It cuts out frequencies, and it doesn't know which ones belong to the engine and which to her."],
+            ["Farrukh", "So my numbers for quality could be, sort of, invented by the software?"],
+            ["Professor Eriksen", "Distorted, let's say. Length should survive, since you're only marking where the vowel starts and stops."],
+            ["Farrukh", "Could I use her for length, then, and leave her out for quality?"],
+            ["Professor Eriksen", "From the original file, not the filtered one, and say so in your methods section. Or, if she's willing, buy her a coffee and record her again somewhere with curtains."],
+            ["Farrukh", "She did say I could come back. She wanted to know what was wrong with the way she talked."],
+            ["Professor Eriksen", "Oh dear. Then please go back, whatever you decide about the vowels."]
+          ],
+          "questions": [
+            {
+              "q": "Why is the professor concerned about the filter?",
+              "skill": "relationship",
+              "answer": "It may have altered the sounds the student wants to measure.",
+              "wrong": ["It has made the speaker's words harder to understand.", "It has removed the beginning and the end of each vowel.", "It may have been used without the speaker's agreement."],
+              "why": "The filter removes frequencies without knowing which belong to the speaker, so vowel quality may be distorted.",
+              "d": 4
+            },
+            {
+              "q": "Why does the professor say, \"Then please go back, whatever you decide about the vowels\"?",
+              "skill": "function",
+              "answer": "She wants the student to correct a false impression.",
+              "wrong": ["She thinks that the first recording was too short.", "She believes that the speaker expects to be paid.", "She doubts that the student understood the speaker."],
+              "why": "The speaker thinks that something is wrong with how she talks, and the professor wants him to put that right.",
+              "d": 5
+            }
+          ]
+        },
+        {
+          "title": "Causation versus correlation",
+          "setting": "Listen to a conversation between a student and a tutor.",
+          "speakers": [{"name": "Chiara", "role": "student", "voice": "F"}, {"name": "Emeka", "role": "economics tutor", "voice": "M"}],
+          "lines": [
+            ["Chiara", "My essay came back with \"correlation!\" in the margin four times. I thought I'd avoided that."],
+            ["Emeka", "Read me one of the sentences."],
+            ["Chiara", "\"Firms that offer flexible hours are more profitable, which suggests that flexibility pays.\" I wrote \"suggests\", not \"proves\"."],
+            ["Emeka", "Ah, but a softer verb doesn't change the direction of the arrow. Could it run the other way?"],
+            ["Chiara", "Profit causing flexibility? I suppose a rich firm can afford to be generous."],
+            ["Emeka", "Right. Or something else might produce both. Good managers, for instance."],
+            ["Chiara", "So do I have to throw the paragraph out?"],
+            ["Emeka", "No. What would you need to see to believe your version?"],
+            ["Chiara", "Um, the same firms before and after they changed the hours. And some similar ones that didn't."],
+            ["Emeka", "There's a paper in your own reading list that does just that. You cite it on page two, for a definition."],
+            ["Chiara", "That's embarrassing. I only read the introduction."],
+            ["Emeka", "You're in good company. Read the results tonight, and I suspect the paragraph will rewrite itself."]
+          ],
+          "questions": [
+            {
+              "q": "What does the tutor mean when he says that \"a softer verb doesn't change the direction of the arrow\"?",
+              "skill": "function",
+              "answer": "Cautious wording does not repair a weakness in reasoning.",
+              "wrong": ["The essay should state its conclusion with more confidence.", "The verb \"suggests\" has a different meaning in economics.", "The sentence would be clearer if it included a diagram."],
+              "why": "Writing \"suggests\" still claims that flexibility causes profit, although the cause could run the other way.",
+              "d": 4
+            },
+            {
+              "q": "What does the tutor suggest about the paper on page two?",
+              "skill": "inference",
+              "answer": "It contains evidence that the student has overlooked.",
+              "wrong": ["It gives a definition that the student has misunderstood.", "It should be replaced with a source from the reading list.", "It makes the same error as the paragraph in her essay."],
+              "why": "The paper compares firms before and after a change, but she had read only its introduction.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Revised transcription lab booking",
+          "setting": "Listen to an announcement in a linguistics class.",
+          "voice": "F",
+          "text": "Before we start, the transcription lab. As you'll have noticed, it's been fully booked for weeks and yet half empty whenever I walk past. So, from tomorrow, the four-hour block is gone. You'll book two hours at a time, with no more than two bookings open at once, and if you haven't signed in fifteen minutes after your slot begins, it goes to whoever's waiting. I'm aware that some of you like a long quiet afternoon, and nothing stops you from booking two slots back to back. One exception: anyone handling recordings of children has to use booth three, which isn't on the public system. For that, come to me, because I need to see your approval letter before I hand over the code.",
+          "questions": [
+            {
+              "q": "What problem is the new system meant to solve?",
+              "skill": "inference",
+              "answer": "Students were reserving time that they did not use.",
+              "wrong": ["Students were staying in the lab after their time ended.", "Too few students knew that the lab could be reserved.", "The equipment was being damaged by careless students."],
+              "why": "The lab was fully booked but half empty, so people were booking slots without turning up.",
+              "d": 4
+            },
+            {
+              "q": "What would a student with recordings of children have to do?",
+              "skill": "detail",
+              "answer": "Show the speaker a document in person",
+              "wrong": ["Reserve booth three on the public system", "Use two slots of two hours back to back", "Arrive fifteen minutes before the slot begins"],
+              "why": "Booth three is not on the public system; the speaker must see an approval letter before giving the code.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "How accents form",
+          "subject": "Linguistics",
+          "voice": "F",
+          "text": "Suppose you shut a small group of people away together for a winter and measured their vowels before and after. Would they start to sound alike? Somebody has tried it, more or less, with staff at a research station in Antarctica. Over a few months, a handful of their sounds moved very slightly. You'd never have heard it with the naked ear; it took instruments. But it was there, and that's an accent in its earliest infancy.\n\nThe mechanism is ordinary. When we talk, we drift towards the person we're talking to, usually without knowing it. Do that once and nothing happens. Do it daily, within a group that talks mostly to itself, and the small shifts add up. So the first ingredient is contact, and the second is separation from everyone else.\n\nBut adults only get you so far. The real work is done by children. Take New Zealand in the nineteenth century. Settlers arrived from all over Britain and Ireland, and the adults largely kept the accents they had brought. Their children faced a playground with a dozen ways of saying the same word. They didn't copy their parents faithfully; they settled on something shared, and by and large the forms used by the most speakers won. Within about two generations there was a recognisable New Zealand accent.\n\nNow, people sometimes assume that television must be wiping all this out. The evidence is surprisingly thin. We pick up words from a screen quite readily, but pronunciation seems to need a partner, somebody who answers back. And there's a further reason why accents persist. They tell people where we belong. If you want to sound like your friends and not like the next town, no broadcast is likely to talk you out of it.",
+          "questions": [
+            {
+              "q": "What does the professor use the Antarctic study to show?",
+              "skill": "function",
+              "answer": "Changes in pronunciation can begin on a tiny scale.",
+              "wrong": ["Very cold conditions affect the way that vowels are produced.", "Adults can acquire a completely new accent in one winter.", "Accents cannot be measured reliably without a large group."],
+              "why": "Sounds moved only slightly and needed instruments to be detected, but this was \"an accent in its earliest infancy\".",
+              "d": 4
+            },
+            {
+              "q": "According to the professor, what did children in New Zealand do?",
+              "skill": "detail",
+              "answer": "They developed a common form out of many accents.",
+              "wrong": ["They kept the accents of their parents unchanged.", "They copied the accent of the most powerful settlers.", "They used one accent at home and another at school."],
+              "why": "They settled on something shared, mostly adopting the forms used by the most speakers.",
+              "d": 3
+            },
+            {
+              "q": "Why, in the professor's view, does television have little effect on accents?",
+              "skill": "relationship",
+              "answer": "It does not involve real interaction with the viewer.",
+              "wrong": ["It presents too many accents for viewers to follow.", "It is watched mainly by adults rather than by children.", "It uses few of the words that people say in daily life."],
+              "why": "Pronunciation seems to need a partner who answers back, which a screen does not provide.",
+              "d": 4
+            },
+            {
+              "q": "With which statement would the professor most likely agree?",
+              "skill": "inference",
+              "answer": "People may keep an accent partly as a sign of identity.",
+              "wrong": ["Regional accents will have vanished within two generations.", "People adjust to other speakers only when they intend to.", "Isolated groups change their speech less than others do."],
+              "why": "She says that accents persist because they tell people where we belong.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "How solar cells convert light",
+          "subject": "Engineering",
+          "voice": "M",
+          "text": "A solar panel has no moving parts, makes no noise and burns nothing, so it can look a little like magic. Let's take the magic out. Most cells are made of silicon. In a silicon crystal, the outer electrons are busy holding atoms together, and they can't wander about. Light arrives in packets called photons. If a photon carries enough energy, it knocks an electron loose. Too little, and it passes through or is simply wasted, however many of its friends come with it.\n\nBut a loose electron isn't a current. Left alone, it falls back into place, and you've gained a bit of heat. What you need is a slope. So engineers treat the two sides of the wafer with different impurities, and where they meet, an electric field forms. Think of a ball on a hillside rather than a ball on a table: once it's free, it's pushed one way. Connect a wire from one side to the other, and the electrons travel round it, doing useful work as they go.\n\nWhy, then, don't we capture all the energy in sunlight? Partly it's reflection and imperfect materials, and we can work on those. The deeper reason is the threshold I mentioned. Red light just clears it. Blue light clears it with plenty to spare, and the surplus turns into heat almost at once. Put these losses together and a simple silicon cell can never do much better than about thirty percent.\n\nThere is a way round this, though not through it. Stack two materials. The top one catches the blue with a higher threshold, and lets the red through to the silicon below. The physics is well understood. Whether such cells will survive twenty-five years on a roof is what everybody's trying to find out.",
+          "questions": [
+            {
+              "q": "What does the image of a ball on a hillside help to explain?",
+              "skill": "function",
+              "answer": "Why freed electrons move in a single direction",
+              "wrong": ["Why some photons fail to release any electrons", "How electrons hold the atoms of a crystal together", "How impurities are added to a piece of silicon"],
+              "why": "The electric field acts like a slope that pushes a loose electron one way.",
+              "d": 4
+            },
+            {
+              "q": "What happens to the extra energy carried by blue light in a simple silicon cell?",
+              "skill": "detail",
+              "answer": "It is lost as heat.",
+              "wrong": ["It releases a second electron.", "It is reflected by the surface.", "It passes through to the back."],
+              "why": "Blue light clears the threshold with plenty to spare, and the surplus turns into heat almost at once.",
+              "d": 3
+            },
+            {
+              "q": "Why would shining more and more very low-energy light on a silicon cell be useless?",
+              "skill": "inference",
+              "answer": "No single photon would be able to free an electron.",
+              "wrong": ["The electric field would push electrons the wrong way.", "The cell would become too hot to carry any current.", "The surface would reflect all light of that kind."],
+              "why": "A photon with too little energy is wasted \"however many of its friends come with it\".",
+              "d": 5
+            },
+            {
+              "q": "What is the professor's view of cells made of two stacked materials?",
+              "skill": "attitude",
+              "answer": "They are sound in theory but not yet proven to last.",
+              "wrong": ["They are unlikely to be more efficient than silicon alone.", "They break the laws of physics that he has described.", "They are ready to replace the panels now on most roofs."],
+              "why": "He says that the physics is well understood, but whether the cells will survive twenty-five years is still being studied.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "writing": {
+    "build": [
+      {
+        "context": "Why is your manager looking for you?",
+        "chunks": ["she wants", "to know", "why", "I was", "late", "again"],
+        "extra": "was I",
+        "answer": "She wants to know why I was late again.",
+        "alternatives": ["She wants to know again why I was late."],
+        "why": "In an embedded question the subject comes before the verb: \"why I was late\".",
+        "d": 3
+      },
+      {
+        "context": "Have you met the new accountant?",
+        "chunks": ["is he", "the man", "whose desk", "is", "next to yours"],
+        "answer": "Is he the man whose desk is next to yours?",
+        "alternatives": [],
+        "why": "\"Whose desk\" links the relative clause to \"the man\", and the main question begins with \"is he\".",
+        "d": 3
+      },
+      {
+        "context": "When will we get our timetables?",
+        "chunks": ["they are", "usually", "sent out", "a week", "before", "term begins"],
+        "answer": "They are usually sent out a week before term begins.",
+        "alternatives": ["Usually they are sent out a week before term begins.", "They are sent out usually a week before term begins.", "A week before term begins, they are usually sent out."],
+        "why": "The adverb \"usually\" goes between \"are\" and the past participle in this passive sentence.",
+        "d": 2
+      },
+      {
+        "context": "It's a shame you missed the meteor shower.",
+        "chunks": ["I would have", "stayed up", "if", "somebody", "had", "told me"],
+        "answer": "I would have stayed up if somebody had told me.",
+        "alternatives": ["If somebody had told me, I would have stayed up."],
+        "why": "An unreal past condition takes \"had\" plus participle after \"if\" and \"would have\" in the result.",
+        "d": 4
+      },
+      {
+        "context": "Did the technician find the fault in the lamp?",
+        "chunks": ["he couldn't", "explain", "what", "had", "gone wrong"],
+        "extra": "did",
+        "answer": "He couldn't explain what had gone wrong.",
+        "alternatives": [],
+        "why": "\"What\" is itself the subject of the embedded question, so no \"did\" is added.",
+        "d": 3
+      },
+      {
+        "context": "What did the director ask you at the interview?",
+        "chunks": ["she asked me", "whether", "I could", "begin", "work", "next month"],
+        "answer": "She asked me whether I could begin work next month.",
+        "alternatives": [],
+        "why": "A reported yes/no question uses \"whether\" and statement word order, with \"can\" shifted to \"could\".",
+        "d": 3
+      },
+      {
+        "context": "Which lamp should I buy for my desk?",
+        "chunks": ["the smaller one", "uses", "only half", "as much", "electricity"],
+        "answer": "The smaller one uses only half as much electricity.",
+        "alternatives": [],
+        "why": "\"Half as much\" comes before the noun, and \"only\" modifies \"half\".",
+        "d": 3
+      },
+      {
+        "context": "I heard that the recording booth has moved.",
+        "chunks": ["do you", "happen to know", "where", "it is", "now"],
+        "extra": "is it",
+        "answer": "Do you happen to know where it is now?",
+        "alternatives": [],
+        "why": "After \"do you happen to know\", the embedded question keeps the order \"it is\".",
+        "d": 3
+      },
+      {
+        "context": "Is anyone allowed to use the big telescope?",
+        "chunks": ["only students", "who have", "completed", "the training", "may", "use it"],
+        "answer": "Only students who have completed the training may use it.",
+        "alternatives": [],
+        "why": "The relative clause \"who have completed the training\" sits between the subject and its verb.",
+        "d": 3
+      },
+      {
+        "context": "Your lecture notes look complicated.",
+        "chunks": ["I can't", "work out", "how", "this figure", "was", "calculated"],
+        "answer": "I can't work out how this figure was calculated.",
+        "alternatives": [],
+        "why": "The embedded question places the subject \"this figure\" before the passive verb \"was calculated\".",
+        "d": 4
+      }
+    ],
+    "email": {
+      "situation": "You have a part-time job at the reception desk of your university's sports centre. When you checked your bank account this morning, you saw that your pay for last month was lower than it should be. You worked two extra evening shifts to replace a sick colleague, and these seem to be missing. Your supervisor approved both shifts. You need the money soon because your rent is due.",
+      "to": "Ms. Lindgren, Human Resources Office",
+      "requirements": ["Explain what is wrong with your pay", "Give details of the missing shifts", "Say who can confirm the information", "Ask when the mistake will be corrected"],
+      "sample": "Dear Ms. Lindgren,\n\nI work part-time at the reception desk of the sports centre, and I am writing about my pay for November, which appears to be incorrect.\n\nI was paid for thirty-two hours, but I worked forty. The missing eight hours are two evening shifts, on Tuesday, November 11, and Thursday, November 20, both from 6:00 to 10:00 p.m. I took them at short notice because a colleague was ill, so perhaps they were never added to the system.\n\nMy supervisor, Mr. Osei, approved both shifts and will be happy to confirm them. I have also attached a copy of my signed timesheet.\n\nCould you please let me know when the difference will be paid? My rent is due on the fifth, so I would be very grateful if it could be settled before then.\n\nThank you for your help.\n\nSincerely,\nHana Kovac"
+    },
+    "discussion": {
+      "course": "Labour Economics",
+      "professor": {
+        "name": "Professor Oduya",
+        "text": "We have seen that the length of the working week is not a law of nature; it has changed many times. Recently, a number of companies have tested a four-day week in which employees work fewer hours for the same pay. Supporters claim that people become more productive, while critics doubt that the results would hold for every kind of business. Do you think that most companies should adopt a four-day working week? Explain your reasons."
+      },
+      "students": [
+        {
+          "name": "Valentina",
+          "text": "I'm in favour. In many offices a large part of the week disappears in long meetings and pointless messages. When time is short, people focus on what matters. An extra day off also lets them rest, see their families and deal with appointments, so they come back with more energy and are less likely to resign."
+        },
+        {
+          "name": "Jun-ho",
+          "text": "I think it only suits certain jobs. A designer may finish the same work in four days, but a nurse or a bus driver can't care for patients or drive a route any faster. Those employers would have to hire more staff, and somebody would pay for that through higher prices or taxes. It would be unrealistic for most companies."
+        }
+      ],
+      "sample": "I support shorter hours, but I would not make a single free day the goal for most companies. Valentina and Jun-ho are both discussing whether the work can fit into four days; I think we should also ask who gets to choose. For a parent, finishing at three o'clock every afternoon could be worth far more than a free Friday, while someone with a long journey to work might prefer the opposite. If a company simply closes one day a week, it replaces one rigid timetable with another. A better policy would be to reduce weekly hours slightly and let teams decide how to arrange them. Even a hospital could offer this, for example by letting nurses choose between shorter shifts and fewer ones. The cost that Jun-ho mentions would still exist, but it would be smaller, and employees would gain control as well as time."
+    }
+  },
+  "speaking": {
+    "repeat": {
+      "scenario": "You are starting a new job in an office. Listen to the manager and repeat what he says.",
+      "voice": "M",
+      "sentences": [
+        "Welcome to our team, everyone.",
+        "Your desk is beside the window.",
+        "The kitchen is just across the hall.",
+        "You can collect your key card from the front desk.",
+        "Most of us take our lunch break between twelve and one.",
+        "If your computer gives you any trouble, call the support team on the second floor.",
+        "We meet every Monday morning to share our plans, so please bring one idea that you would like to discuss."
+      ]
+    },
+    "interview": {
+      "topic": "Work culture and career expectations",
+      "intro": "Good afternoon. Thanks for agreeing to take part in our survey on how young people think about work. There are four questions, and I'm interested in your honest opinions.",
+      "voice": "F",
+      "questions": [
+        "First, please tell me about a job, a project or a task at home that you were responsible for. What did you have to do?",
+        "What did you like most about that experience, and what would you have changed?",
+        "When you choose a career, which will matter more to you: a high salary or enough free time? Why?",
+        "In some work cultures, employees are expected to answer messages in the evening and at weekends. Should the law give workers the right to ignore them? Please explain the possible effects on both employees and companies."
+      ]
+    }
+  }
+}

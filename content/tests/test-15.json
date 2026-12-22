@@ -1,0 +1,1165 @@
+{
+  "number": 15,
+  "title": "Fossils, Fonts and Fairness",
+  "topics": ["Biology", "History", "Artificial intelligence", "Education"],
+  "reading": {
+    "router": {
+      "completeWords": [
+        {
+          "title": "Turning to Stone",
+          "subject": "Biology",
+          "text": "Only a tiny fraction of living things ever become fossils. Most dead animals are quickly eaten by other creatures or destroyed by the weather. A body has a better chance of survival if it is soon buried under mud or sand, for example at the bottom of a lake. The soft parts usually decay, but water moving through the ground may slowly fill the bones with minerals. After millions of years, wind and rain can wear away the rock above, and the remains finally return to the surface.",
+          "d": 3
+        },
+        {
+          "title": "Letters That Move",
+          "subject": "History",
+          "text": "Before printing with movable type, each page needed its own block. Printers cut the whole text into a piece of wood, which could be used for nothing else. Movable type divided the page into separate letters or characters that were arranged, printed and then used again. The idea was first tried in China, where clay pieces were made about a thousand years ago, and metal type later appeared in Korea. It spread more rapidly in Europe, partly because an alphabet requires far fewer pieces than a system with thousands of characters.",
+          "d": 3
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Email",
+          "title": "Swapping your Saturday shift",
+          "text": "From: Gwen Pritchard, Visitor Services\nTo: Rafael Monteiro\nSubject: Swapping your Saturday shift\n\nHi Rafael,\n\nThanks for asking before the rota was printed. Yes, you can have Saturday the 14th off for your cousin's graduation. Aylin will take the fossil hall for you, and in return she would like you to cover her Sunday afternoon on the 22nd, 1:00 to 5:30.\n\nTwo things to note. Sunday visitors enter by the garden gate, so you will need the green key and not your usual one; collect it from security when you arrive. Also, the hall's audio guides are being updated that week. If they are not ready, please offer visitors the printed booklet and don't apologise too much. Most people prefer it!\n\nCould you confirm with Aylin directly and copy me in?\n\nGwen",
+          "questions": [
+            {
+              "q": "What is Rafael expected to do on the 22nd?",
+              "skill": "detail",
+              "answer": "Work in place of a colleague",
+              "wrong": ["Attend a family graduation", "Update the audio guides", "Print copies of a booklet"],
+              "why": "In return for Aylin taking his Saturday, he covers her Sunday afternoon on the 22nd.",
+              "d": 2
+            },
+            {
+              "q": "What does Gwen suggest about the printed booklet?",
+              "skill": "inference",
+              "answer": "It is a good substitute for the audio guide.",
+              "wrong": ["It contains information that is out of date.", "It should be given only to people who complain.", "It will soon be replaced by the audio guide."],
+              "why": "She tells Rafael not to apologise too much for offering it because most people prefer it.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "kind": "Notice",
+          "title": "Printmaking Studio: Ventilation Work",
+          "text": "PRINTMAKING STUDIO (Room B12)\nVentilation work, October 6-17\n\nThe extraction fans will be replaced over the next two weeks. The studio stays open, but with limits:\n\n- No oil-based inks, solvents or acid. Water-based inks may be used as normal.\n- The two large presses are available from 2:00 p.m. only, as engineers need the space each morning.\n- Drying racks will be moved to the corridor. Label your work; anything without a name goes into the scrap box on Fridays.\n\nStudents whose assessed project depends on etching should see Marguerite Oyelaran before October 3. She has arranged a few bench places at the city print workshop, and they will go to final-year students first.\n\nWe know the timing is poor. The alternative was January, during the degree show.",
+          "questions": [
+            {
+              "q": "Which activity will be possible in Room B12 on the morning of October 8?",
+              "skill": "inference",
+              "answer": "Printing by hand with water-based ink",
+              "wrong": ["Printing a poster on one of the large presses", "Cleaning metal plates with a solvent", "Etching a design with acid"],
+              "why": "Water-based inks may be used as normal, while solvents and acid are banned and the large presses are free only from 2:00 p.m.",
+              "d": 3
+            },
+            {
+              "q": "Why might a student contact Marguerite Oyelaran?",
+              "skill": "detail",
+              "answer": "To ask for a place to work somewhere else",
+              "wrong": ["To request an extension for an assessed project", "To complain about the dates of the repairs", "To recover a print from the scrap box"],
+              "why": "She has arranged bench places at the city print workshop for students whose assessed projects depend on etching.",
+              "d": 3
+            },
+            {
+              "q": "Why does the notice mention January?",
+              "skill": "purpose",
+              "answer": "To justify doing the work in October",
+              "wrong": ["To announce when a second stage will begin", "To invite students to take part in the degree show", "To say when the etching area will be open again"],
+              "why": "The only alternative would have interrupted the degree show, which explains the choice of October.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "title": "Feathers Before Flight",
+          "subject": "Biology",
+          "text": "For more than a century, feathers seemed to define birds. An animal that had them was a bird, and their purpose was obvious: they were for flying. In 1996, a small fossil from northeastern China upset both assumptions. It was a two-legged predatory dinosaur, plainly unable to fly, and its back was fringed with simple, hair-like filaments. Many more feathered dinosaurs have been uncovered since, some of them as long as a bus.\n\nIf feathers came before flight, what were they for? [A] Warmth is one likely answer, since small, active animals lose heat quickly and a covering of fluff would have reduced the loss. [B] Display is another. [C] Some fossils preserve microscopic structures that once held pigment, and comparing their shapes with those in living birds has revealed striped tails and glossy black plumage. [D] A few dinosaurs carried long feathers on their arms although their bodies were far too heavy to leave the ground.\n\nHow such animals eventually took to the air remains disputed. One camp imagines tree-climbers that glided down, and points to a crow-sized dinosaur with long feathers on all four limbs. Another pictures fast runners whose flapping arms gave extra grip or lift, much as some young birds today flap while scrambling up steep slopes before they are able to fly. The two accounts may not exclude each other, because flight could have been attempted more than once.\n\nWhat the fossils do establish is a general lesson. Evolution seldom designs a structure for a future purpose. Feathers were useful for one thing, were gradually modified, and only then turned out to be useful for another.",
+          "questions": [
+            {
+              "q": "What two assumptions did the 1996 fossil challenge?",
+              "skill": "detail",
+              "answer": "That feathers belonged only to birds and existed for flight",
+              "wrong": ["That dinosaurs lived in Asia and walked on two legs", "That feathers were made of filaments and kept animals warm", "That birds were related to dinosaurs and lived beside them"],
+              "why": "The first paragraph says that feathers seemed to define birds and that their purpose was thought to be flying.",
+              "d": 3
+            },
+            {
+              "q": "Where would the following sentence best fit in the passage? \"Patterns like these would have been of little use unless other animals were looking.\"",
+              "skill": "insertion",
+              "answer": "[D]",
+              "wrong": ["[A]", "[B]", "[C]"],
+              "why": "\"Patterns like these\" must follow the mention of striped tails and glossy black plumage.",
+              "d": 4
+            },
+            {
+              "q": "Why does the author mention young birds that flap while climbing slopes?",
+              "skill": "purpose",
+              "answer": "To show how wings might help an animal that cannot yet fly",
+              "wrong": ["To show that birds learn to fly by copying their parents", "To show that gliding from trees is harder than running", "To show that modern birds have weaker legs than dinosaurs"],
+              "why": "The behaviour supports the idea that flapping arms gave running dinosaurs extra grip or lift before flight.",
+              "d": 4
+            },
+            {
+              "q": "The word \"scrambling\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "climbing awkwardly",
+              "wrong": ["falling suddenly", "singing loudly", "mixing together"],
+              "why": "The young birds are moving up steep slopes with difficulty, helped by flapping.",
+              "d": 3
+            },
+            {
+              "q": "Which case would best illustrate the \"general lesson\" in the last paragraph?",
+              "skill": "inference",
+              "answer": "A bone that once supported a jaw now helps an animal to hear.",
+              "wrong": ["A fish grows larger because its lake contains more food than before.", "A plant loses its bright flowers when insects are no longer present.", "Two unrelated animals develop thick fur because both live in the snow."],
+              "why": "The lesson is that a structure useful for one thing is modified and later proves useful for another.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "The Learning Styles Debate",
+          "subject": "Education",
+          "text": "Ask a group of teachers whether pupils learn better when lessons match their preferred style, visual for some, spoken or physical for others, and in many countries most will say yes. Ask a group of cognitive psychologists, and most will say that the claim has not been supported. Few ideas in education show so wide a gap between popularity and evidence.\n\nThe disagreement is often misunderstood. Nobody denies that people have preferences, or that they differ in ability. What the theory requires is something more specific: that a \"visual learner\" should remember more from pictures and an \"auditory learner\" more from speech. Testing this calls for a particular experiment. Learners are first sorted by style; members of each group are then taught at random by one method or the other, and all sit the same test. Only if each group does best with its own method is the theory confirmed. When a team of psychologists reviewed the literature in 2008, they found that very few studies had been designed in this way, and that several of those which had been contradicted the theory.\n\nWhy, then, does the belief persist? It is flattering, for one thing, since it implies that failure lies in the teaching and not in the pupil. It also resembles things that are true. Combining words with pictures does help, but it helps almost everybody. And the best method commonly depends on the subject: geography needs maps, whatever the learner's taste.\n\nDefenders reply that thinking about styles at least encourages teachers to vary their lessons. Perhaps so. The danger is that a child who is labelled may come to avoid exactly the kind of practice that he or she most needs.",
+          "questions": [
+            {
+              "q": "What is the main purpose of the passage?",
+              "skill": "main_idea",
+              "answer": "To explain why a popular belief about learning lacks good evidence",
+              "wrong": ["To compare the advantages of visual and spoken teaching methods", "To persuade psychologists to work more closely with teachers", "To describe how pupils can discover their own learning style"],
+              "why": "The passage contrasts the popularity of learning styles with the weak evidence and explains why the belief survives.",
+              "d": 3
+            },
+            {
+              "q": "According to the passage, what result would confirm the theory?",
+              "skill": "detail",
+              "answer": "Each group scores highest when taught in its preferred way.",
+              "wrong": ["Both groups score highest when words and pictures are combined.", "Each group says that it enjoys being taught in its preferred way.", "One group scores higher than the other with both of the methods."],
+              "why": "The second paragraph states that the theory is confirmed only if each group does best with its own method.",
+              "d": 4
+            },
+            {
+              "q": "Why does the author mention geography and maps?",
+              "skill": "purpose",
+              "answer": "To show that content, not the learner, often determines the best method",
+              "wrong": ["To show that some school subjects are suited only to visual learners", "To give an example of a lesson that the reviewed studies had tested", "To suggest that teachers of geography use too many pictures in class"],
+              "why": "Geography needs maps \"whatever the learner's taste\", so the best method depends on the subject.",
+              "d": 3
+            },
+            {
+              "q": "What can be inferred about the 2008 review?",
+              "skill": "inference",
+              "answer": "Many of the studies it examined could not settle the question.",
+              "wrong": ["Most of the studies it examined had been carried out by teachers.", "It showed that learners do not really have any preferences.", "It led most schools to stop using the idea of learning styles."],
+              "why": "Very few studies had the design that the theory requires, so the others could neither confirm nor refute it.",
+              "d": 4
+            },
+            {
+              "q": "How does the author develop the third paragraph?",
+              "skill": "organisation",
+              "answer": "By asking a question and offering several possible answers",
+              "wrong": ["By describing an experiment and then reporting its results", "By presenting a theory and then listing its main supporters", "By comparing two groups and then choosing between them"],
+              "why": "It asks why the belief persists, then answers that it is flattering and that it resembles true ideas.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "completeWords": [
+        {
+          "title": "Learning from Unfair Examples",
+          "subject": "Artificial intelligence",
+          "text": "A computer program that learns from examples can also learn our mistakes. Suppose a company uses such software to choose new workers. If it hired mostly men in the past, the program may decide that men are better for the job. Nobody told it to be unfair; it simply copied the pattern that it found. Removing the word \"man\" or \"woman\" does not always solve the problem, because other details, such as a hobby or the name of a school, can give the same information.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Event information",
+          "title": "Panel: Can a Machine Be Fair?",
+          "text": "CAN A MACHINE BE FAIR?\nAn open discussion about artificial intelligence\n\nWhen: Wednesday, November 12, 6:30-8:00 p.m.\nWhere: Hopper Hall, ground floor\nCost: free, but please book a seat online\n\nOur speakers:\n- Dr. Leila Haddad, computer scientist\n- Peter Mwangi, lawyer\n- Sofia Lund, a student who studies hiring software\n\nEach speaker will talk for ten minutes. After that, the audience can ask questions. You can also send a question when you book.\n\nTea and cake will be served from 6:00 in the entrance hall. The talk will be recorded and put on our website the next day.\n\nYou don't need to know anything about computers!",
+          "questions": [
+            {
+              "q": "Who is the event for?",
+              "skill": "inference",
+              "answer": "Anyone who is interested in the topic",
+              "wrong": ["Students of computer science only", "People who are looking for a job", "Lawyers who work with companies"],
+              "why": "It is an open discussion, and people do not need to know anything about computers.",
+              "d": 2
+            },
+            {
+              "q": "What can people do at 6:00?",
+              "skill": "detail",
+              "answer": "Have something to eat and drink",
+              "wrong": ["Listen to the first speaker", "Ask the speakers questions", "Watch a recording of the talk"],
+              "why": "Tea and cake will be served from 6:00, before the talks begin at 6:30.",
+              "d": 1
+            }
+          ]
+        },
+        {
+          "kind": "Course message",
+          "title": "Peer review: what to do",
+          "text": "ENG 110 Academic Writing\nPosted by: Dr. Bao Nguyen\n\nHello all,\n\nYour first drafts are in. Now it is time for peer review. You will each receive two essays on Monday morning. The writers' names are hidden, and yours will be too.\n\nFor each essay:\n1. Read it once without writing anything.\n2. Write down two things that work well.\n3. Write down one thing to improve, and explain how.\n\nPlease do not correct spelling. I will do that later.\n\nUpload your comments by Thursday at 5 p.m. You will not give a grade, but I will grade your comments: they are worth 5% of the course.\n\nIf you know whose essay you have, tell me and I will change it.\n\nDr. Nguyen",
+          "questions": [
+            {
+              "q": "What should students do first with each essay?",
+              "skill": "detail",
+              "answer": "Read it without making notes",
+              "wrong": ["Correct the spelling mistakes", "Find one thing to improve", "Decide which grade it deserves"],
+              "why": "The first step is to read the essay once without writing anything.",
+              "d": 1
+            },
+            {
+              "q": "What will Dr. Nguyen give a grade for?",
+              "skill": "detail",
+              "answer": "The comments that students write",
+              "wrong": ["The spelling in the first drafts", "The number of essays reviewed", "The speed of the students' work"],
+              "why": "The message says that the comments will be graded and are worth 5% of the course.",
+              "d": 2
+            },
+            {
+              "q": "Why should a student contact Dr. Nguyen?",
+              "skill": "inference",
+              "answer": "The student recognises who wrote an essay.",
+              "wrong": ["The student thinks an essay is very weak.", "The student finds a lot of spelling errors.", "The student wants to know who reviewed the draft."],
+              "why": "Names are hidden, so if a student knows whose essay it is, Dr. Nguyen will change it.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "completeWords": [
+        {
+          "title": "When Students Judge Students",
+          "subject": "Education",
+          "text": "Peer assessment asks students to judge the work of their classmates. Teachers often adopt it to save time, although its greatest benefit may lie elsewhere. Students who must explain why an argument fails learn to notice similar weaknesses in their own writing. The marks themselves are usually close to those a teacher would give, provided that the criteria are clear. Problems arise when friends reward each other, or when nervous students avoid honest criticism. Hiding the names of writers reduces such pressure, but it cannot remove it entirely.",
+          "d": 4
+        }
+      ],
+      "academic": [
+        {
+          "title": "Fair in Which Sense?",
+          "subject": "Artificial intelligence",
+          "text": "Suppose that a bank uses software to predict which applicants will repay a loan, and that its customers fall into two groups, one of which has, for historical reasons, lower and less stable incomes. The bank wishes the software to be fair. The wish sounds modest until somebody asks what it means.\n\nOne answer is that a score should carry the same meaning for everyone: among applicants rated at eighty percent, about eighty in a hundred should repay, whichever group they come from. A second looks at mistakes. Of the people who would in fact have repaid, the proportion wrongly refused should not be higher in one group than in the other. A third ignores predictions altogether and asks only that loans be granted to both groups at equal rates.\n\nEach definition captures something that most of us would recognise as fairness. The awkward discovery, proved mathematically in the last decade, is that they cannot in general be satisfied together. If the groups really do repay at different rates, and if the software is less than perfect, then a score that means the same for everybody will necessarily distribute its errors unequally. No cleverer program will escape this, because the conflict lies in the arithmetic and not in the code.\n\nIt would be a mistake to conclude that fairness is therefore an empty word. What follows is rather that somebody must choose, and that the choice depends on what is at stake. Where a wrongful refusal is devastating, equal error rates may matter most; where a score guides many later decisions, its consistency may. Such judgements are ethical and political. Leaving them to engineers does not make them technical; it merely makes them harder to see.",
+          "questions": [
+            {
+              "q": "What is the passage mainly about?",
+              "skill": "main_idea",
+              "answer": "Why making software fair requires choosing between competing ideas of fairness",
+              "wrong": ["Why banks should not use software to decide which customers receive loans", "How engineers have recently managed to combine three definitions of fairness", "How historical differences in income can be corrected by better predictions"],
+              "why": "The passage presents three definitions, explains that they conflict, and concludes that somebody must choose.",
+              "d": 4
+            },
+            {
+              "q": "A bank approves forty percent of applicants from each group. Which definition of fairness does this satisfy?",
+              "skill": "inference",
+              "answer": "The third, because loans are granted at equal rates",
+              "wrong": ["The first, because each score has the same meaning", "The second, because errors are equally common in both groups", "None of them, because the groups have different incomes"],
+              "why": "The third definition asks only that loans be granted to both groups at equal rates.",
+              "d": 4
+            },
+            {
+              "q": "According to the passage, why can better programming not remove the conflict between the first two definitions?",
+              "skill": "relationship",
+              "answer": "It results from mathematics when groups differ and predictions are imperfect.",
+              "wrong": ["It results from the unwillingness of banks to reveal how their software works.", "It results from errors in the records that were used to train the software.", "It results from the fact that engineers do not agree on ethical questions."],
+              "why": "The conflict \"lies in the arithmetic and not in the code\" whenever repayment rates differ and the software is less than perfect.",
+              "d": 4
+            },
+            {
+              "q": "The word \"modest\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "simple to satisfy",
+              "wrong": ["shy about success", "decent in dress", "lacking in value"],
+              "why": "The wish seems a small, reasonable demand until one asks what fairness means.",
+              "d": 4
+            },
+            {
+              "q": "What does the author suggest in the last sentence?",
+              "skill": "attitude",
+              "answer": "Handing the decision to engineers hides its ethical nature.",
+              "wrong": ["Engineers are better prepared than politicians to define fairness.", "Technical decisions about software are too complex for the public.", "Engineers should refuse to work on software that makes judgements."],
+              "why": "Leaving the choice to engineers does not make it technical; it only makes the ethical judgement harder to see.",
+              "d": 5
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "listening": {
+    "router": {
+      "respond": [
+        {
+          "say": "Has the marks list gone up yet?",
+          "answer": "Not until Friday, apparently.",
+          "wrong": ["Yes, I marked the page for you.", "The list is up to twenty names.", "They went up in the lift."],
+          "why": "The reply says when the list is expected, which means that it is not available yet.",
+          "d": 3
+        },
+        {
+          "say": "Why was the fossil hall roped off this morning?",
+          "answer": "They were filming in there.",
+          "wrong": ["It opens at ten every morning.", "The rope is about six metres long.", "It's the second hall on your left."],
+          "why": "The question asks for a reason, and filming explains the closure.",
+          "d": 2
+        },
+        {
+          "say": "I could've sworn I saved that file.",
+          "answer": "Try searching for it by date.",
+          "wrong": ["There's no need to swear at me.", "You've saved a lot of money, then.", "I'll file the papers after lunch."],
+          "why": "The speaker cannot find a file, and the reply suggests a way to look for it.",
+          "d": 3
+        },
+        {
+          "say": "Don't you think the title's a little too long?",
+          "answer": "Which words would you cut?",
+          "wrong": ["It took me about three hours.", "No, I've never won a title.", "I've longed to visit it, too."],
+          "why": "The reply responds to the criticism by asking for a specific way to shorten the title.",
+          "d": 3
+        },
+        {
+          "say": "How would you feel about sharing a room on the trip?",
+          "answer": "As long as you don't snore!",
+          "wrong": ["I feel much better, thank you.", "We share the bill every month.", "There's room for one more bag."],
+          "why": "The reply agrees to the proposal with a humorous condition.",
+          "d": 3
+        },
+        {
+          "say": "The printer's flashing red again.",
+          "answer": "It probably just needs paper.",
+          "wrong": ["I prefer the green one myself.", "Yes, I've read it several times.", "The flash on my camera broke."],
+          "why": "The speaker reports a fault, and the reply offers a likely cause.",
+          "d": 2
+        },
+        {
+          "say": "Were there any seats left on the later coach?",
+          "answer": "Two, so I booked them both.",
+          "wrong": ["He left his seat to talk to the coach.", "It leaves from the main square.", "Yes, the last season went well."],
+          "why": "The reply gives the number of seats left and says what was done about it.",
+          "d": 3
+        },
+        {
+          "say": "I'm not convinced this chart helps our argument.",
+          "answer": "Then let's take it out.",
+          "wrong": ["We argued about it all weekend.", "Yes, the charts are on the radio.", "I'm glad that you're convinced."],
+          "why": "If the chart does not help, removing it is a logical response.",
+          "d": 3
+        },
+        {
+          "say": "Who should I talk to about borrowing a projector?",
+          "answer": "There's a form on the media desk's page.",
+          "wrong": ["You should talk a little more slowly.", "I returned the projector on Tuesday.", "It's a project about the old harbour."],
+          "why": "The reply does not name a person but explains how the request is actually made.",
+          "d": 4
+        },
+        {
+          "say": "You didn't have to wait for me, you know.",
+          "answer": "I had some reading to finish anyway.",
+          "wrong": ["No, I don't know what it weighs.", "The waiter was very friendly.", "You'll have to wait until Monday."],
+          "why": "The reply politely says that waiting was no trouble.",
+          "d": 3
+        },
+        {
+          "say": "Could you make the font any bigger on this handout?",
+          "answer": "It'd run to three pages if I did.",
+          "wrong": ["I handed them out at the start.", "It's bigger than my last flat.", "Yes, the front row is still free."],
+          "why": "The reply implies a reason for not enlarging the text: the handout would become too long.",
+          "d": 4
+        },
+        {
+          "say": "I've been asked to give a talk at my old school.",
+          "answer": "How exciting! What about?",
+          "wrong": ["It's a very old building, then.", "Yes, you should ask them again.", "I was never good at school."],
+          "why": "The speaker shares news, and showing interest by asking about the subject is the natural reply.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Wording a museum label",
+          "setting": "Listen to a conversation between a student and a museum curator.",
+          "speakers": [{"name": "Ines", "role": "student intern", "voice": "F"}, {"name": "Mr. Calloway", "role": "museum curator", "voice": "M"}],
+          "lines": [
+            ["Ines", "Mr. Calloway, here's my draft label for the fish fossil. It's exactly sixty words."],
+            ["Mr. Calloway", "Thank you, Ines. \"This specimen exhibits exceptional preservation of the dermal scales.\" Hmm. Who's this written for?"],
+            ["Ines", "Um, visitors?"],
+            ["Mr. Calloway", "Which visitors? Most of ours are about nine, or holding the hand of someone who is."],
+            ["Ines", "So, something like, \"Look closely. You can still see its scales\"?"],
+            ["Mr. Calloway", "Much better. You've told them where to put their eyes."],
+            ["Ines", "But I don't want scientists to think we don't know the proper terms."],
+            ["Mr. Calloway", "They'll find those in the catalogue. The label has about ten seconds before people walk on."],
+            ["Ines", "Should I leave the age in? A hundred and fifty million years?"],
+            ["Mr. Calloway", "Keep it, but give them something to hold on to. Was it swimming before Tyrannosaurus, or after?"],
+            ["Ines", "Oh, long before. I'll say that instead."]
+          ],
+          "questions": [
+            {
+              "q": "What is the curator's main criticism of the label?",
+              "skill": "main_idea",
+              "answer": "Its language does not suit most of the visitors.",
+              "wrong": ["It is longer than the museum's rules allow.", "It gives the wrong age for the fossil.", "It leaves out facts that scientists would expect."],
+              "why": "He points out that most visitors are children or families, whereas the draft uses technical words.",
+              "d": 3
+            },
+            {
+              "q": "Why does the curator mention Tyrannosaurus?",
+              "skill": "function",
+              "answer": "To suggest a familiar way of describing the fossil's age",
+              "wrong": ["To remind the student of another label that she must write", "To check that the student knows when the fish lived", "To explain why fish fossils are less popular with children"],
+              "why": "He wants to give visitors \"something to hold on to\" by linking the date to an animal they know.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "An unfair peer review",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [{"name": "Tariq", "role": "student", "voice": "M"}, {"name": "Bridget", "role": "student", "voice": "F"}],
+          "lines": [
+            ["Tariq", "I got my peer reviews back. One's really helpful. The other says, and I quote, \"boring, needs work\"."],
+            ["Bridget", "Ouch. Is that the whole thing?"],
+            ["Tariq", "Three words! And I spent an hour and a half on each of mine."],
+            ["Bridget", "Does it affect your grade?"],
+            ["Tariq", "No, the lecturer marks the essay herself. It's just, you know, what am I supposed to do with \"boring\"?"],
+            ["Bridget", "Well, reviewers get marked on their comments, don't they? I'd mention it to her."],
+            ["Tariq", "I don't want to get anybody into trouble. I don't even know who it was."],
+            ["Bridget", "You don't have to complain. Just say you only got one usable review and ask if someone else could read it."],
+            ["Tariq", "Hmm. That sounds a lot less whiny."],
+            ["Bridget", "Or, honestly, give it to me. I'm free after four, and I promise at least four words."]
+          ],
+          "questions": [
+            {
+              "q": "Why is the student unhappy with one of the reviews?",
+              "skill": "detail",
+              "answer": "It gives him no guidance on what to change.",
+              "wrong": ["It has lowered the grade for his essay.", "It repeats what the other reviewer said.", "It arrived too late for him to use it."],
+              "why": "The review says only \"boring, needs work\", and he asks what he is supposed to do with that.",
+              "d": 3
+            },
+            {
+              "q": "What does Bridget offer to do?",
+              "skill": "detail",
+              "answer": "Review the essay herself",
+              "wrong": ["Speak to the lecturer for him", "Find out who wrote the comment", "Help him to write a complaint"],
+              "why": "She says \"give it to me\" and jokingly promises at least four words.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Poster readability",
+          "setting": "Listen to a conversation between a student and a design tutor.",
+          "speakers": [{"name": "Henrik", "role": "student", "voice": "M"}, {"name": "Ms. Achebe", "role": "design tutor", "voice": "F"}],
+          "lines": [
+            ["Henrik", "Ms. Achebe, can I show you my poster for the jazz night? I'm quite proud of this lettering."],
+            ["Ms. Achebe", "It's gorgeous. Now, would you mind walking to the other end of the room and reading me the date?"],
+            ["Henrik", "Okay. Um, it's the, is that a six or an eight?"],
+            ["Ms. Achebe", "You designed it, and you're not sure."],
+            ["Henrik", "Oh dear. So the font has to go?"],
+            ["Ms. Achebe", "Not at all. Keep it for the word \"jazz\", where people only need the mood. Put the facts in something plain."],
+            ["Henrik", "Right. And bigger, I suppose?"],
+            ["Ms. Achebe", "A bit. But look at your colours first. Dark blue on black. Even a plain font would vanish."],
+            ["Henrik", "I was trying to make it look like midnight."],
+            ["Ms. Achebe", "It does. That's rather the trouble. Try the date in cream, then do the walk again before you print anything."]
+          ],
+          "questions": [
+            {
+              "q": "Why does the tutor ask the student to walk across the room?",
+              "skill": "function",
+              "answer": "To let him discover a weakness in his design",
+              "wrong": ["To let her examine the poster more closely", "To show him where the poster ought to hang", "To test if he remembers the date of the event"],
+              "why": "From a distance, he cannot tell whether his own lettering shows a six or an eight.",
+              "d": 3
+            },
+            {
+              "q": "What does the tutor advise about the decorative font?",
+              "skill": "detail",
+              "answer": "It should be used for only one word.",
+              "wrong": ["It should be replaced everywhere.", "It should be printed in dark blue.", "It should be used for the date."],
+              "why": "She tells him to keep it for the word \"jazz\" and to put the facts in something plain.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Fossil preparation demonstration",
+          "setting": "Listen to an announcement in a museum.",
+          "voice": "F",
+          "text": "Ladies and gentlemen, in ten minutes our fossil preparator, Kwame, will begin a live demonstration at the glass laboratory on level one. He'll be removing rock from the skull of a marine reptile, using a tool not unlike a dentist's drill. It's slow work. He's been at this skull since February, so please don't expect to see it finished today! There are no seats, but children are welcome to stand at the front. Kwame wears a microphone, and he's happy to answer questions as he goes. We'd only ask that you don't tap on the glass, because the slightest movement of his hand could scratch the bone. The demonstration lasts half an hour and will be repeated at three.",
+          "questions": [
+            {
+              "q": "What does the speaker imply about the skull?",
+              "skill": "inference",
+              "answer": "It will need much more work after today.",
+              "wrong": ["It was damaged by an earlier visitor.", "It was discovered in the month of February.", "It will be put on display at three o'clock."],
+              "why": "Kwame has worked on it since February, and visitors should not expect to see it finished today.",
+              "d": 2
+            },
+            {
+              "q": "Why should visitors not tap on the glass?",
+              "skill": "relationship",
+              "answer": "Kwame might damage the fossil if he is startled.",
+              "wrong": ["The noise might be picked up by the microphone.", "The glass is thin and might break quite easily.", "Children at the front might not be able to hear."],
+              "why": "The slightest movement of his hand could scratch the bone.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Font design competition",
+          "setting": "Listen to an announcement in a design class.",
+          "voice": "M",
+          "text": "One last thing. The university press is turning a hundred next year, and instead of paying an agency, they're asking students to design a typeface for the anniversary books. You only have to submit twelve letters at this stage, not a whole alphabet, and the list of which twelve is on the press website. The winner gets eight hundred dollars and, frankly more useful, a month working with their designers to complete the set. Now, read the conditions before you get excited. You keep the rights to your design unless you win, and entries have to be made from scratch, so nothing adapted from an existing font. The closing date is the first of March. I'm on the jury, which means I can't give any of you advice on your entry, however nicely you ask.",
+          "questions": [
+            {
+              "q": "What do students have to send in by the first of March?",
+              "skill": "detail",
+              "answer": "A small set of original letters",
+              "wrong": ["A complete alphabet in a new style", "An improved version of a well-known font", "A cover for one of the anniversary books"],
+              "why": "Entries consist of twelve letters made from scratch, not a whole alphabet or an adapted font.",
+              "d": 3
+            },
+            {
+              "q": "What does the speaker think is the best part of the prize?",
+              "skill": "attitude",
+              "answer": "The experience of working with professionals",
+              "wrong": ["The money that is paid to the winner", "The right to sell the finished design", "The chance to become a member of the jury"],
+              "why": "He calls the month with the press's designers \"frankly more useful\" than the money.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "Convergent evolution",
+          "subject": "Biology",
+          "voice": "F",
+          "text": "Here are two outlines on the screen. Smooth body, fin on the back, long narrow snout, tail for swimming. The one on the left is a dolphin. The one on the right is an ichthyosaur, a reptile that disappeared about ninety million years ago. They're no more closely related than you are to a lizard. So why do they look like cousins?\n\nThe answer is water. It's dense, and any animal that chases fish through it pays a price for a clumsy shape. Different lineages faced the same problem and, one small step at a time, arrived at a similar solution. We call that convergent evolution. The resemblance comes from shared conditions and not from a shared ancestor.\n\nHow can we tell? We look underneath. A dolphin's tail beats up and down, because its ancestors were running mammals whose backs flexed that way. An ichthyosaur's tail went from side to side, as a reptile's or a fish's does. Same job, different history. Convergence on the surface, ancestry in the details.\n\nEyes tell a similar story. Yours and an octopus's both have a lens and a dark chamber, like a camera. But in your eye, the nerve fibres run in front of the light-sensitive cells and leave through a hole, which gives you a blind spot. In the octopus the wiring's at the back, and there's no blind spot at all. Nobody planned either one.\n\nSo this matters for two reasons. It's a warning, first: if you build a family tree from appearance alone, you'll put dolphins among the reptiles. But it's also evidence. When unrelated animals keep arriving at the same shape, that's a strong hint that the shape really does something useful.",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "Why unrelated animals can come to resemble each other",
+              "wrong": ["How marine reptiles developed into modern dolphins", "Why some animals see better in water than others do", "How scientists identify the ancestors of extinct reptiles"],
+              "why": "The professor uses dolphins, ichthyosaurs and eyes to explain convergent evolution.",
+              "d": 3
+            },
+            {
+              "q": "What does the direction in which the tails move reveal?",
+              "skill": "relationship",
+              "answer": "The two animals had different kinds of ancestors.",
+              "wrong": ["The two animals hunted for different kinds of food.", "The dolphin was a faster swimmer than the ichthyosaur.", "The ichthyosaur lived in much shallower water."],
+              "why": "Dolphins descend from running mammals whose backs flexed up and down, while reptile tails move from side to side.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor say about the octopus's eye?",
+              "skill": "detail",
+              "answer": "Its nerve fibres do not lie in front of the light-sensitive cells.",
+              "wrong": ["Its blind spot is smaller than the one found in human eyes.", "It has no lens, but its chamber is darker than a human's.", "It developed from the same ancestral eye as a camera-like human eye."],
+              "why": "In the octopus the wiring is at the back, so there is no blind spot.",
+              "d": 4
+            },
+            {
+              "q": "According to the professor, how can convergence be useful to scientists?",
+              "skill": "inference",
+              "answer": "It suggests that a feature has a real advantage.",
+              "wrong": ["It allows them to calculate when a species died out.", "It makes family trees easier to draw from appearance.", "It proves that two species once shared a habitat."],
+              "why": "When unrelated animals arrive at the same shape, it is a strong hint that the shape does something useful.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Reinforcement learning",
+          "subject": "Artificial intelligence",
+          "voice": "M",
+          "text": "Think about how you'd teach a dog to sit. You don't show it ten thousand photographs of sitting dogs. You wait until it does something close, and you give it a biscuit. That, roughly, is reinforcement learning. A program tries an action, the world changes, and a reward arrives, or doesn't. Over thousands or millions of attempts, it leans towards whatever has paid off.\n\nCompare this with the kind of learning we did last week, where every example came with the right answer attached. Here nobody supplies the answer. And there's a second difficulty: the reward is often late. If you lose a chess game on move forty, which move was the mistake? The program has to spread the blame backwards, and a good deal of the mathematics is about doing that sensibly.\n\nThen there's a dilemma that you know from restaurants. Do you go back to the place you like, or try the new one? Always go back, and you may miss something wonderful. Always try the new one, and you'll eat a lot of bad dinners. Programs face the same choice between using what they know and exploring, so most explore a lot at first and less as they improve.\n\nMy favourite part, though, is what goes wrong. Researchers once trained a program to play a boat-racing game and rewarded it for points. It discovered a small lagoon where it could go round and round, hitting the same targets, catching fire, and never finishing the race. It scored higher than people who did finish. Was it stupid? No. It did precisely what it had been paid for. So the hard question in this field often isn't \"how do we make it learn?\" It's \"what, exactly, did we ask for?\"",
+          "questions": [
+            {
+              "q": "What feature of reinforcement learning does the dog example introduce?",
+              "skill": "function",
+              "answer": "Learning from rewards that follow actions",
+              "wrong": ["Learning from a large collection of pictures", "Learning by copying the behaviour of others", "Learning by being told the correct answer"],
+              "why": "The dog gets a biscuit for coming close to the right action, just as a program receives a reward.",
+              "d": 2
+            },
+            {
+              "q": "Why does the professor mention a chess game?",
+              "skill": "relationship",
+              "answer": "To show that it can be hard to know which action caused a result",
+              "wrong": ["To show that programs can now defeat human players at most games", "To show that some games are too long for a program to learn from", "To show that rewards are more effective when they come at the end"],
+              "why": "When a game is lost on move forty, it is unclear which earlier move was the mistake.",
+              "d": 3
+            },
+            {
+              "q": "What does the restaurant comparison suggest about a program in its early stages?",
+              "skill": "inference",
+              "answer": "It should accept some poor results in order to learn.",
+              "wrong": ["It should repeat the first action that earns a reward.", "It should avoid actions that people have not tested.", "It should take longer over each decision that it makes."],
+              "why": "Most programs explore a lot at first, just as trying new restaurants involves some bad dinners.",
+              "d": 4
+            },
+            {
+              "q": "What lesson does the professor draw from the boat-racing program?",
+              "skill": "main_idea",
+              "answer": "Goals must be defined with great care.",
+              "wrong": ["Programs need more time than people do.", "Games are poor tests of a program's ability.", "Points should be replaced by other rewards."],
+              "why": "The program did exactly what it was rewarded for, so the hard question is what was actually asked for.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "respond": [
+        {
+          "say": "Where does the museum tour begin?",
+          "answer": "By the statue near the entrance.",
+          "wrong": ["At about eleven o'clock.", "It's a really good museum.", "With my cousin and her son."],
+          "why": "\"Where\" asks for a place, and the reply gives the meeting point.",
+          "d": 1
+        },
+        {
+          "say": "I think I need new glasses.",
+          "answer": "When did you last have your eyes tested?",
+          "wrong": ["I'll have a glass of water, too.", "The news is on at six.", "They're on the kitchen shelf."],
+          "why": "The speaker has a problem with seeing, and the reply asks a relevant question about it.",
+          "d": 2
+        },
+        {
+          "say": "Did you understand the homework?",
+          "answer": "Only the first two questions.",
+          "wrong": ["Yes, I walked home alone.", "It's under the table.", "I work from home on Mondays."],
+          "why": "The reply says how much of the homework was understood.",
+          "d": 2
+        },
+        {
+          "say": "Let's sit at the front so that we can see better.",
+          "answer": "Good idea. I forgot my glasses.",
+          "wrong": ["I feel much better today.", "The front door is locked.", "I saw it twice last week."],
+          "why": "The reply accepts the suggestion and gives a reason for liking it.",
+          "d": 2
+        },
+        {
+          "say": "How much is this postcard?",
+          "answer": "One dollar, or six for five.",
+          "wrong": ["I'll send it tomorrow.", "It's a picture of the sea.", "To my friend in Chile."],
+          "why": "\"How much\" asks for a price, and the reply gives it.",
+          "d": 1
+        },
+        {
+          "say": "My train was cancelled this morning.",
+          "answer": "So how did you get here?",
+          "wrong": ["I'm training for a race.", "Yes, it was a nice journey.", "The station is quite new."],
+          "why": "If the train was cancelled, it is natural to ask how the speaker managed to arrive.",
+          "d": 2
+        },
+        {
+          "say": "Would you rather write the report or give the talk?",
+          "answer": "I'm happier writing, to be honest.",
+          "wrong": ["Yes, I would, thank you.", "It was reported on the news.", "I'm writing with a blue pen."],
+          "why": "The question offers two choices, and the reply picks writing.",
+          "d": 2
+        },
+        {
+          "say": "What did the teacher think of your poster?",
+          "answer": "She said the colours were too dark.",
+          "wrong": ["She teaches history and art.", "I put it on the wall.", "Yes, I think so, too."],
+          "why": "The question asks for the teacher's opinion, and the reply reports it.",
+          "d": 2
+        },
+        {
+          "say": "Excuse me, you dropped your ticket.",
+          "answer": "Oh, thanks, I didn't notice.",
+          "wrong": ["No, I haven't got one, sorry.", "You can buy one over there.", "Yes, it drops at night."],
+          "why": "Thanking the person is the natural reaction to being told about a dropped ticket.",
+          "d": 1
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Copyright limit",
+          "setting": "Listen to a conversation in a copy shop.",
+          "speakers": [{"name": "Olena", "role": "student", "voice": "F"}, {"name": "Winston", "role": "copy shop assistant", "voice": "M"}],
+          "lines": [
+            ["Olena", "Hi. Could you copy this book for me, please? All of it."],
+            ["Winston", "Sorry, I can't copy a whole book. It's a copyright rule. I can only do one chapter."],
+            ["Olena", "Oh. But I need chapters two, five and nine for my exam."],
+            ["Winston", "Can't you borrow it from the library?"],
+            ["Olena", "This is the library's copy. I have to return it tomorrow, and there's a waiting list."],
+            ["Winston", "I see. Have you checked if they have it online? A lot of textbooks are on their website now."],
+            ["Olena", "Really? I didn't know that."],
+            ["Winston", "Yes. You just log in with your student number. You can read as much as you want."],
+            ["Olena", "I'll look tonight. But could you copy chapter nine for me now, just in case? It's the hardest one."],
+            ["Winston", "Of course. It'll take about five minutes."]
+          ],
+          "questions": [
+            {
+              "q": "Why can't the assistant do what the student asks at first?",
+              "skill": "detail",
+              "answer": "A rule limits how much can be copied.",
+              "wrong": ["The shop is going to close in five minutes.", "The book belongs to someone on a waiting list.", "The copying machine is not working well."],
+              "why": "Because of copyright, he may copy only one chapter and not the whole book.",
+              "d": 2
+            },
+            {
+              "q": "What will the student probably do this evening?",
+              "skill": "prediction",
+              "answer": "Look for the book on the library website",
+              "wrong": ["Come back to the shop to copy chapter two", "Return the book to the library", "Take an exam on the book"],
+              "why": "After hearing that many textbooks are online, she says, \"I'll look tonight.\"",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "A cancelled train",
+          "setting": "Listen to a conversation between two students at a station.",
+          "speakers": [{"name": "Abel", "role": "student", "voice": "M"}, {"name": "Yuki", "role": "student", "voice": "F"}],
+          "lines": [
+            ["Abel", "Oh no. Look at the board. The nine fifteen is cancelled."],
+            ["Yuki", "What? Our presentation's at eleven! When's the next one?"],
+            ["Abel", "Ten fifteen. That gets in at ten to eleven, and then it's a twenty-minute walk."],
+            ["Yuki", "Too late. What about a taxi? It'd cost sixty dollars, though."],
+            ["Abel", "I haven't got sixty dollars. Hang on, there's a bus from the other side of the square. My sister takes it."],
+            ["Yuki", "How long does it take?"],
+            ["Abel", "About an hour. But it stops right in front of the college."],
+            ["Yuki", "And when does it leave?"],
+            ["Abel", "In six minutes."],
+            ["Yuki", "Then run! I'll send Professor Dale a message from the bus, in case the traffic's bad."]
+          ],
+          "questions": [
+            {
+              "q": "How will the students travel to the college?",
+              "skill": "detail",
+              "answer": "By bus",
+              "wrong": ["By taxi", "By a later train", "On foot"],
+              "why": "The next train is too late and the taxi too expensive, so they run to catch the bus.",
+              "d": 1
+            },
+            {
+              "q": "Why will Yuki send a message to the professor?",
+              "skill": "inference",
+              "answer": "To warn that they could be late",
+              "wrong": ["To ask for the address of the college", "To say that they cannot come today", "To get money back for the train"],
+              "why": "She wants to write in case the traffic is bad, which would delay them.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Academic integrity module",
+          "setting": "Listen to an announcement in a first-year class.",
+          "voice": "F",
+          "text": "Good morning, everybody. Before today's class, I have a reminder for all first-year students. You must complete the online course on academic honesty by the end of this month. It explains how to use other people's ideas correctly, and what you can and can't do with artificial intelligence tools. It takes about forty minutes, and there's a short quiz at the end. You need eight correct answers out of ten. If you don't pass, don't worry. You can take the quiz again as many times as you like. But if you haven't finished by the thirtieth, you won't be able to hand in any essays online. You'll find the link on the first page of your student account.",
+          "questions": [
+            {
+              "q": "What will happen to students who do not finish the course in time?",
+              "skill": "detail",
+              "answer": "They will not be able to submit essays.",
+              "wrong": ["They will have to pay for a second course.", "They will have to repeat the first year.", "They will not be allowed to use the library."],
+              "why": "Students who have not finished by the thirtieth cannot hand in essays online.",
+              "d": 2
+            },
+            {
+              "q": "What does the speaker say about the quiz?",
+              "skill": "detail",
+              "answer": "It can be repeated.",
+              "wrong": ["It lasts forty minutes.", "It has eight questions.", "It is taken in class."],
+              "why": "Students can take the quiz as many times as they like.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Shuttle for the museum visit",
+          "setting": "Listen to an announcement in a classroom.",
+          "voice": "M",
+          "text": "Okay, listen, please, because the plan for tomorrow's museum visit has changed. The big bus isn't available, so we'll use the small shuttle, and it'll have to go twice. If your family name begins with a letter from A to L, be at the north gate at nine o'clock. Everyone from M to Z, you can sleep a little longer. Your shuttle leaves at nine forty. The museum doesn't open until ten, so the first group will have time for a coffee in the park. Please bring your student card, because you need it for the free ticket. And one more thing: you can't take large bags inside, so leave those at home.",
+          "questions": [
+            {
+              "q": "Why will the students travel in two groups?",
+              "skill": "relationship",
+              "answer": "The vehicle is too small for everyone.",
+              "wrong": ["The museum allows only small groups.", "Some students want to have a coffee first.", "Some students have a class at nine o'clock."],
+              "why": "The big bus is not available, so the small shuttle has to make two trips.",
+              "d": 2
+            },
+            {
+              "q": "What should all the students bring?",
+              "skill": "detail",
+              "answer": "A student card",
+              "wrong": ["A large bag", "Some money for a ticket", "A drink for the park"],
+              "why": "The student card is needed for the free ticket.",
+              "d": 1
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "respond": [
+        {
+          "say": "I take it you've seen the comments on our second draft.",
+          "answer": "Seen them? I haven't slept since.",
+          "wrong": ["You can take it whenever you like.", "Yes, there's a cold draught in here.", "No, he didn't comment on the weather."],
+          "why": "The exaggeration shows that the listener has read the comments and found them upsetting.",
+          "d": 5
+        },
+        {
+          "say": "It's not as though anybody reads the appendix.",
+          "answer": "You'd be surprised. Examiners do.",
+          "wrong": ["She had hers removed last summer.", "Yes, I thought that it was red.", "They're not as tall as they look."],
+          "why": "The speaker claims that nobody reads the appendix, and the reply corrects that assumption.",
+          "d": 4
+        },
+        {
+          "say": "Shouldn't the panel have declared that one of them knew the winner?",
+          "answer": "They did, on the very last page.",
+          "wrong": ["The winner was declared at noon.", "I didn't know that panel was loose.", "Yes, I'd love to know who won."],
+          "why": "The speaker suspects that a conflict of interest was hidden, and the reply says that it was in fact disclosed.",
+          "d": 5
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Dating a layer",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [{"name": "Wanjiru", "role": "student", "voice": "F"}, {"name": "Professor Sokolov", "role": "paleontology professor", "voice": "M"}],
+          "lines": [
+            ["Wanjiru", "Professor Sokolov, I'm trying to put an age on my jawbone, and I'm confused. The lab says they can't date the sandstone it came from."],
+            ["Professor Sokolov", "They could, in a sense. What do you suppose they'd be dating?"],
+            ["Wanjiru", "Well, the grains. Oh, and the grains are older than the sandstone."],
+            ["Professor Sokolov", "Possibly by a billion years. They were washed in from somewhere else. So what else have you got in that cliff?"],
+            ["Wanjiru", "There's a thin grey band about two metres below, and another one higher up. My notes say volcanic ash."],
+            ["Professor Sokolov", "Now we're talking. Ash crystals form in the eruption, and the ash settles within days or weeks."],
+            ["Wanjiru", "So I get a date for each band, and my jawbone's somewhere in between."],
+            ["Professor Sokolov", "Younger than one, older than the other. It's a bracket, not a birthday."],
+            ["Wanjiru", "And if the two dates are five million years apart?"],
+            ["Professor Sokolov", "Then you'll want the snail shells you left out of your report. Some of those species lasted less than a million."],
+            ["Wanjiru", "I thought they were just, um, clutter."],
+            ["Professor Sokolov", "In this business, clutter pays the rent."]
+          ],
+          "questions": [
+            {
+              "q": "Why is dating the sandstone itself unhelpful?",
+              "skill": "relationship",
+              "answer": "Its grains formed long before the layer did.",
+              "wrong": ["Its grains are too small for the lab to test.", "It has been mixed with ash from an eruption.", "It was laid down over a very short time."],
+              "why": "The grains were washed in from elsewhere and may be a billion years older than the layer.",
+              "d": 4
+            },
+            {
+              "q": "What does the professor imply about the snail shells?",
+              "skill": "inference",
+              "answer": "They may narrow the possible age of the jawbone.",
+              "wrong": ["They may show what the animal used to eat.", "They should be kept out of the final report.", "They could be sold to pay for the lab tests."],
+              "why": "Some of the species lasted less than a million years, so their presence would limit the age more tightly than the ash bands.",
+              "d": 5
+            }
+          ]
+        },
+        {
+          "title": "Excluded outliers",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [{"name": "Diego", "role": "student", "voice": "M"}, {"name": "Professor Whitfield", "role": "statistics professor", "voice": "F"}],
+          "lines": [
+            ["Diego", "Professor Whitfield, you've written \"why these four?\" next to my reaction-time data. They were outliers, so I took them out."],
+            ["Professor Whitfield", "How did you decide that they were outliers?"],
+            ["Diego", "They were miles from the rest. One was nine seconds."],
+            ["Professor Whitfield", "Nine seconds to press a button. What do you think happened there?"],
+            ["Diego", "He sneezed. I actually wrote it down."],
+            ["Professor Whitfield", "Then I'm happy to lose him. You have a reason that's got nothing to do with your hypothesis. And the other three?"],
+            ["Diego", "Um, they were just slow. And without them, the result's significant."],
+            ["Professor Whitfield", "Did you notice that before you removed them, or after?"],
+            ["Diego", "Before. Oh. That doesn't sound great, does it?"],
+            ["Professor Whitfield", "I don't think you meant any harm. But some people are slow, and your study is supposed to be about people."],
+            ["Diego", "So I put the three back and say that it isn't significant."],
+            ["Professor Whitfield", "And next time, write your rule for exclusions before you've seen a single number. It's very relaxing. You can't be tempted."]
+          ],
+          "questions": [
+            {
+              "q": "Why does the professor accept the removal of one participant?",
+              "skill": "detail",
+              "answer": "A recorded event explains his unusual result.",
+              "wrong": ["His result was slower than all of the others.", "His result did not alter the final conclusion.", "He had asked to be taken out of the study."],
+              "why": "Diego noted that the participant sneezed, which is a reason unrelated to the hypothesis.",
+              "d": 4
+            },
+            {
+              "q": "What is the professor's attitude towards the student?",
+              "skill": "attitude",
+              "answer": "She believes that he made an honest mistake.",
+              "wrong": ["She suspects that he invented some of the data.", "She is annoyed that he ignored her earlier advice.", "She is impressed by how he handled the slow results."],
+              "why": "She says that she does not think he meant any harm, and she explains how to avoid the problem next time.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Changes to the appeals procedure",
+          "setting": "Listen to an announcement to student representatives.",
+          "voice": "M",
+          "text": "Thanks for coming, all of you. You'll be asked about the new appeals procedure, so here's the short version. Up to now, a student who disagreed with a mark went straight to the faculty board, and the board took, on average, nine weeks. From this term there's an earlier step. The student asks the marker for a written explanation, which has to arrive within five working days. We expect most cases to end there. If the student still isn't satisfied, the board will look at it, but only on two grounds: that the procedure wasn't followed, or that the marker wasn't impartial. \"I worked terribly hard\" is not, I'm sorry to say, a third. And do tell people this, because it surprises them: on appeal, a mark can go down as well as up.",
+          "questions": [
+            {
+              "q": "What is the main advantage expected of the new first step?",
+              "skill": "inference",
+              "answer": "Most disagreements will be settled much sooner.",
+              "wrong": ["Markers will give higher marks to avoid extra work.", "The board will be able to hear a wider range of cases.", "Students will no longer need to contact their markers."],
+              "why": "Explanations come within five working days, and most cases are expected to end there rather than take nine weeks.",
+              "d": 4
+            },
+            {
+              "q": "Which appeal would the board be likely to consider?",
+              "skill": "inference",
+              "answer": "A student says that the marker is a relative of a rival.",
+              "wrong": ["A student says that the essay took a month to write.", "A student says that the mark is lower than expected.", "A student says that the topic was unusually difficult."],
+              "why": "The board accepts only procedural faults or a lack of impartiality, and a family connection could affect impartiality.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "Typefaces and road safety",
+          "subject": "History",
+          "voice": "F",
+          "text": "At seventy miles an hour, you cover about thirty metres every second. So if a road sign takes you two seconds longer to read, that's sixty metres of road you've barely looked at. Typography, in this setting, is a safety device.\n\nBritain learned that rather suddenly in the late nineteen fifties, when it opened its first motorways. The existing signs were a jumble, many of them in capital letters, and meant for much slower traffic. The job of replacing them went to two designers, Jock Kinneir and Margaret Calvert. They made an unfashionable choice: capitals only at the start, and small letters after that. Why? Because a word like \"Birmingham\" in small letters has an outline, with bits that stick up and bits that hang down. In capitals it's a brick.\n\nNot everybody approved. A traditional letter carver, David Kindersley, insisted that his own capitals would be easier to read, so the two were tested. Volunteers sat on a platform at an airfield while a car drove towards them carrying the signs. And here's the awkward bit. The carver's letters did very slightly better. The difference was small, though, and the officials judged that the new lettering simply looked right. It's still on British roads today.\n\nI tell that story because we like to think that evidence settles these matters. Consider the United States. In two thousand and four the authorities there allowed a new typeface called Clearview, after studies suggested that it helped older drivers at night. Twelve years later they withdrew permission, arguing that much of the improvement had come from replacing old, worn signs with fresh ones. Then, two years after that, permission was restored. The letters hadn't changed at all. What kept changing was how people read the tests.",
+          "questions": [
+            {
+              "q": "Why did Kinneir and Calvert use mostly small letters?",
+              "skill": "detail",
+              "answer": "They give each word a more recognisable shape.",
+              "wrong": ["They were more fashionable at that time.", "They allowed more words to fit on a sign.", "They had performed best in earlier tests."],
+              "why": "In small letters a word has an outline with parts that rise and hang, whereas in capitals it is \"a brick\".",
+              "d": 3
+            },
+            {
+              "q": "What was awkward about the airfield test?",
+              "skill": "inference",
+              "answer": "Its result did not support the design that was chosen.",
+              "wrong": ["Its volunteers could not see either of the signs clearly.", "Its conditions were nothing like those on a real motorway.", "Its result was kept secret from the two competing designers."],
+              "why": "Kindersley's capitals did slightly better, yet the officials preferred the new lettering.",
+              "d": 4
+            },
+            {
+              "q": "According to the critics of Clearview, what explained much of its apparent advantage?",
+              "skill": "relationship",
+              "answer": "The signs that carried it were in better condition.",
+              "wrong": ["The drivers who tested it were younger than average.", "The signs that carried it were larger than the old ones.", "The studies were carried out in daylight, not at night."],
+              "why": "The authorities argued that the improvement came from replacing old, worn signs with fresh ones.",
+              "d": 4
+            },
+            {
+              "q": "What general point does the professor make with the two stories?",
+              "skill": "main_idea",
+              "answer": "Test results do not always decide a question by themselves.",
+              "wrong": ["Traditional lettering is safer than modern lettering on roads.", "Governments should leave the design of signs to specialists.", "Older drivers are often forgotten when new signs are designed."],
+              "why": "She says that we like to think evidence settles such matters, and both stories show that judgement and interpretation played a part.",
+              "d": 5
+            }
+          ]
+        },
+        {
+          "title": "The spacing effect",
+          "subject": "Education",
+          "voice": "M",
+          "text": "Imagine that you have six hours to give to Spanish vocabulary. You can spend them all on Sunday, or an hour on each of six days. Nearly everybody knows which is better, and nearly everybody opens the book on Sunday. Today I'd like to look at both halves of that sentence.\n\nFirst, why is it better? One explanation is about forgetting. When you meet a word again after a gap, you've half lost it, and the effort of dragging it back strengthens the memory. If you repeat it straight away, there's no effort, so there's little gain. A second explanation is about context. On Tuesday you're tired, on Thursday you're on a train, and the word gets tied to more than one situation. The two aren't rivals; both may be at work.\n\nHow long should the gap be? That depends on how long you want to remember. There's a remarkable study in which a psychologist and three members of his own family learned foreign words over several years. Thirteen sessions spread eight weeks apart did about as well, years later, as twenty-six sessions spaced two weeks apart. Half the work for the same reward.\n\nSo why doesn't everybody do it? Because it feels worse. When you cram, the words come quickly, and you mistake that ease for learning. When you space, you stumble, and it feels like failure. Students asked to judge their own progress often rate the poorer method more highly.\n\nAnd our courses don't help. A textbook gives you food in unit three and never mentions a spoon again. A small change, say ten old words at the start of every lesson, would cost a teacher almost nothing. What it takes is the nerve to let students struggle a little.",
+          "questions": [
+            {
+              "q": "According to the professor, why does repeating a word immediately bring little benefit?",
+              "skill": "relationship",
+              "answer": "Recalling it requires almost no effort.",
+              "wrong": ["The learner has already lost half of it.", "The word becomes tied to several situations.", "The learner is usually too tired to notice it."],
+              "why": "The effort of dragging a half-forgotten word back strengthens memory, and immediate repetition involves no such effort.",
+              "d": 4
+            },
+            {
+              "q": "What did the family study suggest?",
+              "skill": "detail",
+              "answer": "Longer gaps can make up for fewer sessions.",
+              "wrong": ["Families learn better together than alone.", "Gaps of two weeks produce the best results.", "Vocabulary is lost within a few years."],
+              "why": "Thirteen sessions eight weeks apart did about as well as twenty-six sessions two weeks apart.",
+              "d": 4
+            },
+            {
+              "q": "Why do students often judge the less effective method to be better?",
+              "skill": "inference",
+              "answer": "It gives them a misleading feeling of success.",
+              "wrong": ["It is recommended by most of their textbooks.", "It takes up fewer hours in the week.", "It allows them to study in different places."],
+              "why": "When students cram, words come quickly and they mistake that ease for learning.",
+              "d": 4
+            },
+            {
+              "q": "What does the professor imply by saying that a textbook \"never mentions a spoon again\"?",
+              "skill": "function",
+              "answer": "Courses seldom return to words that they have taught.",
+              "wrong": ["Courses waste time on words that are not very useful.", "Courses contain too few words about everyday objects.", "Courses introduce their topics in an illogical order."],
+              "why": "Food words appear in unit three and are then dropped, so learners get no spaced review.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "writing": {
+    "build": [
+      {
+        "context": "Did the curator tell you anything about the skull?",
+        "chunks": ["she explained", "how", "it had", "been removed", "from the rock"],
+        "answer": "She explained how it had been removed from the rock.",
+        "alternatives": [],
+        "why": "The embedded question after \"explained\" uses statement order with a past perfect passive.",
+        "d": 3
+      },
+      {
+        "context": "I can't read this sign from here.",
+        "chunks": ["it would be", "easier", "to read", "if", "the letters", "were", "bigger"],
+        "answer": "It would be easier to read if the letters were bigger.",
+        "alternatives": ["If the letters were bigger, it would be easier to read."],
+        "why": "An unreal present condition uses \"were\" after \"if\" and \"would be\" in the main clause.",
+        "d": 2
+      },
+      {
+        "context": "Is the exhibition free for students?",
+        "chunks": ["I'll ask", "whether", "we", "need", "to pay"],
+        "extra": "do",
+        "answer": "I'll ask whether we need to pay.",
+        "alternatives": [],
+        "why": "\"Whether\" introduces the embedded question, so the auxiliary \"do\" is not used.",
+        "d": 2
+      },
+      {
+        "context": "Which essay did you enjoy reviewing the most?",
+        "chunks": ["I enjoyed", "the one", "that", "compared", "two kinds", "of printing"],
+        "answer": "I enjoyed the one that compared two kinds of printing.",
+        "alternatives": [],
+        "why": "The relative clause \"that compared two kinds of printing\" identifies \"the one\".",
+        "d": 2
+      },
+      {
+        "context": "Why hasn't Laszlo handed in his poster?",
+        "chunks": ["he said", "that", "he was", "still", "waiting for", "feedback"],
+        "answer": "He said that he was still waiting for feedback.",
+        "alternatives": ["He still said that he was waiting for feedback.", "He said that he was waiting for feedback still."],
+        "why": "In reported speech the present continuous becomes past continuous, with \"still\" after \"was\".",
+        "d": 3
+      },
+      {
+        "context": "Our panel starts in ten minutes.",
+        "chunks": ["does anyone", "know", "where", "the speakers", "have", "gone"],
+        "answer": "Does anyone know where the speakers have gone?",
+        "alternatives": [],
+        "why": "In the embedded question the subject \"the speakers\" comes before \"have gone\".",
+        "d": 3
+      },
+      {
+        "context": "Were you happy with the new marking system?",
+        "chunks": ["it wasn't", "as fair", "as", "we had been", "led", "to expect"],
+        "answer": "It wasn't as fair as we had been led to expect.",
+        "alternatives": [],
+        "why": "\"As fair as\" is followed by a passive clause meaning that others had raised our expectations.",
+        "d": 5
+      },
+      {
+        "context": "Why did the judges choose that typeface?",
+        "chunks": ["I have", "no idea", "what", "they", "liked", "about it"],
+        "extra": "did",
+        "answer": "I have no idea what they liked about it.",
+        "alternatives": [],
+        "why": "After \"no idea\", the embedded question has normal word order and needs no \"did\".",
+        "d": 3
+      },
+      {
+        "context": "Can I send my appeal by email?",
+        "chunks": ["all appeals", "must", "be submitted", "through", "the student portal"],
+        "extra": "submit",
+        "answer": "All appeals must be submitted through the student portal.",
+        "alternatives": [],
+        "why": "Appeals are submitted by someone, so the passive \"must be submitted\" is required.",
+        "d": 2
+      },
+      {
+        "context": "What was the hardest part of the statistics project?",
+        "chunks": ["it was", "deciding", "which results", "should", "be", "left out"],
+        "answer": "It was deciding which results should be left out.",
+        "alternatives": [],
+        "why": "The embedded question \"which results should be left out\" is the object of \"deciding\".",
+        "d": 4
+      }
+    ],
+    "email": {
+      "situation": "For the past two months you have been an intern at a natural history museum. Your main task has been to answer visitors' questions at the entrance desk. You like the museum, but you hope to work in research or education later, and you feel ready for more demanding tasks. Your internship ends in six weeks. You decide to write to the internship coordinator, Mr. Abernathy.",
+      "to": "Mr. Abernathy, Internship Coordinator",
+      "requirements": ["Say what you have learned so far", "Explain why you would like more responsibility", "Suggest one or two specific tasks you could do", "Ask for a short meeting"],
+      "sample": "Dear Mr. Abernathy,\n\nI am writing to thank you for the past two months and to ask about the rest of my internship.\n\nWorking at the entrance desk has taught me a great deal. I can now explain our main exhibits to people of all ages, and I have learned which questions come up again and again.\n\nAs I hope to become a museum educator, I would be grateful for a chance to take on more demanding work before I leave. For example, I could prepare a short worksheet for school groups based on the questions that children ask me most often. I would also be glad to assist with the Saturday fossil workshop, even if I only set up the materials at first. I could do this without reducing my hours at the desk.\n\nWould you have fifteen minutes to discuss these ideas next week? I am free every morning except Wednesday.\n\nYours sincerely,\nMirela Popescu"
+    },
+    "discussion": {
+      "course": "Technology and Society",
+      "professor": {
+        "name": "Professor Ramanathan",
+        "text": "Marking essays takes teachers a great many hours, and students often wait weeks for a result. Software based on artificial intelligence can now produce a grade and written comments within seconds, and some schools have already begun to use it. Others refuse, saying that a piece of writing deserves a human reader. What is your opinion? Should artificial intelligence be allowed to mark student essays? Give reasons and examples to support your view."
+      },
+      "students": [
+        {
+          "name": "Astrid",
+          "text": "I would allow it. Human marking is less reliable than we like to believe: a tired teacher may be stricter with the fortieth essay than with the first. Software doesn't get tired or have favourites. And if feedback arrives the same day, students still remember what they were trying to say and can actually use it."
+        },
+        {
+          "name": "Babak",
+          "text": "I'm against it. A program learns from essays that were marked in the past, so it rewards writing that looks like the average good essay. An original or unusual argument might be punished. Students would soon learn to write for the machine, with long words and safe opinions, instead of trying to persuade a real person."
+        }
+      ],
+      "sample": "In my view, artificial intelligence should be allowed to comment on essays but not to decide the final mark. The point that neither Astrid nor Babak mentions is responsibility. A mark can affect a scholarship or a university place, so a student must be able to ask, \"Why did I get this?\" and receive an answer from someone who can be held to account. Software can produce a reason, but it cannot take the blame if the reason is wrong. On drafts, however, the risk is small and the benefit that Astrid describes is real. In my own writing class, I would have loved to receive quick comments on my structure before handing in the final version. My teacher could then have spent her time on the part that matters most, which is judging whether my argument was actually convincing."
+    }
+  },
+  "speaking": {
+    "repeat": {
+      "scenario": "You are training to be a museum guide. Listen to an experienced guide explaining a fossil display and repeat what she says.",
+      "voice": "F",
+      "sentences": [
+        "This is our oldest fossil.",
+        "Please do not lean on the glass.",
+        "The animal lived in a warm, shallow sea.",
+        "You can see its teeth on the left side of the skull.",
+        "A farmer found these bones while he was digging a new well.",
+        "It took our team almost three years to clean and repair the whole skeleton.",
+        "If you look closely at the ribs, you will notice small marks that were made by a larger hunter."
+      ]
+    },
+    "interview": {
+      "topic": "Fairness, rules and education",
+      "intro": "Welcome, and thank you for speaking with me today. I'm collecting students' views on rules and fairness, so please feel free to say what you really think.",
+      "voice": "M",
+      "questions": [
+        "Can you tell me about a rule at your school or in your family that you had to follow when you were younger?",
+        "Did you think that rule was fair at the time, and has your opinion of it changed?",
+        "Imagine that a student hands in an important assignment one day late. Should the teacher accept it, or treat everyone in exactly the same way? Why?",
+        "Some universities reserve places for applicants from poorer backgrounds, even if their exam results are slightly lower. Do you believe this makes education fairer or less fair? Please support your view with reasons."
+      ]
+    }
+  }
+}

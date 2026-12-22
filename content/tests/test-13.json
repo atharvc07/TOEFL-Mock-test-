@@ -1,0 +1,1164 @@
+{
+  "number": 13,
+  "title": "Hunger, Habitats and High-Rises",
+  "topics": ["Urban planning", "Anthropology", "Climate science", "Public health"],
+  "reading": {
+    "router": {
+      "completeWords": [
+        {
+          "title": "Farming Upwards",
+          "subject": "Urban planning",
+          "text": "A vertical farm grows its crops indoors on tall stacks of shelves. Because the plants never receive any natural sunlight, they depend on electric lamps for all of their energy. Water is collected after use and returned to the roots, so very little is wasted. Harmful insects are kept outside, which means that farmers rarely need chemical sprays. The greatest weakness of the system is its cost: lighting and cooling a large building can be so expensive that most companies grow only small, valuable crops such as herbs and salad leaves.",
+          "d": 3
+        },
+        {
+          "title": "From Wolf to Companion",
+          "subject": "Anthropology",
+          "text": "Dogs were the first animals that human beings ever domesticated. Many researchers now believe that the process began when some wolves started to approach human camps in search of food. The animals that showed less fear could stay longer and eat more, and so they produced more young. Over many generations, these calmer wolves became increasingly different from their wild relatives. Only later did people begin to choose which dogs should breed, selecting them for useful skills such as hunting, guarding and pulling loads.",
+          "d": 3
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Notice",
+          "title": "Community Garden Plots",
+          "text": "HOLLIS LANE COMMUNITY GARDEN\nPlot applications for the coming season\n\n- Twenty-two plots are available. Current holders keep their plot if they renew by February 10; anything left after that date is offered to the waiting list in order.\n- Annual fee: $30 (full plot) or $18 (half plot). Tools and water are included.\n- Every holder gives four hours a season to shared jobs such as composting and path repair. Those who cannot do so may pay an extra $20 instead.\n- Plots untouched by May 15 will be reassigned without a refund.\n\nNew this year: three raised beds suitable for wheelchair users. Speak to the garden steward before applying for one of these.",
+          "questions": [
+            {
+              "q": "What must a current plot holder do to be sure of keeping a plot?",
+              "skill": "detail",
+              "answer": "Renew it by February 10",
+              "wrong": ["Join the waiting list early", "Begin planting before February 10", "Speak to the garden steward"],
+              "why": "The notice says current holders keep their plot if they renew by February 10.",
+              "d": 2
+            },
+            {
+              "q": "What can be inferred about a holder who pays $38 for a half plot?",
+              "skill": "inference",
+              "answer": "The person will not be doing the shared jobs.",
+              "wrong": ["The person will be using one of the raised beds.", "The person renewed after the February deadline.", "The person asked for tools and water to be included."],
+              "why": "A half plot costs $18, and the extra $20 is what holders pay instead of giving four hours to shared jobs.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "kind": "Email",
+          "title": "Change to your Thursday shift",
+          "text": "From: Ngozi Adeyemi, Harbour Street Kitchen\nTo: Tomasz Zielinski\nSubject: Change to your Thursday shift\n\nHi Tomasz,\n\nThe refrigerated van is in for repairs until the 19th, so there will be no supermarket collections this Thursday or next. That leaves you without a job on those two evenings, and I'd hate to lose you.\n\nWould you consider helping in the kitchen instead? We are short of hands for the 5:30-8:00 serving shift. Because you'd be handling food, you would need the hygiene certificate. It is a free online course that takes about ninety minutes, and I'd have to see the certificate before you start.\n\nIf kitchen work doesn't appeal, just say so and I'll put you back on collections once the van returns. Either way, could you let me know by tomorrow noon? I print the rota in the afternoon.\n\nNgozi",
+          "questions": [
+            {
+              "q": "Why has Tomasz's usual work been cancelled?",
+              "skill": "detail",
+              "answer": "A vehicle is being repaired.",
+              "wrong": ["A supermarket has stopped giving food.", "Too many volunteers have signed up.", "He has not completed a required course."],
+              "why": "Collections are off because the refrigerated van is in for repairs until the 19th.",
+              "d": 2
+            },
+            {
+              "q": "What would Tomasz have to do before taking the kitchen shift?",
+              "skill": "detail",
+              "answer": "Show Ngozi proof that he has passed a course",
+              "wrong": ["Attend a ninety-minute class at the kitchen", "Pay a small fee for a hygiene certificate", "Help Ngozi to print the new rota"],
+              "why": "Ngozi must see the hygiene certificate, earned through a free online course, before he starts.",
+              "d": 3
+            },
+            {
+              "q": "The phrase \"short of hands\" in the email is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "lacking enough workers",
+              "wrong": ["running out of time", "missing some equipment", "unable to offer training"],
+              "why": "\"Hands\" here means workers: the serving shift does not have enough people, which is why Tomasz is being asked.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "title": "The Density Debate",
+          "subject": "Urban planning",
+          "text": "Few words divide city residents as sharply as \"density\", the number of homes or people on a given area of land. Many planners favour higher density. When people live close together, a bus route or a library has enough users to justify its cost, and pipes and roads serve more households per kilometre. Residents can walk to more destinations, so they tend to drive less. Building within the city also reduces pressure to spread houses over farmland at its edge.\n\nCritics raise several objections. [A] Some fear crowded schools, lost sunlight and heavier traffic on particular streets. [B] Others point out that new apartments are often expensive, and argue that they attract wealthier newcomers without helping existing tenants. [C] Supporters reply that when construction is blocked, those newcomers do not disappear; they compete for older homes and push up rents there. [D] Even so, supporters generally accept that new supply works slowly and that the poorest households may still need direct help.\n\nPart of the quarrel rests on a misunderstanding. Density is commonly pictured as a cluster of towers, yet towers are frequently surrounded by wide lawns and car parks, which lower the average. Central Paris, where most buildings have only six or seven storeys, houses more people per square kilometre than many districts of high-rise blocks. What residents dislike may therefore be not density itself but a particular form of it: buildings out of scale with the street, or homes added without the services to support them. Seen in this light, the useful question is less how many homes to build than how to arrange them.",
+          "questions": [
+            {
+              "q": "What is the main idea of the passage?",
+              "skill": "main_idea",
+              "answer": "Arguments about density often turn on how it is designed rather than on density alone.",
+              "wrong": ["Cities should replace their high-rise blocks with buildings of six or seven storeys.", "Opposition to density comes mainly from wealthy residents who wish to protect their own views.", "Building apartments has been shown to have no effect on the rents of older homes."],
+              "why": "After setting out both sides, the passage concludes that objections may be to a particular form of density and that arrangement matters more than number.",
+              "d": 3
+            },
+            {
+              "q": "According to the passage, why can a district of towers have a fairly low density?",
+              "skill": "detail",
+              "answer": "The towers are often separated by large open areas.",
+              "wrong": ["Many apartments in the towers are too expensive to fill.", "Tower residents usually live alone rather than in families.", "Local rules limit the number of homes on each floor."],
+              "why": "The third paragraph says towers are frequently surrounded by lawns and car parks, which lower the average.",
+              "d": 3
+            },
+            {
+              "q": "Where would the following sentence best fit in the passage? \"In their view, such projects may even speed up the displacement of long-term residents.\"",
+              "skill": "insertion",
+              "answer": "[C]",
+              "wrong": ["[A]", "[B]", "[D]"],
+              "why": "\"Their view\" and \"such projects\" refer to the critics who say that expensive new apartments attract newcomers, and the supporters' reply must follow.",
+              "d": 4
+            },
+            {
+              "q": "Why does the author mention central Paris?",
+              "skill": "purpose",
+              "answer": "To show that high density does not require very tall buildings",
+              "wrong": ["To give an example of a city where rents have stayed low", "To suggest that critics are right to dislike crowded streets", "To explain where the modern idea of density first developed"],
+              "why": "Paris houses more people per square kilometre than many high-rise districts although its buildings are of medium height.",
+              "d": 3
+            },
+            {
+              "q": "What would supporters of density most likely say about a city that stops all new construction?",
+              "skill": "inference",
+              "answer": "Its older homes would become less affordable.",
+              "wrong": ["Its bus routes would immediately lose their passengers.", "Its wealthier newcomers would move to other cities.", "Its poorest residents would need less direct help."],
+              "why": "Supporters say that when construction is blocked, newcomers compete for older homes and push up rents.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Did Cooking Make Us Human?",
+          "subject": "Anthropology",
+          "text": "Every known human society cooks. No other animal does. The primatologist Richard Wrangham has argued that this habit is not merely a cultural achievement but a force that shaped our bodies. Heat softens fibres, unfolds proteins and breaks down starch, so cooked food gives up more energy and demands less chewing and digestion. Our ancestors, on this view, could afford smaller teeth and shorter intestines, and the energy saved could help feed a growing brain, an organ that is remarkably expensive to run.\n\nWrangham connects the change with Homo erectus, a species that appeared nearly two million years ago with a larger brain and smaller back teeth than earlier relatives. The anatomy fits the idea well. The archaeological record is less obliging. Burned bone and plant ash in a South African cave suggest that fire was present there about one million years ago, but signs of regular fire use become common only within the last few hundred thousand years. Sceptics therefore ask how cooking could have driven a transformation that seems to have occurred long before.\n\nDefenders answer that open-air fires leave fragile traces, which wind and rain soon erase, so missing evidence may reveal more about preservation than about behaviour. Other researchers propose that different innovations came first. Experiments show that slicing meat and pounding roots with simple stone tools also reduces the effort of chewing considerably, and tools of that kind are older than Homo erectus. Cooking may thus have extended a trend that food processing had already begun. Few doubt that it mattered; the dispute is about when, and about how much of the credit it deserves.",
+          "questions": [
+            {
+              "q": "According to the passage, what is one effect of heating food?",
+              "skill": "detail",
+              "answer": "It allows the body to obtain more energy from it.",
+              "wrong": ["It makes its fibres tougher and slower to chew.", "It increases the amount of protein that it contains.", "It helps the intestines to grow longer over time."],
+              "why": "The first paragraph states that cooked food gives up more energy and demands less digestion.",
+              "d": 3
+            },
+            {
+              "q": "The word \"obliging\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "helpful",
+              "wrong": ["ancient", "detailed", "demanding"],
+              "why": "The anatomy fits the idea, but the record is \"less obliging\", meaning that it does not support the idea so readily.",
+              "d": 4
+            },
+            {
+              "q": "How do defenders of the cooking hypothesis explain the lack of very early fire evidence?",
+              "skill": "relationship",
+              "answer": "Outdoor fires seldom leave remains that survive.",
+              "wrong": ["Early humans cooked only on rare occasions.", "Archaeologists have searched only in caves.", "Early fires were too cool to burn animal bone."],
+              "why": "They say open-air fires leave fragile traces that wind and rain soon erase.",
+              "d": 3
+            },
+            {
+              "q": "Why does the author discuss slicing meat and pounding roots?",
+              "skill": "purpose",
+              "answer": "To present another possible cause of changes attributed to cooking",
+              "wrong": ["To describe the steps by which early humans prepared food for the fire", "To show that stone tools were invented later than researchers had believed", "To prove that Homo erectus did not eat any plant foods without cooking them"],
+              "why": "These older techniques also reduce chewing, so they could have started the trend that cooking later extended.",
+              "d": 4
+            },
+            {
+              "q": "How is the passage organised?",
+              "skill": "organisation",
+              "answer": "A hypothesis is explained, a difficulty with it is raised, and responses to the difficulty are considered.",
+              "wrong": ["Two rival species are compared, and the reasons why one of them survived are then examined.", "A series of discoveries is described in order, from the most recent to the most ancient.", "A popular belief is stated, shown to be completely false, and replaced by an accepted theory."],
+              "why": "Wrangham's idea comes first, then the gap in the fire record, then the replies of defenders and other researchers.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "completeWords": [
+        {
+          "title": "Hot Cities",
+          "subject": "Climate science",
+          "text": "Cities are often several degrees warmer than the countryside around them. Materials such as concrete absorb heat during the day and release it slowly after sunset. Cars, factories and air conditioners add even more warm air to the streets. In rural areas, trees and grass cool the air because water evaporates from their leaves, but in cities there are fewer plants to do this work. For this reason, many cities are now planting trees and painting roofs white so that they reflect more sunlight.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "Workplace message",
+          "title": "Evacuation contacts",
+          "text": "To: All staff, Mercer Building\nFrom: Facilities Office\nSubject: New evacuation contacts\n\nDear colleagues,\n\nFrom Monday, Lucia Ferrante replaces Dan Whitlock as evacuation contact for floors 3 and 4. Floors 1 and 2 stay with Hamid Karimi.\n\nIf the alarm sounds:\n- Leave by the nearest stairs. Do not use the lifts.\n- Go to the meeting point, which is now the east car park and not the front lawn.\n- Give your name to the contact for your floor.\n\nIf you would need help on the stairs, please tell your contact this week so that a plan can be made.\n\nThank you,\nFacilities Office",
+          "questions": [
+            {
+              "q": "Whose name should a person who works on floor 4 know?",
+              "skill": "detail",
+              "answer": "Lucia Ferrante",
+              "wrong": ["Dan Whitlock", "Hamid Karimi", "The head of the Facilities Office"],
+              "why": "Lucia Ferrante is the new evacuation contact for floors 3 and 4.",
+              "d": 2
+            },
+            {
+              "q": "Besides the contact person, what else has changed?",
+              "skill": "detail",
+              "answer": "The place where staff should gather",
+              "wrong": ["The sound that the alarm makes", "The stairs that staff should use", "The number of floors in the building"],
+              "why": "The meeting point is now the east car park and not the front lawn.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "kind": "Course message",
+          "title": "Packing for the field trip",
+          "text": "ANTH 214 Field Methods\nPosted by: Dr. Paloma Reyes\n\nHi everyone,\n\nWe leave for the village site on Friday at 7:15 a.m. from the science car park. Please pack light, as the minibus has very little luggage space: one small backpack each.\n\nBring:\n- a paper notebook and two pencils (ink runs if it rains)\n- walking shoes that you have already worn in\n- a refillable water bottle\n- a packed lunch for Friday only; our hosts will cook on Saturday\n\nLeave at home:\n- laptops. There is nowhere to charge them.\n\nThe department will provide audio recorders and tents. If you have a food allergy, write to me before Wednesday so that I can warn our hosts.\n\nDr. Reyes",
+          "questions": [
+            {
+              "q": "Why should students bring pencils?",
+              "skill": "detail",
+              "answer": "Wet weather can spoil notes made in pen.",
+              "wrong": ["Pencils take up less space than pens do.", "The hosts have asked visitors to draw.", "Pens are already provided by the department."],
+              "why": "Dr. Reyes explains that ink runs if it rains.",
+              "d": 2
+            },
+            {
+              "q": "What will students NOT need to bring?",
+              "skill": "detail",
+              "answer": "Food for Saturday",
+              "wrong": ["Food for Friday", "Something to drink from", "Comfortable shoes"],
+              "why": "The packed lunch is for Friday only because the hosts will cook on Saturday.",
+              "d": 2
+            },
+            {
+              "q": "What can be inferred about the village site?",
+              "skill": "inference",
+              "answer": "Electricity is not available to the students there.",
+              "wrong": ["It is within walking distance of the campus.", "Students will be sleeping in the hosts' homes.", "It is visited by the department every weekend."],
+              "why": "Laptops should stay at home because there is nowhere to charge them, which suggests no available electricity.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "completeWords": [
+        {
+          "title": "Lunch as Policy",
+          "subject": "Public health",
+          "text": "School meals began in many countries as a form of charity. Reformers had noticed that hungry children could not concentrate, however skilled their teachers were. Governments later adopted such programmes for less generous reasons as well, including the fear that poorly nourished children would become weak soldiers. Today the evidence suggests that regular meals can improve attendance, particularly among the poorest families. Whether they should be free for every pupil remains disputed: universal provision removes the shame attached to receiving help, but it also directs public money towards households that could easily pay.",
+          "d": 4
+        }
+      ],
+      "academic": [
+        {
+          "title": "The Limits of the Nudge",
+          "subject": "Public health",
+          "text": "Put the fruit at eye level and the cakes on a lower shelf, and some diners will change what they pick up without noticing that anything has been done to them. Such an arrangement is a \"nudge\": an alteration to the setting of a choice that makes one option easier while forbidding nothing. For administrators the attraction is obvious. Nudges are cheap, they provoke little opposition, and they need no legislation.\n\nThe cafeteria has served as a natural laboratory for the idea, and the results are instructive. Changes that alter effort or quantity, such as shrinking plates or moving snacks out of easy reach, usually outperform those that merely supply information, such as calorie labels. Yet average effects are modest, and there is reason to think that published figures flatter them, since trials that find nothing are less likely to appear in print. Many trials, moreover, last only weeks and record what is placed on the tray, not what is eaten. An apple that travels from counter to bin has improved the statistics but nobody's diet. Nor can the cafeteria see beyond its own doors: a diner steered towards salad at noon may compensate with a larger dinner.\n\nA different objection concerns not whether nudges work but what they displace. If poor diets stem largely from price, marketing and long working hours, then rearranging shelves treats a symptom, and its very convenience may excuse governments from taking costlier measures. Proponents reply that nobody ever claimed that nudges were sufficient, and that some arrangement of the shelves is unavoidable, since food must be put somewhere. That is a fair answer to the charge of manipulation. It is a weaker one to the charge of distraction.",
+          "questions": [
+            {
+              "q": "The word \"flatter\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "make appear better than they are",
+              "wrong": ["express with greater precision", "praise in order to gain a favour", "reduce to a more even level"],
+              "why": "Because unsuccessful trials often go unpublished, the published figures make the effects look better than they really are.",
+              "d": 4
+            },
+            {
+              "q": "What does the author illustrate with the apple that goes \"from counter to bin\"?",
+              "skill": "purpose",
+              "answer": "A common way of measuring success can be misleading.",
+              "wrong": ["Placing fruit at eye level encourages diners to waste food.", "Diners resent being steered and react by rejecting the food.", "Trials that last longer produce less reliable results."],
+              "why": "Trials record what is put on the tray, so an apple thrown away counts as a success although no diet improves.",
+              "d": 4
+            },
+            {
+              "q": "Which cafeteria change would the passage predict to be most effective?",
+              "skill": "inference",
+              "answer": "Serving fries in smaller portions",
+              "wrong": ["Printing sugar content on menus", "Showing a film on healthy eating", "Listing calories beside each price"],
+              "why": "Changes in effort or quantity usually outperform those that merely supply information.",
+              "d": 4
+            },
+            {
+              "q": "What does the author think of the proponents' point that \"food must be put somewhere\"?",
+              "skill": "relationship",
+              "answer": "It deals with one criticism of nudges better than with another.",
+              "wrong": ["It shows that nudges are more powerful than critics suppose.", "It is mistaken, because cafeterias could avoid arranging food.", "It proves that governments prefer nudges to costlier measures."],
+              "why": "The author calls it a fair answer to the charge of manipulation but a weaker one to the charge of distraction.",
+              "d": 5
+            },
+            {
+              "q": "What is the \"charge of distraction\" mentioned at the end of the passage?",
+              "skill": "context",
+              "answer": "Nudges may draw attention away from the deeper causes of poor diets.",
+              "wrong": ["Nudges may stop diners from concentrating on the food that they choose.", "Research on cafeterias may take funding from research on home cooking.", "Governments may use nudges to hide the prices charged for healthy food."],
+              "why": "The third paragraph says rearranging shelves treats a symptom and may excuse governments from costlier measures aimed at price, marketing and working hours.",
+              "d": 5
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "listening": {
+    "router": {
+      "respond": [
+        {
+          "say": "Weren't you going to bring the surveys back this morning?",
+          "answer": "I left them on my desk, sorry.",
+          "wrong": ["Yes, the morning survey was longer.", "It's in the back of the building.", "No, I've never been surveyed."],
+          "why": "The speaker expects the surveys now; admitting they were left on a desk explains why they are not here.",
+          "d": 3
+        },
+        {
+          "say": "How did the residents react when you showed them the plan?",
+          "answer": "Better than we'd feared, actually.",
+          "wrong": ["About forty of them live there.", "By projecting it onto the wall.", "They're planning to show us around."],
+          "why": "The question asks about a reaction, and \"better than we'd feared\" describes one.",
+          "d": 3
+        },
+        {
+          "say": "I can't work out how to split this bill five ways.",
+          "answer": "Let me have a look at it.",
+          "wrong": ["There are five ways to get there.", "Bill works out at the gym, too.", "I'd like mine in two halves, please."],
+          "why": "The statement implies a need for help, and the reply offers it.",
+          "d": 3
+        },
+        {
+          "say": "Could we possibly push our meeting back to four?",
+          "answer": "I've got a class then. Would three do?",
+          "wrong": ["Four people came to the last one.", "Yes, just push the door harder.", "I'll be back from the meeting soon."],
+          "why": "The reply explains why four is impossible and suggests another time.",
+          "d": 2
+        },
+        {
+          "say": "Who's supposed to be locking up tonight?",
+          "answer": "It says Farida on the rota.",
+          "wrong": ["The lock was changed last night.", "At about half past ten.", "I suppose the key is broken."],
+          "why": "A \"who\" question needs a person, and the rota names Farida.",
+          "d": 2
+        },
+        {
+          "say": "This soup could do with a bit more salt, don't you think?",
+          "answer": "I'd leave it as it is.",
+          "wrong": ["I did the shopping yesterday.", "Yes, the soup kitchen is open.", "No, I haven't finished the salad."],
+          "why": "The reply politely disagrees with the suggestion to add salt.",
+          "d": 3
+        },
+        {
+          "say": "Did you ever hear back from the housing office?",
+          "answer": "Not a word, and it's been two weeks.",
+          "wrong": ["I can hear you perfectly well.", "It's behind the main office.", "They have a really nice house."],
+          "why": "\"Not a word\" means that no reply has been received.",
+          "d": 3
+        },
+        {
+          "say": "I'd have come along if someone had mentioned it.",
+          "answer": "Sorry, I assumed you already knew.",
+          "wrong": ["Great, I'll see you when you arrive.", "Someone mentioned that you came.", "It wasn't very long, luckily."],
+          "why": "The speaker is complaining about not being told, so an apology with a reason fits.",
+          "d": 4
+        },
+        {
+          "say": "Which of these two maps is the more recent one?",
+          "answer": "Check the date in the corner.",
+          "wrong": ["They're both maps of the city.", "I went there quite recently.", "Yes, the second one is a map."],
+          "why": "The reply tells the speaker how to find out which map is newer.",
+          "d": 3
+        },
+        {
+          "say": "Is it all right to eat in the reading room?",
+          "answer": "Only drinks with a lid, I'm afraid.",
+          "wrong": ["I've already read that one, thanks.", "There's enough room for six people.", "Yes, everyone ate far too much."],
+          "why": "The reply implies that food is not permitted, since only covered drinks are.",
+          "d": 2
+        },
+        {
+          "say": "The lift's out of order again, I'm afraid.",
+          "answer": "Then I'd better start climbing.",
+          "wrong": ["Thanks, but I've already ordered.", "I could give you a lift instead.", "There's no need to be scared of it."],
+          "why": "If the lift is broken, the listener must use the stairs, which \"start climbing\" implies.",
+          "d": 3
+        },
+        {
+          "say": "How come the community centre is closed on a weekday?",
+          "answer": "They're having the heating replaced.",
+          "wrong": ["It's quite close to the river.", "You can come by bus or on foot.", "Only from Monday to Friday."],
+          "why": "\"How come\" asks for a reason, and the heating work provides one.",
+          "d": 3
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Reading a zoning map",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [{"name": "Imran", "role": "student", "voice": "M"}, {"name": "Professor Lindqvist", "role": "urban planning professor", "voice": "F"}],
+          "lines": [
+            ["Imran", "Professor Lindqvist, could you check something on my zoning map? I coloured this strip by the canal as industrial, but when I walked past it, it was all cafes and studios."],
+            ["Professor Lindqvist", "Good, you actually went. So which one do you think is wrong, the map or your eyes?"],
+            ["Imran", "Um, I assumed the city's map was out of date."],
+            ["Professor Lindqvist", "Not necessarily. A zoning map shows what's permitted, not what's there. Did you read the notes at the bottom?"],
+            ["Imran", "Oh. The tiny print? No, I skipped that."],
+            ["Professor Lindqvist", "Have a look. Some zones allow exceptions, so a studio can sit quite legally on industrial land."],
+            ["Imran", "So my colouring's fine, but I shouldn't describe the area as a factory district."],
+            ["Professor Lindqvist", "Exactly. In fact, that gap between rule and reality would make a far better topic than the one you gave me last week."],
+            ["Imran", "Really? I'd have to rewrite my introduction."],
+            ["Professor Lindqvist", "You've only written a page. I'd do it now, before there are ten."]
+          ],
+          "questions": [
+            {
+              "q": "What did the student misunderstand?",
+              "skill": "detail",
+              "answer": "What kind of information a zoning map gives",
+              "wrong": ["Which colour stands for industrial land", "Where the strip beside the canal is located", "When the city last printed a new zoning map"],
+              "why": "The professor explains that the map shows what is permitted, not what is actually there.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor imply when she says, \"You've only written a page\"?",
+              "skill": "function",
+              "answer": "Changing the topic now would not cost him much work.",
+              "wrong": ["He should have written much more of the paper by now.", "His introduction is too short to explain the problem.", "The paper does not need to be longer than ten pages."],
+              "why": "She is encouraging him to change topic while little has been written, \"before there are ten\" pages.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Food bank collection",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [{"name": "Beatriz", "role": "student", "voice": "F"}, {"name": "Callum", "role": "student", "voice": "M"}],
+          "lines": [
+            ["Beatriz", "Callum, have you seen the collection boxes? Ours is overflowing, and it's nearly all pasta."],
+            ["Callum", "Isn't that good? It keeps for ages."],
+            ["Beatriz", "It does, but I rang the food bank, and they've got enough pasta to last until summer. What they're out of is tinned fish, cooking oil and, um, baby food."],
+            ["Callum", "Huh. The poster just says \"food welcome\"."],
+            ["Beatriz", "Which is the problem. People give what's cheap, or whatever's at the back of the cupboard."],
+            ["Callum", "So let's change the poster. Three items, big letters."],
+            ["Beatriz", "And swap them every week, depending on what they're short of. The manager said she'd text me a list on Sundays."],
+            ["Callum", "Nice. I can do the design tonight, but the print shop's shut till Thursday."],
+            ["Beatriz", "Then let's write the first one by hand. I'd rather it looked a bit rough than lose three days."],
+            ["Callum", "Fair enough. I'll find some thick pens."]
+          ],
+          "questions": [
+            {
+              "q": "What problem are the students trying to solve?",
+              "skill": "main_idea",
+              "answer": "Donations do not match what is needed.",
+              "wrong": ["Too few people are giving any food.", "The donated food is often past its date.", "The food bank has no space for more boxes."],
+              "why": "The box is full of pasta, which the food bank has plenty of, while other items have run out.",
+              "d": 3
+            },
+            {
+              "q": "Why will the first new poster be written by hand?",
+              "skill": "detail",
+              "answer": "The students do not want to wait for the printer.",
+              "wrong": ["The food bank manager prefers a simple style.", "The print shop charges too much for one poster.", "Callum does not have the skills to design one."],
+              "why": "The print shop is shut till Thursday and Beatriz does not want to lose three days.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Submitting a petition",
+          "setting": "Listen to a conversation between a student and a dean's assistant.",
+          "speakers": [{"name": "Thandiwe", "role": "student", "voice": "F"}, {"name": "Mr. Novak", "role": "dean's assistant", "voice": "M"}],
+          "lines": [
+            ["Thandiwe", "Good morning. I'd like to give the dean this petition. It's about keeping the late bus to the student housing."],
+            ["Mr. Novak", "Thank you. Goodness, how many names is that?"],
+            ["Thandiwe", "Just over six hundred. We collected them outside the library."],
+            ["Mr. Novak", "Impressive. I see signatures, but, er, no student numbers. For a formal petition we need both, otherwise we can't confirm that everyone's enrolled."],
+            ["Thandiwe", "Oh no. We'd have to start all over again?"],
+            ["Mr. Novak", "Well, only two hundred verified names are required. And there's an online form now, so people simply log in and click. The system adds the number for them."],
+            ["Thandiwe", "That'd be much quicker. But does this pile of paper count for nothing?"],
+            ["Mr. Novak", "I wouldn't say that. I can't register it, but I can put it on her desk as a letter with supporting names. She does read those."],
+            ["Thandiwe", "Then let's do both. When would the online one have to be in?"],
+            ["Mr. Novak", "The transport committee meets on the twentieth, so a week before that."]
+          ],
+          "questions": [
+            {
+              "q": "Why can the petition not be accepted as a formal one?",
+              "skill": "detail",
+              "answer": "It does not show that the signers are students.",
+              "wrong": ["It has fewer names than the rules require.", "It was handed in after the committee's deadline.", "It concerns a matter the dean does not control."],
+              "why": "Student numbers are missing, so the office cannot confirm that everyone is enrolled.",
+              "d": 3
+            },
+            {
+              "q": "What will most likely happen to the paper petition?",
+              "skill": "prediction",
+              "answer": "The dean will receive it as a letter.",
+              "wrong": ["The assistant will type the names into a form.", "Thandiwe will add the missing numbers by hand.", "The transport committee will vote on it."],
+              "why": "Mr. Novak offers to put it on the dean's desk as a letter with supporting names, and Thandiwe says \"let's do both\".",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Food bank drive",
+          "setting": "Listen to an announcement at a student assembly.",
+          "voice": "F",
+          "text": "Before you head off to class, a word about next week's food bank drive. Last year each faculty had its own box, and, frankly, most of them stood half empty in corridors nobody uses. So this time there'll be just one collection point, a large table right beside the main cafeteria entrance, staffed from eleven until two. Bring sealed packets and tins, please, and nothing that needs a refrigerator. If you'd rather give money, there's a card reader on the table, and the food bank tells us that one dollar goes about three times as far with their suppliers as it does in the shops. What we don't need is more volunteers. The rota filled up in a day, which is wonderful.",
+          "questions": [
+            {
+              "q": "Why will there be only one collection point this year?",
+              "skill": "relationship",
+              "answer": "The previous locations were not noticed by many people.",
+              "wrong": ["There are not enough volunteers to look after several boxes.", "The cafeteria offered to store everything that is donated.", "Faculties complained that the boxes blocked their corridors."],
+              "why": "Last year's boxes stood half empty in corridors nobody uses.",
+              "d": 3
+            },
+            {
+              "q": "What does the speaker suggest about giving money?",
+              "skill": "inference",
+              "answer": "It may help the food bank more than buying items to donate.",
+              "wrong": ["It should be sent directly to the food bank's suppliers.", "It is needed to pay the volunteers who staff the table.", "It is welcome only from people who cannot bring any food."],
+              "why": "She says a dollar goes about three times as far with the food bank's suppliers as in the shops.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Rooftop closure",
+          "setting": "Listen to an announcement in a university building.",
+          "voice": "M",
+          "text": "Attention, please, everyone in the Whitcombe Building. The rooftop terrace will close at noon today and stay closed until Friday morning. Engineers are inspecting the safety railings after last night's storm, and until they've finished, no one may go up there, even briefly to take photographs. If you've booked the terrace for an event this week, you don't need to cancel. The events office has already moved you to the courtyard at the same time, and you should have a message confirming that. One more thing. The beehives on the roof will be looked after as usual, so to the many people who've asked, thank you, the bees are perfectly fine.",
+          "questions": [
+            {
+              "q": "Why is the terrace closing?",
+              "skill": "detail",
+              "answer": "Its railings have to be checked.",
+              "wrong": ["Another storm is expected tonight.", "The beehives need to be moved.", "Too many events were booked there."],
+              "why": "Engineers are inspecting the safety railings after a storm.",
+              "d": 2
+            },
+            {
+              "q": "What should people with a terrace booking this week do?",
+              "skill": "inference",
+              "answer": "Go to the courtyard at the time already booked",
+              "wrong": ["Contact the events office to choose a new date", "Wait until Friday to learn if the event can go ahead", "Cancel the booking and apply again for the courtyard"],
+              "why": "Bookings have already been moved to the courtyard at the same time, so nothing needs to be cancelled.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "How maize was domesticated",
+          "subject": "Anthropology",
+          "voice": "M",
+          "text": "If I handed you an ear of teosinte, you probably wouldn't think of dinner. It's a wild grass from Mexico, its ear is about as long as your finger, and it carries perhaps a dozen seeds, each locked inside a case so hard it could crack a tooth. And yet this is the ancestor of maize. For a long time many botanists simply refused to believe it. The two plants looked too different, and some people proposed that the true ancestor was a wild maize that had died out.\n\nThe case was settled largely by genetics. The biologist George Beadle crossed maize with teosinte and grew tens of thousands of second-generation plants. Now, if hundreds of genes separated the two, you'd almost never see a plant that looked like either original parent. But he did see them, roughly one in five hundred. That suggested that only about five major genes were responsible for the big differences. Later work found some of them. One, for example, opens up that stony case and leaves the seed exposed, which is wonderful for a cook and terrible for a wild plant, because an exposed seed gets digested instead of passing through an animal unharmed.\n\nSo think about what that means. Early farmers in southwestern Mexico, around nine thousand years ago, weren't designing a crop. They were just saving seed from the plants they liked best, season after season. But compare the results. Teosinte drops its own seeds and looks after itself. Maize can't. Its seeds stay stuck to the cob, so without people to plant them it would disappear within a few years. We changed the plant, and in doing so we made it depend on us.",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "How a wild grass was turned into a crop",
+              "wrong": ["Why a type of wild maize became extinct", "How farmers in Mexico first learned to cook", "Why modern maize has lost some of its genes"],
+              "why": "The professor traces maize back to teosinte and explains the genetic changes caused by early farmers.",
+              "d": 3
+            },
+            {
+              "q": "What did Beadle conclude from the plants that looked like the original parents?",
+              "skill": "relationship",
+              "answer": "A small number of genes caused the main differences.",
+              "wrong": ["Maize and teosinte could not really be related.", "Most of the plants had been damaged by crossing.", "Hundreds of genes had changed over the centuries."],
+              "why": "Because parent types appeared about once in five hundred plants, only about five major genes seemed to be responsible.",
+              "d": 4
+            },
+            {
+              "q": "Why would an exposed seed be a disadvantage for a wild plant?",
+              "skill": "detail",
+              "answer": "Animals that eat it destroy it.",
+              "wrong": ["It dries out before it can grow.", "It stays attached to the cob.", "It is too heavy for wind to carry."],
+              "why": "The professor says that an exposed seed gets digested instead of passing through an animal unharmed.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor imply about the early farmers?",
+              "skill": "inference",
+              "answer": "They did not foresee how their choices would alter the plant.",
+              "wrong": ["They understood heredity better than botanists once assumed.", "They preferred plants that dropped their seeds without help.", "They grew teosinte mainly to feed the animals that they kept."],
+              "why": "He says they \"weren't designing a crop\" but only saving seed from the plants they liked best.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Cities that make rain",
+          "subject": "Climate science",
+          "voice": "F",
+          "text": "We usually say that weather happens to cities. Today I want to turn that around, because large cities can influence their own weather, and the clearest example is rain.\n\nThree things are going on. First, heat. Concrete and asphalt warm the air above a city, and warm air rises. As it climbs it cools, its moisture condenses, and you may get clouds. Second, shape. Tall buildings are rough obstacles. When wind reaches them it slows down, piles up, and part of it has nowhere to go but up, a bit like water meeting a rock in a stream. And third, particles. Traffic and industry release tiny specks that water vapour can gather on. This last one is tricky, though. A few extra particles may help drops to form, but a great many of them share out the water into droplets so small that they never fall. So pollution can delay rain as well as encourage it.\n\nNow, where does the extra rain land? You'd guess right over the centre. In fact, it's often downwind, because the rising air is carried along while the drops are growing. In the nineteen seventies a large field project around Saint Louis, in the United States, found that summer rainfall was noticeably higher to the east of the city, which is the direction the weather usually travels there.\n\nWhy should planners care? Well, a storm that drops its water on fields is one thing, because soil soaks up a good deal of it. The same storm over streets and car parks runs straight into the drains. So a city can help to produce the storm, and then make the flooding worse. And that, I'd argue, belongs in every drainage plan.",
+          "questions": [
+            {
+              "q": "What is the main purpose of the talk?",
+              "skill": "main_idea",
+              "answer": "To explain how urban areas can affect rainfall",
+              "wrong": ["To compare the climates of several large cities", "To argue that cities should be built away from rivers", "To describe how scientists forecast summer storms"],
+              "why": "The professor gives three ways in which cities influence rain, then discusses where it falls and why it matters.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor mention water meeting a rock in a stream?",
+              "skill": "function",
+              "answer": "To help listeners picture how buildings force air upwards",
+              "wrong": ["To explain why rain runs quickly along city streets", "To show how drops join together inside a cloud", "To introduce the problem of flooding beside rivers"],
+              "why": "The comparison illustrates wind that hits tall buildings and has nowhere to go but up.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor say about particles in the air?",
+              "skill": "detail",
+              "answer": "In very large numbers they can hold back rain.",
+              "wrong": ["They matter more than heat in producing clouds.", "They fall to the ground before clouds can form.", "They come mostly from fields outside the city."],
+              "why": "A great many particles divide the water into droplets too small to fall, so pollution can delay rain.",
+              "d": 4
+            },
+            {
+              "q": "According to the professor, why was more rain found to the east of Saint Louis?",
+              "skill": "relationship",
+              "answer": "Rising air from the city moved that way as drops formed.",
+              "wrong": ["The tallest buildings of the city stood on that side.", "The fields there released more moisture than the streets.", "Most of the factories had been moved to that area."],
+              "why": "Rain often lands downwind because rising air is carried along while drops grow, and weather there usually travels east.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "respond": [
+        {
+          "say": "What time does the farmers' market finish?",
+          "answer": "Around two, I think.",
+          "wrong": ["On the main square.", "Fresh eggs and honey.", "I finished it yesterday."],
+          "why": "The question asks for a time, and \"around two\" gives one.",
+          "d": 1
+        },
+        {
+          "say": "These boxes are far too heavy for me.",
+          "answer": "Hang on, I'll take one end.",
+          "wrong": ["Yes, it was quite a heavy meal.", "They're made of cardboard.", "I put on some weight as well."],
+          "why": "The statement implies a need for help, and the reply offers to share the load.",
+          "d": 2
+        },
+        {
+          "say": "I don't think I'll be able to finish all this rice.",
+          "answer": "Take the rest home with you.",
+          "wrong": ["The price has gone up again.", "I haven't started the course.", "You can cook it for ten minutes."],
+          "why": "The speaker has too much food, so taking the rest home is a sensible suggestion.",
+          "d": 2
+        },
+        {
+          "say": "Where did you put the measuring tape?",
+          "answer": "In the drawer under the printer.",
+          "wrong": ["It's two metres long.", "Because I needed it.", "About ten minutes ago."],
+          "why": "A \"where\" question is answered with a place.",
+          "d": 1
+        },
+        {
+          "say": "Have you decided what to cook for the party?",
+          "answer": "I'm still looking for ideas.",
+          "wrong": ["It was a lovely party.", "The cook is my cousin.", "Yes, at seven o'clock."],
+          "why": "\"Still looking for ideas\" means that no decision has been made yet.",
+          "d": 2
+        },
+        {
+          "say": "My flatmate never washes his dishes.",
+          "answer": "Have you talked to him about it?",
+          "wrong": ["The dishes were delicious.", "I'd like to share a flat.", "He's washing the car now."],
+          "why": "The speaker is complaining, and the reply suggests a way to deal with the problem.",
+          "d": 2
+        },
+        {
+          "say": "Do I need to sign up for the city tour?",
+          "answer": "No, you can just turn up.",
+          "wrong": ["The sign is on the left.", "It's the biggest city here.", "Yes, I enjoyed it a lot."],
+          "why": "The reply says that no registration is needed.",
+          "d": 2
+        },
+        {
+          "say": "How often do you water those plants?",
+          "answer": "Every other day in summer.",
+          "wrong": ["With a small green can.", "They're next to the window.", "I bought them last spring."],
+          "why": "\"How often\" asks for frequency, and \"every other day\" gives it.",
+          "d": 2
+        },
+        {
+          "say": "It looks as if the bakery's already closed.",
+          "answer": "Let's try the one on Mill Road.",
+          "wrong": ["Yes, I baked it this morning.", "It's very close to my house.", "The bread looks good to me."],
+          "why": "Since the bakery is closed, suggesting another one is the natural reply.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Deposit dispute",
+          "setting": "Listen to a conversation between a student and a housing adviser.",
+          "speakers": [{"name": "Mateus", "role": "student", "voice": "M"}, {"name": "Ms. Okafor", "role": "landlord liaison officer", "voice": "F"}],
+          "lines": [
+            ["Mateus", "Hi. My landlord won't give back my full deposit. He's keeping two hundred dollars for a mark on the carpet."],
+            ["Ms. Okafor", "I'm sorry to hear that. Did you make the mark?"],
+            ["Mateus", "No, it was there when I moved in. I even told him about it."],
+            ["Ms. Okafor", "By phone, or in writing?"],
+            ["Mateus", "Just on the phone. But, oh, wait. I took pictures of every room on my first day."],
+            ["Ms. Okafor", "Excellent. Photos have a date on them, so that's strong evidence. Can you send them to me today?"],
+            ["Mateus", "Sure. Should I call him again as well?"],
+            ["Ms. Okafor", "Please don't. I'll write to him first with the pictures. Most landlords pay once they see proof."],
+            ["Mateus", "And if he doesn't?"],
+            ["Ms. Okafor", "Then we can take it to the free complaints service. But let's hope it doesn't come to that."]
+          ],
+          "questions": [
+            {
+              "q": "What is the student's problem?",
+              "skill": "main_idea",
+              "answer": "He is being charged for damage he did not cause.",
+              "wrong": ["He cannot afford the deposit for a new apartment.", "He has lost the pictures of his old apartment.", "He wants his landlord to replace an old carpet."],
+              "why": "The landlord is keeping money for a mark that was there when Mateus moved in.",
+              "d": 2
+            },
+            {
+              "q": "What will the student probably do next?",
+              "skill": "prediction",
+              "answer": "Send his photos to the adviser",
+              "wrong": ["Telephone his landlord again", "Write to the complaints service", "Take new pictures of the carpet"],
+              "why": "Ms. Okafor asks him to send the photos today and he agrees.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Assembling shelves",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [{"name": "Leilani", "role": "student", "voice": "F"}, {"name": "Marcus", "role": "student", "voice": "M"}],
+          "lines": [
+            ["Leilani", "Okay, that's the last screw. Why is it leaning to one side?"],
+            ["Marcus", "Hmm. Maybe the floor isn't flat."],
+            ["Leilani", "The floor's fine. Look, we've still got a long piece of wood here."],
+            ["Marcus", "I thought that was a spare."],
+            ["Leilani", "Nobody gives you a spare piece that big! Let me see the instructions. There, step four. It goes across the back."],
+            ["Marcus", "Oh. We went from step three to step five, didn't we?"],
+            ["Leilani", "We did. The pages were stuck together."],
+            ["Marcus", "So do we have to take the whole thing apart?"],
+            ["Leilani", "No, only the top shelf. Hold the sides, and I'll take these two screws out."],
+            ["Marcus", "All right. And after this, I'm buying you lunch. This was my idea, after all."]
+          ],
+          "questions": [
+            {
+              "q": "Why are the shelves leaning?",
+              "skill": "detail",
+              "answer": "The students missed one of the steps.",
+              "wrong": ["The floor of the room is not flat.", "One of the screws has broken.", "A piece was missing from the box."],
+              "why": "They went from step three to step five, so the piece across the back was left out.",
+              "d": 2
+            },
+            {
+              "q": "What will the students do next?",
+              "skill": "prediction",
+              "answer": "Remove the top shelf",
+              "wrong": ["Go out for lunch", "Take all the shelves apart", "Look for a new set of screws"],
+              "why": "Leilani says that only the top shelf must come off and asks Marcus to hold the sides.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "New cycle parking",
+          "setting": "Listen to an announcement on campus radio.",
+          "voice": "F",
+          "text": "Good news if you ride to campus. The new cycle park behind the sports centre opens this Monday. It has space for two hundred bikes, it's covered, and you open the gate with your student card. Parking is free, but you need to register your card first. You can do that on the campus website in about two minutes. Please remember that bikes will no longer be allowed on the railings outside the library. From next month, any bike left there will be removed, and the owner will have to pay fifteen dollars to get it back. So register today, and keep your bike dry this winter.",
+          "questions": [
+            {
+              "q": "What must students do before they use the new cycle park?",
+              "skill": "detail",
+              "answer": "Register their student card",
+              "wrong": ["Pay a fee of fifteen dollars", "Collect a key for the gate", "Visit the sports centre office"],
+              "why": "Parking is free, but students need to register their card first.",
+              "d": 2
+            },
+            {
+              "q": "What will happen to bikes left outside the library next month?",
+              "skill": "detail",
+              "answer": "They will be taken away.",
+              "wrong": ["They will be covered.", "They will be sold.", "They will be registered."],
+              "why": "Any bike left on the railings will be removed and the owner must pay to get it back.",
+              "d": 1
+            }
+          ]
+        },
+        {
+          "title": "Volunteer orientation",
+          "setting": "Listen to an announcement at a volunteer event.",
+          "voice": "M",
+          "text": "Hello, and welcome to all our new volunteers. In a moment we'll split into two groups. If you've signed up to work with children, please stay in this room, because Rosa needs to check your identity papers before we begin. Everyone else, follow me upstairs to the training room. The first session lasts about an hour. Then we'll all meet back here at eleven thirty for sandwiches and a chance to talk to volunteers from last year. They really are the best people to ask if you're nervous. Oh, and please take a name badge from the table by the door. We have a lot of names to learn today.",
+          "questions": [
+            {
+              "q": "Who should stay in the room?",
+              "skill": "detail",
+              "answer": "People who will work with children",
+              "wrong": ["People who volunteered last year", "People who have no name badge", "People who feel nervous about the job"],
+              "why": "Those who signed up to work with children stay so that Rosa can check their identity papers.",
+              "d": 2
+            },
+            {
+              "q": "What will happen at eleven thirty?",
+              "skill": "detail",
+              "answer": "The two groups will eat together.",
+              "wrong": ["The training session will begin upstairs.", "Name badges will be handed out.", "New volunteers will go home."],
+              "why": "Everyone meets back in the room at eleven thirty for sandwiches.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "respond": [
+        {
+          "say": "I don't suppose there are any consent forms left in your folder?",
+          "answer": "I gave my last one to Priyanka.",
+          "wrong": ["I suppose I could give my consent.", "The folder is the blue one on the left.", "No, I didn't suppose that either."],
+          "why": "The speaker is politely asking for a form, and the reply implies that none is left.",
+          "d": 4
+        },
+        {
+          "say": "Honestly, I thought the council would put up more of a fight.",
+          "answer": "Maybe they knew they'd lose.",
+          "wrong": ["They put it up last weekend.", "I'm not fond of violence either.", "Honesty is what we expect of them."],
+          "why": "The speaker is surprised that the council gave in easily, and the reply offers a reason for it.",
+          "d": 5
+        },
+        {
+          "say": "If it's all the same to you, I'd sooner present on Wednesday.",
+          "answer": "Fine, I'll take the Monday slot.",
+          "wrong": ["They're not the same at all.", "Sooner or later it'll arrive.", "Wednesday was a great present."],
+          "why": "\"I'd sooner\" states a preference for Wednesday, and the reply accepts it by taking the other day.",
+          "d": 4
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Field diary ethics",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [{"name": "Anneke", "role": "student", "voice": "F"}, {"name": "Professor Tanaka", "role": "anthropology professor", "voice": "M"}],
+          "lines": [
+            ["Anneke", "Professor Tanaka, I'm a bit stuck on my appendix. You said we could include pages from our field diaries, but mine are, well, rather frank."],
+            ["Professor Tanaka", "Frank about yourself, or about the people you stayed with?"],
+            ["Anneke", "Both. There's a quarrel between two brothers over land. I've changed their names, of course."],
+            ["Professor Tanaka", "And how many households are there in the village?"],
+            ["Anneke", "Eleven. Oh. So anybody from there would know at once."],
+            ["Professor Tanaka", "Precisely. A false name protects someone from strangers. It does very little against the neighbours."],
+            ["Anneke", "Should I cut the quarrel altogether, then? It's the heart of my argument about inheritance."],
+            ["Professor Tanaka", "You could keep the pattern and lose the people. Say that disputes arose between siblings when land was divided, and leave out who, when and which field."],
+            ["Anneke", "It'll read less vividly."],
+            ["Professor Tanaka", "It will. That's the price of having been trusted. Did they know you were writing these things down?"],
+            ["Anneke", "They knew about the interviews. The diary, I'm not so sure."],
+            ["Professor Tanaka", "Then I'd settle that before you worry about the wording."]
+          ],
+          "questions": [
+            {
+              "q": "Why does the professor ask how many households there are?",
+              "skill": "function",
+              "answer": "To make the student see that changing names is not enough",
+              "wrong": ["To check that the student interviewed a large enough sample", "To suggest that the quarrel was unimportant in village life", "To find out how much land each family is likely to own"],
+              "why": "With only eleven households, neighbours would recognise the brothers despite the false names.",
+              "d": 4
+            },
+            {
+              "q": "What does the professor imply the student should do first?",
+              "skill": "inference",
+              "answer": "Find out if the villagers agree to the use of her diary",
+              "wrong": ["Rewrite the account of the quarrel in more general terms", "Replace the diary pages with extracts from her interviews", "Choose a different example to support her argument"],
+              "why": "He asks if they knew about the diary and says to settle that before worrying about the wording.",
+              "d": 5
+            }
+          ]
+        },
+        {
+          "title": "Dropping participants",
+          "setting": "Listen to a conversation between a student and a researcher.",
+          "speakers": [{"name": "Rohan", "role": "student assistant", "voice": "M"}, {"name": "Dr. Vasquez", "role": "nutrition researcher", "voice": "F"}],
+          "lines": [
+            ["Rohan", "Dr. Vasquez, I've been cleaning the breakfast data, and I'd like to drop nine participants from the oatmeal group."],
+            ["Dr. Vasquez", "On what grounds?"],
+            ["Rohan", "They skipped the oatmeal on more than half the days. They didn't really get the treatment, so they're just, you know, adding noise."],
+            ["Dr. Vasquez", "I see the logic. But why do you suppose they skipped it?"],
+            ["Rohan", "Some said it left them hungry by ten."],
+            ["Dr. Vasquez", "Right. So take them out, and who's left in that group?"],
+            ["Rohan", "The people it suited. Hmm. So oatmeal would look better than it is."],
+            ["Dr. Vasquez", "And we'd be comparing contented oatmeal eaters with everybody in the other group. The random assignment would be gone."],
+            ["Rohan", "So they stay in, even though they hardly ate any."],
+            ["Dr. Vasquez", "In the main analysis, yes. What you can do is run a second one without them, label it clearly, and let the reader see both."],
+            ["Rohan", "And if the two disagree?"],
+            ["Dr. Vasquez", "Then that's the most interesting thing in the paper."]
+          ],
+          "questions": [
+            {
+              "q": "What is wrong with the student's proposal?",
+              "skill": "relationship",
+              "answer": "It would make the oatmeal group unfairly favourable.",
+              "wrong": ["It would leave too few participants for any analysis.", "It would reveal private information about participants.", "It would mix up the results of two separate studies."],
+              "why": "Removing those who disliked oatmeal leaves only people it suited, so oatmeal would look better than it is.",
+              "d": 4
+            },
+            {
+              "q": "What is the researcher's attitude towards a possible difference between the two analyses?",
+              "skill": "attitude",
+              "answer": "She would welcome it as worth reporting.",
+              "wrong": ["She would regard it as a sign of careless work.", "She thinks it too unlikely to be worth planning for.", "She fears that it would prevent publication."],
+              "why": "She says a disagreement would be the most interesting thing in the paper.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Change to human-subject training",
+          "setting": "Listen to an announcement at a department meeting.",
+          "voice": "F",
+          "text": "One item from the ethics office, and it affects anyone whose research involves people, including those of you who only send out questionnaires. Until now, the training certificate was valid for as long as you were enrolled. From January it will expire after three years, and the online module has been rewritten, with a new section on data gathered from social media. Now, if your certificate is less than three years old, carry on as you are. If it's older, you're not in trouble, and projects that already have approval may continue. But the office won't look at any new application until you've retaken the module. So my advice is not to wait until you have a proposal ready. In past years the queue in January has been, let's say, educational in itself.",
+          "questions": [
+            {
+              "q": "Who will be unable to submit a new application successfully in January?",
+              "skill": "inference",
+              "answer": "A researcher who was last trained four years ago",
+              "wrong": ["A student who uses nothing but questionnaires", "A student whose certificate was issued last year", "A researcher whose current project is approved"],
+              "why": "Certificates will expire after three years, and new applications will not be considered until the module is retaken.",
+              "d": 4
+            },
+            {
+              "q": "What does the speaker mean by calling the queue \"educational in itself\"?",
+              "skill": "function",
+              "answer": "People should expect a long wait if they delay.",
+              "wrong": ["People can study the module while they stand in line.", "Staff will answer questions about the new section.", "The office has learned to deal with requests quickly."],
+              "why": "It is a joking warning that January is very busy, supporting her advice not to wait.",
+              "d": 5
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "Eyes on the street",
+          "subject": "Urban planning",
+          "voice": "M",
+          "text": "In nineteen sixty-one, a journalist with no degree in planning published a book that planners have been arguing with ever since. Her name was Jane Jacobs, the book was The Death and Life of Great American Cities, and the idea I want to pull out of it today is \"eyes on the street\".\n\nThe planners of her day thought they knew what a safe neighbourhood looked like. You separate things. Homes here, shops there, and plenty of green space in between. Jacobs looked out of her window in New York and saw the opposite working rather well. On her block there were shopkeepers sweeping, children going to school, people coming home late from a bar. Nobody was on guard. But because somebody nearly always had a reason to be there, somebody was nearly always watching. Safety, in her account, wasn't supplied mainly by the police. It was a by-product of ordinary use.\n\nNotice what follows from that. A park is not automatically safe because it's pretty. If offices surround it, it fills up at lunchtime and is deserted by six. Put homes, a school and a cafe around the same park, and it's used in shifts. So it's the mixture of timetables that does the work, not the grass.\n\nNow, was she right? Partly. Her observations were sharp, but they came from a few lively districts, and critics have pointed out that watching isn't neutral. Neighbours may keep an eye on a thief, but also on anyone they've decided doesn't belong. And there's an irony that she might not have enjoyed. The sort of street she defended became so desirable that few shopkeepers of the kind she described could afford to live there today.",
+          "questions": [
+            {
+              "q": "According to the professor, what made Jacobs's street safe, in her view?",
+              "skill": "main_idea",
+              "answer": "People were present for many different reasons throughout the day.",
+              "wrong": ["Shopkeepers had agreed to take turns at guarding the block.", "Homes were kept apart from shops and other busy places.", "Police officers knew the residents and walked past regularly."],
+              "why": "Somebody nearly always had a reason to be there, so safety was a by-product of ordinary use.",
+              "d": 4
+            },
+            {
+              "q": "Why does the professor compare two versions of a park?",
+              "skill": "function",
+              "answer": "To show that what surrounds a place shapes its safety",
+              "wrong": ["To argue that offices should have green space nearby", "To explain why parks are more dangerous than streets", "To show that attractive design encourages people to stay"],
+              "why": "The same park is deserted when ringed by offices but used in shifts when homes, a school and a cafe are around it.",
+              "d": 4
+            },
+            {
+              "q": "What criticism of the idea does the professor mention?",
+              "skill": "detail",
+              "answer": "Informal watching can be directed at people unfairly.",
+              "wrong": ["Residents are too busy to notice what happens outside.", "Jacobs had not actually lived in the area she described.", "Shops attract more crime than the watching prevents."],
+              "why": "Critics say neighbours may also watch anyone they have decided does not belong.",
+              "d": 4
+            },
+            {
+              "q": "What is ironic, according to the professor?",
+              "skill": "inference",
+              "answer": "The popularity of such streets has driven out people who gave them life.",
+              "wrong": ["Planners who rejected her book have since moved to streets like hers.", "The streets that Jacobs admired have been replaced by parks and offices.", "A writer without a degree is now studied mainly by professional planners."],
+              "why": "The streets became so desirable that few shopkeepers of the kind she described could afford to live there.",
+              "d": 5
+            }
+          ]
+        },
+        {
+          "title": "Iodine in the salt",
+          "subject": "Public health",
+          "voice": "F",
+          "text": "Let me start with a map. In the early twentieth century, if you marked every American county where people commonly had swollen necks, you'd get a band around the Great Lakes and across the northern mountains. The swelling is called goitre. It's the thyroid gland growing larger as it struggles to make its hormones without enough iodine. And the reason for the map is geological. Most iodine is in the sea. Inland, and especially where glaciers and rain have stripped the soil, crops contain very little, and so do the people who eat them.\n\nThe neck is the visible part. The hidden part is worse: too little iodine during pregnancy can harm the development of a child's brain.\n\nSo, how do you get a trace of iodine into millions of people every day? You might hand out tablets, and that works, as long as people remember. The more elegant answer was salt. Everybody eats it, rich or poor. They eat roughly the same amount all year, so it's hard to overdose. It's produced in relatively few places, which makes it easy to treat, and the treatment costs almost nothing. Switzerland began in nineteen twenty-two, Michigan followed two years later, and goitre among schoolchildren fell steeply.\n\nIt isn't a story without complications, mind you. In places where the shortage had been long and severe, a sudden increase caused thyroid trouble in some older people. And today doctors ask us to eat less salt. Does that ruin the scheme? Not really. You can simply raise the iodine per gram as consumption falls. The real weak spot is elsewhere. Much of our salt now comes in factory-made food, and in many countries manufacturers aren't obliged to use the iodised kind.",
+          "questions": [
+            {
+              "q": "Why does the professor begin with a map?",
+              "skill": "organisation",
+              "answer": "To lead into the link between location and a lack of iodine",
+              "wrong": ["To show where iodised salt was first sold in America", "To compare health care in cities and in rural counties", "To trace how a disease spread from one state to another"],
+              "why": "The pattern of goitre leads to its geological cause: soils far from the sea contain little iodine.",
+              "d": 4
+            },
+            {
+              "q": "What advantage of salt over tablets does the professor suggest?",
+              "skill": "relationship",
+              "answer": "It does not rely on people remembering to take it.",
+              "wrong": ["It delivers a much larger dose of iodine each day.", "It can be given to the people who need it most.", "It loses none of its iodine when it is cooked."],
+              "why": "Tablets work as long as people remember, whereas everybody eats salt every day anyway.",
+              "d": 4
+            },
+            {
+              "q": "How does the professor respond to the advice to eat less salt?",
+              "skill": "attitude",
+              "answer": "She thinks that the programme can be adjusted to it.",
+              "wrong": ["She believes that the advice is based on weak evidence.", "She expects that it will bring goitre back in most countries.", "She feels that tablets should now replace iodised salt."],
+              "why": "She says it does not really ruin the scheme because the iodine per gram can be raised.",
+              "d": 4
+            },
+            {
+              "q": "Which person would the professor probably worry about most?",
+              "skill": "inference",
+              "answer": "Someone whose salt comes mostly from packaged meals",
+              "wrong": ["Someone who eats fish from the sea several times a week", "Someone who cooks at home with a little iodised salt", "Someone who eats the same amount of salt all year"],
+              "why": "She calls factory-made food the real weak spot, since manufacturers are often not obliged to use iodised salt.",
+              "d": 5
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "writing": {
+    "build": [
+      {
+        "context": "Did the council explain its decision?",
+        "chunks": ["they", "didn't say", "why", "the plan", "had been", "rejected"],
+        "answer": "They didn't say why the plan had been rejected.",
+        "alternatives": [],
+        "why": "After \"say why\", the embedded question keeps statement order: subject, then the passive verb.",
+        "d": 3
+      },
+      {
+        "context": "Are there any garden plots left?",
+        "chunks": ["I can check", "which ones", "have not", "been claimed", "yet"],
+        "extra": "did",
+        "answer": "I can check which ones have not been claimed yet.",
+        "alternatives": ["I can check which ones have not yet been claimed."],
+        "why": "\"Which ones\" is the subject of the embedded passive clause, so no auxiliary \"did\" is needed.",
+        "d": 3
+      },
+      {
+        "context": "Who is that woman talking to the mayor?",
+        "chunks": ["she's", "the architect", "who", "designed", "our new library"],
+        "answer": "She's the architect who designed our new library.",
+        "alternatives": [],
+        "why": "The relative clause beginning with \"who\" follows the noun it describes.",
+        "d": 2
+      },
+      {
+        "context": "What happens to the food we collect?",
+        "chunks": ["it is sorted", "by volunteers", "before", "being delivered", "to families"],
+        "answer": "It is sorted by volunteers before being delivered to families.",
+        "alternatives": ["Before being delivered to families, it is sorted by volunteers.", "It is sorted before being delivered by volunteers to families.", "It is sorted before being delivered to families by volunteers."],
+        "why": "The passive verb is followed by its agent, and \"before\" takes the -ing form \"being delivered\".",
+        "d": 3
+      },
+      {
+        "context": "Should we book the van today or next week?",
+        "chunks": ["if", "we wait", "any longer", "it will", "cost", "much more"],
+        "answer": "If we wait any longer, it will cost much more.",
+        "alternatives": ["It will cost much more if we wait any longer."],
+        "why": "A real conditional uses the present tense after \"if\" and \"will\" in the result clause.",
+        "d": 3
+      },
+      {
+        "context": "What did your landlord say about the deposit?",
+        "chunks": ["he promised me", "that", "it would", "be returned", "in full"],
+        "answer": "He promised me that it would be returned in full.",
+        "alternatives": [],
+        "why": "Reported speech uses \"that\" plus \"would\", followed by the passive infinitive without \"to\".",
+        "d": 3
+      },
+      {
+        "context": "Is the seminar still in the old building?",
+        "chunks": ["I'm not sure", "which room", "it has", "been moved", "to"],
+        "extra": "has it",
+        "answer": "I'm not sure which room it has been moved to.",
+        "alternatives": [],
+        "why": "The embedded question needs statement order (\"it has\"), and the preposition stays at the end.",
+        "d": 4
+      },
+      {
+        "context": "How was the second market you went to?",
+        "chunks": ["it was", "far less crowded", "than", "the one", "we visited", "first"],
+        "answer": "It was far less crowded than the one we visited first.",
+        "alternatives": [],
+        "why": "\"Far less crowded than\" makes the comparison, and \"we visited first\" describes \"the one\".",
+        "d": 3
+      },
+      {
+        "context": "Do you need any more details from me for the lunch order?",
+        "chunks": ["could you", "tell me", "how many people", "will be", "coming"],
+        "extra": "do",
+        "answer": "Could you tell me how many people will be coming?",
+        "alternatives": [],
+        "why": "After \"tell me\", \"how many people\" is the subject and comes directly before the verb.",
+        "d": 3
+      },
+      {
+        "context": "What is your interview project about?",
+        "chunks": ["I'm trying", "to find out", "what families", "used to", "cook", "on holidays"],
+        "answer": "I'm trying to find out what families used to cook on holidays.",
+        "alternatives": [],
+        "why": "The embedded question places the subject \"families\" before \"used to cook\", with no added \"did\".",
+        "d": 4
+      }
+    ],
+    "email": {
+      "situation": "For the past three months you have volunteered every Saturday in a homework club run by your university's community partnership office. You enjoy the work and want to continue, but new volunteers often arrive without knowing what to do, and some children get no help while others have two helpers. The coordinator, Ms. Delgado, has invited volunteers to send suggestions for the programme.",
+      "to": "Ms. Delgado, Community Partnership Office",
+      "requirements": ["Say what you value about the programme", "Describe the problems you have noticed", "Suggest at least two practical improvements", "Offer to help put one of them into practice"],
+      "sample": "Dear Ms. Delgado,\n\nThank you for inviting our suggestions. I have helped at the Saturday homework club since September, and watching shy children begin to ask questions has been the best part of my week.\n\nI have, however, noticed two difficulties. New volunteers often arrive unsure of what is expected, so they stand at the side for the first half hour. In addition, helpers sit wherever they like, which means that some children have two adults beside them while others wait alone.\n\nCould we give each newcomer a one-page guide and pair them with an experienced volunteer for their first session? I would also suggest a simple seating plan that assigns every helper to one table.\n\nI would be glad to write a first draft of the guide and send it to you by the end of next week. Please let me know if that would be useful.\n\nKind regards,\nAmara Nwosu"
+    },
+    "discussion": {
+      "course": "Introduction to Urban Planning",
+      "professor": {
+        "name": "Professor Haddad",
+        "text": "This week we turn to a conflict that nearly every growing city faces. Many central districts contain old buildings that are attractive but small, costly to heat and difficult to adapt. At the same time, thousands of people cannot find an affordable home nearby. Some argue that such buildings should give way to larger housing blocks, while others insist that they must be protected. In your view, should cities allow historic buildings to be demolished to make room for new housing? Why or why not?"
+      },
+      "students": [
+        {
+          "name": "Oluwaseun",
+          "text": "I think people have to come before bricks. A two-storey house from 1890 may be charming, but if sixty families could live on the same land, protecting it is a luxury for those who already have homes. Cities have always replaced their buildings. We can photograph the old ones and keep a few of the best examples."
+        },
+        {
+          "name": "Ingrid",
+          "text": "I disagree, because demolition cannot be undone. Historic streets give a city its character and bring in visitors, whose spending supports local jobs. Once they are gone, every centre looks the same. Besides, there is usually unused land, such as old car parks and empty warehouses, that could be developed first without destroying anything valuable."
+        }
+      ],
+      "sample": "This is a hard choice, but I believe demolition should be a last resort, for a reason that neither Oluwaseun nor Ingrid has raised: the environmental cost. Knocking down a solid building throws away all the energy and material that went into it, and producing new concrete and steel releases a great deal of carbon. Even a very efficient new block may need decades to make up for that. Oluwaseun is right that sixty families matter more than a pretty facade, but the choice is not always between a museum piece and a tower. In my home town, an old textile mill was converted into apartments, and two floors were added on top. The street kept its appearance and gained homes. I would therefore require developers to prove that conversion is impossible before a city permits them to demolish."
+    }
+  },
+  "speaking": {
+    "repeat": {
+      "scenario": "You are helping at a food bank for the first time. Listen to the volunteer leader and repeat what she says.",
+      "voice": "F",
+      "sentences": [
+        "Thank you all for coming.",
+        "Please wash your hands before we start.",
+        "The tins go on the shelves by the window.",
+        "Check the date on every packet before you put it away.",
+        "If something is damaged, place it in the blue box under the table.",
+        "Families may choose their own items, so please don't fill the bags for them.",
+        "When a visitor has a question that you can't answer, ask me or anyone wearing a green badge."
+      ]
+    },
+    "interview": {
+      "topic": "Food, culture and society",
+      "intro": "Hello, and thank you for joining our study on food and everyday life. I'd like to ask you a few questions about your own habits and opinions.",
+      "voice": "M",
+      "questions": [
+        "To begin, could you describe a meal that you often ate as a child, and tell me who prepared it?",
+        "How have your eating habits changed since then, and what do you think caused the change?",
+        "In your opinion, does eating together every day really make a family closer? Why or why not?",
+        "Traditional dishes are disappearing in many places as fast food spreads. Should governments and schools try to protect food traditions, or should this be left to families? Please explain your view."
+      ]
+    }
+  }
+}

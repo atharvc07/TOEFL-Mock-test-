@@ -1,0 +1,1180 @@
+{
+  "number": 3,
+  "title": "Voices, Volcanoes and Village Life",
+  "topics": ["Geography", "Linguistics", "Anthropology", "Psychology", "Public Health", "Sociology"],
+  "reading": {
+    "router": {
+      "completeWords": [
+        {
+          "title": "Farming on Volcanic Soil",
+          "subject": "Geography",
+          "text": "Some of the best farmland in the world lies close to volcanoes. An eruption can destroy crops and cover whole villages with ash. Over many years, however, rain and wind slowly break the ash into fine soil. This soil is full of minerals that plants need in order to grow. It also holds water well, which helps farmers during dry periods. As a result, coffee, grapes and rice are often grown on the lower slopes of volcanoes, even where people know that another eruption is possible.",
+          "d": 2
+        },
+        {
+          "title": "Why Languages Borrow Words",
+          "subject": "Linguistics",
+          "text": "No living language is completely free of foreign words. When people meet new foods, tools or ideas, they often need names for them. The simplest solution is to take the word that their neighbours already use. In other cases, speakers borrow a word because the other language seems modern or fashionable. Once a word has entered the language, its sound usually changes to match local habits. After a few generations, most speakers have no idea that the word ever came from somewhere else.",
+          "d": 2
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "notice",
+          "title": "Exam Room Change",
+          "text": "GEOGRAPHY 130: FINAL EXAM\nPlease note the change of room\n\nBecause of a broken heating system in Lawson Hall, the final exam on Thursday, December 11, will now be held in the Sports Center, Court 2.\n\nThe starting time is still 9:00 a.m. Doors open at 8:40.\n\nRemember:\n- Wear soft shoes. Hard heels can damage the floor.\n- Leave bags and coats on the tables by the entrance.\n- Your seat number has not changed. It is on your exam card.\n\nStudents who have been given extra time should go to Room 5 in the library, as planned.",
+          "questions": [
+            {
+              "q": "Why has the location of the exam been changed?",
+              "skill": "detail",
+              "answer": "There is a heating problem in the original building.",
+              "wrong": ["There are not enough seats in the original room.", "The original room is needed for a sports event.", "The floor of the original building is damaged."],
+              "why": "The notice gives the broken heating system in Lawson Hall as the reason.",
+              "d": 1
+            },
+            {
+              "q": "What can be inferred about students who have extra time?",
+              "skill": "inference",
+              "answer": "They were never going to take the exam in Lawson Hall.",
+              "wrong": ["They will begin their exam later than the other students.", "They need to collect a new exam card from the library.", "They will be given a new seat number in the Sports Center."],
+              "why": "They should go to the library \"as planned\", which means that the library was already their location.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "kind": "advertisement",
+          "title": "Photography Club",
+          "text": "SEE THE CAMPUS DIFFERENTLY\nJoin the Photography Club!\n\nYou don't need an expensive camera. Half of our members use only their phones.\n\nWhat we do\n- Tuesday evenings, 7:00: short lessons on light, colour and editing (Art Building, Room 9)\n- First Saturday of the month: photo walks in the old town\n- May: our yearly exhibition in the library entrance hall\n\nMembers can also borrow club cameras for up to three days. New borrowers must first come to one Tuesday lesson so that we can show them how to handle the equipment.\n\nCost: $12 a semester. Your first two visits are free, so come and look around before you decide.\n\nQuestions? Find our table at the Welcome Fair on Monday.",
+          "questions": [
+            {
+              "q": "Why does the advertisement mention phones?",
+              "skill": "purpose",
+              "answer": "To show that members do not need special equipment",
+              "wrong": ["To explain how new members can contact the club", "To warn that phones are not allowed during lessons", "To advertise a lesson about choosing a new phone"],
+              "why": "The line follows the statement that an expensive camera is not necessary.",
+              "d": 2
+            },
+            {
+              "q": "What must members do before they borrow a camera?",
+              "skill": "detail",
+              "answer": "Attend an evening lesson",
+              "wrong": ["Join a Saturday photo walk", "Pay an extra twelve dollars", "Visit the club table twice"],
+              "why": "New borrowers must first come to one Tuesday lesson.",
+              "d": 1
+            },
+            {
+              "q": "The word \"handle\" in the advertisement is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "use",
+              "wrong": ["sell", "repair", "return"],
+              "why": "New borrowers are shown how to use the cameras correctly before they take them away.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "academic": [
+        {
+          "title": "Life Beside a Volcano",
+          "subject": "Geography",
+          "text": "Hundreds of millions of people live close enough to an active volcano to be affected by an eruption. To outsiders this may seem reckless. For those who live there, however, the choice is often a sensible one. Volcanic soils can produce several harvests a year in warm climates. Hot rocks beneath the surface heat water that can be used to warm homes and generate electricity, as happens in Iceland. Tourists who come to see craters and hot springs bring jobs. Besides, a volcano may remain quiet for centuries, while the need to earn a living is felt every day.\n\nThe dangers are nevertheless real, and lava is seldom the worst of them. Most lava moves slowly enough for people to walk away. Far more deadly are fast clouds of hot gas and ash that rush down the slopes, and mudflows that form when loose ash mixes with rain or melted snow. Mudflows can bury towns many kilometres from the volcano, sometimes long after the eruption has ended.\n\nScientists cannot prevent eruptions, but they can often see them coming. Rising molten rock causes small earthquakes, makes the ground swell and releases gases. In 1991, such signs at Mount Pinatubo in the Philippines allowed officials to move tens of thousands of people before a huge eruption, and thousands of lives were probably saved.\n\nWarnings work only if people act on them. Families may refuse to leave because they fear losing their animals or their homes. If an earlier warning was followed by no eruption, they may also doubt the next one. Good planning therefore depends on trust between scientists and communities as much as on instruments.",
+          "questions": [
+            {
+              "q": "What is the passage mainly about?",
+              "skill": "main_idea",
+              "answer": "Why people live near volcanoes and how the risks can be reduced",
+              "wrong": ["Why volcanic eruptions have become more frequent in recent years", "How volcanoes provide a cheap source of energy for modern cities", "How scientists helped a community to recover after an eruption"],
+              "why": "The passage gives the advantages, describes the dangers, and then discusses warning signs and trust.",
+              "d": 2
+            },
+            {
+              "q": "The word \"reckless\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "careless about danger",
+              "wrong": ["difficult to imagine", "unfriendly to visitors", "harmful to nature"],
+              "why": "The passage contrasts this impression with the view that living near a volcano is sensible.",
+              "d": 2
+            },
+            {
+              "q": "According to paragraph 2, what is true of mudflows?",
+              "skill": "detail",
+              "answer": "They can occur after a volcano has stopped erupting.",
+              "wrong": ["They are usually slower than most streams of lava.", "They affect only areas that are close to the crater.", "They form when hot gas mixes with molten rock."],
+              "why": "The paragraph says that mudflows can bury towns sometimes long after the eruption has ended.",
+              "d": 2
+            },
+            {
+              "q": "Why does the author mention Mount Pinatubo?",
+              "skill": "purpose",
+              "answer": "To give an example of a warning that was used successfully",
+              "wrong": ["To show that some eruptions happen without any signs", "To explain why people return to their land after an eruption", "To argue that officials reacted too slowly to the danger"],
+              "why": "Warning signs at Pinatubo allowed tens of thousands of people to be moved before the eruption.",
+              "d": 2
+            },
+            {
+              "q": "What does the author suggest about a false alarm?",
+              "skill": "inference",
+              "answer": "It could make people less likely to leave the next time.",
+              "wrong": ["It shows that the scientists' instruments need to be replaced.", "It can help families prepare their animals for a real emergency.", "It happens more often in places where volcanoes are popular with tourists."],
+              "why": "If an earlier warning was followed by no eruption, people may doubt the next one.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "Languages That Are Whistled",
+          "subject": "Linguistics",
+          "text": "On La Gomera, a small island in the Canary Islands, deep valleys separate one hillside from another. Two farmers may be able to see each other, yet a walk between them could take an hour. For centuries, islanders solved this problem by whistling. A loud whistle can be understood more than two kilometres away, far beyond the reach of a shout. It is also less tiring for the voice.\n\nThe island's whistled language, Silbo, is not a simple code in which each signal has a fixed meaning. [A] It is Spanish in another form. [B] The whistler turns the sounds of speech into changes in pitch and brief interruptions, so that in principle any Spanish sentence can be whistled. [C] Listeners sometimes confuse words that sound alike, and for this reason whistlers often repeat important words or use familiar phrases. [D]\n\nSimilar systems have been recorded in many other parts of the world, including Turkey, Mexico and parts of Africa and Asia. Most of them developed in mountains or thick forest, where people work far apart and ordinary speech does not carry. The sounds that are preserved depend on the spoken language. In a language such as Mandarin, in which pitch distinguishes one word from another, whistlers can follow the melody of the words. In languages such as Spanish or Turkish, they imitate features of the vowels and consonants instead.\n\nToday roads and mobile phones have removed much of the practical need for whistling, and several systems are close to disappearing. La Gomera chose a different path. Since 1999, Silbo has been taught in the island's schools, and children now learn a skill that many of their parents never acquired.",
+          "questions": [
+            {
+              "q": "According to paragraph 1, why did people on La Gomera begin to whistle messages?",
+              "skill": "detail",
+              "answer": "The landscape made it slow to reach one another on foot.",
+              "wrong": ["They wanted to keep their conversations secret from visitors.", "They spoke several languages that were very different.", "Shouting was believed to frighten the animals on their farms."],
+              "why": "Deep valleys meant that a walk between two farmers who could see each other might take an hour.",
+              "d": 2
+            },
+            {
+              "q": "Where would the following sentence best fit in the passage? \"The system is not perfect, however, because many different sounds become very similar when they are whistled.\"",
+              "skill": "insertion",
+              "answer": "[C]",
+              "wrong": ["[A]", "[B]", "[D]"],
+              "why": "It contrasts with the claim that any sentence can be whistled and explains why listeners sometimes confuse words, which comes next.",
+              "d": 3
+            },
+            {
+              "q": "How do whistlers of Mandarin differ from whistlers of Spanish?",
+              "skill": "relationship",
+              "answer": "They base their whistling on the pitch of the spoken words.",
+              "wrong": ["They use a set of signals, each of which has a fixed meaning.", "They depend more heavily on the sounds of the consonants.", "They whistle mainly in towns, not in mountains or forests."],
+              "why": "In Mandarin, pitch distinguishes words, so whistlers can follow the melody instead of imitating vowels and consonants.",
+              "d": 3
+            },
+            {
+              "q": "The word \"carry\" in the passage is closest in meaning to",
+              "skill": "vocabulary",
+              "answer": "travel a long way",
+              "wrong": ["contain information", "become more tiring", "hold something heavy"],
+              "why": "Where people work far apart, ordinary speech does not reach them because the sound does not travel far enough.",
+              "d": 3
+            },
+            {
+              "q": "What can be inferred about Silbo in the years before 1999?",
+              "skill": "inference",
+              "answer": "Fewer young people were learning it than in the past.",
+              "wrong": ["It was used mainly by teachers in the island's schools.", "It was replaced by whistled languages from other places.", "It was forbidden by the people who governed the island."],
+              "why": "Children now learn a skill that many of their parents never acquired, so the previous generation had largely stopped learning it.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "completeWords": [
+        {
+          "title": "Teaching People to Wash Their Hands",
+          "subject": "Public Health",
+          "text": "Washing hands with soap is one of the cheapest ways to prevent disease. Many adults know about germs, but they still forget to do it before meals. Health workers have found that giving people facts is often not enough. Good campaigns also make the action easy by placing soap and water near kitchens and toilets. In schools, songs and bright pictures help children remember to wash for at least twenty seconds. When washing becomes a daily habit, fewer children fall ill, and they miss fewer days of school.",
+          "d": 1
+        }
+      ],
+      "dailyLife": [
+        {
+          "kind": "email",
+          "title": "Your recommendation letter",
+          "text": "From: Professor Ewa Kowalska\nTo: Samuel Osei\nDate: Monday, February 2\nSubject: Re: Recommendation letter\n\nDear Samuel,\n\nI would be happy to write a letter for your scholarship application. You did excellent work in my sociology class, and I remember your talk on village markets very well.\n\nTo write a good letter, I need a few things from you:\n- a copy of your resume\n- a link to the scholarship's website\n- two or three sentences about your future plans\n\nI will be traveling from February 12 to 20 and will not have much time to write then. Could you send me everything by this Friday? I can then finish the letter before I leave.\n\nBest wishes,\nEwa Kowalska",
+          "questions": [
+            {
+              "q": "Why did Professor Kowalska write this email?",
+              "skill": "main_idea",
+              "answer": "To agree to help a student",
+              "wrong": ["To offer a student a scholarship", "To invite a student to give a talk", "To correct a student's application"],
+              "why": "The professor says she would be happy to write the letter and asks for the information she needs.",
+              "d": 1
+            },
+            {
+              "q": "What does the professor ask Samuel to send?",
+              "skill": "detail",
+              "answer": "A short description of his plans",
+              "wrong": ["His paper about village markets", "A list of the classes he has taken", "The dates when he will be traveling"],
+              "why": "One item on the list is two or three sentences about his future plans.",
+              "d": 1
+            }
+          ]
+        },
+        {
+          "kind": "message",
+          "title": "Tutoring Center Staff Meeting",
+          "text": "To: All tutors\nFrom: Bronwyn Pryce, Tutoring Center\nSubject: Staff meeting on Wednesday\n\nHi all,\n\nOur next staff meeting is on Wednesday at 3:30 p.m. in the back room. It will last about 45 minutes, and you will be paid for the time.\n\nWe will talk about:\n1. The new online booking page (Tariq will show us how it works)\n2. Longer opening hours before the final exams\n3. What to do when a student does not come to a session\n\nThe center will be closed during the meeting, so please do not book any students between 3:30 and 4:30.\n\nCan't come? Tell me by Tuesday, and I will send you my notes.\n\nBronwyn",
+          "questions": [
+            {
+              "q": "What will Tariq do at the meeting?",
+              "skill": "detail",
+              "answer": "Explain a new system",
+              "wrong": ["Take notes for others", "Pay the other tutors", "Teach a group of students"],
+              "why": "Tariq will show the tutors how the new online booking page works.",
+              "d": 1
+            },
+            {
+              "q": "What should tutors who cannot attend do?",
+              "skill": "detail",
+              "answer": "Inform Bronwyn before Wednesday",
+              "wrong": ["Send their notes to the center", "Ask Tariq to take their place", "Book a session at a later time"],
+              "why": "Bronwyn asks tutors who can't come to say so by Tuesday, the day before the meeting.",
+              "d": 1
+            },
+            {
+              "q": "What can be inferred about the tutoring center?",
+              "skill": "inference",
+              "answer": "Some students miss sessions that they have booked.",
+              "wrong": ["It has recently moved to a different building.", "It usually closes early on Wednesday afternoons.", "It does not have enough tutors for the exam period."],
+              "why": "One item for discussion is what to do when a student does not come to a session, which suggests that this happens.",
+              "d": 2
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "completeWords": [
+        {
+          "title": "The Meaning of Gifts",
+          "subject": "Anthropology",
+          "text": "A gift is rarely as free as it appears. In most societies, accepting a present creates a silent duty to give something back. The return should be neither too small nor too immediate. Repaying a friend within minutes would suggest a wish to end the relationship rather than continue it. By leaving the balance slightly unequal, both sides have a reason to remain in contact. Anthropologists therefore regard gifts as threads that hold communities together, not merely as objects that pass from one owner to another.",
+          "d": 4
+        }
+      ],
+      "academic": [
+        {
+          "title": "The Potlatch",
+          "subject": "Anthropology",
+          "text": "In many societies, a person's standing depends on how much he or she owns. Among Indigenous peoples of the Pacific coast of Canada and the northwestern United States, it has long depended just as much on how much a person gives away. This principle is most visible in the potlatch, a ceremony at which a host family feeds its guests, presents dances and songs that belong to it, and distributes large quantities of goods.\n\nA potlatch marks an important event, such as a marriage, a death or the passing of a name to an heir. The guests are not simply being entertained. By accepting gifts, they act as witnesses who confirm that the host has a right to the name or privilege being claimed. In communities that kept no written records, this public memory served much the same purpose as a signed document. Guests of high rank received more valuable gifts, and they were expected to hold potlatches of their own in time. Goods therefore did not pile up in one house but moved through the region.\n\nColonial officials and missionaries saw only waste. To them, a family that gave away everything it had gathered over several years could never become prosperous. In the 1880s the Canadian government made the ceremony illegal, and people who took part risked prison. In the 1920s, masks and other ceremonial objects were seized, many of which ended up in museums.\n\nSome communities went on holding potlatches in secret, often in remote places or in winter, when officials could not easily travel. The ban was dropped from the law in 1951. Since then the ceremony has been openly practised again, and a number of the confiscated objects have been returned to the families from which they were taken.",
+          "questions": [
+            {
+              "q": "What is the author's main point about the potlatch?",
+              "skill": "main_idea",
+              "answer": "It performed essential social functions that outsiders failed to recognise.",
+              "wrong": ["It was mainly a form of entertainment during the long coastal winters.", "It made wealthy families richer at the expense of their poorer guests.", "It disappeared because younger people no longer valued their traditions."],
+              "why": "The passage explains how the ceremony confirmed rights and circulated goods, while officials saw only waste.",
+              "d": 3
+            },
+            {
+              "q": "Why does the author compare public memory to a signed document?",
+              "skill": "purpose",
+              "answer": "To clarify how a potlatch could establish a claim",
+              "wrong": ["To suggest that written records are more reliable", "To show that guests had to agree to give goods back", "To explain how the ceremony was finally made legal"],
+              "why": "Guests who accepted gifts became witnesses to the host's right to a name or privilege, just as a document would prove it.",
+              "d": 4
+            },
+            {
+              "q": "According to paragraph 2, what was expected of high-ranking guests?",
+              "skill": "detail",
+              "answer": "They would host similar events in the future.",
+              "wrong": ["They would perform dances owned by the host.", "They would refuse the most valuable presents.", "They would keep a record of what was given."],
+              "why": "The paragraph says that they were expected to hold potlatches of their own in time.",
+              "d": 3
+            },
+            {
+              "q": "How is paragraph 3 related to paragraph 2?",
+              "skill": "organisation",
+              "answer": "It presents a misjudgement of the practice that paragraph 2 explains.",
+              "wrong": ["It gives additional examples of the events listed in paragraph 2.", "It offers evidence that the account in paragraph 2 is mistaken.", "It describes the origins of the custom discussed in paragraph 2."],
+              "why": "Paragraph 2 sets out the social purpose of giving, and paragraph 3 shows officials regarding the same giving as waste and banning it.",
+              "d": 4
+            },
+            {
+              "q": "What can be inferred from the fact that some potlatches were held in winter during the ban?",
+              "skill": "inference",
+              "answer": "The communities chose times when they were less likely to be discovered.",
+              "wrong": ["The communities had less food to share during the other seasons of the year.", "The officials had agreed to allow the ceremony at certain times of the year.", "The museums were unable to collect ceremonial objects in the cold months."],
+              "why": "Potlatches were held secretly in winter because officials could not easily travel then.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "listening": {
+    "router": {
+      "respond": [
+        {
+          "say": "Whose turn is it to do the dishes tonight?",
+          "answer": "Yours, unless you'd like to trade with me.",
+          "wrong": ["I turned it off before I went out.", "The fish dishes are especially good here.", "Tonight's performance has been sold out."],
+          "why": "The question asks whose turn it is, and \"yours\" answers it directly.",
+          "d": 2
+        },
+        {
+          "say": "I've never been to an opera before.",
+          "answer": "You're in for a treat, then.",
+          "wrong": ["Yes, she sings in the shower.", "No, before lunch is better.", "It operates seven days a week."],
+          "why": "The reply encourages someone who is about to have a new experience.",
+          "d": 3
+        },
+        {
+          "say": "How far is the museum from the train station?",
+          "answer": "You could walk it in ten minutes.",
+          "wrong": ["The next train is at noon.", "It's closed on Mondays.", "I've been there twice before."],
+          "why": "The question asks about distance, and a ten-minute walk describes it.",
+          "d": 1
+        },
+        {
+          "say": "Has anyone told the visitors that the tour starts at two?",
+          "answer": "Leila emailed them this morning.",
+          "wrong": ["There are two of them, I think.", "They enjoyed the tour very much.", "The bus broke down on the way."],
+          "why": "The email means that the visitors have been told about the time.",
+          "d": 2
+        },
+        {
+          "say": "I'm thinking of painting my room dark green.",
+          "answer": "Won't that make it look smaller?",
+          "wrong": ["I had the green salad instead.", "There's no room in the car.", "Yes, the painting is quite old."],
+          "why": "The reply reacts to the plan by raising a possible disadvantage.",
+          "d": 2
+        },
+        {
+          "say": "Is it all right if I bring my little sister to the picnic?",
+          "answer": "Sure, the more the merrier.",
+          "wrong": ["She's three years older than me.", "I'll bring it back tomorrow.", "No, turn right at the lake."],
+          "why": "\"The more the merrier\" means that extra people are welcome.",
+          "d": 2
+        },
+        {
+          "say": "When will the results of the student election be announced?",
+          "answer": "They should be on the website by tonight.",
+          "wrong": ["More than two thousand people voted.", "I voted for the woman from the law school.", "In the main hall, next to the stage."],
+          "why": "The question asks when, and \"by tonight\" gives the time.",
+          "d": 1
+        },
+        {
+          "say": "You've got a bit of ink on your sleeve.",
+          "answer": "Oh no, and I've just washed this shirt.",
+          "wrong": ["Thanks, I'll sign it with a pen.", "I think it needs a little more salt.", "They leave a bit earlier on Fridays."],
+          "why": "The reply reacts naturally to hearing about a mark on one's clothes.",
+          "d": 1
+        },
+        {
+          "say": "Couldn't we just take the exam online?",
+          "answer": "The professor wants everyone in the room.",
+          "wrong": ["I waited in line for nearly an hour.", "Yes, I passed it with a good grade.", "It has forty questions in two parts."],
+          "why": "The reply explains why taking the exam online is not possible.",
+          "d": 3
+        },
+        {
+          "say": "My flight's been delayed until tomorrow morning.",
+          "answer": "You're welcome to stay at my place tonight.",
+          "wrong": ["I prefer the seats next to the window.", "The stairs are at the end of the corridor.", "It landed about half an hour ago."],
+          "why": "The speaker is stuck overnight, and the reply offers a place to stay.",
+          "d": 2
+        },
+        {
+          "say": "Which would suit you better, a morning or an afternoon appointment?",
+          "answer": "Afternoon, if it's not too late.",
+          "wrong": ["The suit is a little too big.", "I feel much better now, thanks.", "I had two appointments last week."],
+          "why": "The speaker offers two times, and this reply chooses one of them.",
+          "d": 1
+        },
+        {
+          "say": "Do you remember who lent us this tent?",
+          "answer": "Wasn't it your neighbour?",
+          "wrong": ["It sleeps four people.", "We camped by the river.", "About ten years ago."],
+          "why": "The question asks who, and this reply suggests a person.",
+          "d": 2
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Equipment for the Field",
+          "setting": "Listen to a conversation between a student and a geology professor.",
+          "speakers": [
+            { "name": "Student", "role": "student", "voice": "F" },
+            { "name": "Professor", "role": "geology professor", "voice": "M" }
+          ],
+          "lines": [
+            ["Student", "Professor Brandt, I've been looking at the equipment list for the field trip, and I've got a couple of questions."],
+            ["Professor", "Go right ahead."],
+            ["Student", "It says a hammer and safety goggles. Do we have to buy those? They're pretty expensive."],
+            ["Professor", "No, no. The department has a set for everybody. What you do need to buy is a waterproof notebook. Ordinary paper falls apart in the rain, and it always rains up there."],
+            ["Student", "Okay. And boots? I've got running shoes with a really good grip."],
+            ["Professor", "I'm afraid they won't do. The old lava is sharp, and it'll cut right through them. You need something that covers your ankles."],
+            ["Student", "Hmm. My brother's hiking boots might fit me."],
+            ["Professor", "Then try them this week, with thick socks, and go for a long walk. If you get blisters here, you can still go home. On the volcano you can't."],
+            ["Student", "Good point! I'll call him tonight."]
+          ],
+          "questions": [
+            {
+              "q": "What does the student need to buy?",
+              "skill": "detail",
+              "answer": "A special notebook",
+              "wrong": ["A small hammer", "A pair of goggles", "A waterproof coat"],
+              "why": "The department supplies hammers and goggles, but students must buy a waterproof notebook.",
+              "d": 1
+            },
+            {
+              "q": "Why does the professor tell the student to go for a long walk?",
+              "skill": "purpose",
+              "answer": "To find out whether the boots are comfortable",
+              "wrong": ["To get fit enough to climb the volcano", "To practise walking on wet and sharp rock", "To compare the boots with her running shoes"],
+              "why": "He wants her to discover any blisters at home, where she can still do something about them.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "The Group Poster",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [
+            { "name": "Lucas", "role": "student", "voice": "M" },
+            { "name": "Noor", "role": "student", "voice": "F" }
+          ],
+          "lines": [
+            ["Lucas", "Noor, I've finished my half of the poster. I put in everything we found out about the village."],
+            ["Noor", "Let me see. Wow, Lucas, that's, um, a lot of text."],
+            ["Lucas", "Well, it took us three weeks to collect it. It'd be a shame not to use it."],
+            ["Noor", "I know, but people will be walking past with a cup of coffee. They'll give us thirty seconds, maybe."],
+            ["Lucas", "But the professor's grading us on content."],
+            ["Noor", "On the content we explain, though. She said the poster should start a conversation. We can say the rest aloud."],
+            ["Lucas", "So what would you keep?"],
+            ["Noor", "The map, the graph of the population, and one sentence for each. Then we could print your full text as a handout for anyone who's interested."],
+            ["Lucas", "Oh, a handout. Okay, I can live with that. At least it won't go to waste."],
+            ["Noor", "Great. You shorten the sentences, and I'll make the map bigger."]
+          ],
+          "questions": [
+            {
+              "q": "What do the students disagree about at first?",
+              "skill": "main_idea",
+              "answer": "How much information to put on a poster",
+              "wrong": ["Which village they should choose to study", "Who should speak during a presentation", "Where they should display their poster"],
+              "why": "He has included everything they found, while she thinks the poster has too much text.",
+              "d": 1
+            },
+            {
+              "q": "Why does the man accept the woman's plan?",
+              "skill": "inference",
+              "answer": "His work can still be used in another form.",
+              "wrong": ["The professor has asked them for a handout.", "He realises that his facts were not correct.", "She offers to rewrite the whole text herself."],
+              "why": "His full text will be printed as a handout, and he says that at least it will not go to waste.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "A Spelling Error",
+          "setting": "Listen to a conversation between a student and an employee at the registrar's office.",
+          "speakers": [
+            { "name": "Student", "role": "student", "voice": "M" },
+            { "name": "Clerk", "role": "registrar's office employee", "voice": "F" }
+          ],
+          "lines": [
+            ["Student", "Hi, I picked up my transcript this morning, and my family name's spelled wrong. It should be Petrov with a V, but it says Petrow, with a W."],
+            ["Clerk", "Oh, I'm sorry about that. Let me look you up. Hmm, that's how it is in our system, so it's probably been like that since you applied."],
+            ["Student", "Really? My student card has it right."],
+            ["Clerk", "The cards come from a different office. Do you have a passport or a birth certificate with you?"],
+            ["Student", "Just a photo of my passport on my phone."],
+            ["Clerk", "I'm afraid I have to see the original. Once I have, I can correct it on the spot."],
+            ["Student", "Okay. The thing is, I have to send the transcript to a graduate school by five o'clock today."],
+            ["Clerk", "How far away do you live?"],
+            ["Student", "Only ten minutes by bike."],
+            ["Clerk", "Then you've got plenty of time. Come straight to my window when you get back, and you won't need to wait in line again."]
+          ],
+          "questions": [
+            {
+              "q": "What does the employee say about the student card?",
+              "skill": "detail",
+              "answer": "It is produced by another office.",
+              "wrong": ["It has the same spelling mistake.", "It can be used instead of a passport.", "It will have to be replaced as well."],
+              "why": "When the student says his card is correct, she explains that cards come from a different office.",
+              "d": 2
+            },
+            {
+              "q": "What will the student most likely do next?",
+              "skill": "prediction",
+              "answer": "Go home to get his passport",
+              "wrong": ["Send the transcript as it is", "Take a new photo for his card", "Call the graduate school"],
+              "why": "The employee must see the original document, and he lives only ten minutes away.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Volcano Documentary",
+          "setting": "Listen to an announcement in a geography class.",
+          "voice": "F",
+          "text": "Before you pack up, I'd like to recommend something. On Thursday evening at seven, the Earth Science Club is showing a documentary called Under the Mountain in Lecture Hall B. It follows a team of scientists who spent a year on the side of an active volcano in Indonesia. The pictures are spectacular, but what I really like is that it also gives a voice to the farmers who live there. That's precisely what we'll be discussing next week, so it'll give you a good start. It isn't required, and there's no extra credit, I'm sorry to say. One of the camera operators will be there afterwards to answer questions. Entry is free, but the hall fills up quickly, so I'd get there by a quarter to.",
+          "questions": [
+            {
+              "q": "Why does the speaker recommend the documentary?",
+              "skill": "purpose",
+              "answer": "It relates to a topic the class will soon study.",
+              "wrong": ["It was made by a member of the Earth Science Club.", "It can earn students additional marks for the course.", "It shows a place that the class is going to visit."],
+              "why": "She says that the farmers' point of view is precisely what the class will be discussing next week.",
+              "d": 2
+            },
+            {
+              "q": "What does the speaker advise students to do?",
+              "skill": "detail",
+              "answer": "Arrive before the film begins",
+              "wrong": ["Buy a ticket in advance", "Prepare questions about farming", "Take notes during the film"],
+              "why": "The hall fills up quickly, so she would get there by a quarter to seven, fifteen minutes early.",
+              "d": 1
+            }
+          ]
+        },
+        {
+          "title": "Fire Drill",
+          "setting": "Listen to an announcement in a university residence hall.",
+          "voice": "M",
+          "text": "Good evening, residents. This is your hall manager. We're required to hold a fire drill every semester, and ours will take place some time this week. I can't tell you the exact day, because the point is to see how quickly we can empty the building without warning. When you hear the alarm, leave your things, close your door, and go down the nearest stairs. Don't use the elevators. Last time, a number of people stood and chatted just outside the front door, which blocked the way for everyone behind them. So this time, please walk all the way to the parking area across the street and give your name to your floor leader. Nobody may go back in until I say so. Thank you for your cooperation.",
+          "questions": [
+            {
+              "q": "Why does the speaker not say when the drill will be?",
+              "skill": "detail",
+              "answer": "He wants residents to react without preparation.",
+              "wrong": ["He has not yet been told the date by the fire service.", "He will put the details on a list near the elevators.", "He is waiting for some repairs to be finished first."],
+              "why": "He says the point is to see how quickly the building can be emptied without warning.",
+              "d": 2
+            },
+            {
+              "q": "What problem occurred during the last drill?",
+              "skill": "detail",
+              "answer": "People gathered too close to the exit.",
+              "wrong": ["Some residents used the elevators.", "Floor leaders lost their lists of names.", "The alarm could not be heard upstairs."],
+              "why": "People stood just outside the front door and blocked the way for those behind them.",
+              "d": 2
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "Islands over Hot Spots",
+          "subject": "Geography",
+          "voice": "M",
+          "text": "Most volcanoes are found along the edges of the great plates that make up the Earth's surface. Hawaii isn't. It's thousands of kilometres from the nearest plate edge, right in the middle of the Pacific. So what's a chain of volcanoes doing there?\n\nThe usual explanation is something called a hot spot. Deep below the plate there's a place where unusually hot rock rises. Near the surface some of it melts, breaks through the ocean floor, and builds a volcano, layer after layer, until it finally rises above the waves as an island. But here's the important bit. The hot spot stays more or less where it is, while the plate above it keeps moving, by several centimetres a year.\n\nPicture yourself holding a candle under a sheet of paper and slowly pulling the paper to one side. You wouldn't get one burn mark, you'd get a line of them. Hawaii works in the same way. After a million years or so, an island has been carried off the hot spot. Its volcano is cut off from its supply and goes quiet, and a new one starts to grow beside it. That's why the islands get older as you go northwest. The Big Island, in the southeast, still has active volcanoes, whereas Kauai, at the other end of the main group, is about five million years old and hasn't erupted for a very long time.\n\nAnd old islands don't last. Without new lava, waves and rain wear them down, and the sea floor beneath them slowly sinks. Farther to the northwest, there are mountains that were once islands and are now completely under water.",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "How a chain of islands forms far from the edge of a plate",
+              "wrong": ["How scientists predict when a quiet volcano will erupt again", "Why the volcanoes at plate edges are more dangerous than others", "Why the plates of the Earth's surface move at different speeds"],
+              "why": "The professor asks why Hawaii lies in the middle of a plate and explains it with the idea of a hot spot.",
+              "d": 2
+            },
+            {
+              "q": "Why does the professor mention a candle and a sheet of paper?",
+              "skill": "function",
+              "answer": "To illustrate how one source of heat can produce a line of volcanoes",
+              "wrong": ["To demonstrate how quickly hot rock can melt the floor of the ocean", "To describe an experiment that students should carry out at home", "To explain why some islands are much larger than others in the chain"],
+              "why": "The candle stands for the fixed hot spot and the moving paper for the plate, giving a line of marks.",
+              "d": 2
+            },
+            {
+              "q": "Why does a volcano in the chain eventually become quiet?",
+              "skill": "relationship",
+              "answer": "The movement of the plate separates it from the hot rock.",
+              "wrong": ["The hot spot under the plate gradually becomes cooler.", "The sea water that surrounds it prevents further eruptions.", "The weight of the lava closes the opening in the ocean floor."],
+              "why": "The plate carries the island off the hot spot, so its volcano is cut off from its supply.",
+              "d": 3
+            },
+            {
+              "q": "What will probably happen to Kauai in the distant future?",
+              "skill": "prediction",
+              "answer": "It will become smaller and sink below the sea.",
+              "wrong": ["It will join the Big Island to form one large island.", "It will move back over the hot spot and erupt again.", "It will reach the edge of the plate and grow taller."],
+              "why": "The professor says old islands are worn down and sink, and that older ones to the northwest are already under water.",
+              "d": 3
+            }
+          ]
+        },
+        {
+          "title": "The Bystander Effect",
+          "subject": "Psychology",
+          "voice": "F",
+          "text": "Here's a situation for you. You trip on a busy street and drop everything you're carrying. Would you rather there were one person nearby or twenty? Most of us would say twenty, since that's twenty chances of getting help. The research suggests it isn't that simple.\n\nIn the late 1960s, two American psychologists, John Darley and Bibb Latané, ran an experiment in which students sat in separate rooms and talked over an intercom. During the conversation, one voice seemed to become seriously ill and asked for help. It was actually a recording. When students believed that they were the only listener, most of them went for help quickly. When they believed that four other people were listening too, far fewer did, and those who acted took longer.\n\nNow, it'd be easy to conclude that people in groups don't care. But the students who stayed in their rooms weren't calm. Many were clearly upset. The psychologists' explanation was that responsibility gets divided. If I'm alone, it's all mine. If there are five of us, I can tell myself that somebody else has probably called already. There's a second reason as well. When we aren't sure what's going on, we look at others, and if everyone's looking at everyone else, nobody appears worried, so we decide there's nothing wrong.\n\nI should add that this isn't a law of nature. In clear, dangerous emergencies, people in groups often do step in. But there's a practical lesson. If you ever need help in a crowd, don't shout, \"Somebody help me!\" Choose one person. Say, \"You, in the red jacket, please call an ambulance.\" You've just handed that person the whole responsibility.",
+          "questions": [
+            {
+              "q": "What is the main purpose of the talk?",
+              "skill": "main_idea",
+              "answer": "To explain why people in groups may be slow to help",
+              "wrong": ["To teach students how to treat a person who is ill", "To argue that people care less than they did in the past", "To compare two methods of doing research with students"],
+              "why": "The professor describes the experiment and gives two reasons why the presence of others can delay help.",
+              "d": 2
+            },
+            {
+              "q": "What was true of the voice that asked for help in the experiment?",
+              "skill": "detail",
+              "answer": "It had been recorded beforehand.",
+              "wrong": ["It belonged to one of the psychologists.", "It was too quiet for some students to hear.", "It came from a student who was really ill."],
+              "why": "She says that the voice was actually a recording.",
+              "d": 1
+            },
+            {
+              "q": "Why does the professor say that many of the students were upset?",
+              "skill": "function",
+              "answer": "To show that they were not simply uninterested",
+              "wrong": ["To criticise the way they had been treated", "To explain why they acted so quickly", "To suggest that they felt ill themselves"],
+              "why": "She uses this fact against the easy conclusion that people in groups do not care.",
+              "d": 3
+            },
+            {
+              "q": "Why would the professor advise someone to speak to a person \"in the red jacket\"?",
+              "skill": "relationship",
+              "answer": "It stops that person from leaving the task to others.",
+              "wrong": ["It shows everyone else that the situation is not serious.", "It is easier for a crowd to hear a very short message.", "It is likely that this person knows how to give medical care."],
+              "why": "Choosing one person hands that person the whole responsibility, so it is no longer divided.",
+              "d": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "respond": [
+        {
+          "say": "How was your weekend in the mountains?",
+          "answer": "Cold, but really beautiful.",
+          "wrong": ["On Saturday at noon.", "By bus and then on foot.", "With two of my friends."],
+          "why": "The question asks for a description, and this reply gives one.",
+          "d": 1
+        },
+        {
+          "say": "That music is coming right through my wall.",
+          "answer": "Oh, sorry, I didn't know you were studying.",
+          "wrong": ["Yes, I can play the drums a little.", "It's the second street on the right.", "I went down to the shop earlier."],
+          "why": "The speaker is complaining about loud music, and the reply apologises for the disturbance.",
+          "d": 1
+        },
+        {
+          "say": "There's no more milk in the fridge.",
+          "answer": "I'll get some on my way home.",
+          "wrong": ["It's a very large fridge.", "The kitchen is painted white.", "No, I don't live here any more."],
+          "why": "The speaker mentions a shortage, and this reply offers to deal with it.",
+          "d": 1
+        },
+        {
+          "say": "What time does your last class finish today?",
+          "answer": "At a quarter past three.",
+          "wrong": ["In the science building.", "It was about old maps.", "I've finished my lunch."],
+          "why": "The question asks for a time, and this reply gives one.",
+          "d": 1
+        },
+        {
+          "say": "Would you like to join our table?",
+          "answer": "Thanks, but I'm waiting for a friend.",
+          "wrong": ["The table is made of wood.", "I'd like it in blue, please.", "She joined the army last year."],
+          "why": "The reply politely refuses the invitation and gives a reason.",
+          "d": 1
+        },
+        {
+          "say": "Your phone rang while you were out.",
+          "answer": "Did you see who it was?",
+          "wrong": ["I'm going out this evening.", "It's a silver ring.", "I bought it last month."],
+          "why": "Asking who called is a natural response to the news of a missed call.",
+          "d": 2
+        },
+        {
+          "say": "Why isn't Marta at practice this afternoon?",
+          "answer": "She hurt her foot yesterday.",
+          "wrong": ["She practises the violin at home.", "It usually lasts for two hours.", "Tomorrow afternoon would be fine."],
+          "why": "The question asks for a reason, and an injured foot explains her absence.",
+          "d": 1
+        },
+        {
+          "say": "You speak Portuguese, don't you?",
+          "answer": "Only enough to order food.",
+          "wrong": ["He's from the south of Portugal.", "I'll speak to her about it.", "No, the food was too spicy."],
+          "why": "The reply says that the person knows just a little of the language.",
+          "d": 2
+        },
+        {
+          "say": "I finally passed my driving test!",
+          "answer": "Congratulations! I knew you could do it.",
+          "wrong": ["You passed it on the left side.", "I'm sorry, I'll drive more slowly.", "The test will be on Thursday."],
+          "why": "The speaker shares good news, and this reply congratulates them.",
+          "d": 1
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Helping at the Museum",
+          "setting": "Listen to a conversation between a student and a museum volunteer coordinator.",
+          "speakers": [
+            { "name": "Coordinator", "role": "volunteer coordinator", "voice": "F" },
+            { "name": "Student", "role": "student", "voice": "M" }
+          ],
+          "lines": [
+            ["Coordinator", "Hello, you must be Rashid. You wrote to us about volunteering at the museum."],
+            ["Student", "Yes, that's me. I study history, and I'd love to help with the old maps."],
+            ["Coordinator", "That's nice to hear. But only our trained staff can touch the maps, I'm afraid."],
+            ["Student", "Oh, I see. What do volunteers do, then?"],
+            ["Coordinator", "Right now we need people to lead school groups. The children are about eight or nine years old."],
+            ["Student", "Really? I've taught swimming to kids that age. It was fun."],
+            ["Coordinator", "Perfect! You'd show them around for forty minutes, and then help them make a paper mask."],
+            ["Student", "That sounds good. But I don't know much about the museum yet."],
+            ["Coordinator", "Don't worry. You'll follow another guide twice before you lead a group yourself."],
+            ["Student", "Great. I'm free on Friday mornings."],
+            ["Coordinator", "Then come this Friday at nine, and you can watch your first tour."]
+          ],
+          "questions": [
+            {
+              "q": "Why can't the student work with the maps?",
+              "skill": "detail",
+              "answer": "He has not had the right training.",
+              "wrong": ["They are kept in another museum.", "He is free only on Friday mornings.", "They are used only by school groups."],
+              "why": "The coordinator says that only trained staff can touch the maps.",
+              "d": 1
+            },
+            {
+              "q": "What will the student do this Friday?",
+              "skill": "detail",
+              "answer": "Watch another guide at work",
+              "wrong": ["Lead a group of children", "Teach a swimming lesson", "Learn how to draw a map"],
+              "why": "He will follow another guide twice first, and on Friday he can watch his first tour.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "A Place to Record",
+          "setting": "Listen to a conversation between two students.",
+          "speakers": [
+            { "name": "Yuna", "role": "student", "voice": "F" },
+            { "name": "Pavel", "role": "student", "voice": "M" }
+          ],
+          "lines": [
+            ["Yuna", "Pavel, do you know a quiet place on campus? I have to record a talk for my Spanish class."],
+            ["Pavel", "What's wrong with your room?"],
+            ["Yuna", "My neighbour plays the trumpet. You can hear it on every recording."],
+            ["Pavel", "Ha! How about the library? You can book a small room there."],
+            ["Yuna", "I tried. They're full until Friday, and I have to send it tomorrow."],
+            ["Pavel", "Hmm. My brother has a car. When I recorded my podcast, I sat in the car."],
+            ["Yuna", "In the car? Did it sound good?"],
+            ["Pavel", "Surprisingly good! The soft seats stop the echo. Just don't park near the road."],
+            ["Yuna", "That's a clever idea. Do you think he'd let me use it tonight?"],
+            ["Pavel", "Probably. He's at work until six, but I'll send him a message now."]
+          ],
+          "questions": [
+            {
+              "q": "Why can't the woman record in the library?",
+              "skill": "detail",
+              "answer": "No room is free before her deadline.",
+              "wrong": ["Talking is not allowed in the rooms.", "The library closes early on Fridays.", "Someone there is playing a trumpet."],
+              "why": "The rooms are full until Friday, but she has to send the recording tomorrow.",
+              "d": 2
+            },
+            {
+              "q": "What does the man suggest?",
+              "skill": "main_idea",
+              "answer": "Making the recording in a car",
+              "wrong": ["Asking the neighbour to be quiet", "Borrowing a better microphone", "Sending the recording a day late"],
+              "why": "He once recorded his podcast in his brother's car and says that it sounded surprisingly good.",
+              "d": 1
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "New Vending Machines",
+          "setting": "Listen to an announcement in a student center.",
+          "voice": "M",
+          "text": "Hello, everyone. You may have seen the four new vending machines near the front door. They sell fruit, sandwiches and cold drinks, and they're open all night, so you won't go hungry when the café is closed. You can pay by card or by phone, but not with cash. Next to them, there's something else that's new. It's a green recycling machine. When you finish your drink, put the empty bottle in the green machine, and it'll give you a ticket worth ten cents. You can use the tickets in the café. Please don't put paper cups in it, because they'll make it stop working. We've already had to fix it twice this week! Thanks for helping us keep the center clean.",
+          "questions": [
+            {
+              "q": "What do people receive for returning a bottle?",
+              "skill": "detail",
+              "answer": "A ticket they can spend in the café",
+              "wrong": ["A free cold drink from a machine", "Ten cents in cash at the front door", "A paper cup they can use again"],
+              "why": "The green machine gives a ticket worth ten cents that can be used in the café.",
+              "d": 1
+            },
+            {
+              "q": "What probably caused the recycling machine to stop working?",
+              "skill": "inference",
+              "answer": "People put paper cups into it.",
+              "wrong": ["It was used too often at night.", "People tried to pay with cash.", "It was filled with too many bottles."],
+              "why": "The speaker warns that paper cups make it stop working and adds that it has already been fixed twice.",
+              "d": 2
+            }
+          ]
+        },
+        {
+          "title": "Choir Auditions",
+          "setting": "Listen to an announcement on a campus radio station.",
+          "voice": "F",
+          "text": "Do you sing in the shower? Then why not sing with us? The university choir is looking for new members, and auditions are next Monday and Tuesday, from four to seven, in the Music Building. You'll sing one short song that you know well, in any language, and then repeat a few notes after our director. That's all. It takes about five minutes, and you don't have to be able to read music. This year we especially need low voices, so gentlemen, please don't be shy! The choir practises every Wednesday evening, and in April we'll travel to the coast to sing at a festival. To choose a time for your audition, write your name on the list outside Room Three. We can't wait to hear you!",
+          "questions": [
+            {
+              "q": "What will people do at the audition?",
+              "skill": "detail",
+              "answer": "Sing a song they already know",
+              "wrong": ["Read a page of music aloud", "Learn a song in a new language", "Listen to the choir practise"],
+              "why": "Each person sings one short song that he or she knows well and then repeats a few notes.",
+              "d": 1
+            },
+            {
+              "q": "How can people get a time for an audition?",
+              "skill": "detail",
+              "answer": "By adding their name to a list",
+              "wrong": ["By calling the radio station", "By writing to the choir director", "By coming to a Wednesday practice"],
+              "why": "The speaker tells listeners to write their name on the list outside Room Three.",
+              "d": 1
+            }
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "respond": [
+        {
+          "say": "It's a pity nobody thought to bring a map.",
+          "answer": "I took a photo of the one at the entrance.",
+          "wrong": ["I thought the lecture was quite good too.", "They brought us some soup and fresh bread.", "Yes, I really pity whoever has to clean this."],
+          "why": "The speaker regrets having no map, and the photo solves the problem.",
+          "d": 3
+        },
+        {
+          "say": "Shouldn't we have heard back from the scholarship committee by now?",
+          "answer": "They did say it might take six weeks.",
+          "wrong": ["I haven't heard that song for years.", "My back still hurts when I sit down.", "Yes, the scholars arrived on Sunday."],
+          "why": "The speaker is worried about the delay, and this reply suggests that it is still within the expected time.",
+          "d": 4
+        },
+        {
+          "say": "That introduction went on for forty minutes, if you can believe it.",
+          "answer": "I know, I nearly fell asleep.",
+          "wrong": ["I'll introduce you to her later.", "No, you did it all by yourself.", "It should be done in an hour."],
+          "why": "The speaker is complaining that the introduction was too long, and this reply agrees.",
+          "d": 4
+        }
+      ],
+      "conversations": [
+        {
+          "title": "Abroad or Internship",
+          "setting": "Listen to a conversation between a student and an academic advisor.",
+          "speakers": [
+            { "name": "Student", "role": "student", "voice": "F" },
+            { "name": "Advisor", "role": "academic advisor", "voice": "M" }
+          ],
+          "lines": [
+            ["Student", "So, Mr. Delacroix, I've been accepted for the semester in Ghana, and yesterday the city planning office offered me an internship. Same months."],
+            ["Advisor", "Congratulations, and, well, my sympathies. Where are you leaning?"],
+            ["Student", "My parents say the internship. It's paid, and it looks good on a resume."],
+            ["Advisor", "I asked where you were leaning."],
+            ["Student", "Right. Um, Ghana, I think. I've written two papers on markets in Accra, and I've never set foot there. But I'd feel irresponsible turning down a job."],
+            ["Advisor", "Did the planning office say the offer was only for this spring?"],
+            ["Student", "They said they take interns every term. I'd have to apply again, though, and there's no guarantee."],
+            ["Advisor", "No, but they've already picked you once. The exchange, on the other hand, is only open to third-year students, and you'll be in your fourth year by the fall."],
+            ["Student", "I hadn't looked at it like that. So one door closes, and the other probably doesn't."],
+            ["Advisor", "I'd still ring the office and tell them why you're declining. People remember that sort of thing."]
+          ],
+          "questions": [
+            {
+              "q": "Why does the advisor say, \"I asked where you were leaning\"?",
+              "skill": "function",
+              "answer": "To point out that she has not given her own opinion",
+              "wrong": ["To show that he did not hear what she had just said", "To indicate that he disagrees with her parents' advice", "To remind her that she has to make a decision that day"],
+              "why": "She had reported only what her parents prefer, so he repeats the question to bring out her own view.",
+              "d": 4
+            },
+            {
+              "q": "What difference between the two opportunities does the advisor emphasise?",
+              "skill": "relationship",
+              "answer": "Only one of them is likely to be available later.",
+              "wrong": ["Only one of them is related to the student's papers.", "Only one of them would provide the student with a salary.", "Only one of them requires the student to apply again."],
+              "why": "The exchange is limited to third-year students, whereas the planning office takes interns every term.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Data That Doesn't Fit",
+          "setting": "Listen to a conversation between a student and a professor.",
+          "speakers": [
+            { "name": "Student", "role": "student", "voice": "M" },
+            { "name": "Professor", "role": "sociology professor", "voice": "F" }
+          ],
+          "lines": [
+            ["Student", "Professor Adler, I think my project's in trouble. I expected people who'd moved to the city to say they'd lost touch with their home villages."],
+            ["Professor", "And they didn't?"],
+            ["Student", "Just the opposite. Eleven out of fourteen told me they talk to someone back home almost every day. They're in these big family message groups."],
+            ["Professor", "That sounds to me like a finding, not trouble."],
+            ["Student", "But my hypothesis was wrong. I was wondering if I should interview a few more people, until, you know, it evens out."],
+            ["Professor", "Careful. If you go on collecting only until you like the answer, what have you learned?"],
+            ["Student", "Hmm. Not much, I guess."],
+            ["Professor", "Tell me about the three who didn't fit."],
+            ["Student", "They were all over sixty. Oh. And none of them used a smartphone."],
+            ["Professor", "So perhaps moving isn't what cuts people off. I'd keep the original hypothesis in your paper, say plainly that it failed, and make that your discussion section."]
+          ],
+          "questions": [
+            {
+              "q": "What does the professor object to?",
+              "skill": "detail",
+              "answer": "Adding interviews in order to obtain a preferred result",
+              "wrong": ["Reporting a hypothesis that the evidence did not support", "Including participants who are more than sixty years old", "Asking people questions about their private messages"],
+              "why": "She warns that collecting data only until he likes the answer would teach him nothing.",
+              "d": 4
+            },
+            {
+              "q": "What explanation do the last three participants suggest?",
+              "skill": "inference",
+              "answer": "Access to technology affects whether people stay in touch.",
+              "wrong": ["Older people have fewer relatives left in their home villages.", "People who move at a young age soon forget their old friends.", "City life leaves people with too little time for conversation."],
+              "why": "Those who had lost touch did not use smartphones, whereas the others kept contact through message groups.",
+              "d": 4
+            }
+          ]
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Ethics Approval Deadline",
+          "setting": "Listen to an announcement in a research methods class.",
+          "voice": "M",
+          "text": "A word about ethics approval, because this trips people up every year. If your project involves interviewing anyone, even your own grandmother, you need approval from the ethics board before the first interview, not before you hand in the paper. The board meets once a month, and the next meeting is on the twentieth. To be considered, your form has to be in by the thirteenth. Miss that, and you'll be waiting until late November, which leaves you about a week to do your interviews. The part that's most often sent back is the consent letter, usually because it's written in language no ordinary person would understand. So read yours aloud to a friend who isn't a student here. Projects based only on published sources are exempt.",
+          "questions": [
+            {
+              "q": "Why does the speaker mention a grandmother?",
+              "skill": "purpose",
+              "answer": "To stress that the rule applies to every interview",
+              "wrong": ["To suggest an easy person to interview for practice", "To give an example of someone who can check a letter", "To joke that older people dislike signing forms"],
+              "why": "\"Even your own grandmother\" shows that there is no exception for family members.",
+              "d": 3
+            },
+            {
+              "q": "Why should students read their consent letter to a friend outside the university?",
+              "skill": "inference",
+              "answer": "To make sure that its wording is easy to follow",
+              "wrong": ["To find out whether the friend will be interviewed", "To check that it is short enough for the board", "To prove that somebody has given them approval"],
+              "why": "Letters are usually sent back because ordinary people would not understand the language.",
+              "d": 3
+            }
+          ]
+        }
+      ],
+      "talks": [
+        {
+          "title": "Reading Kitchen Waste",
+          "subject": "Anthropology",
+          "voice": "F",
+          "text": "If archaeologists of the future wanted to know how you really live, they'd learn more from your rubbish bin than from your photo albums. We choose what goes into an album. Nobody arranges their rubbish. That's why some of my colleagues get more excited about a heap of old shells and bones than about a golden cup.\n\nThe technical word for such a heap is a midden. Middens on some coasts were built up over centuries by people throwing the remains of meals in the same place. Shells are particularly helpful, because they make the soil less acid, and so bones survive that would otherwise have dissolved.\n\nWhat can we get out of it? The obvious thing is diet: fish, deer, nuts, and so on. But look more closely. Many shells grow in fine layers, rather like the rings of a tree, and the last layer can show in which season the animal was collected. If all the shells in a midden were gathered in spring, the site was probably a seasonal camp. If every season is represented, someone may have lived there all year. So from leftovers we've moved to the pattern of people's lives. Cut marks on bones can tell us even more, for instance whether meat was shared out in similar portions or whether some households got the best pieces.\n\nThere's a catch, of course. Rubbish tells us only about what lasts. Leaves, roots and soft fruit usually vanish, so a careless reader would conclude that people lived on nothing but meat and shellfish. When I see a claim like that, my first question is always, \"And what would have rotted?\"",
+          "questions": [
+            {
+              "q": "What is the talk mainly about?",
+              "skill": "main_idea",
+              "answer": "What food remains can and cannot reveal about past societies",
+              "wrong": ["Why ancient people preferred to build their homes near the coast", "How archaeologists protect bones and shells from being damaged", "Why valuable objects are seldom found in ancient settlements"],
+              "why": "The professor explains what middens show about diet, seasons and sharing, and then what they leave out.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor compare rubbish with photo albums?",
+              "skill": "function",
+              "answer": "To suggest that unplanned evidence can be more honest",
+              "wrong": ["To argue that photographs will not survive for long", "To show that people today throw away too many things", "To explain how archaeologists record what they find"],
+              "why": "People choose what goes into an album, but nobody arranges rubbish, so it shows how they really live.",
+              "d": 4
+            },
+            {
+              "q": "According to the professor, how can shells indicate whether a site was occupied all year?",
+              "skill": "relationship",
+              "answer": "Their last layers show the time of year when they were gathered.",
+              "wrong": ["Their number increases with the size of the community.", "Their shape changes when they are left in acid soil for a long time.", "Their position in the heap shows which meal they came from."],
+              "why": "The final growth layer can reveal the season of collection, and shells from every season suggest year-round occupation.",
+              "d": 4
+            },
+            {
+              "q": "How would the professor probably react to a report that a coastal group ate no plants because none were found?",
+              "skill": "attitude",
+              "answer": "She would be doubtful, since plant remains often decay.",
+              "wrong": ["She would be pleased, since it supports her own findings.", "She would be surprised, since plants usually outlast bones.", "She would be convinced, since shells preserve every kind of food."],
+              "why": "She says leaves, roots and soft fruit usually vanish and that she always asks what would have rotted.",
+              "d": 4
+            }
+          ]
+        },
+        {
+          "title": "Tone Languages",
+          "subject": "Linguistics",
+          "voice": "M",
+          "text": "Say the word \"coffee\" as a question: coffee? Now say it as a statement: coffee. The melody changed, and so did your attitude, but it's the same drink. In English, pitch tells us how a word is meant. In a tone language, pitch helps to decide which word it is. The textbook example is Mandarin, where the syllable \"ma\" can mean \"mother\" when it's high and level, and \"horse\" when the voice dips down and comes up again. To a Mandarin speaker they're as different as \"bat\" and \"bit\" are to you.\n\nPeople sometimes assume that tone is rare or exotic. By many counts, though, it's found in something like half of the world's languages, including Yoruba in Nigeria, Vietnamese, and a good number of languages in Mexico. If anything, it's the Europeans who are slightly unusual.\n\nStudents always ask me, \"Do you have to be musical, then?\" No. What counts isn't the exact note but the shape of the pitch and its height compared with the speaker's normal voice. That's why a man with a deep voice and a small child can say the same word and be understood, though they're nowhere near the same note.\n\nAnd where do tones come from? In a number of cases, they seem to grow out of lost consonants. Certain consonants slightly raise or lower the pitch of the vowel beside them. Nobody notices, because the consonant itself does the work. But suppose that over generations the consonant weakens and disappears. The little difference in pitch is now all that's left to keep two words apart, so speakers begin to rely on it. The side effect has become the signal.",
+          "questions": [
+            {
+              "q": "Which of the following best describes the topic of the talk?",
+              "skill": "main_idea",
+              "answer": "How pitch works in tone languages and how it may arise",
+              "wrong": ["Why speakers of English find it difficult to learn Mandarin", "How the languages of Asia and Africa influenced each other", "Why people with musical training learn languages quickly"],
+              "why": "The professor contrasts the use of pitch in English and tone languages and ends with an account of where tones come from.",
+              "d": 3
+            },
+            {
+              "q": "Why does the professor say the word \"coffee\" in two ways?",
+              "skill": "function",
+              "answer": "To show that pitch in English does not create a different word",
+              "wrong": ["To demonstrate how English borrowed words from other languages", "To show that the same word can name two different kinds of drink", "To give an example of a word that has lost one of its consonants"],
+              "why": "The melody changes the attitude of the speaker, but the word still refers to the same drink.",
+              "d": 3
+            },
+            {
+              "q": "What does the professor imply about a singer who is learning a tone language?",
+              "skill": "inference",
+              "answer": "The ability to produce exact notes is not what matters.",
+              "wrong": ["The singer will need to speak in a higher voice than usual.", "The singer will learn the tones by listening only to children.", "The training in music will make the consonants harder to hear."],
+              "why": "He says that the exact note does not count, only the shape of the pitch and its relative height.",
+              "d": 4
+            },
+            {
+              "q": "According to the professor, what can happen when a consonant disappears from a language?",
+              "skill": "relationship",
+              "answer": "A small difference in pitch takes over its role.",
+              "wrong": ["The vowel beside it soon disappears as well.", "Speakers borrow a similar sound from another language.", "Words that were once different are no longer used."],
+              "why": "The slight effect that the consonant had on pitch becomes the only thing that distinguishes two words, so speakers rely on it.",
+              "d": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "writing": {
+    "build": [
+      {
+        "context": "The choir sounded wonderful last night.",
+        "chunks": ["do you know", "how long", "they have", "been", "rehearsing"],
+        "extra": "have they",
+        "answer": "Do you know how long they have been rehearsing?",
+        "alternatives": [],
+        "why": "In an embedded question the subject comes before the verb: \"they have\", not \"have they\".",
+        "d": 2
+      },
+      {
+        "context": "Has Professor Okafor replied to your request for a letter?",
+        "chunks": ["she said", "that", "she would", "be happy", "to write", "it"],
+        "answer": "She said that she would be happy to write it.",
+        "alternatives": [],
+        "why": "Reported speech uses \"she said that\" with \"would\", and \"happy\" is followed by an infinitive.",
+        "d": 2
+      },
+      {
+        "context": "Where should we meet the visitors tomorrow?",
+        "chunks": ["we should", "ask them", "which entrance", "they plan", "to use"],
+        "answer": "We should ask them which entrance they plan to use.",
+        "alternatives": [],
+        "why": "The embedded question \"which entrance they plan to use\" is the object of \"ask them\" and has statement order.",
+        "d": 2
+      },
+      {
+        "context": "This old photograph is beautiful.",
+        "chunks": ["it was taken", "by the man", "who", "founded", "our village"],
+        "answer": "It was taken by the man who founded our village.",
+        "alternatives": [],
+        "why": "The passive \"was taken by\" names the person, who is then described by a relative clause.",
+        "d": 2
+      },
+      {
+        "context": "I can't hear the recording very well.",
+        "chunks": ["you would", "hear it", "better", "if", "you used", "headphones"],
+        "answer": "You would hear it better if you used headphones.",
+        "alternatives": ["If you used headphones, you would hear it better."],
+        "why": "An unreal present condition uses \"would\" in the main clause and the past tense after \"if\".",
+        "d": 2
+      },
+      {
+        "context": "How do you like living in a small town?",
+        "chunks": ["it is", "far quieter", "than", "the city", "that I", "came from"],
+        "answer": "It is far quieter than the city that I came from.",
+        "alternatives": [],
+        "why": "The comparative \"far quieter\" is followed by \"than\", and a relative clause describes the city.",
+        "d": 2
+      },
+      {
+        "context": "The bus stop has been moved to a different street.",
+        "chunks": ["can you", "show me", "where", "it is", "on this map"],
+        "extra": "is it",
+        "answer": "Can you show me where it is on this map?",
+        "alternatives": ["Can you show me on this map where it is?"],
+        "why": "After \"show me where\", the embedded question keeps statement order: \"it is\".",
+        "d": 1
+      },
+      {
+        "context": "I'm thinking of joining the photography club.",
+        "chunks": ["you should", "find out", "what equipment", "members", "have to", "bring"],
+        "answer": "You should find out what equipment members have to bring.",
+        "alternatives": [],
+        "why": "The phrase \"what equipment\" begins the embedded question and is followed by its subject and verb.",
+        "d": 3
+      },
+      {
+        "context": "Who won the poster competition?",
+        "chunks": ["it was", "the student", "whose design", "showed", "an active", "volcano"],
+        "answer": "It was the student whose design showed an active volcano.",
+        "alternatives": [],
+        "why": "\"Whose\" links the student to the design in a relative clause.",
+        "d": 3
+      },
+      {
+        "context": "Why did the guide stop the tour so suddenly?",
+        "chunks": ["none of us", "understood", "what", "she was", "trying", "to say"],
+        "answer": "None of us understood what she was trying to say.",
+        "alternatives": [],
+        "why": "The embedded question \"what she was trying to say\" is the object of \"understood\" and has the subject before the verb.",
+        "d": 3
+      }
+    ],
+    "email": {
+      "situation": "You are a member of the International Students' Association at your university. You think that your association and the Music Society should organise a cultural festival together this spring. The two clubs have never worked together before. Write an email to Julian Mercer, the president of the Music Society, to propose the idea.",
+      "to": "Julian Mercer",
+      "requirements": ["Introduce yourself and explain your idea for the festival", "Describe how both clubs would benefit", "Suggest a time to meet and discuss the plan"],
+      "sample": "Dear Julian,\n\nMy name is Thuy Pham, and I am a member of the International Students' Association. I enjoyed your winter concert very much, and it gave me an idea that I would like to share with you.\n\nI would like our two clubs to hold a cultural festival together this April. Our members could prepare food and short displays about their home countries, while your musicians could perform songs from the same places. Some of our students play traditional instruments and would love to join them on stage.\n\nI believe both clubs would gain from this. Your society would reach a new audience, and ours would finally have the live music that our events have lacked. We could also share the cost of the hall.\n\nWould you be free to meet next Tuesday or Wednesday after four o'clock? I could bring a simple plan and a budget.\n\nI hope to hear from you soon.\n\nKind regards,\nThuy Pham"
+    },
+    "discussion": {
+      "course": "Introduction to Sociology",
+      "professor": {
+        "name": "Professor Ferreira",
+        "text": "We have been discussing how the places where people live shape their relationships and opportunities. In small towns, neighbours often know one another well, while large cities offer more schools, jobs and activities. Researchers and parents disagree about which setting is better for children. In your view, is it better to grow up in a small town or in a large city? Give reasons to support your opinion."
+      },
+      "students": [
+        {
+          "name": "Anneli",
+          "text": "I would choose a small town. I grew up in a place with four thousand people, and I could walk to school alone when I was seven. My parents did not worry because everyone knew who I was. That freedom made me independent much earlier than my cousins, who lived in the capital."
+        },
+        {
+          "name": "Hassan",
+          "text": "For me, a large city is better. Children there can try things that small towns simply don't have, such as science museums, language classes or unusual sports. I discovered robotics at a city club when I was twelve, and now I'm studying engineering. Without that club, I might never have found my interest."
+        }
+      ],
+      "sample": "Both Anneli and Hassan describe real advantages, but on balance I believe a large city is the better place to grow up. My main reason is neither museums nor clubs. It is the variety of people a child meets. In my primary school class in a big city, my friends spoke five different languages at home and celebrated different holidays. As a result, I learned early that my family's way of life was only one of many. In a small town, where most families may have similar backgrounds, that lesson often comes much later. I admit that Anneli's point about independence is a strong one, since city parents tend to be more cautious. However, that problem can be reduced by safe streets and good public transport, whereas a small town cannot easily create diversity."
+    }
+  },
+  "speaking": {
+    "repeat": {
+      "scenario": "You are learning to work at the front desk of a community center. Listen to the receptionist and repeat what is said to visitors.",
+      "voice": "F",
+      "sentences": [
+        "Good morning, how can I help?",
+        "The swimming classes begin at ten o'clock.",
+        "You'll find the changing rooms at the end of this corridor.",
+        "If you'd like to become a member, please fill in this form.",
+        "The art room is being cleaned, so today's class will meet upstairs.",
+        "Parents are welcome to wait in the café while their children are at dance practice.",
+        "We're holding a free concert on Saturday evening, and everyone who lives in the neighbourhood is invited to come along."
+      ]
+    },
+    "interview": {
+      "topic": "Your hometown and community",
+      "intro": "Thanks for speaking with me today. I'm studying how people feel about the places they come from, so I'd like to ask you about your hometown.",
+      "voice": "M",
+      "questions": [
+        "Let's start with something simple. Where did you grow up, and what was it like?",
+        "Think of a place in your hometown where people like to spend time together. What do they do there?",
+        "Some people know their neighbours well, and others hardly speak to them. How important is it to know your neighbours, in your opinion?",
+        "In many countries, young people are leaving small towns for big cities. Should governments try to stop this from happening, or is it a natural change? Explain your view."
+      ]
+    }
+  }
+}

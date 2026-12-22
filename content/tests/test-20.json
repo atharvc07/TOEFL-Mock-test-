@@ -1,0 +1,381 @@
+{
+"number": 20,
+"title": "Minds, Materials and Meaning",
+"topics": ["Engineering", "Linguistics", "Artificial intelligence", "Architecture"],
+"reading": {
+ "router": {
+  "completeWords": [
+   {"title": "Concrete That Repairs Itself", "subject": "Engineering", "d": 4,
+    "text": "Concrete is strong, but it almost always cracks with age. Narrow cracks are not dangerous in themselves, yet they allow water to reach the steel bars inside, which then begin to rust. Some engineers have added harmless bacteria to the mixture as a remedy. The bacteria can sleep inside the dry material for years. When a crack lets in water, they wake up, feed on a nutrient stored beside them and produce limestone, which gradually seals the gap. The method remains costly, but it could extend the life of tunnels and bridges that are difficult to inspect."},
+   {"title": "Thinking in Metaphors", "subject": "Linguistics", "d": 4,
+    "text": "Metaphor is often treated as an ornament that poets add to plain speech. Many linguists now consider it a basic tool of everyday thought. In ordinary conversation, prices rise, arguments collapse and time is spent or wasted, yet few speakers notice that these phrases are not literal. Such expressions form systems. If time is treated as money, it can also be saved, invested or stolen. According to this view, people use familiar physical experience to reason about abstract ideas, and the comparison they choose may quietly influence the conclusions they reach."}
+  ],
+  "dailyLife": [
+   {"kind": "Notice", "title": "Noise from the Structures Laboratory", "text": "ENGINEERING BUILDING - ALL FLOORS\nLoud testing, November 9-13\n\nThe Structures Laboratory will be breaking large concrete beams this week. Each test ends with a single sharp bang, similar to a door slamming, and the floor may shake slightly. There is no danger, and there is no need to leave the building or call Security.\n\n- Tests run between 1 p.m. and 4 p.m. only.\n- A yellow lamp above the laboratory door is lit from ten minutes before each test.\n- Users of the microscopes on Level 2 should book morning sessions, as vibration will blur images.\n\nExams in Room 1.14 have been moved to the Law Building.\n\nD. Achterberg, Laboratory Manager",
+    "questions": [
+     {"q": "What is the main reason the notice was posted?", "skill": "purpose", "answer": "To prevent people from being alarmed or disturbed by tests", "wrong": ["To invite people to watch the beams being broken", "To explain how to leave the building in an emergency", "To report damage caused by an earlier experiment"], "why": "It describes the bang and shaking, says there is no danger, and tells people how to work around the tests.", "d": 3},
+     {"q": "Why are microscope users advised to work in the morning?", "skill": "relationship", "answer": "Their images could be spoiled by movement of the floor.", "wrong": ["Their room is needed in the afternoon for examinations.", "Their equipment uses power that the laboratory requires.", "Their eyes could be affected by the yellow warning lamp."], "why": "Tests run only in the afternoon, and the vibration will blur images.", "d": 3}
+    ]},
+   {"kind": "Email", "title": "Amendment to an approved study", "text": "From: Research Ethics Committee\nTo: Rafael Quintero\nCc: Dr. Ingrid Solheim\nSubject: Amendment 2, \"Metaphor and Memory\" study\n\nDear Rafael,\n\nThe committee has considered your amendment and reached the following decisions.\n\n1. Raising the number of participants from 40 to 60: approved. You may begin recruiting at once.\n2. Recording interviews on video rather than audio only: not approved at present. Your application does not say who will be able to see the faces of participants or when the files will be erased. Please send a short data plan.\n3. Paying participants with gift cards: this does not require our approval, provided the value stays below $20.\n\nUntil point 2 has been settled, please continue with sound recordings, as described in your original approval.\n\nThe committee next meets on May 21; papers are due a week earlier.\n\nSincerely,\nPrudence Achebe, Secretary",
+    "questions": [
+     {"q": "What must Rafael explain before video can be used?", "skill": "detail", "answer": "How the recordings will be protected and deleted", "wrong": ["Why sound recordings are no longer good enough", "Where the additional participants will be found", "How much participants will be paid for being filmed"], "why": "The committee wants to know who can see the faces and when the files will be erased.", "d": 3},
+     {"q": "What can Rafael do immediately?", "skill": "inference", "answer": "Look for twenty more people to take part", "wrong": ["Film the next interview with a small camera", "Raise the value of the gift cards to $30", "Attend the meeting that is held on May 21"], "why": "The increase from 40 to 60 participants was approved, and recruiting may begin at once.", "d": 3},
+     {"q": "The word \"settled\" in the email is closest in meaning to", "skill": "vocabulary", "answer": "resolved", "wrong": ["paid", "calmed", "located"], "why": "Here a point that has been settled is one on which a decision has been reached.", "d": 3}
+    ]}
+  ],
+  "academic": [
+   {"title": "Does Language Shape Thought?", "subject": "Linguistics",
+    "text": "Few ideas about language are as appealing, or as easily exaggerated, as the claim that our native tongue determines how we think. In its strongest form, the claim is almost certainly false. People can grasp distinctions that their language does not name, infants reason before they speak, and translation, though imperfect, is possible.\n\nA weaker version has fared better. Russian has no single everyday word for blue; speakers must choose between one term for lighter shades and another for darker ones. In an experiment published in 2007, participants had to decide quickly which of two blue squares matched a third. Russian speakers responded faster when the two shades fell on opposite sides of the boundary between their words than when both fell on the same side. English speakers showed no such pattern. Tellingly, the advantage vanished when the Russian speakers had to repeat a string of digits silently as they worked, a task that occupies the verbal system. Language, it seems, was not altering what their eyes could see; it was lending a hand at the moment of decision.\n\nOther evidence comes from space. Speakers of Guugu Yimithirr, an Australian language, traditionally describe the position of objects by compass direction rather than by left and right. To do so, they must keep track of where north is at all times, and they do this remarkably well, even in unfamiliar surroundings. Whether the language produces the skill, or a way of life produces both, is harder to establish. What the findings support is a modest conclusion: a language does not build a prison for the mind, but by demanding constant attention to certain things, it can turn attention into habit.",
+    "questions": [
+     {"q": "What is the main point of the passage?", "skill": "main_idea", "answer": "Language influences habits of attention without limiting what can be thought.", "wrong": ["Language determines which colors and directions its speakers can perceive.", "Language has no measurable effect on the way in which people make decisions.", "Language develops from the skills that a community needs in order to survive."], "why": "The strong claim is rejected, the weaker one supported, and the closing sentence speaks of attention turned into habit.", "d": 4},
+     {"q": "What does the result of the silent digit task suggest?", "skill": "inference", "answer": "The speed advantage depended on using words during the task.", "wrong": ["The Russian speakers had better memories than the others.", "The two shades of blue were too similar to be told apart.", "The English speakers had been given an easier set of colors."], "why": "When the verbal system was busy the advantage vanished, so language must have been helping at the moment of decision.", "d": 5},
+     {"q": "The word \"fared\" in the passage is closest in meaning to", "skill": "vocabulary", "answer": "performed", "wrong": ["traveled", "appeared", "charged"], "why": "To have fared better is to have done better, in this case when tested against evidence.", "d": 4},
+     {"q": "Why does the author mention infants?", "skill": "purpose", "answer": "To offer evidence that thinking does not require language", "wrong": ["To show that children learn color words at an early age", "To suggest that experiments should include younger people", "To explain how a native language becomes a fixed habit"], "why": "Infants reason before they speak, which counts against the strongest form of the claim.", "d": 3},
+     {"q": "What does the author say about speakers of Guugu Yimithirr?", "skill": "detail", "answer": "It is uncertain whether their language causes their sense of direction.", "wrong": ["They lose their sense of direction when they are in unfamiliar places.", "They learned to use compass directions from speakers of other languages.", "They describe positions by left and right when they are away from home."], "why": "The author says it is hard to establish whether the language produces the skill or a way of life produces both.", "d": 4}
+    ]},
+   {"title": "Borrowing from Nature", "subject": "Engineering",
+    "text": "After a walk in 1941, the Swiss engineer George de Mestral examined the burrs that clung to his dog and saw tiny hooks. The result, years later, was Velcro. Stories of this kind have made biomimicry, the imitation of living things in design, one of the most attractive ideas in engineering. [A] The lotus leaf is another favorite: its microscopic bumps, coated with wax, make water roll into beads that carry dirt away, and paints with similar textures now keep some building surfaces cleaner.\n\nEnthusiasts sometimes conclude that nature, after billions of years of testing, has already found the best answer to every problem. [B] Evolution, however, does not search for the best. It keeps whatever works well enough to survive, and it can only modify what already exists. [C] Evolution also works with a narrow set of materials assembled at mild temperatures. No animal has a jet engine or a steel skeleton, and early attempts to fly by flapping wings held back aviation until inventors separated the task of lifting from the task of moving forward.\n\nScale causes further trouble. [D] A gecko can hang from a ceiling by the weak attraction between surfaces and millions of fine hairs on its toes, but a pad large enough to hold a person must touch the wall evenly everywhere, which is difficult to achieve. The most productive designers therefore treat an organism as a source of principles rather than a blueprint. They ask what problem the structure solves, under what conditions, and whether those conditions resemble their own.",
+    "questions": [
+     {"q": "Where would the following sentence best fit in the passage? \"The human eye, for instance, has a blind spot that no engineer starting afresh would have chosen.\"", "skill": "insertion", "answer": "[C]", "wrong": ["[A]", "[B]", "[D]"], "why": "The blind spot illustrates the statement just before it, that evolution settles for what works and can only modify what already exists.", "d": 4},
+     {"q": "What role does the second paragraph play in the passage?", "skill": "organisation", "answer": "It challenges an assumption suggested by the success stories.", "wrong": ["It adds further examples of products inspired by living things.", "It explains the method by which the lotus leaf was first copied.", "It summarizes the stages through which an invention must pass."], "why": "The first paragraph gives attractive successes; the second disputes the idea that nature always has the best answer.", "d": 4},
+     {"q": "What does the author imply about the first attempts to build flying machines?", "skill": "inference", "answer": "They copied birds too closely to succeed.", "wrong": ["They failed because metal was unavailable.", "They ignored what was known about animals.", "They succeeded only at a very small scale."], "why": "Flapping wings held back aviation until lifting was separated from forward motion, which birds' wings combine.", "d": 4},
+     {"q": "According to the passage, why is a gecko-like pad for humans difficult to make?", "skill": "detail", "answer": "The whole of a large pad must be in even contact with the wall.", "wrong": ["The fine hairs are too weak to be produced in large numbers.", "The attraction between surfaces disappears when a pad is heavy.", "The materials used by the gecko melt at ordinary temperatures."], "why": "The passage says a pad large enough for a person must touch the wall evenly everywhere, which is hard to achieve.", "d": 3},
+     {"q": "The word \"mild\" in the passage is closest in meaning to", "skill": "vocabulary", "answer": "moderate", "wrong": ["changing", "tasteless", "friendly"], "why": "Living things build their materials without extreme heat, that is, at moderate temperatures.", "d": 3}
+    ]}
+  ]
+ },
+ "lower": {
+  "completeWords": [
+   {"title": "Machines That Write", "subject": "Artificial intelligence", "d": 3,
+    "text": "Computer programs can now write letters, stories and even poems. They learn by reading a huge amount of text and guessing which word comes next. After a great deal of practice, their guesses become so good that the results sound natural. Some people believe that these programs understand what they write. Others say that they only copy patterns and have no idea what the words mean. The question is difficult because we cannot look inside a mind, whether it belongs to a person or to a machine."}
+  ],
+  "dailyLife": [
+   {"kind": "Message", "title": "Please return the blue lamps", "text": "To: All staff, second floor\nFrom: Bongani, Product Design\nDate: Wednesday, February 11\n\nHello everyone,\n\nLast week I gave out eight blue desk lamps for you to test. I'm sorry, but I need them all back today. One of them became very hot after three hours, and we think the switch is the cause.\n\n- Please turn your lamp off and unplug it now.\n- Bring it to my desk before 4 p.m.\n- Don't try to open or repair it yourself.\n\nThe white lamps from January have a different switch, so you can keep using those.\n\nI'll have new blue ones in about three weeks. Thank you for your help, and please keep sending me your comments!\n\nBongani",
+    "questions": [
+     {"q": "Why does Bongani want the blue lamps back?", "skill": "detail", "answer": "They may not be safe.", "wrong": ["They are not bright enough.", "They belong to another office.", "They have already been sold."], "why": "One lamp became very hot, and Bongani thinks the switch is the cause.", "d": 2},
+     {"q": "What should people with white lamps do?", "skill": "detail", "answer": "Continue to use them", "wrong": ["Bring them back by 4 p.m.", "Change the switch in them", "Exchange them for blue ones"], "why": "The white lamps have a different switch, so people can keep using them.", "d": 2}
+    ]},
+   {"kind": "Event information", "title": "Reading Circle: Philosophy of Mind", "text": "CAN A MACHINE THINK?\nA reading circle for curious people\n\nThursdays, 5:30-6:45 p.m., starting October 8\nCafe Lumen, back room (behind the bookshop)\n\nEach week we read one short text, usually ten to fifteen pages, and talk about it over tea. You don't need to study philosophy. Last year our members included two nurses, a baker and a retired pilot.\n\nHow it works\n- Texts are emailed every Friday.\n- One member asks the first question; everyone takes a turn during the term.\n- We stop on time, even in the middle of an argument!\n\nThe circle is free, but please buy something from the cafe, which lends us the room.\n\nTo join, write to Wanjiru at minds@lumen.example.",
+    "questions": [
+     {"q": "Who is the reading circle for?", "skill": "main_idea", "answer": "Anyone who is interested in the subject", "wrong": ["Students who have philosophy exams", "People who work at the bookshop", "Members who joined the circle last year"], "why": "It is for \"curious people\", and no study of philosophy is needed.", "d": 2},
+     {"q": "What will every member have to do at some point?", "skill": "detail", "answer": "Start a discussion with a question", "wrong": ["Send a text to the other members", "Prepare tea for the whole group", "Write a summary of fifteen pages"], "why": "One member asks the first question, and everyone takes a turn during the term.", "d": 3},
+     {"q": "Why are members asked to buy something?", "skill": "inference", "answer": "The cafe does not charge for the room.", "wrong": ["The texts cost a lot of money to print.", "The money is used to pay for a speaker.", "The bookshop needs more customers."], "why": "The cafe lends the group its room, so buying something is a way of thanking it.", "d": 2}
+    ]}
+  ]
+ },
+ "upper": {
+  "completeWords": [
+   {"title": "Building with Bamboo", "subject": "Architecture", "d": 5,
+    "text": "Bamboo is a grass, yet it can carry loads that would challenge timber. Its strength comes from long fibers that are packed closely together near the outer wall, where bending does the most damage. Because the stem is hollow, it is also remarkably light. These qualities make it attractive in regions threatened by earthquakes, since a light and flexible frame attracts smaller forces. The weak points are the joints. A round stem splits easily when it is drilled, so traditional builders tied poles together, while modern designers fill the ends with mortar or connect them with steel."}
+  ],
+  "academic": [
+   {"title": "The Room and the Machine", "subject": "Artificial intelligence",
+    "text": "In 1980 the philosopher John Searle asked readers to imagine a man who knows no Chinese, locked in a room with a rule book. Questions in Chinese are passed under the door. By matching the shapes of the characters to instructions in the book, he assembles replies so apt that people outside believe a native speaker is within. Yet he understands nothing. A computer running a program, Searle argued, is in exactly his position: it manipulates symbols according to their form and has no access to what they mean.\n\nThe argument provoked many replies. The most common holds that Searle looked for understanding in the wrong place. The man is merely one component; it is the whole system, comprising man, book and room, that understands. Searle answered that the man could memorize the book and work outdoors, thereby becoming the entire system, and still not know a word of Chinese. Critics find this unpersuasive. Our intuition, they say, is shaped by picturing a slow clerk with a manual, and may be worthless when applied to a process of unimaginable size and speed. No single brain cell understands anything either.\n\nModern language models give the dispute a new setting. Nobody writes their rules; the systems extract statistical regularities from enormous quantities of text, and researchers have found internal structures that correspond to features of the world described there. For some, this narrows the gap between form and meaning. For others, it changes nothing, since a system that has only ever encountered text has never seen rain or felt hunger. What fluency can no longer do is settle the matter. Searle's room was designed to show that convincing answers do not prove understanding, and on that limited point even many of his opponents now agree.",
+    "questions": [
+     {"q": "What does the man in the room correspond to in Searle's argument?", "skill": "relationship", "answer": "A computer that follows a program", "wrong": ["A programmer who writes the rules", "A person who is learning a language", "A user who asks a machine questions"], "why": "Searle argued that a computer running a program is in exactly the man's position.", "d": 3},
+     {"q": "Why did Searle suggest that the man might memorize the book?", "skill": "purpose", "answer": "To answer the claim that the system as a whole understands", "wrong": ["To show that a language can be learned by following rules", "To admit that his original example had been unrealistic", "To prove that people remember more than computers do"], "why": "If the man contains the whole system and still understands no Chinese, the reply about the whole system appears to fail.", "d": 5},
+     {"q": "Why do critics mention that no single brain cell understands anything?", "skill": "inference", "answer": "To suggest that understanding may exist only at the level of the whole", "wrong": ["To suggest that brains work more slowly than modern computers do", "To suggest that humans do not truly understand their own language", "To suggest that Searle knew too little about the biology of the brain"], "why": "Brains understand although their parts do not, so the man's ignorance need not show that the system lacks understanding.", "d": 5},
+     {"q": "According to the passage, how do modern language models differ from the system in the room?", "skill": "detail", "answer": "Their rules are drawn from data instead of being written by people.", "wrong": ["Their replies are less convincing than those given by a native speaker.", "Their knowledge of the world comes from direct physical experience.", "Their designers can explain the meaning of each symbol they process."], "why": "The passage says nobody writes their rules; they extract regularities from enormous quantities of text.", "d": 4},
+     {"q": "With which statement would the author most likely agree?", "skill": "attitude", "answer": "A machine's fluent replies are not enough to show that it understands.", "wrong": ["Searle's argument has been refuted by the success of language models.", "The debate has ended because both sides now share the same conclusion.", "A machine that is trained on enough text will come to understand hunger."], "why": "The author says fluency cannot settle the matter and that this limited point is now widely accepted.", "d": 4}
+    ]}
+  ]
+ }
+},
+"listening": {
+ "router": {
+  "respond": [
+   {"say": "Have you worked out why the glue isn't holding?", "answer": "I suspect the surfaces were damp.", "wrong": ["Yes, I work out twice a week.", "Hold it with both hands, please.", "It was on sale at the hardware store."], "why": "The reply offers a likely cause of the glue failing.", "d": 3},
+   {"say": "The poem's only eight lines long, so how hard can it be?", "answer": "Wait until you get to the last two.", "wrong": ["It's about ten centimeters too long.", "I waited in line for nearly an hour.", "The chairs are harder than they look."], "why": "The reply warns indirectly that the poem is harder than its length suggests.", "d": 4},
+   {"say": "Are you going to Beatriz's talk or the workshop?", "answer": "I might try to catch the end of both.", "wrong": ["No, I've never talked to her before.", "Yes, we're going there by bicycle.", "The workshop sells tools as well."], "why": "The question offers two events, and the reply plans to attend part of each.", "d": 3},
+   {"say": "I thought you'd already handed in your thesis proposal.", "answer": "I had, but they want a clearer research question.", "wrong": ["He proposed to her on a beach in Portugal.", "I'll hand you the scissors in just a second.", "Yes, I thought it was a very clear proposal."], "why": "The reply explains why the proposal is still being worked on after submission.", "d": 4},
+   {"say": "How much of the budget is left for materials?", "answer": "Hardly anything, once we've paid for the steel.", "wrong": ["It's on the left, right beside the storeroom.", "We left just after the budget meeting ended.", "Wood is a much lighter material than steel."], "why": "\"Hardly anything\" answers a question about the amount remaining.", "d": 3},
+   {"say": "Could somebody turn the music down a little?", "answer": "Sorry, I didn't realize it was that loud.", "wrong": ["I'm sorry, but I had to turn it down.", "She plays the violin in an orchestra.", "Turn right, then go down the stairs."], "why": "An apology for the volume responds to the request.", "d": 3},
+   {"say": "This translation doesn't sound right to me.", "answer": "What would you have said instead?", "wrong": ["Then try the door on the left.", "I heard a strange sound as well.", "It was translated in nineteen ninety."], "why": "The reply takes up the criticism by asking for a better version.", "d": 3},
+   {"say": "When are they planning to reopen the pottery studio?", "answer": "Not before the new kiln's been inspected.", "wrong": ["It opens onto a small garden at the back.", "I'm planning to make a set of six bowls.", "Every Tuesday, for about three hours."], "why": "The reply gives the condition that determines the time of reopening.", "d": 4},
+   {"say": "My phone's nearly dead, and I've left the charger at home.", "answer": "Try mine, though it's for an older model.", "wrong": ["I left home when I was only eighteen.", "There's no extra charge for students.", "It's nearly time to go home, isn't it?"], "why": "The speaker hints at needing a charger, and the reply offers one with a warning that it may not fit.", "d": 3},
+   {"say": "Everyone in the group seems happy with the second design.", "answer": "Everyone except the person who has to build it.", "wrong": ["Yes, the group meets on the second floor.", "I'd be happy to introduce you to everyone.", "It took me less than a second to find it."], "why": "The reply disagrees indirectly, hinting that the design will be hard to build.", "d": 5},
+   {"say": "What was the guest lecture on robots like?", "answer": "A bit technical, but I got the main idea.", "wrong": ["I'd like one that can clean the floor.", "He looks a lot like his older brother.", "In the auditorium, at half past ten."], "why": "\"What was it like\" asks for an opinion of the lecture.", "d": 3},
+   {"say": "Shall I put your name down for the ethics training?", "answer": "Isn't that the one I did in the fall?", "wrong": ["Put it down gently, it's fragile.", "My name's spelled with two Ls.", "The train was twenty minutes late."], "why": "The reply suggests that signing up is unnecessary because the training may already have been done.", "d": 4}
+  ],
+  "conversations": [
+   {"title": "Brittle samples", "setting": "Listen to a conversation between a student and a professor.",
+    "speakers": [{"name": "Tariq", "role": "student", "voice": "M"}, {"name": "Professor Bianchi", "role": "materials professor", "voice": "F"}],
+    "lines": [
+     ["Tariq", "Professor Bianchi, have you got a minute? My steel samples keep snapping. They're supposed to bend."],
+     ["Professor Bianchi", "All of them, or just some?"],
+     ["Tariq", "The first batch was fine. It's the second one, and I used the same steel, the same furnace, the same temperature."],
+     ["Professor Bianchi", "And after the furnace?"],
+     ["Tariq", "I left the first batch to cool in the air. The second time, somebody was waiting for the bench, so I dropped them in a bucket of water."],
+     ["Professor Bianchi", "There's your answer, then. Cool this kind of steel that fast, and the atoms get locked into a very hard, strained arrangement. Hard, but brittle."],
+     ["Tariq", "So the whole batch is wasted?"],
+     ["Professor Bianchi", "Not at all. Warm them gently for an hour, well below the first temperature, and you'll get a good deal of toughness back."],
+     ["Tariq", "Hm. Actually, could I treat half of them and leave the rest as they are?"],
+     ["Professor Bianchi", "Now that would make a far better report than the one you'd planned."]
+    ],
+    "questions": [
+     {"q": "What caused the second batch to break?", "skill": "relationship", "answer": "The steel was cooled too quickly.", "wrong": ["The furnace was set too high.", "The steel came from a new supplier.", "The samples were cut too thin."], "why": "The second batch was dropped into water, and the professor explains that rapid cooling makes this steel brittle.", "d": 3},
+     {"q": "Why does the professor approve of the student's final idea?", "skill": "inference", "answer": "It would allow a useful comparison.", "wrong": ["It would save time on the furnace.", "It would hide the original mistake.", "It would use a smaller amount of steel."], "why": "Treating half the samples and leaving the rest would show the effect of reheating, which makes a stronger report.", "d": 4}
+    ]},
+   {"title": "The clock in the poem", "setting": "Listen to a conversation between two students.",
+    "speakers": [{"name": "Chiara", "role": "student", "voice": "F"}, {"name": "Femi", "role": "student", "voice": "M"}],
+    "lines": [
+     ["Chiara", "Okay, so what did you make of the poem? I've read it four times, and I still think it's about a broken clock."],
+     ["Femi", "Well, it is about a broken clock. But look who's fixing it."],
+     ["Chiara", "The daughter. With her father's tools."],
+     ["Femi", "Right, and every verb about him is in the past. \"He kept,\" \"he wound.\" Nobody ever says he's died."],
+     ["Chiara", "Oh! So that's why she stops before the last screw. If she finishes the job..."],
+     ["Femi", "Then she's got nothing left to do with him. That's my reading, anyway."],
+     ["Chiara", "Hmm, I'm not sure about \"nothing left.\" The clock starts ticking in the last line, all by itself. Isn't that hopeful?"],
+     ["Femi", "Huh. I'd taken that as a bit creepy, to be honest."],
+     ["Chiara", "Maybe we should present both. Professor Whitlock loves it when people disagree."],
+     ["Femi", "As long as we can each point to a line. Otherwise it's just two moods."]
+    ],
+    "questions": [
+     {"q": "What does the man notice about the father in the poem?", "skill": "detail", "answer": "He is described only in the past tense.", "wrong": ["He never taught his daughter to use tools.", "He is mentioned only in the final line.", "He is the person who broke the clock."], "why": "The man points out that every verb about the father is in the past, which suggests his death.", "d": 3},
+     {"q": "What do the students disagree about?", "skill": "main_idea", "answer": "The feeling created by the poem's ending", "wrong": ["The reason the clock stopped in the first place", "The number of times the poem should be read", "The identity of the person who fixes the clock"], "why": "She finds the ticking clock in the last line hopeful, while he finds it creepy.", "d": 3}
+    ]},
+   {"title": "Booking the laser cutter", "setting": "Listen to a conversation between a student and a workshop technician.",
+    "speakers": [{"name": "Technician", "role": "workshop technician", "voice": "M"}, {"name": "Soo-jin", "role": "student", "voice": "F"}],
+    "lines": [
+     ["Soo-jin", "Hi, the system won't let me book the laser cutter. It just says \"not eligible.\""],
+     ["Technician", "Let's see your card. Ah, your induction's run out. They're good for a year, and you did yours last September."],
+     ["Soo-jin", "But I've used the thing practically every week since!"],
+     ["Technician", "I know, I've swept up after you. The computer doesn't, though. There's a short refresher, twenty minutes online, and then a quick check with me."],
+     ["Soo-jin", "The trouble is, my model's due on Friday and I need three hours on the machine."],
+     ["Technician", "Thursday's full. If you do the online bit tonight, I can check you at nine tomorrow, and there's a gap from ten until twelve."],
+     ["Soo-jin", "That's only two."],
+     ["Technician", "What are you cutting?"],
+     ["Soo-jin", "Birch plywood, mostly. And some cardboard for the base."],
+     ["Technician", "Cut the card by hand upstairs. Then two hours is plenty."],
+     ["Soo-jin", "Okay, deal. See you at nine."]
+    ],
+    "questions": [
+     {"q": "Why can't the student book the machine?", "skill": "detail", "answer": "Her training is no longer valid.", "wrong": ["Her card has been damaged.", "She used it without permission.", "She reserved it too many times."], "why": "The induction lasts one year, and hers has run out.", "d": 3},
+     {"q": "Why does the technician ask what she is cutting?", "skill": "function", "answer": "To find a way to reduce her time on the machine", "wrong": ["To check that the material is safe for the laser", "To work out how much she will have to be charged", "To decide which of the machines would suit her best"], "why": "Learning about the cardboard lets him suggest cutting it by hand, so that two hours will be enough.", "d": 4}
+    ]}
+  ],
+  "announcements": [
+   {"title": "Concrete canoe race", "setting": "Listen to an announcement at an engineering department.", "voice": "F",
+    "text": "Yes, you heard correctly: concrete canoes. On Saturday the twenty-third, eight teams will race boats made of concrete across the campus lake, and we'd love a crowd. How do they float? For the same reason a steel ship does: it's the shape that counts, not just the material. Although I should admit that one did sink last spring. Racing starts at eleven, but come at ten if you can, because that's when the judges examine the boats and the builders explain their recipes. Some of them have used glass beads or even recycled cork to cut the weight. There's no parking near the lake, so take the number six bus. And if you'd like to paddle, sorry, the teams are full, but we do still need people with towels.",
+    "questions": [
+     {"q": "Why are people encouraged to come at ten?", "skill": "detail", "answer": "They can learn how the boats were made.", "wrong": ["They can find a parking place near the lake.", "They can sign up to paddle in one of the teams.", "They can watch the first of the eight races."], "why": "At ten the judges examine the boats and the builders explain their recipes.", "d": 3},
+     {"q": "What does the speaker imply when she mentions towels?", "skill": "inference", "answer": "Some of the paddlers may end up in the water.", "wrong": ["The weather is expected to be wet on Saturday.", "The boats must be dried before they are judged.", "The teams have to bring their own equipment."], "why": "A canoe sank last spring, and helpers with towels would be useful for people who get wet.", "d": 3}
+    ]},
+   {"title": "Reading circle", "setting": "Listen to an announcement at the end of a class.", "voice": "M",
+    "text": "Just before you pack up. Several of you told me that you wanted more time for the questions we never get to in class, so a few graduate students have organized a reading circle on minds and machines. It's not a course. There's no credit, there's no essay, and I won't be there, which I'm told is part of the appeal. The group will read one short article every two weeks and discuss it over lunch, on Wednesdays in the philosophy lounge. The first article argues that thermostats have beliefs, so you should have plenty to fight about. If you'd like to go, sign the sheet on my door by Friday. They'd like to keep it to fifteen people, so don't leave it too long.",
+    "questions": [
+     {"q": "What does the professor say about the reading circle?", "skill": "detail", "answer": "It is run by students and has no written work.", "wrong": ["It gives extra credit to those who come regularly.", "It covers articles that will appear on the exam.", "It takes the place of one class every two weeks."], "why": "Graduate students organized it, and there is no credit and no essay.", "d": 3},
+     {"q": "Why does the professor describe the first article?", "skill": "purpose", "answer": "To suggest that the discussion will be lively", "wrong": ["To warn that the reading is long and difficult", "To explain a topic that was missed in the class", "To show that he disagrees with the organizers"], "why": "The claim that thermostats have beliefs should give people \"plenty to fight about\".", "d": 3}
+    ]}
+  ],
+  "talks": [
+   {"title": "Why composites are strong", "subject": "Engineering", "voice": "F",
+    "text": "Glass is a strange material to build a boat out of. Drop a wine glass and you'll see why. And yet boats, wind turbine blades and fishing rods are made of glass fiber, and they don't shatter. So what's going on? Start with the fact that brittle materials don't usually fail because they're weak all over. They fail because of flaws. A tiny scratch concentrates the stress at its tip, and once a crack starts, it runs. Now, draw that same glass into a very thin fiber, and there's simply no room for a large flaw. The fiber turns out to be enormously stronger than a sheet of the same glass. But a loose bundle of fibers is no more use than a rope. You can pull on it, but you can't push. So we set the fibers in a softer material, usually a plastic resin, which we call the matrix. The matrix does three jobs. It holds the fibers in place, it passes the load from one to the next, and, best of all, it stops cracks. If one fiber breaks, the crack reaches the soft matrix, and instead of racing on, it's turned aside. You can see the same trick in a tree, by the way: stiff cellulose, softer lignin. There's a catch, of course. A composite is strong along its fibers and much weaker across them. Steel doesn't care which way you pull it. With composites, you have to know in advance where the forces will come from, and lay the fibers accordingly. That's why designing the part and designing the material become the same job.",
+    "questions": [
+     {"q": "What does the professor mainly explain?", "skill": "main_idea", "answer": "How two materials together overcome the weaknesses of each", "wrong": ["How glass is processed so that it contains no flaws at all", "How boats came to be built from plastic instead of wood", "How engineers measure the forces that act on large structures"], "why": "She shows why thin fibers are strong and what the softer matrix adds to them.", "d": 3},
+     {"q": "Why is a thin glass fiber stronger than a sheet of glass?", "skill": "detail", "answer": "It is too narrow to contain a serious flaw.", "wrong": ["It is made from a purer kind of glass.", "It bends whenever a crack starts to form.", "It is cooled more slowly than a sheet is."], "why": "In a very thin fiber there is simply no room for a large flaw, and flaws are what cause failure.", "d": 3},
+     {"q": "What happens when a crack in a broken fiber reaches the matrix?", "skill": "relationship", "answer": "It changes direction and stops spreading so easily.", "wrong": ["It moves on quickly to the neighboring fibers.", "It melts the resin, which then fills the gap.", "It causes the fibers to separate into a bundle."], "why": "The soft matrix turns the crack aside instead of letting it race on.", "d": 4},
+     {"q": "Why does the professor mention that steel \"doesn't care which way you pull it\"?", "skill": "function", "answer": "To highlight a limitation of composites", "wrong": ["To recommend steel for building boats", "To correct a common belief about metals", "To give another example of a composite"], "why": "Steel is equally strong in every direction, whereas a composite is weaker across its fibers.", "d": 4}
+    ]},
+   {"title": "Untranslatable words", "subject": "Linguistics", "voice": "M",
+    "text": "Every few months, somebody sends me a list of so-called untranslatable words. German Schadenfreude is always there, along with Portuguese saudade, a kind of longing for something absent. And I always point out that the list gives a translation of every single one of them. So what do people really mean? They mean there's no single word that matches. And that's far more ordinary than the lists suggest. Think of vocabulary as a map. Each language draws its borders across the same territory, but in different places. We call one such territory a semantic field. Take the English verb \"to know.\" French divides that ground in two: savoir for knowing facts and how to do things, connaître for being acquainted with people and places. Now, English speakers aren't blind to the difference between knowing an address and knowing a neighbor. They just aren't forced to mark it. Once you look at fields rather than single words, something else becomes clear. A word gets part of its value from its neighbors. English borrowed \"beef\" from French, while keeping \"cow\" for the animal. French boeuf covers both the animal and the meat. So the two words overlap, but they aren't worth the same. For translators, this matters more than any exotic word for longing. A rare word gets a footnote, and everyone's happy. It's the common ones that cause trouble, because they look equivalent. If a French character moves from the formal vous to the friendly tu, English has nothing but \"you,\" and an important moment in the story can simply vanish without the reader's ever noticing a gap.",
+    "questions": [
+     {"q": "What is the professor's opinion of lists of untranslatable words?", "skill": "attitude", "answer": "They misrepresent a very common feature of languages.", "wrong": ["They are a useful starting point for new translators.", "They contain many words that do not really exist.", "They show that some cultures feel emotions more deeply."], "why": "The professor notes that the lists themselves give translations and that a lack of single matching words is quite ordinary.", "d": 4},
+     {"q": "Why does the professor compare vocabulary to a map?", "skill": "function", "answer": "To explain that languages divide meanings differently", "wrong": ["To explain how words travel from country to country", "To suggest that language learners often feel lost", "To show that some languages have more words than others"], "why": "Each language draws its borders across the same territory, but in different places.", "d": 3},
+     {"q": "What point does the professor make with the words \"beef\" and \"boeuf\"?", "skill": "detail", "answer": "The value of a word depends on the other words around it.", "wrong": ["The meaning of a borrowed word gradually becomes wider.", "The names of foods are the hardest words to translate.", "The spelling of a word may hide where it came from."], "why": "They illustrate that a word gets part of its value from its neighbors, such as \"cow\" in English.", "d": 4},
+     {"q": "According to the professor, why can common words be a greater problem than rare ones?", "skill": "inference", "answer": "Readers may not realize that something has been lost.", "wrong": ["Readers expect them to be explained in a footnote.", "Translators have to look them up more frequently.", "Dictionaries give too many different meanings for them."], "why": "Common words look equivalent, so a shift such as vous to tu disappears without the reader noticing.", "d": 4}
+    ]}
+  ]
+ },
+ "lower": {
+  "respond": [
+   {"say": "How long have you been waiting for the technician?", "answer": "Since about ten o'clock.", "wrong": ["It's about two meters long.", "He's very good at his job.", "Until the end of the week."], "why": "\"How long have you been\" is answered by giving the starting time.", "d": 2},
+   {"say": "Shall I keep a place for you at our table?", "answer": "Yes, please, I'll be there soon.", "wrong": ["It's a lovely place for a holiday.", "No, the table is made of oak.", "I keep them in the top drawer."], "why": "The reply accepts the offer and says that the person is coming.", "d": 1},
+   {"say": "I can't find the switch for these lights.", "answer": "It's behind the door.", "wrong": ["They're quite light, really.", "I'll find you a new job.", "Let's switch seats, then."], "why": "The reply tells the speaker where the switch is.", "d": 1},
+   {"say": "Why did you choose architecture?", "answer": "I've always liked drawing buildings.", "wrong": ["At a college in the north of Italy.", "I'll choose the blue one, thanks.", "It takes five years to finish."], "why": "\"Why\" asks for a reason, and the reply gives one.", "d": 2},
+   {"say": "Is this the right way to hold the drill?", "answer": "Almost, just move your thumb a little.", "wrong": ["No, the left way is much faster.", "Yes, we can hold it on Thursday.", "The hole is about three inches deep."], "why": "The reply corrects how the speaker is holding the tool.", "d": 2},
+   {"say": "Who wrote the song you were singing?", "answer": "A friend of mine, actually.", "wrong": ["In a small studio at home.", "I sing with them on Fridays.", "It's about losing a friend."], "why": "\"Who\" asks for the writer, and the reply identifies one.", "d": 1},
+   {"say": "Let's take the stairs instead of the elevator.", "answer": "Up to the ninth floor? No, thanks!", "wrong": ["Take as many as you like, please.", "She stared at me for a long time.", "It was repaired two weeks ago."], "why": "The reply refuses the suggestion because the climb is long.", "d": 2},
+   {"say": "The library says my book is two weeks late.", "answer": "Will you have to pay a fine?", "wrong": ["Yes, it opens late on Saturdays.", "I'm fine, how about you?", "It's a book about old bridges."], "why": "The reply asks about the usual result of returning a book late.", "d": 2},
+   {"say": "Could you speak a little more slowly, please?", "answer": "Of course, sorry about that.", "wrong": ["I speak French and Korean.", "Yes, the bus is very slow.", "A little more milk, please."], "why": "The speaker makes a request, and the reply agrees and apologizes.", "d": 1}
+  ],
+  "conversations": [
+   {"title": "A placement abroad", "setting": "Listen to a conversation between a student and a visa adviser.",
+    "speakers": [{"name": "Adviser", "role": "visa adviser", "voice": "F"}, {"name": "Emre", "role": "student", "voice": "M"}],
+    "lines": [
+     ["Adviser", "Come in, Emre. You've found a company for your placement year, I hear?"],
+     ["Emre", "Yes, a design firm. They want me to start on the first of July. Can I work full time with my student visa?"],
+     ["Adviser", "You can, if the placement is part of your degree. Is it?"],
+     ["Emre", "Yes, it's in the third year of my course."],
+     ["Adviser", "Good. The problem is the date. Your visa ends in August, so you'll need a longer one before then."],
+     ["Emre", "Okay. What do I need for that?"],
+     ["Adviser", "A letter from your department, and proof that you have enough money. The company should also send us a contract."],
+     ["Emre", "They've promised to send it on Monday."],
+     ["Adviser", "Then let's meet again on Wednesday and fill in the form together. Please don't travel home while they're looking at it, though."],
+     ["Emre", "Oh! I've got a ticket for my cousin's wedding in July. I'd better see if I can change it."]
+    ],
+    "questions": [
+     {"q": "What does the student need to do before August?", "skill": "main_idea", "answer": "Apply for a longer visa", "wrong": ["Look for a different company", "Finish his third year early", "Move to another department"], "why": "His visa ends in August, so the adviser says he needs a longer one before then.", "d": 2},
+     {"q": "What will the student probably do next?", "skill": "prediction", "answer": "Ask about changing his ticket", "wrong": ["Sign a contract with the firm", "Fill in the form by himself", "Write a letter to his cousin"], "why": "He should not travel while the application is open, so he says he had better see if he can change the ticket.", "d": 2}
+    ]},
+   {"title": "The bicycle by the river", "setting": "Listen to a conversation between two friends.",
+    "speakers": [{"name": "Anouk", "role": "student", "voice": "F"}, {"name": "Callum", "role": "student", "voice": "M"}],
+    "lines": [
+     ["Anouk", "Callum, is that a new bike? Well, a new old bike?"],
+     ["Callum", "I found it by the river, under some leaves. I called the police first. They kept it for a month, but nobody came for it."],
+     ["Anouk", "So now it's yours. Does it work?"],
+     ["Callum", "Not yet. The wheels are fine, but the chain is completely brown. I've ordered another one."],
+     ["Anouk", "You could take it to the repair cafe on Saturday. They showed me how to fix my lamp."],
+     ["Callum", "I didn't know they did bikes. Is it expensive?"],
+     ["Anouk", "It's free. You just pay for the parts, and people usually bring a cake."],
+     ["Callum", "I can't bake, but I can buy one. What color should I paint it? The bike, I mean!"],
+     ["Anouk", "Bright orange. Then nobody will lose it under the leaves again."]
+    ],
+    "questions": [
+     {"q": "What is wrong with the bicycle?", "skill": "detail", "answer": "It needs a new chain.", "wrong": ["It has no front lamp.", "Its wheels are broken.", "Its paint is still wet."], "why": "The wheels are fine, but the chain is completely brown, and he has ordered another one.", "d": 2},
+     {"q": "What does the woman suggest?", "skill": "detail", "answer": "Getting help at a repair cafe", "wrong": ["Giving the bicycle to the police", "Buying a cheaper bicycle", "Baking a cake for his friends"], "why": "She says he could take the bike to the repair cafe on Saturday.", "d": 1}
+    ]}
+  ],
+  "announcements": [
+   {"title": "Workshop induction", "setting": "Listen to an announcement for new students.", "voice": "M",
+    "text": "Welcome to the machine workshop. My name's Piotr, and I look after this place. Before you can use any of the machines on your own, you have to complete a safety class. It takes ninety minutes, and we run it every weekday at four. There are only six places in each class, so please book on the workshop page. When you come, wear strong shoes, tie back long hair and leave your rings at home. At the end you'll make a small metal key ring, which is yours to keep. If you just want to use hand tools, like saws and hammers, you don't need the class. Simply ask me, and I'll show you what to do.",
+    "questions": [
+     {"q": "What must students do before they use the machines alone?", "skill": "main_idea", "answer": "Take a class about safety", "wrong": ["Buy a set of hand tools", "Pass a written test", "Make a new workshop key"], "why": "The speaker says students have to complete a safety class first.", "d": 1},
+     {"q": "What should students not bring to the class?", "skill": "detail", "answer": "Jewelry for their fingers", "wrong": ["Shoes that are strong", "A metal ring for their keys", "Their own saws and hammers"], "why": "Students are told to leave their rings at home.", "d": 2}
+    ]},
+   {"title": "Poetry in many languages", "setting": "Listen to an announcement on a campus radio station.", "voice": "F",
+    "text": "Do you know a poem in another language? Then we'd like to hear it! The Language Center is holding its poetry night on Friday the thirteenth of March, from seven until nine, in the garden room. Last year we heard poems in seventeen languages, and this year we're hoping for twenty. You can read something famous or something you wrote yourself. It just has to be shorter than three minutes. Please send us an English translation by the Monday before, because we'll show it on a screen behind you while you read. If you'd prefer to listen, that's fine too. Entry is free, and there'll be hot soup from the student kitchen. To take part, visit the Language Center website.",
+    "questions": [
+     {"q": "What do readers have to send before the event?", "skill": "detail", "answer": "A translation of the poem", "wrong": ["A recording of their voice", "A poem written in English", "A list of the languages they speak"], "why": "Readers must send an English translation, which will be shown on a screen.", "d": 2},
+     {"q": "What is true about the poems?", "skill": "detail", "answer": "They must take less than three minutes.", "wrong": ["They must be written by the reader.", "They must be well known in the country.", "They must be about food or gardens."], "why": "A poem can be famous or original; it just has to be shorter than three minutes.", "d": 2}
+    ]}
+  ]
+ },
+ "upper": {
+  "respond": [
+   {"say": "I take it the prototype didn't survive the drop test.", "answer": "Let's just say we swept it up.", "wrong": ["Yes, take it whenever you like.", "I dropped the class last month.", "The test has twenty questions."], "why": "Having to sweep it up implies humorously that the prototype broke into pieces.", "d": 5},
+   {"say": "Had I known the software cost that much, I'd have used the free one.", "answer": "The free one can't open your files, though.", "wrong": ["I've known both of them since school.", "Then you're lucky that it was free.", "You'll have to use the back entrance."], "why": "The reply answers the regret by saying that the free program would not have been a real alternative.", "d": 5},
+   {"say": "Remind me who's meant to be chairing this afternoon's session.", "answer": "You are, unless the program's wrong.", "wrong": ["There are forty chairs in that room.", "It's meant to finish before dinner.", "I'll remind them about it tomorrow."], "why": "The speaker asks who is in charge of the session, and the reply says it is the speaker.", "d": 4}
+  ],
+  "conversations": [
+   {"title": "Too good to be true", "setting": "Listen to a conversation between a student and a professor.",
+    "speakers": [{"name": "Leilani", "role": "student", "voice": "F"}, {"name": "Professor Grozdanov", "role": "AI professor", "voice": "M"}],
+    "lines": [
+     ["Leilani", "My model got ninety-six percent on the reasoning test, Professor. I was thrilled for about an hour."],
+     ["Professor Grozdanov", "And then?"],
+     ["Leilani", "Then I changed the names and the numbers in the questions, and it fell to sixty-one."],
+     ["Professor Grozdanov", "Ah. So what do you suspect?"],
+     ["Leilani", "That it's seen the test before. The questions have been online for years, and the training data was collected from the web."],
+     ["Professor Grozdanov", "It's like giving a student last year's exam with the answers stapled to it. Can you prove it, though?"],
+     ["Leilani", "I could search the training data for the exact sentences."],
+     ["Professor Grozdanov", "That'll catch word-for-word copies, but not a question somebody's rephrased on a forum. I'd do the search, and I'd also write a small set of brand-new questions."],
+     ["Leilani", "That's going to take weeks. And the score will look awful."],
+     ["Professor Grozdanov", "It'll look honest. And frankly, a paper showing how far a famous test can be trusted might interest more people than another high score."]
+    ],
+    "questions": [
+     {"q": "What made the student doubt her result?", "skill": "detail", "answer": "The score fell when small details were altered.", "wrong": ["The score was lower than that of older models.", "The professor had found copied sentences online.", "The model took too long to finish the questions."], "why": "Changing names and numbers lowered the score from ninety-six to sixty-one percent.", "d": 4},
+     {"q": "Why does the professor recommend writing new questions?", "skill": "relationship", "answer": "A search might miss versions in different words.", "wrong": ["The famous test contains several wrong answers.", "The original questions are too easy for the model.", "A search of the data would take several weeks."], "why": "The search catches exact copies but not questions somebody has rephrased.", "d": 4}
+    ]},
+   {"title": "A question of translation", "setting": "Listen to a conversation between a student and an adviser.",
+    "speakers": [{"name": "Oskar", "role": "student", "voice": "M"}, {"name": "Dr. Rahimi", "role": "linguistics adviser", "voice": "F"}],
+    "lines": [
+     ["Oskar", "Dr. Rahimi, I've had my survey translated into Turkish, and a native speaker's checked it. Can I send it out?"],
+     ["Dr. Rahimi", "What did you ask the native speaker to check?"],
+     ["Oskar", "Whether it was correct. She said the grammar was perfect."],
+     ["Dr. Rahimi", "I'm sure it is. But look at question four: \"Do you feel at home in your neighborhood?\" Suppose the Turkish version means \"Are you usually in your house?\""],
+     ["Oskar", "Then it'd be perfect grammar and a completely different question."],
+     ["Dr. Rahimi", "Which is why people do a back-translation. You give the Turkish to somebody who's never seen the English, and have them put it back into English."],
+     ["Oskar", "And if the two English versions don't match, there's a problem somewhere."],
+     ["Dr. Rahimi", "Usually, yes. Though not always in the Turkish. The second translator can slip up as well."],
+     ["Oskar", "So a mismatch is a reason to talk, not a verdict."],
+     ["Dr. Rahimi", "Nicely put. After that, try it on five or six people and ask them what they thought each question meant."]
+    ],
+    "questions": [
+     {"q": "What problem does the adviser want the student to look for?", "skill": "main_idea", "answer": "Questions that are correct but ask something different", "wrong": ["Questions that native speakers would consider impolite", "Questions that contain small errors of Turkish grammar", "Questions that are too personal for people to answer"], "why": "Her example is grammatically perfect but has changed its meaning.", "d": 4},
+     {"q": "What does the student mean by \"a reason to talk, not a verdict\"?", "skill": "function", "answer": "A difference between versions does not prove which one is wrong.", "wrong": ["A difference between versions should be decided by a third expert.", "Translators should discuss the text before they begin to work on it.", "Participants should explain their answers instead of choosing one."], "why": "The adviser has just said that the second translator can make mistakes too, so a mismatch only signals something to examine.", "d": 5}
+    ]}
+  ],
+  "announcements": [
+   {"title": "Interdisciplinary credit rules", "setting": "Listen to an announcement from a faculty office.", "voice": "M",
+    "text": "This message concerns students who take courses outside their own faculty. At present, you may count up to four such courses toward your degree, whatever their level. From next fall, the number rises to six, which I'm sure many of you will welcome. But there's a condition attached: at least half of the outside courses you count must be at the advanced level. In other words, six introductory courses in six different subjects won't do. We want breadth, but not breadth alone. Anyone who's already completed four outside courses under the present rules can keep all of them, and only the additional ones will have to be advanced. Your adviser can't grant exceptions this time, so please send any questions directly to the faculty office rather than to your department.",
+    "questions": [
+     {"q": "What is the purpose of the new condition?", "skill": "purpose", "answer": "To make sure students study some outside subjects in depth", "wrong": ["To reduce the number of students in introductory courses", "To encourage students to finish their degrees more quickly", "To give advisers more control over the choice of courses"], "why": "The speaker says the faculty wants \"breadth, but not breadth alone\" and requires advanced courses.", "d": 4},
+     {"q": "A student has already completed four introductory outside courses. What is true under the new rules?", "skill": "inference", "answer": "The student can count two more if both are advanced.", "wrong": ["The student can count only three of the four courses.", "The student must repeat two of them at a higher level.", "The student needs an adviser's approval to keep them."], "why": "All four courses are kept, the limit rises to six, and only the additional courses must be advanced.", "d": 5}
+    ]}
+  ],
+  "talks": [
+   {"title": "Adversarial examples", "subject": "Artificial intelligence", "voice": "F",
+    "text": "Imagine a photograph of a panda. A good image classifier says \"panda,\" quite rightly. Now I add a pattern of faint noise, so faint that you can't see any difference at all. I show it to the same system, and it announces, with great confidence, that this is a gibbon. That's a famous demonstration, and pictures like it are called adversarial examples. The first thing to understand is that the noise isn't random. If you scatter random specks over a photo, these systems usually cope rather well. An adversarial pattern is calculated. The attacker asks, for every pixel, \"Which tiny change would push the answer in the wrong direction?\" and then makes thousands of those changes at once. Each is trivial. Together they carry the image across a boundary. Is this just a laboratory curiosity? Not entirely. Researchers have fooled classifiers with a few carefully designed stickers on a real stop sign. What's more, a picture built to deceive one system will often deceive another that was trained separately, so keeping your model secret doesn't fully protect you. The most reliable defense we've got is to include such examples in training, a bit like a vaccine. It helps, but it's slow, it tends to protect only against the sort of attack you've prepared for, and it often costs some accuracy on ordinary pictures. For me, though, the deeper lesson isn't about security. We'd assumed that a system which labels images as well as we do must be looking at the same things we are. Evidently, it isn't. It's found patterns that work, and they needn't be our patterns.",
+    "questions": [
+     {"q": "How does an adversarial pattern differ from random noise?", "skill": "relationship", "answer": "Each small change is chosen to mislead the system.", "wrong": ["Each small change can be seen by a careful observer.", "It affects only a few pixels at the edge of the image.", "It makes the system less confident about its answer."], "why": "The attacker calculates for every pixel which change pushes the answer in the wrong direction.", "d": 4},
+     {"q": "Why does the professor say that keeping a model secret is not enough?", "skill": "detail", "answer": "An image made to fool one system may fool others.", "wrong": ["Attackers can easily guess how a system was trained.", "Stickers on road signs are visible to every camera.", "Secret models are usually trained on the same photos."], "why": "A picture built to deceive one system often deceives another that was trained separately.", "d": 4},
+     {"q": "Why does the professor compare a method of defense to a vaccine?", "skill": "function", "answer": "It exposes the system to the threat in advance.", "wrong": ["It spreads quickly from one system to another.", "It provides protection that lasts a lifetime.", "It must be tested on volunteers before it is used."], "why": "Including adversarial examples in training prepares the system by letting it meet the attack beforehand.", "d": 4},
+     {"q": "What does the professor consider the most important lesson of adversarial examples?", "skill": "main_idea", "answer": "Machines may succeed by relying on features that people do not use.", "wrong": ["Machines should never be trusted with tasks that involve safety.", "Machines will recognize images as humans do once training improves.", "Machines are more easily fooled by photographs than by real objects."], "why": "She says the systems have found patterns that work, and these need not be our patterns.", "d": 5}
+    ]},
+   {"title": "Joints that move", "subject": "Architecture", "voice": "M",
+    "text": "If you were asked to build something that would survive an earthquake, your instinct might be to make it as rigid as possible. Traditional Japanese carpenters went the other way. Look at the frame of an old temple. The posts and beams are held together mainly by joints cut into the wood itself, a tongue on one piece fitting a slot in another, with very little metal. Horizontal beams pass right through the posts and are tightened with wooden wedges. Now, what happens when the ground shakes? The joints give a little. Wood presses into wood, surfaces rub, and with every movement some of the energy of the earthquake is used up as friction and lost as heat. A stiff frame would have to resist that energy; this one spends it. Compare a nailed connection. It's stiffer at first, but once the nails have bent or torn the wood, the damage is done. A wedge that's worked loose can simply be knocked back in. The most admired example is the pagoda. Very few of these tall wooden towers are known to have been brought down by earthquakes, and engineers are still discussing why. The stories are stacked rather loosely, and there's a great central pillar, which may act as a sort of brake on the swaying. But I'd urge you not to romanticize this. Ordinary wooden houses with heavy tiled roofs and few walls have collapsed in large numbers, in Kobe in nineteen ninety-five, for instance. Clever joints don't excuse a bad plan. What the carpenters teach us isn't that wood is magic; it's that controlled movement can be a form of strength.",
+    "questions": [
+     {"q": "How do the traditional joints help a building in an earthquake?", "skill": "relationship", "answer": "They use up energy by allowing small movements.", "wrong": ["They keep the frame from moving in any direction.", "They break first so that the posts are not harmed.", "They pass the shaking directly into the ground."], "why": "The joints give a little, and friction between the surfaces uses up the earthquake's energy.", "d": 4},
+     {"q": "What advantage of wedges over nails does the speaker mention?", "skill": "detail", "answer": "They can be tightened again after they have moved.", "wrong": ["They make a frame stiffer from the very beginning.", "They can be produced more cheaply than metal nails.", "They remain fixed however strongly the ground shakes."], "why": "A wedge that has worked loose can simply be knocked back in, whereas bent nails leave lasting damage.", "d": 3},
+     {"q": "What does the speaker say about the pagoda's central pillar?", "skill": "attitude", "answer": "Its exact role has not been firmly established.", "wrong": ["It is the only reason that pagodas have survived.", "It was added after several towers had collapsed.", "It supports the weight of all the upper stories."], "why": "He says that it \"may\" act as a brake and that engineers are still discussing the matter.", "d": 4},
+     {"q": "Why does the speaker mention houses in Kobe?", "skill": "purpose", "answer": "To warn against thinking that all wooden buildings are safe", "wrong": ["To show that pagodas were copied by builders of houses", "To argue that tiled roofs protect a house from shaking", "To prove that modern materials perform worse than wood"], "why": "He urges listeners not to romanticize the tradition, because many heavy-roofed wooden houses collapsed there.", "d": 4}
+    ]}
+  ]
+ }
+},
+"writing": {
+ "build": [
+  {"context": "Is the workshop open during the holidays?", "chunks": ["I have", "no idea", "what time", "it closes", "in December"], "extra": "does", "answer": "I have no idea what time it closes in December.", "alternatives": ["In December I have no idea what time it closes."], "why": "An embedded question keeps statement word order and does not use \"does\".", "d": 3},
+  {"context": "Why did the first bridge model collapse?", "chunks": ["the joints", "were made", "of", "a material", "that", "could not", "bend"], "answer": "The joints were made of a material that could not bend.", "alternatives": [], "why": "\"That could not bend\" is a relative clause describing \"a material\".", "d": 3},
+  {"context": "Did your supervisor like the new survey?", "chunks": ["she asked me", "how the", "questions", "had been", "translated"], "answer": "She asked me how the questions had been translated.", "alternatives": [], "why": "A reported question has the subject before the verb and moves back one tense.", "d": 4},
+  {"context": "I found a lovely old bicycle by the river.", "chunks": ["do you", "know", "who it", "used to", "belong to"], "extra": "did", "answer": "Do you know who it used to belong to?", "alternatives": [], "why": "In the embedded question the subject \"it\" follows \"who\" directly, and no extra \"did\" is needed.", "d": 4},
+  {"context": "Can we use the robot arm this afternoon?", "chunks": ["it", "cannot", "be used", "until", "the sensor", "has been", "replaced"], "answer": "It cannot be used until the sensor has been replaced.", "alternatives": ["Until the sensor has been replaced, it cannot be used.", "The sensor cannot be used until it has been replaced.", "Until it has been replaced, the sensor cannot be used."], "why": "Both verbs are passive, since the arm is used and the sensor is replaced by someone.", "d": 4},
+  {"context": "The poem was harder than I expected.", "chunks": ["it would", "make more", "sense", "if you", "read it", "aloud"], "answer": "It would make more sense if you read it aloud.", "alternatives": ["If you read it aloud, it would make more sense."], "why": "An unreal present condition combines \"would\" with a past form in the if-clause.", "d": 3},
+  {"context": "Which of the two resins did you choose?", "chunks": ["we chose", "the one", "that", "dries", "more slowly", "than", "the other"], "answer": "We chose the one that dries more slowly than the other.", "alternatives": [], "why": "The relative clause identifies the resin, and \"more slowly than\" makes the comparison.", "d": 3},
+  {"context": "What happened in your meeting with the visa adviser?", "chunks": ["he told", "me", "that", "I would", "need", "another letter"], "extra": "said", "answer": "He told me that I would need another letter.", "alternatives": [], "why": "\"Told\" takes a person as its object, followed by a that-clause with \"would\".", "d": 3},
+  {"context": "Your group is meeting Dr. Rahimi tomorrow, isn't it?", "chunks": ["we want", "to find out", "whether our", "topic", "is", "too broad"], "answer": "We want to find out whether our topic is too broad.", "alternatives": [], "why": "\"Whether\" introduces an embedded yes/no question with normal statement order.", "d": 3},
+  {"context": "Why isn't Yusuf at the poetry evening?", "chunks": ["he is", "still working", "on", "the essay", "he should", "have finished", "yesterday"], "answer": "He is still working on the essay he should have finished yesterday.", "alternatives": [], "why": "The relative clause without \"that\" follows \"the essay\", and \"should have finished\" shows a missed duty.", "d": 5}
+ ],
+ "email": {
+  "situation": "You are in the second year of an engineering program. Next semester you would like to take a course called Language and Mind, which is offered by the linguistics department. Your program normally allows only technical courses at this stage, and one of your required classes partly overlaps with the course. The program director can make exceptions, so you decide to write to ask for permission.",
+  "to": "Dr. Falk, Program Director",
+  "requirements": ["Say which course you want to take and why", "Explain how it is connected to your engineering studies", "Suggest a solution to the timetable problem", "Ask what you should do next"],
+  "sample": "Subject: Permission to take Language and Mind\n\nDear Dr. Falk,\n\nMy name is Noor Haddad, and I am a second-year student in the engineering program. I am writing to ask whether I may take Language and Mind, a linguistics course, next semester.\n\nI hope to design voice-controlled devices for people with limited movement. Our technical courses teach me how to process sound, but not how listeners work out what a speaker means. This course would fill that gap, and it would help me choose a stronger topic for my final project.\n\nI realize that its Tuesday lecture overlaps with the second hour of Materials Laboratory. However, there is another laboratory group on Thursday mornings, when I am free, and the technician tells me that two places are still available.\n\nCould you please let me know whether this would be acceptable, and which form I should complete? I would be glad to come to your office to discuss it.\n\nYours sincerely,\nNoor Haddad"
+ },
+ "discussion": {
+  "course": "Artificial Intelligence and Society",
+  "professor": {"name": "Professor Lindgren", "text": "This week we looked at programs that produce paintings, melodies and short stories. Some of these works have pleased audiences who did not know how they were made. Yet many artists insist that the programs only rearrange what humans have already created. I would like you to think about what creativity really requires. In your view, can a machine ever be truly creative? Why or why not?"},
+  "students": [
+   {"name": "Marisol", "text": "I don't think so. A song about losing someone matters because the writer has lost someone. A program has nothing to express; it has no childhood, no fears and no reason to make anything. It may produce beautiful patterns, but creativity begins with an experience that needs to be shared."},
+   {"name": "Jun", "text": "I disagree. We judge creativity by results, not by looking inside the artist's head. Human artists also learn by absorbing earlier works and combining them. If a machine makes something new that surprises and moves people, I can't see any fair reason to refuse to call it creative."}
+  ],
+  "sample": "In my opinion, today's machines are not creative on their own, but my reason is different from Marisol's. I do not think that an artist must have suffered in order to create. What seems essential to me is judgment. A painter makes twenty sketches, throws away nineteen and can explain why the last one is worth keeping. A program can generate twenty images in seconds, but it is usually a person who recognizes the interesting one and develops it further. Jun is right that human artists also borrow from the past; however, they choose what to reject, and sometimes they change the standards by which art is judged. If a machine one day set its own goals and criticized its own work by standards it had developed, I would be willing to change my mind. Until then, I would call it a remarkable instrument, not an artist."
+ }
+},
+"speaking": {
+ "repeat": {
+  "scenario": "You are training to help in a university workshop. Listen to the technician and repeat what they say.",
+  "voice": "F",
+  "sentences": [
+   "First, put on your goggles.",
+   "Tie your hair back, please.",
+   "Never leave a machine running on its own.",
+   "Clamp the wood firmly before you start to cut it.",
+   "Keep both hands behind the blade, and let the saw do the work.",
+   "If something sounds wrong, press the red button and call me over at once.",
+   "When you've finished, unplug the drill, brush the dust off the bench and return every tool to its hook."
+  ]
+ },
+ "interview": {
+  "topic": "Creativity, language and technology",
+  "intro": "Hello, and thanks for taking part. Today I'd like to hear your thoughts on creativity, language and technology.",
+  "voice": "M",
+  "questions": [
+   "First, I'd like to know about something you've made or written yourself. What was it, and how did you feel about the result?",
+   "When you have to come up with new ideas, do you prefer to work alone or with other people? Why is that?",
+   "Many students now use software to help them write in a second language. Do you think this makes them better writers or weaker ones?",
+   "Translation tools are improving quickly. Some people argue that learning foreign languages will soon be unnecessary for most of us. What might a society gain or lose if it stopped teaching them?"
+  ]
+ }
+}
+}

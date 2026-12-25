@@ -1,7 +1,7 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
-import type { ExamState } from "@/lib/types";
+import type { ExamState, StageClock } from "@/lib/types";
 import { act, ApiError, call } from "./api";
 import { Listening } from "./listening";
 import { MicCheck } from "./mic-check";
@@ -15,7 +15,7 @@ import { BuildSentences, TextTask } from "./writing";
 type Current = NonNullable<ExamState["current"]>;
 export interface StageProps {
   state: ExamState; stage: Current; a: Answers; practice: boolean; volume: number;
-  onSubmit: () => void; registerFinal: (fn: (() => Promise<void>) | null) => void;
+  onClock: (c: StageClock) => void; onSubmit: () => void; registerFinal: (fn: (() => Promise<void>) | null) => void;
 }
 
 export function ExamClient({ initial }: { initial: ExamState }) {
@@ -62,7 +62,7 @@ export function ExamClient({ initial }: { initial: ExamState }) {
 
 const INFO: Record<string, string[]> = {
   READING: ["Two modules. The second one depends on your result in the first.", "Inside a module you can move between questions and change answers. After you submit a module you cannot return to it."],
-  LISTENING: ["Two modules. The second one depends on your result in the first.", "Each recording plays once. Answer each question before you continue; you cannot go back.", "Put on headphones and set your volume now."],
+  LISTENING: ["Two modules. The second one depends on your result in the first.", "The clock stops while a recording plays.", "Each recording plays once. Answer each question before you continue; you cannot go back.", "Put on headphones and set your volume now."],
   WRITING: ["Three timed tasks: Build a Sentence, Write an Email, and Write for an Academic Discussion."],
   SPEAKING: ["Listen and Repeat: seven sentences. Repeat each one after the tone.", "Take an Interview: four questions, 45 seconds each.", "Recording starts and stops by itself."],
 };
@@ -86,8 +86,8 @@ function Ready({ state, stage, onBegin, error }: { state: ExamState; stage: Curr
       <p className="text-muted">Mock Test {String(state.attempt.testNumber).padStart(2, "0")} · {practice ? "Practice Mode" : "Strict Exam Mode"}</p>
       <h1 className="mt-1">{stage.startsSection ? `${stage.label} section` : `${stage.label}: ${stage.moduleLabel}`}</h1>
       <ol className="mt-5 flex gap-6 text-sm" aria-label="Sections">{steps.map((s) => { const done = state.steps.filter((x) => x.section === s).every((x) => x.done), now = s === stage.section; return <li key={s} className={now ? "font-semibold text-accent" : "text-muted"}>{s[0] + s.slice(1).toLowerCase()}{done && " ✓"}</li>; })}</ol>
-      {stage.startsSection && <ul className="mt-7 list-disc space-y-2 pl-5">{INFO[stage.section].filter((t) => !practice || !/once|cannot/.test(t)).map((t) => <li key={t}>{t}</li>)}{practice && <li>Practice Mode has no time limit. You can replay recordings and check each answer.</li>}</ul>}
-      <p className="mt-6">{stage.startsSection && stage.section !== "SPEAKING" ? `First: ${stage.moduleLabel}, ` : ""}{stage.itemCount} {stage.itemCount === 1 ? "task" : "questions"}{!practice && `, ${stage.durationSec / 60} minutes`}. {!practice && "The clock keeps running if you close or refresh the page."}</p>
+      {stage.startsSection && <ul className="mt-7 list-disc space-y-2 pl-5">{INFO[stage.section].filter((t) => !practice || !/once|cannot|clock/.test(t)).map((t) => <li key={t}>{t}</li>)}{practice && <li>Practice Mode has no time limit. You can replay recordings and check each answer.</li>}</ul>}
+      <p className="mt-6">{stage.startsSection && stage.section !== "SPEAKING" ? `First: ${stage.moduleLabel}, ` : ""}{stage.itemCount} {stage.itemCount === 1 ? "task" : "questions"}{!practice && `, ${stage.durationSec / 60} minutes${stage.section === "LISTENING" ? " including the recordings" : ""}`}. {!practice && stage.section === "LISTENING" && "The clock shows only your answering time. "} {!practice && "The clock keeps running if you close or refresh the page."}</p>
       {stage.section === "SPEAKING" && <div className="panel mt-6 p-5"><h3 className="mb-3">Microphone</h3><MicCheck onReady={() => setMic(true)} /></div>}
       {error && <p role="alert" className="mt-5 rounded-md bg-bad-tint p-3 text-bad">{error}</p>}
       <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -103,6 +103,7 @@ function Ready({ state, stage, onBegin, error }: { state: ExamState; stage: Curr
 function Stage({ state, stage, onState, reload, volume, setVolume }: { state: ExamState; stage: Current; onState: (s: ExamState) => void; reload: () => Promise<void>; volume: number; setVolume: (v: number) => void }) {
   const id = state.attempt.id, practice = state.attempt.mode === "PRACTICE";
   const a = useAnswers(id, stage.key, stage.answers);
+  const [clock, setClock] = useState<StageClock>(stage);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
   const dialog = useRef<HTMLDialogElement>(null);
@@ -129,7 +130,7 @@ function Stage({ state, stage, onState, reload, volume, setVolume }: { state: Ex
   const ask = () => { void a.flush(); dialog.current?.showModal(); };
   const textTask = stage.key === "WRITING_2" || stage.key === "WRITING_3";
   const linear = stage.section === "LISTENING" || stage.section === "SPEAKING";
-  const props: StageProps = { state, stage, a, practice, volume, onSubmit: () => void submit(false), registerFinal };
+  const props: StageProps = { state, stage, a, practice, volume, onClock: setClock, onSubmit: () => void submit(false), registerFinal };
   const View = stage.section === "READING" ? Reading : stage.section === "LISTENING" ? Listening : stage.section === "SPEAKING" ? Speaking : stage.key === "WRITING_1" ? BuildSentences : TextTask;
   return (
     <div className="flex h-dvh flex-col">
@@ -139,7 +140,7 @@ function Stage({ state, stage, onState, reload, volume, setVolume }: { state: Ex
         <div className="ml-auto flex items-center gap-5">
           <span role="status" className={`text-sm ${a.saveState === "error" ? "text-bad" : "text-muted"}`}>{a.saveState === "saving" ? "Saving…" : a.saveState === "error" ? "Not saved, retrying" : linear ? "" : "Saved"}</span>
           {linear && <label className="flex items-center gap-2 text-sm text-muted">Volume<input type="range" min={0.1} max={1} step={0.05} value={volume} onChange={(e) => setVolume(Number(e.target.value))} className="w-24 accent-accent" /></label>}
-          <Timer deadlineAt={stage.deadlineAt} startedAt={stage.startedAt!} serverNow={stage.serverNow} durationSec={stage.durationSec} onExpire={() => void submit(true)} />
+          <Timer deadlineAt={clock.deadlineAt} pausedUntil={clock.pausedUntil} startedAt={stage.startedAt!} serverNow={stage.serverNow} durationSec={stage.durationSec} onExpire={() => void submit(true)} />
           {(!linear || practice) && <button className="btn btn-main" onClick={ask}>{textTask ? "Submit task" : "Submit module"}</button>}
           {practice && <a className="btn btn-text" href="/">Exit</a>}
         </div>

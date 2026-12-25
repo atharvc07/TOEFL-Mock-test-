@@ -51,6 +51,8 @@ export interface PublicStimulus {
 }
 export type AnswerValue = string | string[] | { subject?: string; text: string } | { recorded: true } | null;
 
+/** The server's clock for one stage. The time left does not change before `pausedUntil`. */
+export interface StageClock { deadlineAt: string | null; pausedUntil: string | null; serverNow: string }
 export interface ExamState {
   attempt: {
     id: string; testId: string; testNumber: number; title: string; number: number; mode: Mode; status: string;
@@ -60,7 +62,7 @@ export interface ExamState {
   current: null | {
     key: StageKey; section: Section; label: string; moduleLabel: string; status: "READY" | "ACTIVE";
     startsSection: boolean; durationSec: number; itemCount: number;
-    deadlineAt: string | null; startedAt: string | null; serverNow: string; cursor: number;
+    deadlineAt: string | null; pausedUntil: string | null; startedAt: string | null; serverNow: string; cursor: number;
     stimuli: PublicStimulus[]; questions: PublicQuestion[]; answers: Record<string, AnswerValue>;
     playbacks: Record<string, { positionMs: number; completed: boolean }>;
   };

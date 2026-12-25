@@ -5,7 +5,7 @@
 | Check | Result |
 |---|---|
 | `npm run typecheck` | No errors |
-| `npm test` | 31 of 31 passed |
+| `npm test` | 32 of 32 passed |
 | `npm run build` | Succeeds, no warnings |
 | `npm run test:e2e` | 24 of 24 checks passed |
 | `npm run content:validate` | 25 tests valid, 1,850 texts compared for duplicates |
@@ -24,7 +24,7 @@ The browser test completes one full strict exam (Test 01), then checks the repor
 | 4 | Listening Router, Lower, Upper | Pass | 30, 17 and 17 items in every test |
 | 5 | Reading routing | Pass | Browser (Upper), unit tests at the threshold |
 | 6 | Listening routing is independent | Pass | Browser: Reading Upper, Listening Lower in one exam |
-| 7 | Module timers | Pass | Browser: one-minute warning, automatic submission, next module starts |
+| 7 | Module timers | Pass | Engine test: the Listening clock stops while a recording plays. Browser: one-minute warning, automatic submission, next module starts |
 | 8 | Refresh does not reset timers | Pass | Browser |
 | 9 | Answers are stored | Pass | Browser: 22 of 47 Listening answers correct, exactly as chosen |
 | 10 | Listening audio | Pass | Browser: 32 recordings played to the end, at high speed |
@@ -43,7 +43,7 @@ The browser test completes one full strict exam (Test 01), then checks the repor
 
 - Separate AI reviewers answered the objective questions without seeing the keys. They agreed with 2,221 of 2,225 keys. Three differences were reviewer errors. One was an ambiguous question in Test 24, which was rewritten and rechecked, but not by an independent reviewer.
 - Statements that reviewers marked as inaccurate were corrected.
-- The time limits fit the real recordings: Listening leaves at least 10 seconds of answering time per question in every module.
+- Listening uses the ETS module times including audio. After the recordings, at least 10 seconds of answering time per question remain in every module.
 
 ## Problems found and fixed during testing
 

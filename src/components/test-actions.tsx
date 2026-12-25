@@ -41,7 +41,7 @@ export function TestActions({ id, number, openId, openPracticeId, lastCompletedI
         <h2 id={`start-${id}`}>Mock Test {String(number).padStart(2, "0")}</h2>
         <fieldset className="mt-4 space-y-2">
           <legend className="sr-only">Mode</legend>
-          {([["STRICT", "Strict Exam Mode", "All four sections, about 92 minutes at most. Timers run, recordings play once, and there is no going back."],
+          {([["STRICT", "Strict Exam Mode", "All four sections, about 90 minutes. Timers run, recordings play once, and there is no going back."],
             ["PRACTICE", "Practice Mode", "No time limit. Replay audio, read transcripts and see explanations as you go."]] as const).map(([v, label, text]) => (
             <label key={v} className={`flex gap-3 rounded-md border p-3 ${mode === v ? "border-accent bg-tint" : "border-line"} ${openId && v === "STRICT" ? "opacity-50" : ""}`}>
               <input type="radio" name={`mode-${id}`} className="mt-1 accent-accent" checked={mode === v} disabled={!!openId && v === "STRICT"} onChange={() => setMode(v)} />

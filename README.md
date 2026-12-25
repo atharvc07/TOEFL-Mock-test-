@@ -69,15 +69,17 @@ Keys stay on the server and are never sent to the browser. When a provider is se
 
 ## Modes
 
-- **Strict Exam Mode**: server-side timers, automatic submission, automatic routing. Each recording plays once, with no transcripts and no return to Module 1. The clock keeps running if you refresh or close the page.
+- **Strict Exam Mode**: server-side timers, automatic submission, automatic routing. Each recording plays once, with no transcripts and no return to Module 1. The clock keeps running if you refresh or close the page. In Listening it stops while a recording plays and shows only your answering time.
 - **Practice Mode**: no time limit, replays, answer checks with explanations, and a choice of sections and route. Practice results do not appear in the progress charts.
 
 | Section | Items | Time |
 |---|---|---|
 | Reading | 35, then 15 | 21 min, then 9 min |
-| Listening | 30, then 17 | 18 min, then 7 min (Lower) or 11 min (Upper) |
+| Listening | 30, then 17 | 18 min, then 7 min (Lower) or 11 min (Upper), including the recordings |
 | Writing | 10 sentences, email, discussion | 6, 7 and 10 min |
 | Speaking | 7 repeats, 4 interview questions | 8 min |
+
+Module and section times follow the [ETS 2026 test specification](https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-test-specifications-2026.pdf). The split of the 23 Writing minutes is set by this app. ETS lists the time of a whole Listening module, so the app subtracts the length of the recordings to get the answering time. ETS does not say there how its clock behaves during audio; stopping it is a choice of this app.
 
 ## Routing and scoring
 

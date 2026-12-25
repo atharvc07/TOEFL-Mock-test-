@@ -2,7 +2,7 @@ import { beforeAll, describe, expect, it, vi } from "vitest";
 import { useTempDatabase, seedTests } from "./helpers";
 
 const broken: string[] = [];
-vi.mock("@/lib/audio/manifest", () => ({ findBrokenAudio: () => broken, readManifest: () => ({}) }));
+vi.mock("@/lib/audio/manifest", () => ({ findBrokenAudio: () => broken, readManifest: () => new Proxy({}, { get: () => ({ durationMs: 20_000 }) }) }));
 vi.mock("@/lib/evaluate", () => ({ startEvaluation: () => {}, evaluationStatus: () => ({ running: false, step: "", errors: [] }) }));
 
 useTempDatabase();
@@ -95,9 +95,9 @@ describe("strict exam", () => {
     await finishStage(id, 1); await finishStage(id, 1);
     const s = await E.beginStage(id, "LISTENING_1");
     const [q1] = s.current!.questions, st = q1.stimulusId;
-    expect(await E.playback(id, "LISTENING_1", st, "start")).toEqual({ positionMs: 0 });
+    expect(await E.playback(id, "LISTENING_1", st, "start")).toMatchObject({ positionMs: 0 });
     await E.playback(id, "LISTENING_1", st, "progress", 2400);
-    expect(await E.playback(id, "LISTENING_1", st, "start")).toEqual({ positionMs: 2400 });
+    expect(await E.playback(id, "LISTENING_1", st, "start")).toMatchObject({ positionMs: 2400 });
     expect(await E.canStreamAudio(id, st)).toBe(true);
     await E.playback(id, "LISTENING_1", st, "complete");
     expect(await code(E.playback(id, "LISTENING_1", st, "start"))).toBe("NO_REPLAY");
@@ -115,6 +115,38 @@ describe("strict exam", () => {
     await E.moveCursor(id, "LISTENING_1", 0);
     expect((await E.getExamState(id)).current!.cursor).toBe(1);
     await E.abandonAttempt(id);
+  });
+
+  it("stops the Listening clock exactly while a recording plays", async () => {
+    vi.useFakeTimers({ toFake: ["Date"], now: Date.now() });
+    try {
+      const { id } = await E.startAttempt({ testId: "test-02", mode: "STRICT" });
+      await finishStage(id, 1); await finishStage(id, 1);
+      const s = await E.beginStage(id, "LISTENING_1"), begin = Date.now();
+      // 18 minutes for the module, minus 20 s for each recording
+      const limit = 18 * 60_000 - 20_000 * new Set(s.current!.questions.map((q) => q.stimulusId)).size;
+      expect(s.current!.durationSec * 1000).toBe(limit);
+      const [a, b] = [...new Set(s.current!.questions.map((q) => q.stimulusId))];
+      const play = (st: string, action: "start" | "progress" | "complete", ms?: number) => E.playback(id, "LISTENING_1", st, action, ms) as Promise<{ deadlineAt: string; pausedUntil: string | null }>;
+      const pass = (ms: number) => vi.setSystemTime(Date.now() + ms);
+      const used = (c: { deadlineAt: string | null; pausedUntil: string | null }) => begin + limit - (Date.parse(c.deadlineAt!) - Math.max(Date.now(), c.pausedUntil ? Date.parse(c.pausedUntil) : 0)) - begin;
+      pass(5_000);
+      expect(used(await play(a, "start"))).toBe(5_000);
+      pass(12_000);
+      expect(used((await E.getExamState(id)).current!)).toBe(5_000); // still paused after a refresh
+      await play(a, "progress", 11_000);
+      await play(a, "start"); // continues at 11 s, so it now ends 9 s from here
+      pass(9_600);
+      expect(used(await play(a, "complete"))).toBe(5_000); // a slightly late end is corrected
+      expect((await E.getExamState(id)).current!.pausedUntil).toBeNull();
+      pass(3_000);
+      expect(used((await E.getExamState(id)).current!)).toBe(8_000);
+      await play(a, "complete"); // reported twice: no extra time
+      expect(used((await E.getExamState(id)).current!)).toBe(8_000);
+      await play(b, "start"); pass(20_000 + 60_000); // page closed: only the length of the recording is free
+      expect(used((await E.getExamState(id)).current!)).toBe(68_000);
+      await E.abandonAttempt(id);
+    } finally { vi.useRealTimers(); }
   });
 
   it("is safe when the timer and the button submit together", async () => {

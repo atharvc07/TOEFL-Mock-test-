@@ -126,9 +126,11 @@ try {
       }
       await btn(i === total - 1 ? "Finish" : "Next").click();
     }
+    assert.ok(!(await page.getByText("Clock paused").isVisible()));
     await btn("Submit module").click();
   }
   await btn("Begin Listening").click(); await page.getByRole("timer").waitFor();
+  await page.getByText("Clock paused").waitFor(); await shot("clock-paused");
   await listeningModule(0.4, "listening");
   await btn("Begin now").click(); await page.getByRole("timer").waitFor();
   const at = await db.testAttempt.findUnique({ where: { id: attemptId } });

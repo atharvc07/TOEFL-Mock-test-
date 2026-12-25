@@ -60,8 +60,8 @@ export function Listening(p: StageProps) {
     </div>
   );
 }
-function Recording({ state, stage, stimulusId, done, onDone, volume, practice }: StageProps & { stimulusId: string; done: boolean; onDone: () => void }) {
-  const player = usePlayer(state.attempt.id, stage.key, stimulusId, volume, done, onDone);
+function Recording({ state, stage, stimulusId, done, onDone, volume, practice, onClock }: StageProps & { stimulusId: string; done: boolean; onDone: () => void }) {
+  const player = usePlayer(state.attempt.id, stage.key, stimulusId, volume, done, onDone, onClock);
   const { play } = player;
   useEffect(() => {
     if (done) return;

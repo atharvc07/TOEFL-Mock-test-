@@ -5,14 +5,14 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import type { Prisma } from "@prisma/client";
-import { findBrokenAudio } from "../audio/manifest";
+import { findBrokenAudio, readManifest } from "../audio/manifest";
 import { durationSec, getConfig, type AppConfig } from "../config";
 import type { AnswerKey } from "../content/import";
 import { db } from "../db";
 import { AppError } from "../errors";
 import { pad, WRITING_DIR } from "../paths";
 import { adaptiveSectionBand, accuracy, chooseRoute, weightedAccuracy, type ScoredItem } from "../scoring";
-import { SECTIONS, type AnswerValue, type ExamState, type Mode, type PublicStimulus, type Route, type Section, type StageKey } from "../types";
+import { SECTIONS, type AnswerValue, type ExamState, type Mode, type PublicStimulus, type Route, type Section, type StageKey, type StageClock } from "../types";
 import { gradeObjective } from "./grading";
 import { isAdaptive, stageDef, STAGES, timingKey } from "./stages";
 
@@ -68,6 +68,23 @@ export async function startAttempt(input: { testId: string; mode: Mode; sections
 
 // ---------- State ----------
 
+/**
+ * The Listening clock stands still while a recording plays: starting a recording moves the deadline back by its remaining length.
+ * AudioPlayback.startedAt is kept so that startedAt + length is the moment when the recording ends, also after an interruption.
+ */
+const playEnd = (p: { stimulusId: string; startedAt: Date }) => p.startedAt.getTime() + (readManifest()[p.stimulusId]?.durationMs ?? 0);
+/** A recording may finish a little later than calculated. Longer delays, such as a closed page, count as exam time. */
+const MAX_AUDIO_LAG_MS = 10_000;
+async function stageClock(stageId: string): Promise<StageClock> {
+  const s = await db.attemptStage.findUniqueOrThrow({ where: { id: stageId } });
+  let until = 0;
+  if (s.section === "LISTENING" && s.moduleId && s.deadlineAt) {
+    const open = await db.audioPlayback.findMany({ where: { attemptId: s.attemptId, completedAt: null, stimulusId: { startsWith: s.moduleId + "." } } });
+    until = Math.max(0, ...open.map(playEnd));
+  }
+  return { deadlineAt: s.deadlineAt?.toISOString() ?? null, pausedUntil: until > Date.now() ? new Date(until).toISOString() : null, serverNow: new Date().toISOString() };
+}
+
 async function questionsOf(stage: Stage) {
   if (!stage.moduleId) return [];
   const { tasks } = stageDef(stage.key);
@@ -99,7 +116,7 @@ export async function getExamState(id: string): Promise<ExamState> {
       key: s.key as StageKey, section: def.section, label: def.label, moduleLabel: def.moduleLabel, status: active ? "ACTIVE" : "READY",
       startsSection: a.stages.filter((x) => x.section === s.section)[0].key === s.key,
       durationSec: s.durationSec, itemCount: questions.length, cursor: s.cursor,
-      deadlineAt: s.deadlineAt?.toISOString() ?? null, startedAt: s.startedAt?.toISOString() ?? null, serverNow: new Date().toISOString(),
+      ...(await stageClock(s.id)), startedAt: s.startedAt?.toISOString() ?? null,
       stimuli: [], questions: [], answers: {}, playbacks: {},
     };
     if (active) {
@@ -135,15 +152,28 @@ async function activeStage(id: string, key: string) {
   return { a, s };
 }
 
+/**
+ * ETS publishes the time of a whole Listening module, recordings included. The clock stops during recordings,
+ * so it starts with what is left for answering: module time minus the length of its recordings.
+ */
+const MIN_ANSWER_SEC = 8;
+async function clockSeconds(s: Stage): Promise<number> {
+  if (s.section !== "LISTENING" || !s.moduleId) return s.durationSec;
+  const [stimuli, questions] = await Promise.all([db.stimulus.findMany({ where: { moduleId: s.moduleId }, select: { id: true } }), db.question.count({ where: { moduleId: s.moduleId } })]);
+  const audioSec = stimuli.reduce((sum, x) => sum + (readManifest()[x.id]?.durationMs ?? 0), 0) / 1000;
+  return Math.max(Math.round(s.durationSec - audioSec), questions * MIN_ANSWER_SEC);
+}
+
 export async function beginStage(id: string, key: string) {
   const a = await settle(id);
   const s = currentStage(a);
   if (!s || s.key !== key) throw new AppError("This part is not available.", 409, "STAGE_CLOSED");
+  const seconds = a.mode === "STRICT" ? await clockSeconds(s) : s.durationSec;
   const now = new Date();
   // startedAt: null in the filter means a second click or tab can never restart the clock.
   await db.attemptStage.updateMany({
     where: { id: s.id, startedAt: null },
-    data: { startedAt: now, deadlineAt: a.mode === "STRICT" ? new Date(now.getTime() + s.durationSec * 1000) : null },
+    data: { startedAt: now, durationSec: seconds, deadlineAt: a.mode === "STRICT" ? new Date(now.getTime() + seconds * 1000) : null },
   });
   return getExamState(id);
 }
@@ -221,14 +251,25 @@ export async function playback(id: string, key: string, stimulusId: string, acti
       const lastIndex = questions.map((q) => q.stimulusId).lastIndexOf(stimulusId);
       if (lastIndex < s.cursor) throw new AppError("This recording belongs to an earlier question.", 403, "NO_BACKTRACK");
     }
-    await db.audioPlayback.upsert({ where, create: { attemptId: id, stimulusId }, update: { plays: { increment: 1 }, ...(a.mode === "PRACTICE" ? { positionMs: 0 } : {}) } });
     // An interrupted recording continues where it stopped instead of restarting.
-    return { positionMs: a.mode === "STRICT" ? row?.positionMs ?? 0 : 0 };
+    const from = a.mode === "STRICT" ? row?.positionMs ?? 0 : 0, now = Date.now(), startedAt = new Date(now - from);
+    const pause = playEnd({ stimulusId, startedAt }) - Math.max(now, row ? playEnd(row) : 0);
+    await db.$transaction([
+      db.audioPlayback.upsert({ where, create: { attemptId: id, stimulusId, startedAt }, update: { plays: { increment: 1 }, startedAt, ...(a.mode === "PRACTICE" ? { positionMs: 0 } : {}) } }),
+      ...shiftDeadline(s, pause),
+    ]);
+    return { positionMs: from, ...(await stageClock(s.id)) };
   }
   if (!row) throw new AppError("Playback has not started.", 409);
   if (action === "progress") await db.audioPlayback.updateMany({ where: { id: row.id, positionMs: { lt: Math.round(positionMs) } }, data: { positionMs: Math.round(positionMs) } });
-  else await db.audioPlayback.update({ where, data: { completedAt: row.completedAt ?? new Date() } });
-  return { ok: true };
+  else if (!row.completedAt) await db.$transaction([
+    db.audioPlayback.update({ where, data: { completedAt: new Date() } }),
+    ...shiftDeadline(s, Math.min(Date.now() - playEnd(row), MAX_AUDIO_LAG_MS)), // corrects the calculated end to the real one
+  ]);
+  return { ok: true, ...(await stageClock(s.id)) };
+}
+function shiftDeadline(s: Stage, ms: number) {
+  return s.section === "LISTENING" && s.deadlineAt && ms ? [db.attemptStage.update({ where: { id: s.id }, data: { deadlineAt: new Date(s.deadlineAt.getTime() + ms) } })] : [];
 }
 /** The audio file itself is only served for the module being taken, or during review. */
 export async function canStreamAudio(id: string, stimulusId: string) {

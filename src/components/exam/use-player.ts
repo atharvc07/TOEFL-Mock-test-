@@ -1,16 +1,19 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
+import type { StageClock } from "@/lib/types";
 import { act, ApiError } from "./api";
 
 export type PlayerStatus = "loading" | "ready" | "playing" | "done" | "blocked" | "error";
 /** Plays one recording. In a strict exam the server allows one play and an interrupted recording continues where it stopped. */
-export function usePlayer(attemptId: string, stage: string, stimulusId: string | null, volume: number, completed: boolean, onDone?: () => void) {
+export function usePlayer(attemptId: string, stage: string, stimulusId: string | null, volume: number, completed: boolean, onDone?: () => void, onClock?: (c: StageClock) => void) {
   const [status, setStatus] = useState<PlayerStatus>(completed ? "done" : "loading");
   const [progress, setProgress] = useState(0);
   const [error, setError] = useState("");
   const audio = useRef<HTMLAudioElement | null>(null);
   const done = useRef(onDone);
   done.current = onDone;
+  const clock = useRef(onClock);
+  clock.current = onClock;
   const started = useRef(false);
 
   useEffect(() => { if (audio.current) audio.current.volume = volume; }, [volume]);
@@ -29,7 +32,8 @@ export function usePlayer(attemptId: string, stage: string, stimulusId: string |
       }
       const el = audio.current;
       el.volume = volume;
-      const { positionMs } = await act<{ positionMs: number }>(attemptId, { type: "playback", stage, stimulusId, action: "start" });
+      const { positionMs, ...now } = await act<{ positionMs: number } & StageClock>(attemptId, { type: "playback", stage, stimulusId, action: "start" });
+      clock.current?.(now);
       el.currentTime = Math.min(positionMs / 1000, Math.max(0, el.duration - 0.2));
       let reported = positionMs;
       el.ontimeupdate = () => {
@@ -40,7 +44,7 @@ export function usePlayer(attemptId: string, stage: string, stimulusId: string |
       el.onended = async () => {
         started.current = false;
         setProgress(1);
-        await act(attemptId, { type: "playback", stage, stimulusId, action: "complete" }).catch(() => {});
+        await act<StageClock>(attemptId, { type: "playback", stage, stimulusId, action: "complete" }).then((c) => clock.current?.(c)).catch(() => {});
         setStatus("done");
         done.current?.();
       };

@@ -58,6 +58,7 @@ export function SettingsForm({ initial, defaults, backups: b0, tests }: { initia
         </section>
         <section>
           <h2>Timing</h2>
+          <p className="mt-1 text-muted">Listening times include the recordings. The exam clock shows only the answering time that is left after them.</p>
           <label className="mt-3 block max-w-xs"><span className="mb-1 block">Apply to</span>
             <select className="field" value={form} onChange={(e) => setForm(e.target.value)}><option value="">All tests</option>{Array.from({ length: tests }, (_, i) => <option key={i} value={i + 1}>Test {String(i + 1).padStart(2, "0")} only{c.formTiming[i + 1] ? " (changed)" : ""}</option>)}</select></label>
           <div className="mt-4 grid gap-x-8 gap-y-3 sm:grid-cols-2">
